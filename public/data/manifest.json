@@ -1,0 +1,17 @@
+{
+  "atlas_version": "0.5.0",
+  "schema_version": "1.2.0",
+  "generated_at": "2026-12-04",
+  "counts": {
+    "entities": 264,
+    "relations": 376,
+    "collections": 0
+  },
+  "files": {
+    "entities": "entities/entities.json",
+    "relations": "relations/relations.json",
+    "collections": "collections/collections.json",
+    "geography": "geography/places.geojson"
+  },
+  "note": "Machine-checked multi-source pilot: 215 Met records + 49 Cleveland/Rijksmuseum records. Human review pending; no cultural-exchange relation was inferred from shared metadata."
+}

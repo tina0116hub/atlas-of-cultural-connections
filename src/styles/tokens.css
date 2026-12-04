@@ -1,0 +1,143 @@
+/**
+ * Design tokens - ATLAS OF CULTURAL CONNECTIONS
+ *
+ * Dark is the primary experience: deep ink, warm white, low-saturation gold and
+ * a jade accent. Light mode is a paper-and-ink translation of the same system,
+ * not a different brand.
+ *
+ * The theme is set on <html data-theme="dark|light"> by a tiny inline script in
+ * index.html (stored preference, then system preference), so no flash of the
+ * wrong palette and no reliance on a media query alone.
+ */
+
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* ---- Type ------------------------------------------------------------ */
+  --font-display: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Palatino,
+    Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif', serif;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, 'Noto Sans', 'Microsoft YaHei', sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Consolas,
+    'Liberation Mono', monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.125rem;
+  --text-lg: clamp(1.25rem, 1.08rem + 0.55vw, 1.625rem);
+  --text-xl: clamp(1.6rem, 1.25rem + 1.1vw, 2.25rem);
+  --text-2xl: clamp(2rem, 1.4rem + 2vw, 3rem);
+  --text-3xl: clamp(2.6rem, 1.6rem + 3.4vw, 4.5rem);
+  --text-display: clamp(2.9rem, 1.2rem + 6.2vw, 6.75rem);
+
+  --leading-tight: 1.04;
+  --leading-snug: 1.28;
+  --leading-normal: 1.65;
+
+  /* ---- Colour: ink, parchment, gold, jade ------------------------------- */
+  --color-bg: #070e12;
+  --color-bg-deep: #04090c;
+  --color-surface: #0c171d;
+  --color-surface-raised: #101f27;
+  --color-surface-muted: #0a141a;
+  --color-ink: #f1eada;
+  --color-ink-soft: #c8c0ad;
+  --color-ink-faint: #99a19b;
+  --color-line: rgb(226 210 178 / 14%);
+  --color-line-strong: rgb(226 210 178 / 28%);
+  --color-accent: #c6a165;
+  --color-accent-strong: #e2c28c;
+  --color-accent-soft: rgb(198 161 101 / 12%);
+  --color-teal: #5fb2aa;
+  --color-verified: #86be97;
+  --color-disputed: #dcaf6b;
+  --color-inferred: #b3a4d8;
+
+  --map-tint: rgb(198 161 101 / 34%);
+  --map-glow: rgb(95 178 170 / 26%);
+
+  /* Graph palette (read by the Cytoscape adapter) */
+  --viz-person: #d9b27c;
+  --viz-place: #5fb2aa;
+  --viz-object: #c98b62;
+  --viz-event: #a38bd4;
+  --viz-work: #7fa6d6;
+  --viz-concept: #e0c36a;
+  --viz-organization: #a9b8ce;
+  --viz-species: #8fbf9a;
+  --viz-node-ink: #f1eada;
+
+  --shadow-soft: 0 1px 2px rgb(0 0 0 / 40%), 0 18px 44px rgb(0 0 0 / 32%);
+  --shadow-lift: 0 2px 6px rgb(0 0 0 / 46%), 0 28px 70px rgb(0 0 0 / 38%);
+
+  /* ---- Space, radius, layout ------------------------------------------- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --space-10: 8rem;
+
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-lg: 12px;
+  --radius-xl: 20px;
+  --radius-pill: 999px;
+
+  --content-width: 78rem;
+  --wide-width: 90rem;
+  --measure: 60ch;
+
+  --border-hairline: 1px solid var(--color-line);
+
+  /* ---- Motion ----------------------------------------------------------- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 160ms;
+  --duration-base: 320ms;
+  --duration-slow: 700ms;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --color-bg: #f5f0e6;
+  --color-bg-deep: #ece5d7;
+  --color-surface: #fbf7ef;
+  --color-surface-raised: #fffdf8;
+  --color-surface-muted: #ece5d7;
+  --color-ink: #101a1f;
+  --color-ink-soft: #3d4a50;
+  --color-ink-faint: #5a666c;
+  --color-line: rgb(32 43 47 / 14%);
+  --color-line-strong: rgb(32 43 47 / 28%);
+  --color-accent: #8e5a1e;
+  --color-accent-strong: #6e4312;
+  --color-accent-soft: rgb(142 90 30 / 10%);
+  --color-teal: #1d6a65;
+  --color-verified: #2c6a44;
+  --color-disputed: #8a5c12;
+  --color-inferred: #574c86;
+
+  --map-tint: rgb(58 72 66 / 30%);
+  --map-glow: rgb(29 106 101 / 18%);
+
+  --viz-person: #8a5a1e;
+  --viz-place: #16635e;
+  --viz-object: #8c4f32;
+  --viz-event: #5a4a8a;
+  --viz-work: #2f5480;
+  --viz-concept: #7a5a12;
+  --viz-organization: #455a72;
+  --viz-species: #3d6b4d;
+  --viz-node-ink: #101a1f;
+
+  --shadow-soft: 0 1px 2px rgb(32 43 47 / 8%), 0 16px 40px rgb(32 43 47 / 10%);
+  --shadow-lift: 0 2px 6px rgb(32 43 47 / 10%), 0 26px 64px rgb(32 43 47 / 14%);
+}

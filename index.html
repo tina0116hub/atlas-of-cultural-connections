@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>ATLAS OF CULTURAL CONNECTIONS — A Digital Atlas of Humanity's Shared History</title>
+    <meta
+      name="description"
+      content="ATLAS OF CULTURAL CONNECTIONS (世界文化交流图谱) is a digital-humanities platform for exploring cultural exchange through a sourced, evidence-graded knowledge network, exhibitions, a connection graph, a timeline and historical geography."
+    />
+    <meta name="theme-color" content="#070e12" />
+    <meta name="color-scheme" content="dark light" />
+
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%icons/favicon.svg" />
+
+    <!-- Open Graph: no external tracking scripts are used anywhere in this project. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="ATLAS OF CULTURAL CONNECTIONS" />
+    <meta property="og:description" content="A Digital Atlas of Humanity's Shared History" />
+
+    <!--
+      Theme bootstrap. Runs before the first paint so the page never flashes the
+      wrong palette. Dark is the default; a stored choice wins; ?theme= is kept
+      for documentation screenshots and deep links.
+    -->
+    <style>
+      html {
+        background: #070e12;
+      }
+      html[data-theme='light'] {
+        background: #f5f0e6;
+      }
+    </style>
+    <script>
+      (function () {
+        try {
+          var params = new URLSearchParams(window.location.search);
+          var fromQuery = params.get('theme');
+          var stored = window.localStorage.getItem('atlas-theme');
+          var system = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+          var theme = fromQuery === 'light' || fromQuery === 'dark' ? fromQuery : stored;
+          if (theme !== 'light' && theme !== 'dark') theme = system;
+          document.documentElement.dataset.theme = theme;
+        } catch (error) {
+          document.documentElement.dataset.theme = 'dark';
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      The atlas is a client-rendered static site. Please enable JavaScript to view it.
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

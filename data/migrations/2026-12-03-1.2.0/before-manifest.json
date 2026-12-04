@@ -1,0 +1,17 @@
+{
+  "atlas_version": "0.3.0",
+  "schema_version": "1.1.0",
+  "generated_at": "2026-12-03",
+  "counts": {
+    "entities": 219,
+    "relations": 337,
+    "collections": 0
+  },
+  "files": {
+    "entities": "entities/entities.json",
+    "relations": "relations/relations.json",
+    "collections": "collections/collections.json",
+    "geography": "geography/places.geojson"
+  },
+  "note": "Published Phase 03 pilot: 219 entities and 337 relations, all traceable to The Metropolitan Museum of Art object records (T1). Editorial QA was automated; independent human scholarly review is still pending for the records listed in data/review/queue.json."
+}

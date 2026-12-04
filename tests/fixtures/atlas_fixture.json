@@ -1,0 +1,228 @@
+{
+  "_comment": "SYNTHETIC TEST FIXTURE — not historical data. These records exist only to exercise scripts/validation/validate_data.py. Names are invented on purpose so that no real person, place or claim is implied. Never publish this file.",
+  "entities": [
+    {
+      "id": "person:fixture-alpha",
+      "entity_type": "PERSON",
+      "name": "Fixture Alpha",
+      "name_translations": {
+        "zh-Hans": "测试甲"
+      },
+      "description": "Synthetic record used by the validator test suite.",
+      "description_translations": {},
+      "start_date": "1900",
+      "end_date": "1970",
+      "date_precision": "year",
+      "date_certainty": "exact",
+      "date_note": null,
+      "coordinates": null,
+      "cultural_context": {
+        "label": null,
+        "note": null,
+        "source_record_index": null
+      },
+      "repository": null,
+      "place_kind": null,
+      "valid_from": null,
+      "valid_to": null,
+      "concept_kind": null,
+      "external_identifiers": [
+        {
+          "scheme": "fixture",
+          "value": "ALPHA-1",
+          "url": null
+        }
+      ],
+      "media": [],
+      "source_records": [
+        {
+          "provider": "Fixture Provider",
+          "record_id": "FIX-0001",
+          "record_url": "https://example.org/fixture/FIX-0001",
+          "retrieved_at": "2026-01-15",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-01-15",
+            "notes": "Fixture only."
+          },
+          "attribution": null,
+          "processing_note": "Synthetic record; no real-world source exists.",
+          "source_type": "dataset",
+          "citation": null,
+          "source_tier": "T2"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS (test fixture)",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-01-15",
+        "notes": "Fixture only."
+      },
+      "last_updated": "2026-01-15",
+      "editorial_status": "published",
+      "keywords": [
+        "fixture",
+        "test"
+      ],
+      "notes": null,
+      "creator_attribution": null,
+      "editorial_region": {
+        "region": "europe",
+        "basis": "manual",
+        "note": "Synthetic fixture region."
+      }
+    },
+    {
+      "id": "place:fixture-port",
+      "entity_type": "PLACE",
+      "name": "Fixture Port",
+      "name_translations": {},
+      "description": "Synthetic place record used by the validator test suite.",
+      "description_translations": {},
+      "start_date": null,
+      "end_date": null,
+      "date_precision": null,
+      "date_certainty": null,
+      "date_note": null,
+      "coordinates": {
+        "latitude": 12.5,
+        "longitude": 34.5,
+        "precision": "settlement",
+        "note": "Fixture coordinates."
+      },
+      "cultural_context": {
+        "label": "Fixture culture",
+        "note": "Synthetic attribution used to exercise the field.",
+        "source_record_index": 0
+      },
+      "repository": null,
+      "place_kind": "settlement",
+      "valid_from": "1800",
+      "valid_to": "2000",
+      "concept_kind": null,
+      "external_identifiers": [],
+      "media": [],
+      "source_records": [
+        {
+          "provider": "Fixture Provider",
+          "record_id": "FIX-0002",
+          "record_url": "https://example.org/fixture/FIX-0002",
+          "retrieved_at": "2026-01-15",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-01-15",
+            "notes": "Fixture only."
+          },
+          "attribution": null,
+          "processing_note": "Synthetic record; no real-world source exists.",
+          "source_type": "dataset",
+          "citation": null,
+          "source_tier": "T2"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS (test fixture)",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-01-15",
+        "notes": "Fixture only."
+      },
+      "last_updated": "2026-01-15",
+      "editorial_status": "published",
+      "keywords": [
+        "fixture"
+      ],
+      "notes": null,
+      "creator_attribution": null,
+      "editorial_region": {
+        "region": "europe",
+        "basis": "manual",
+        "note": "Synthetic fixture region."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel:fixture-alpha-travel",
+      "source_id": "person:fixture-alpha",
+      "target_id": "place:fixture-port",
+      "relation_type": "TRAVELLED_TO",
+      "description": "Synthetic relation used by the validator test suite.",
+      "description_translations": {},
+      "start_date": "1930",
+      "end_date": "1931",
+      "date_precision": "year",
+      "place_id": null,
+      "evidence_note": "Fixture record; the cited synthetic source states the journey directly.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "scope_note": "Fixture scope: synthetic record, no real-world claim.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "TEST",
+        "reviewed_at": "2026-01-15"
+      },
+      "source_records": [
+        {
+          "provider": "Fixture Provider",
+          "record_id": "FIX-0003",
+          "record_url": "https://example.org/fixture/FIX-0003",
+          "retrieved_at": "2026-01-15",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-01-15",
+            "notes": "Fixture only."
+          },
+          "attribution": null,
+          "processing_note": "Synthetic record; no real-world source exists.",
+          "source_type": "dataset",
+          "citation": null,
+          "source_tier": "T2"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS (test fixture)",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-01-15",
+        "notes": "Fixture only."
+      },
+      "last_updated": "2026-01-15",
+      "editorial_status": "published",
+      "notes": null,
+      "attestation": "source-stated"
+    }
+  ],
+  "collections": []
+}

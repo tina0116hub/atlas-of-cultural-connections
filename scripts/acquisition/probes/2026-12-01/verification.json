@@ -1,0 +1,196 @@
+{
+  "generated_at": "2026-12-01T12:53:43.060Z",
+  "note": "Tertiary-source verification for pilot relations. Not a substitute for scholarly citation.",
+  "wikipedia": [
+    {
+      "title": "Lu Yu",
+      "status": 200,
+      "duration_ms": 1249,
+      "bytes": 2178,
+      "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Lu%20Yu",
+      "page_url": "https://en.wikipedia.org/wiki/Lu_Yu",
+      "license": "CC BY-SA 4.0 (Wikipedia article text)",
+      "extract": "Lu Yu or Lu Ji (陆疾), courtesy name Jici (季疵) was a Chinese tea master and writer. He is respected as the Sage of Tea for his contribution to Chinese tea culture. He is best known for his monumental book The Classic of Tea, also known as Cha Ching/Cha Jing, the first definitive work on cultivating, making and drinking tea."
+    },
+    {
+      "title": "The Classic of Tea",
+      "status": 200,
+      "duration_ms": 244,
+      "bytes": 2241,
+      "url": "https://en.wikipedia.org/api/rest_v1/page/summary/The%20Classic%20of%20Tea",
+      "page_url": "https://en.wikipedia.org/wiki/The_Classic_of_Tea",
+      "license": "CC BY-SA 4.0 (Wikipedia article text)",
+      "extract": "The Classic of Tea, Tea Classic, or Chajing is a Chinese philosophy monograph (zibu) on tea and tea culture written by Tang dynasty writer Lu Yu between 760 and 762 CE, and is the first known tea classics in the world. Lu Yu's original manuscript is lost; the earliest editions currently available was dated to the Ming dynasty."
+    },
+    {
+      "title": "Okakura Kakuzō",
+      "status": 200,
+      "duration_ms": 308,
+      "bytes": 3042,
+      "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Okakura%20Kakuz%C5%8D",
+      "page_url": "https://en.wikipedia.org/wiki/Okakura_Kakuz%C5%8D",
+      "license": "CC BY-SA 4.0 (Wikipedia article text)",
+      "extract": "Okakura Kakuzō , also known as Okakura Tenshin (岡倉 天心), was a Japanese scholar and art critic who in the era of Meiji Restoration reform promoted a critical appreciation of traditional forms, customs and beliefs. Outside Japan, he is chiefly renowned for The Book of Tea: A Japanese Harmony of Art, Culture, and the Simple Life (1906). Written in English, and in the wake of the Russo-Japanese War, it decried Western caricaturing of the Japanese, and of Asians more generally, and expressed the fear that Japan gained respect only to the extent that it adopted the barbarities of Western militarism."
+    },
+    {
+      "title": "The Book of Tea",
+      "status": 200,
+      "duration_ms": 296,
+      "bytes": 2001,
+      "url": "https://en.wikipedia.org/api/rest_v1/page/summary/The%20Book%20of%20Tea",
+      "page_url": "https://en.wikipedia.org/wiki/The_Book_of_Tea",
+      "license": "CC BY-SA 4.0 (Wikipedia article text)",
+      "extract": "The Book of Tea  by Okakura Kakuzō is a long 1906 essay linking the role of chadō (teaism) to the aesthetic and cultural aspects of Japanese life and protesting Western caricatures of \"the East\"."
+    },
+    {
+      "title": "Boston Tea Party",
+      "status": 200,
+      "duration_ms": 305,
+      "bytes": 2920,
+      "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Boston%20Tea%20Party",
+      "page_url": "https://en.wikipedia.org/wiki/Boston_Tea_Party",
+      "license": "CC BY-SA 4.0 (Wikipedia article text)",
+      "extract": "The Boston Tea Party was an act of protest that took place on December 16, 1773, during the American Revolution. Initiated by the Sons of Liberty in Boston, the capital of Massachusetts, one of the Thirteen Colonies of British America, it escalated tensions between Great Britain and the Patriots, who opposed British policy towards its American colonies. Less than two years later, on April 19, 1775, the Battles of Lexington and Concord, also in Massachusetts, launched the eight-year American Revolutionary War, which resulted in the independence of the colonies as the United States."
+    },
+    {
+      "title": "Robert Fortune",
+      "status": 200,
+      "duration_ms": 304,
+      "bytes": 2239,
+      "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Robert%20Fortune",
+      "page_url": "https://en.wikipedia.org/wiki/Robert_Fortune",
+      "license": "CC BY-SA 4.0 (Wikipedia article text)",
+      "extract": "Robert Fortune was a Scottish botanist, plant hunter, and traveller, best known for introducing around 250 new ornamental plants, mainly from China, but also Japan, into the gardens of Britain, Australia, and North America. He also played a role in the development of the tea industry in India in the 19th century."
+    },
+    {
+      "title": "Japanese tea ceremony",
+      "status": 200,
+      "duration_ms": 229,
+      "bytes": 2692,
+      "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Japanese%20tea%20ceremony",
+      "page_url": "https://en.wikipedia.org/wiki/Japanese_tea_ceremony",
+      "license": "CC BY-SA 4.0 (Wikipedia article text)",
+      "extract": "The Japanese tea ceremony is a cultural activity known as sadō/chadō  or chanoyu . The ceremony focuses on the presentation and serving of matcha (抹茶), powdered green tea; this procedure is called temae (点前). Much less commonly, Japanese tea practice uses leaf tea, primarily sencha. This practice is known as senchadō."
+    },
+    {
+      "title": "Tea",
+      "status": 200,
+      "duration_ms": 221,
+      "bytes": 2217,
+      "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Tea",
+      "page_url": "https://en.wikipedia.org/wiki/Tea",
+      "license": "CC BY-SA 4.0 (Wikipedia article text)",
+      "extract": "Tea is an aromatic beverage prepared by infusion of hot or boiling fresh water with fresh or cured leaves of Camellia sinensis, an evergreen shrub native to East Asia that originated in the borderlands of southwestern China, northeast India and northern Myanmar. Tea has a stimulant effect in humans, primarily due to its caffeine content."
+    },
+    {
+      "title": "Assam tea",
+      "status": 200,
+      "duration_ms": 275,
+      "bytes": 2731,
+      "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Assam%20tea",
+      "page_url": "https://en.wikipedia.org/wiki/Assam_tea",
+      "license": "CC BY-SA 4.0 (Wikipedia article text)",
+      "extract": "Assam tea is a black tea named after Assam, India, the region of its production. It is manufactured specifically from the plant Camellia sinensis var. assamica (Masters). Assam's people tried to plant the Chinese varieties in Assam soil but did not succeed. Assam tea is now mostly grown at or near sea level and is known for its body, briskness, malty flavour, and strong, bright colour. Assam teas, or blends containing Assam tea, are often sold as \"breakfast\" teas. For instance, Irish breakfast tea, a maltier and stronger breakfast tea, consists of small-sized Assam tea leaves."
+    },
+    {
+      "title": "Afternoon tea",
+      "status": 200,
+      "duration_ms": 302,
+      "bytes": 2344,
+      "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Afternoon%20tea",
+      "page_url": "https://en.wikipedia.org/wiki/Tea_(meal)",
+      "license": "CC BY-SA 4.0 (Wikipedia article text)",
+      "extract": "Tea is an umbrella term for several different meals consisting of food sometimes accompanied by tea to drink. The English writer Isabella Beeton, whose books on home economics were widely read in the 19th century, describes meals of various kinds and provides menus for the \"old-fashioned tea\", the \"at-home tea\", the \"family tea\", and the \"high tea\"."
+    },
+    {
+      "title": "Jingdezhen",
+      "status": 200,
+      "duration_ms": 266,
+      "bytes": 2681,
+      "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Jingdezhen",
+      "page_url": "https://en.wikipedia.org/wiki/Jingdezhen",
+      "license": "CC BY-SA 4.0 (Wikipedia article text)",
+      "extract": "Jingdezhen is a prefecture-level city in eastern Jiangxi province with a total population of 1,669,057 (2018), bordering Anhui to the north. It is known as the \"Porcelain Capital\" because it has been producing Chinese ceramics for at least 1,000 years, and for much of that period Jingdezhen porcelain was the most important and finest quality in China. The city has a well-documented history that stretches back over 2,000 years."
+    },
+    {
+      "title": "Yunnan",
+      "status": 200,
+      "duration_ms": 210,
+      "bytes": 2544,
+      "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Yunnan",
+      "page_url": "https://en.wikipedia.org/wiki/Yunnan",
+      "license": "CC BY-SA 4.0 (Wikipedia article text)",
+      "extract": "Yunnan is an inland province in Southwestern China, spanning approximately 394,000 km2 (152,000 sq mi) and has a population of 47.2 million. The capital of the province is Kunming. The province borders the Chinese provinces of Guizhou, Sichuan, autonomous regions of Guangxi and Tibet, as well as Southeast Asian countries Myanmar (Burma), Vietnam, and Laos. Yunnan is China's fourth least developed province based on disposable income per capita in 2014."
+    },
+    {
+      "title": "Guangzhou",
+      "status": 200,
+      "duration_ms": 263,
+      "bytes": 2282,
+      "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Guangzhou",
+      "page_url": "https://en.wikipedia.org/wiki/Guangzhou",
+      "license": "CC BY-SA 4.0 (Wikipedia article text)",
+      "extract": "Guangzhou, also known as Canton, is the capital and largest city of Guangdong in southern China. Located on the Pearl River, about 120 kilometres (75 mi) northwest of Hong Kong and 145 kilometres (90 mi) north of Macau, Guangzhou has a history of over 2,200 years and was a major terminus of the Silk Road."
+    },
+    {
+      "title": "Assam",
+      "status": 200,
+      "duration_ms": 206,
+      "bytes": 3382,
+      "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Assam",
+      "page_url": "https://en.wikipedia.org/wiki/Assam",
+      "license": "CC BY-SA 4.0 (Wikipedia article text)",
+      "extract": "Assam is a state in Northeast India, located south of the Eastern Himalayas along the Brahmaputra Valley and Barak River valleys. It covers an area of 78,438 km2 (30,285 sq mi), and is the second largest state in northeastern India by area. As per the 2011 census, the state had a population of 31.2 million, and is the largest by population in the Northeast India region. It shares international borders with Bhutan to the north and with Bangladesh to the southwest. It borders the Indian states of Arunachal Pradesh to the north; Nagaland and Manipur to the east; Meghalaya, Tripura, and Mizoram to the south; and West Bengal to the west. It is connected to the rest of the India to the west via the Siliguri Corridor, a 22 km (14 mi) wide strip of land. Dispur is the capital of Assam while Dibrugarh is the second capital. Guwahati is the largest city and urban area in the state."
+    },
+    {
+      "title": "Macartney Embassy",
+      "status": 200,
+      "duration_ms": 258,
+      "bytes": 3634,
+      "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Macartney%20Embassy",
+      "page_url": "https://en.wikipedia.org/wiki/Macartney_Embassy",
+      "license": "CC BY-SA 4.0 (Wikipedia article text)",
+      "extract": "The Macartney Embassy, also called the Macartney Mission, was the first British diplomatic mission to China, which took place in 1793. It is named for its leader, Viscount Macartney, Great Britain's first envoy to China. The goals of the mission included the opening of new ports for British trade in China, the establishment of a permanent embassy in Beijing, the cession of a small island for British use along China's coast, and the relaxation of trade restrictions on British merchants in Guangzhou (Canton). Macartney's delegation met with the Qianlong Emperor, who rejected all of the mission's requests. Although the mission failed to achieve its official objectives, it was later noted for the extensive cultural, political, and geographical observations its participants recorded in China and brought back to Europe. It came to light in 1796 that a Chinese court official, Heshen, was embezzling state funds and had frustrated the mission."
+    }
+  ],
+  "met_terms": [
+    {
+      "key": "open-access",
+      "url": "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+      "error": "TypeError: fetch failed"
+    },
+    {
+      "key": "github-api-docs",
+      "url": "https://metmuseum.github.io/",
+      "status": 200,
+      "bytes": 84532,
+      "text_length": 28178,
+      "signals": {
+        "mentions_cc0": true,
+        "mentions_open_access": true,
+        "mentions_public_domain": true,
+        "mentions_no_restrictions": false,
+        "excerpt_around_cc0": " in its Collection for unrestricted commercial and noncommercial use. To the extent possible under law, The Metropolitan Museum of Art has waived all copyright and related or neighboring rights to this dataset using the Creative Commons Zero license. This work is published from the United States of America. These select datasets are now available for use in any media without permission or fee; they also include identifying data for artworks under copyright. The datasets support the search, use, and interaction with the Museum’s collec"
+      },
+      "saved_text": "samples/met-page-github-api-docs.txt"
+    }
+  ],
+  "commons_sample": {
+    "requested_title": "File:A tea clipper RMG BHC1291.tiff",
+    "resolved_title": "File:A tea clipper RMG BHC1291.tiff",
+    "status": 200,
+    "description_url": "https://commons.wikimedia.org/wiki/File:A_tea_clipper_RMG_BHC1291.tiff",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/A_tea_clipper_RMG_BHC1291.tiff?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "uploader": "Fæ",
+    "upload_timestamp": "2017-09-13T16:14:59Z",
+    "license_short": "Public domain",
+    "license_url": null,
+    "usage_terms": "Public domain",
+    "attribution_required": "false",
+    "artist": "John Fraser",
+    "credit": "http://collections.rmg.co.uk/collections/objects/12782",
+    "object_name": "<div class=\"fn\">\n<div style=\"font-weight:bold;display:inline-block;\"><div style=\"display:inline-block\" dir=\"ltr\" lang=\"en\"><i>A tea clipper <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"https://www.wikidata.org/wiki/Q50929148#P1476\" title=\"Edit this at Wikidata\"><img alt=\"Edit this at Wikidata\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span></i></div></div><div style=\"display: none;\">title QS:P1476,en:\"A tea clipper <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"https://www.wikidata.org/wiki/Q50929148#P1476\" title=\"Edit this at Wikidata\"><img alt=\"Edit this at Wikidata\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>\"</div><div style=\"display: none;\">label QS:Len,\"A tea clipper <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"https://www.wikidata.org/wiki/Q50929148#P1476\" title=\"Edit this at Wikidata\"><img alt=\"Edit this at Wikidata\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>\"</div></div>",
+    "date_time_original": "Late 19th century - Early 20th century",
+    "source": "http://collections.rmg.co.uk/collections/objects/12782"
+  }
+}

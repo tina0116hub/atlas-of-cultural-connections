@@ -1,0 +1,471 @@
+{
+  "head" : {
+    "vars" : [ "property", "propertyLabel", "value", "valueLabel" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "value" : {
+        "type" : "literal",
+        "value" : "Q10211"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P14692"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "OpenStreetMap Wiki item ID"
+      },
+      "valueLabel" : {
+        "type" : "literal",
+        "value" : "Q10211"
+      }
+    }, {
+      "value" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Tea%20in%20different%20grade%20of%20fermentation.jpg"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P18"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "image"
+      },
+      "valueLabel" : {
+        "type" : "literal",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Tea%20in%20different%20grade%20of%20fermentation.jpg"
+      }
+    }, {
+      "value" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Boiling%20water%20being%20poured%20into%20a%20mug%20for%20tea.ogg"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P51"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "audio"
+      },
+      "valueLabel" : {
+        "type" : "literal",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Boiling%20water%20being%20poured%20into%20a%20mug%20for%20tea.ogg"
+      }
+    }, {
+      "value" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q283"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P186"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "made from material"
+      },
+      "valueLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "water"
+      }
+    }, {
+      "value" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11002"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P186"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "made from material"
+      },
+      "valueLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "sugar"
+      }
+    }, {
+      "value" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q60235"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P186"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "made from material"
+      },
+      "valueLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "caffeine"
+      }
+    }, {
+      "value" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q187607"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P186"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "made from material"
+      },
+      "valueLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "tannin"
+      }
+    }, {
+      "value" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1419245"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P186"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "made from material"
+      },
+      "valueLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "hot water"
+      }
+    }, {
+      "value" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q32022234"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P186"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "made from material"
+      },
+      "valueLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "tea leaves"
+      }
+    }, {
+      "value" : {
+        "type" : "literal",
+        "value" : "4059283-2"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P227"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "GND ID"
+      },
+      "valueLabel" : {
+        "type" : "literal",
+        "value" : "4059283-2"
+      }
+    }, {
+      "value" : {
+        "type" : "literal",
+        "value" : "sh85132924"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P244"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Library of Congress Authorities ID"
+      },
+      "valueLabel" : {
+        "type" : "literal",
+        "value" : "sh85132924"
+      }
+    }, {
+      "value" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q61951"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P279"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "subclass of"
+      },
+      "valueLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "infusion"
+      }
+    }, {
+      "value" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1365365"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P279"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "subclass of"
+      },
+      "valueLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "stimulant foodstuff"
+      }
+    }, {
+      "value" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2647467"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P279"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "subclass of"
+      },
+      "valueLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "non-alcoholic beverage"
+      }
+    }, {
+      "value" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11090700"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P279"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "subclass of"
+      },
+      "valueLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "tea"
+      }
+    }, {
+      "value" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19359564"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P279"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "subclass of"
+      },
+      "valueLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "hot beverage"
+      }
+    }, {
+      "value" : {
+        "type" : "literal",
+        "value" : "00573562"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P349"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "NDL Authority ID"
+      },
+      "valueLabel" : {
+        "type" : "literal",
+        "value" : "00573562"
+      }
+    }, {
+      "value" : {
+        "type" : "literal",
+        "value" : "Tea"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P373"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Commons category"
+      },
+      "valueLabel" : {
+        "type" : "literal",
+        "value" : "Tea"
+      }
+    }, {
+      "value" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/De-Tee2.ogg"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P443"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pronunciation audio"
+      },
+      "valueLabel" : {
+        "type" : "literal",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/De-Tee2.ogg"
+      }
+    }, {
+      "value" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/%D9%86%D8%B7%D9%82%20%D9%83%D9%84%D9%85%D8%A9%20%D8%B4%D8%A7%D9%87%D9%8A%20%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9.ogg"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P443"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pronunciation audio"
+      },
+      "valueLabel" : {
+        "type" : "literal",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/%D9%86%D8%B7%D9%82%20%D9%83%D9%84%D9%85%D8%A9%20%D8%B4%D8%A7%D9%87%D9%8A%20%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9.ogg"
+      }
+    }, {
+      "value" : {
+        "type" : "literal",
+        "value" : "D013662"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P486"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "MeSH descriptor ID"
+      },
+      "valueLabel" : {
+        "type" : "literal",
+        "value" : "D013662"
+      }
+    }, {
+      "value" : {
+        "type" : "literal",
+        "value" : "🍵"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P487"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Unicode character"
+      },
+      "valueLabel" : {
+        "type" : "literal",
+        "value" : "🍵"
+      }
+    }, {
+      "value" : {
+        "type" : "literal",
+        "value" : "19198"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P508"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "BNCF Thesaurus ID"
+      },
+      "valueLabel" : {
+        "type" : "literal",
+        "value" : "19198"
+      }
+    }, {
+      "value" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q283"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P527"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "has part(s)"
+      },
+      "valueLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "water"
+      }
+    }, {
+      "value" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q60235"
+      },
+      "property" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/P527"
+      },
+      "propertyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "has part(s)"
+      },
+      "valueLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "caffeine"
+      }
+    } ]
+  }
+}

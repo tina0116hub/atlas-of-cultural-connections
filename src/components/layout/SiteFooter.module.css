@@ -1,0 +1,122 @@
+.footer {
+  margin-top: var(--space-10);
+  border-top: 1px solid var(--color-line);
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--color-surface) 40%, transparent), transparent 70%),
+    var(--color-bg-deep);
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: var(--space-8);
+  padding-block: var(--space-8) var(--space-7);
+}
+
+.identity {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  max-width: 30rem;
+}
+
+.name {
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+}
+
+.local {
+  color: var(--color-ink-faint);
+  font-size: var(--text-xs);
+  letter-spacing: 0.32em;
+}
+
+.tagline {
+  margin-top: var(--space-2);
+  color: var(--color-accent-strong);
+  font-family: var(--font-display);
+  font-size: var(--text-md);
+  font-style: italic;
+}
+
+.story {
+  color: var(--color-ink-soft);
+  font-size: var(--text-sm);
+  line-height: 1.7;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-6);
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.heading {
+  color: var(--color-ink-faint);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+}
+
+.links a {
+  color: var(--color-ink-soft);
+  text-decoration: none;
+}
+
+.links a:hover {
+  color: var(--color-accent-strong);
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  color: var(--color-ink-soft);
+  font-size: var(--text-sm);
+  line-height: 1.6;
+}
+
+.bottom {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-6);
+  justify-content: space-between;
+  padding-block: var(--space-4) var(--space-6);
+  border-top: 1px solid var(--color-line);
+  color: var(--color-ink-faint);
+  font-size: var(--text-xs);
+  letter-spacing: 0.04em;
+}
+
+@media (max-width: 60rem) {
+  .inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-6);
+  }
+}
+
+@media (max-width: 34rem) {
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .bottom {
+    flex-direction: column;
+    gap: var(--space-1);
+  }
+}

@@ -1,0 +1,3864 @@
+{
+  "generated_at": "2026-12-01T12:53:42.949Z",
+  "source": "Wikidata (search + wbgetentities) and The Met Collection API v1.1",
+  "note": "Candidate material for editorial review. Not published data. Evidence grades are proposals.",
+  "candidate_count": 17,
+  "entities": [
+    {
+      "key": "tea",
+      "expected_type": "CONCEPT",
+      "qid": "Q6097",
+      "label_en": "tea",
+      "label_zh": "茶",
+      "label_ja": "茶",
+      "description_en": "brewed drink made from tea leaves",
+      "description_zh": "以茶樹嫩葉加工製成的飲品",
+      "aliases_en": [],
+      "enwiki": "Tea",
+      "sitelink_count": 261,
+      "modified": "2026-11-18T23:30:33Z",
+      "lastrevid": 2571720533,
+      "claim_property_count": 96,
+      "claims": {
+        "P279": [
+          {
+            "property": "P279",
+            "property_label": "subclass of",
+            "value": "Q61951",
+            "entity_ref": "Q61951",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "infusion",
+            "value_label_zh": "输注"
+          },
+          {
+            "property": "P279",
+            "property_label": "subclass of",
+            "value": "Q19359564",
+            "entity_ref": "Q19359564",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "hot beverage",
+            "value_label_zh": "熱飲料"
+          },
+          {
+            "property": "P279",
+            "property_label": "subclass of",
+            "value": "Q1365365",
+            "entity_ref": "Q1365365",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "stimulant foodstuff",
+            "value_label_zh": null
+          },
+          {
+            "property": "P279",
+            "property_label": "subclass of",
+            "value": "Q11090700",
+            "entity_ref": "Q11090700",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "tea",
+            "value_label_zh": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "afternoon-tea",
+      "expected_type": "CONCEPT",
+      "qid": "Q109588571",
+      "label_en": "afternoon tea",
+      "label_zh": "下午茶",
+      "label_ja": "アフタヌーン・ティー",
+      "description_en": "meal",
+      "description_zh": "餐食",
+      "aliases_en": [],
+      "enwiki": null,
+      "sitelink_count": 3,
+      "modified": "2026-11-11T13:49:06Z",
+      "lastrevid": 2567968189,
+      "claim_property_count": 10,
+      "claims": {
+        "P279": [
+          {
+            "property": "P279",
+            "property_label": "subclass of",
+            "value": "Q245009",
+            "entity_ref": "Q245009",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "tea-time",
+            "value_label_zh": "茶餐"
+          },
+          {
+            "property": "P279",
+            "property_label": "subclass of",
+            "value": "Q40050",
+            "entity_ref": "Q40050",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "drink",
+            "value_label_zh": "饮料"
+          }
+        ]
+      }
+    },
+    {
+      "key": "japanese-tea-ceremony",
+      "expected_type": "CONCEPT",
+      "qid": "Q202298",
+      "label_en": "Japanese tea ceremony",
+      "label_zh": "日本茶道",
+      "label_ja": "茶道",
+      "description_en": "ritual serving of tea in Japanese culture",
+      "description_zh": "日本傳統藝道",
+      "aliases_en": [
+        "Teaism",
+        "the way of tea",
+        "Chadô",
+        "Chado",
+        "Chanoyu"
+      ],
+      "enwiki": "Japanese tea ceremony",
+      "sitelink_count": 54,
+      "modified": "2026-11-30T13:08:39Z",
+      "lastrevid": 2576346257,
+      "claim_property_count": 33,
+      "claims": {
+        "P279": [
+          {
+            "property": "P279",
+            "property_label": "subclass of",
+            "value": "Q1359655",
+            "entity_ref": "Q1359655",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "tea ceremony",
+            "value_label_zh": "茶道"
+          },
+          {
+            "property": "P279",
+            "property_label": "subclass of",
+            "value": "Q11616000",
+            "entity_ref": "Q11616000",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": null,
+            "value_label_zh": "藝道"
+          }
+        ],
+        "P495": [
+          {
+            "property": "P495",
+            "property_label": "country of origin",
+            "value": "Q17",
+            "entity_ref": "Q17",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "Japan",
+            "value_label_zh": "日本"
+          }
+        ]
+      }
+    },
+    {
+      "key": "lu-yu",
+      "expected_type": "PERSON",
+      "qid": "Q948270",
+      "label_en": "Lu Yu",
+      "label_zh": "陆羽",
+      "label_ja": "陸羽",
+      "description_en": "Chinese tea master (733–804)",
+      "description_zh": null,
+      "aliases_en": [
+        "Donggangzi",
+        "Hongjian",
+        "Jinglingzi",
+        "Sangningweng",
+        "Jici"
+      ],
+      "enwiki": "Lu Yu",
+      "sitelink_count": 26,
+      "modified": "2026-10-07T02:15:11Z",
+      "lastrevid": 2554289282,
+      "claim_property_count": 61,
+      "claims": {
+        "P31": [
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q5",
+            "entity_ref": "Q5",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": "Q19938912",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": "2015",
+                "stated_in_label": "BnF authorities"
+              }
+            ],
+            "value_label": "human",
+            "value_label_zh": "人類"
+          }
+        ],
+        "P19": [
+          {
+            "property": "P19",
+            "property_label": "place of birth",
+            "value": "Q71468",
+            "entity_ref": "Q71468",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "Tianmen",
+            "value_label_zh": "天门市"
+          }
+        ],
+        "P20": [
+          {
+            "property": "P20",
+            "property_label": "place of death",
+            "value": "Q1026476",
+            "entity_ref": "Q1026476",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q48183",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ],
+            "value_label": "Wuxing District",
+            "value_label_zh": "吴兴区"
+          }
+        ],
+        "P569": [
+          {
+            "property": "P569",
+            "property_label": "date of birth",
+            "value": "0733",
+            "entity_ref": null,
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": "Q19938912",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": "2015",
+                "stated_in_label": "BnF authorities"
+              },
+              {
+                "stated_in": "Q3294867",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": "2017",
+                "stated_in_label": "Faceted Application of Subject Terminology"
+              },
+              {
+                "stated_in": "Q22673",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": "2017",
+                "stated_in_label": "Project Gutenberg"
+              }
+            ]
+          }
+        ],
+        "P570": [
+          {
+            "property": "P570",
+            "property_label": "date of death",
+            "value": "0804",
+            "entity_ref": null,
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": "Q19938912",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": "2015",
+                "stated_in_label": "BnF authorities"
+              },
+              {
+                "stated_in": "Q3294867",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": "2017",
+                "stated_in_label": "Faceted Application of Subject Terminology"
+              },
+              {
+                "stated_in": "Q22673",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": "2017",
+                "stated_in_label": "Project Gutenberg"
+              }
+            ]
+          }
+        ],
+        "P800": [
+          {
+            "property": "P800",
+            "property_label": "notable work",
+            "value": "Q259153",
+            "entity_ref": "Q259153",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "The Classic of Tea",
+            "value_label_zh": "茶经"
+          }
+        ],
+        "P106": [
+          {
+            "property": "P106",
+            "property_label": "occupation",
+            "value": "Q49757",
+            "entity_ref": "Q49757",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "poet",
+            "value_label_zh": "诗人"
+          },
+          {
+            "property": "P106",
+            "property_label": "occupation",
+            "value": "Q36180",
+            "entity_ref": "Q36180",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "writer",
+            "value_label_zh": "作家"
+          },
+          {
+            "property": "P106",
+            "property_label": "occupation",
+            "value": "Q2303143",
+            "entity_ref": "Q2303143",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "recluse",
+            "value_label_zh": "居隐"
+          }
+        ]
+      }
+    },
+    {
+      "key": "okakura-kakuzo",
+      "expected_type": "PERSON",
+      "qid": "Q942995",
+      "label_en": "Okakura Kakuzō",
+      "label_zh": "岡倉天心",
+      "label_ja": "岡倉天心",
+      "description_en": "Japanese scholar and art critic (1863–1913)",
+      "description_zh": null,
+      "aliases_en": [
+        "Tenshin Okakura",
+        "Kakuzō Okakura",
+        "Okakura Kakuzo",
+        "Okakura Kakuzou",
+        "OKAKURA Tenshin"
+      ],
+      "enwiki": "Okakura Kakuzō",
+      "sitelink_count": 26,
+      "modified": "2026-11-23T23:04:15Z",
+      "lastrevid": 2574193366,
+      "claim_property_count": 129,
+      "claims": {
+        "P31": [
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q5",
+            "entity_ref": "Q5",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q328",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ],
+            "value_label": "human",
+            "value_label_zh": "人類"
+          }
+        ],
+        "P19": [
+          {
+            "property": "P19",
+            "property_label": "place of birth",
+            "value": "Q38283",
+            "entity_ref": "Q38283",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": "Q5375741",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": "2021",
+                "stated_in_label": "Encyclopædia Britannica Online"
+              }
+            ],
+            "value_label": "Yokohama",
+            "value_label_zh": "橫濱市"
+          }
+        ],
+        "P20": [
+          {
+            "property": "P20",
+            "property_label": "place of death",
+            "value": "Q11447085",
+            "entity_ref": "Q11447085",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "Myōkōkōgen",
+            "value_label_zh": null
+          }
+        ],
+        "P569": [
+          {
+            "property": "P569",
+            "property_label": "date of birth",
+            "value": "1863",
+            "entity_ref": null,
+            "rank": "preferred",
+            "start": null,
+            "end": null,
+            "references": []
+          },
+          {
+            "property": "P569",
+            "property_label": "date of birth",
+            "value": "1863",
+            "entity_ref": null,
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": "Q2494649",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": "2021",
+                "stated_in_label": "Union List of Artist Names"
+              }
+            ]
+          },
+          {
+            "property": "P569",
+            "property_label": "date of birth",
+            "value": "1862",
+            "entity_ref": null,
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ]
+          }
+        ],
+        "P570": [
+          {
+            "property": "P570",
+            "property_label": "date of death",
+            "value": "1913",
+            "entity_ref": null,
+            "rank": "preferred",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": "Q29861311",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": "2017",
+                "stated_in_label": "SNAC"
+              },
+              {
+                "stated_in": "Q2877812",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": "2017",
+                "stated_in_label": "Babelio"
+              },
+              {
+                "stated_in": "Q5375741",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": "2021",
+                "stated_in_label": "Encyclopædia Britannica Online"
+              }
+            ]
+          },
+          {
+            "property": "P570",
+            "property_label": "date of death",
+            "value": "1913",
+            "entity_ref": null,
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": "Q19938912",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": "2021",
+                "stated_in_label": "BnF authorities"
+              },
+              {
+                "stated_in": "Q2494649",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": "2021",
+                "stated_in_label": "Union List of Artist Names"
+              }
+            ]
+          }
+        ],
+        "P800": [
+          {
+            "property": "P800",
+            "property_label": "notable work",
+            "value": "Q7719311",
+            "entity_ref": "Q7719311",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "The Book of Tea",
+            "value_label_zh": null
+          }
+        ],
+        "P106": [
+          {
+            "property": "P106",
+            "property_label": "occupation",
+            "value": "Q36180",
+            "entity_ref": "Q36180",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q11920",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ],
+            "value_label": "writer",
+            "value_label_zh": "作家"
+          },
+          {
+            "property": "P106",
+            "property_label": "occupation",
+            "value": "Q4164507",
+            "entity_ref": "Q4164507",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": "Q265049",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": "2026",
+                "stated_in_label": "archINFORM"
+              }
+            ],
+            "value_label": "art critic",
+            "value_label_zh": "藝術評論家"
+          },
+          {
+            "property": "P106",
+            "property_label": "occupation",
+            "value": "Q674426",
+            "entity_ref": "Q674426",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": "Q265049",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": "2026",
+                "stated_in_label": "archINFORM"
+              }
+            ],
+            "value_label": "curator",
+            "value_label_zh": "策展人"
+          },
+          {
+            "property": "P106",
+            "property_label": "occupation",
+            "value": "Q1792450",
+            "entity_ref": "Q1792450",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": "Q17166797",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": "2022",
+                "stated_in_label": "Dictionary of Art Historians"
+              },
+              {
+                "stated_in": "Q17166797",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": null,
+                "stated_in_label": "Dictionary of Art Historians"
+              }
+            ],
+            "value_label": "art historian",
+            "value_label_zh": "美術史學家"
+          }
+        ],
+        "P793": [
+          {
+            "property": "P793",
+            "property_label": "significant event",
+            "value": "Q11609357",
+            "entity_ref": "Q11609357",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": null,
+            "value_label_zh": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "robert-fortune",
+      "expected_type": "PERSON",
+      "qid": "Q200666",
+      "label_en": "Robert Fortune",
+      "label_zh": "福钧",
+      "label_ja": "ロバート・フォーチュン",
+      "description_en": "British botanist",
+      "description_zh": "英国苏格兰植物学家、植物猎人和旅行家",
+      "aliases_en": [
+        "Fortune",
+        "R. Fortune"
+      ],
+      "enwiki": "Robert Fortune",
+      "sitelink_count": 21,
+      "modified": "2026-10-26T17:00:06Z",
+      "lastrevid": 2561120213,
+      "claim_property_count": 67,
+      "claims": {
+        "P31": [
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q5",
+            "entity_ref": "Q5",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": "Q922063",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": null,
+                "stated_in_label": "International Plant Names Index"
+              },
+              {
+                "stated_in": "Q19938912",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": "2015",
+                "stated_in_label": "BnF authorities"
+              }
+            ],
+            "value_label": "human",
+            "value_label_zh": "人類"
+          }
+        ],
+        "P19": [
+          {
+            "property": "P19",
+            "property_label": "place of birth",
+            "value": "Q786649",
+            "entity_ref": "Q786649",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q11920",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ],
+            "value_label": "Berwickshire",
+            "value_label_zh": "貝里克郡"
+          }
+        ],
+        "P20": [
+          {
+            "property": "P20",
+            "property_label": "place of death",
+            "value": "Q84",
+            "entity_ref": "Q84",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q206855",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ],
+            "value_label": "London",
+            "value_label_zh": "倫敦"
+          }
+        ],
+        "P569": [
+          {
+            "property": "P569",
+            "property_label": "date of birth",
+            "value": "1812",
+            "entity_ref": null,
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q328",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ]
+          },
+          {
+            "property": "P569",
+            "property_label": "date of birth",
+            "value": "1813",
+            "entity_ref": null,
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": "Q5375741",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": null,
+                "stated_in_label": "Encyclopædia Britannica Online"
+              },
+              {
+                "stated_in": "Q29861311",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": null,
+                "stated_in_label": "SNAC"
+              }
+            ]
+          }
+        ],
+        "P570": [
+          {
+            "property": "P570",
+            "property_label": "date of death",
+            "value": "1880",
+            "entity_ref": null,
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q328",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ]
+          }
+        ],
+        "P106": [
+          {
+            "property": "P106",
+            "property_label": "occupation",
+            "value": "Q2374149",
+            "entity_ref": "Q2374149",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": "Q36578",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": "2026",
+                "stated_in_label": "Integrated Authority File"
+              }
+            ],
+            "value_label": "botanist",
+            "value_label_zh": "植物學家"
+          },
+          {
+            "property": "P106",
+            "property_label": "occupation",
+            "value": "Q36180",
+            "entity_ref": "Q36180",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": "Q19098835",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": null,
+                "stated_in_label": "Library of the World's Best Literature"
+              }
+            ],
+            "value_label": "writer",
+            "value_label_zh": "作家"
+          },
+          {
+            "property": "P106",
+            "property_label": "occupation",
+            "value": "Q2083925",
+            "entity_ref": "Q2083925",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": "Q64446405",
+                "reference_url": "https://bionomia.net/dataset/85714c48-f762-11e1-a439-00145eb45e9a",
+                "imported_from": null,
+                "retrieved": "2025",
+                "stated_in_label": "Bionomia"
+              },
+              {
+                "stated_in": "Q64446405",
+                "reference_url": "https://bionomia.net/dataset/4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+                "imported_from": null,
+                "retrieved": "2025",
+                "stated_in_label": "Bionomia"
+              },
+              {
+                "stated_in": "Q64446405",
+                "reference_url": "https://bionomia.net/dataset/b5cdf794-8fa4-4a85-8b26-755d087bf531",
+                "imported_from": null,
+                "retrieved": "2025",
+                "stated_in_label": "Bionomia"
+              },
+              {
+                "stated_in": "Q64446405",
+                "reference_url": "https://bionomia.net/dataset/b740eaa0-0679-41dc-acb7-990d562dfa37",
+                "imported_from": null,
+                "retrieved": "2025",
+                "stated_in_label": "Bionomia"
+              },
+              {
+                "stated_in": "Q64446405",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": null,
+                "stated_in_label": "Bionomia"
+              }
+            ],
+            "value_label": "botanical collector",
+            "value_label_zh": null
+          },
+          {
+            "property": "P106",
+            "property_label": "occupation",
+            "value": "Q98544732",
+            "entity_ref": "Q98544732",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": "Q64446405",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": null,
+                "stated_in_label": "Bionomia"
+              }
+            ],
+            "value_label": "scientific collector",
+            "value_label_zh": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "classic-of-tea",
+      "expected_type": "WORK",
+      "qid": "Q259153",
+      "label_en": "The Classic of Tea",
+      "label_zh": "茶经",
+      "label_ja": "茶経",
+      "description_en": "literary work by Lu Yu",
+      "description_zh": null,
+      "aliases_en": [
+        "Tea Classic"
+      ],
+      "enwiki": "The Classic of Tea",
+      "sitelink_count": 22,
+      "modified": "2026-08-14T19:22:29Z",
+      "lastrevid": 2531431522,
+      "claim_property_count": 13,
+      "claims": {
+        "P31": [
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q7725634",
+            "entity_ref": "Q7725634",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "literary work",
+            "value_label_zh": "文學作品"
+          }
+        ],
+        "P50": [
+          {
+            "property": "P50",
+            "property_label": "author",
+            "value": "Q948270",
+            "entity_ref": "Q948270",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q19822573",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ],
+            "value_label": "Lu Yu",
+            "value_label_zh": "陆羽"
+          }
+        ],
+        "P136": [
+          {
+            "property": "P136",
+            "property_label": "genre",
+            "value": "Q193495",
+            "entity_ref": "Q193495",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q11920",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ],
+            "value_label": "monograph",
+            "value_label_zh": "專論"
+          }
+        ]
+      }
+    },
+    {
+      "key": "book-of-tea",
+      "expected_type": "WORK",
+      "qid": "Q7719311",
+      "label_en": "The Book of Tea",
+      "label_zh": null,
+      "label_ja": "茶の本",
+      "description_en": "long essay",
+      "description_zh": null,
+      "aliases_en": [],
+      "enwiki": "The Book of Tea",
+      "sitelink_count": 13,
+      "modified": "2026-11-20T01:03:27Z",
+      "lastrevid": 2572359197,
+      "claim_property_count": 20,
+      "claims": {
+        "P31": [
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q7725634",
+            "entity_ref": "Q7725634",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "literary work",
+            "value_label_zh": "文學作品"
+          }
+        ],
+        "P577": [
+          {
+            "property": "P577",
+            "property_label": "publication date",
+            "value": "1906",
+            "entity_ref": null,
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q328",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ]
+          }
+        ],
+        "P495": [
+          {
+            "property": "P495",
+            "property_label": "country of origin",
+            "value": "Q30",
+            "entity_ref": "Q30",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q328",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ],
+            "value_label": "United States",
+            "value_label_zh": "美國"
+          }
+        ],
+        "P50": [
+          {
+            "property": "P50",
+            "property_label": "author",
+            "value": "Q942995",
+            "entity_ref": "Q942995",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "Okakura Kakuzō",
+            "value_label_zh": "岡倉天心"
+          }
+        ],
+        "P921": [
+          {
+            "property": "P921",
+            "property_label": "main subject",
+            "value": "Q6097",
+            "entity_ref": "Q6097",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "tea",
+            "value_label_zh": "茶"
+          }
+        ]
+      }
+    },
+    {
+      "key": "boston-tea-party",
+      "expected_type": "EVENT",
+      "qid": "Q19024",
+      "label_en": "Boston Tea Party",
+      "label_zh": "波士頓茶葉事件",
+      "label_ja": "ボストン茶会事件",
+      "description_en": "1773 American protest against British taxation",
+      "description_zh": "1773年北美十三殖民地的抗議行動",
+      "aliases_en": [
+        "Boston Tea-party",
+        "Destruction of the Tea"
+      ],
+      "enwiki": "Boston Tea Party",
+      "sitelink_count": 73,
+      "modified": "2026-11-29T19:51:09Z",
+      "lastrevid": 2576160617,
+      "claim_property_count": 40,
+      "claims": {
+        "P31": [
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q273120",
+            "entity_ref": "Q273120",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "protest",
+            "value_label_zh": "抗議"
+          },
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q12890393",
+            "entity_ref": "Q12890393",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "incident",
+            "value_label_zh": "大事件"
+          }
+        ],
+        "P17": [
+          {
+            "property": "P17",
+            "property_label": "country",
+            "value": "Q30",
+            "entity_ref": "Q30",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "United States",
+            "value_label_zh": "美國"
+          }
+        ],
+        "P131": [
+          {
+            "property": "P131",
+            "property_label": "located in the administrative territorial entity",
+            "value": "Q100",
+            "entity_ref": "Q100",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "Boston",
+            "value_label_zh": "波士顿"
+          }
+        ],
+        "P585": [
+          {
+            "property": "P585",
+            "property_label": "point in time",
+            "value": "1773",
+            "entity_ref": null,
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": []
+          }
+        ],
+        "P625": [
+          {
+            "property": "P625",
+            "property_label": "coordinate location",
+            "value": "42.3536,-71.0524",
+            "entity_ref": null,
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q8447",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "macartney-embassy",
+      "expected_type": "EVENT",
+      "qid": "Q6722675",
+      "label_en": "Macartney Embassy",
+      "label_zh": "馬加爾尼使團",
+      "label_ja": "マカートニー使節団",
+      "description_en": "British embassy under King George III to China in 1793",
+      "description_zh": "英國於1792年派往中國的使團",
+      "aliases_en": [
+        "Macartney Mission"
+      ],
+      "enwiki": "Macartney Embassy",
+      "sitelink_count": 10,
+      "modified": "2026-07-15T13:05:39Z",
+      "lastrevid": 2517763641,
+      "claim_property_count": 9,
+      "claims": {
+        "P31": [
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q213283",
+            "entity_ref": "Q213283",
+            "rank": "normal",
+            "start": "1793",
+            "end": "1793",
+            "references": [],
+            "value_label": "diplomatic mission",
+            "value_label_zh": "外交代表機構"
+          }
+        ]
+      }
+    },
+    {
+      "key": "jingdezhen",
+      "expected_type": "PLACE",
+      "qid": "Q34405",
+      "label_en": "Jingdezhen",
+      "label_zh": "景德镇市",
+      "label_ja": "景徳鎮市",
+      "description_en": "prefecture-level city in Jiangxi, China",
+      "description_zh": "中国江西省的地级市",
+      "aliases_en": [
+        "Kingtechen",
+        "Kingtehchen",
+        "King-te-chen",
+        "King-teh-chen",
+        "King-te-tchin"
+      ],
+      "enwiki": "Jingdezhen",
+      "sitelink_count": 51,
+      "modified": "2026-11-28T18:32:07Z",
+      "lastrevid": 2575846490,
+      "claim_property_count": 66,
+      "claims": {
+        "P31": [
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q748149",
+            "entity_ref": "Q748149",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "prefecture-level city of China",
+            "value_label_zh": "地级市"
+          },
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q1549591",
+            "entity_ref": "Q1549591",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "big city",
+            "value_label_zh": "大城市"
+          }
+        ],
+        "P17": [
+          {
+            "property": "P17",
+            "property_label": "country",
+            "value": "Q148",
+            "entity_ref": "Q148",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q30239",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ],
+            "value_label": "People's Republic of China",
+            "value_label_zh": "中华人民共和国"
+          }
+        ],
+        "P131": [
+          {
+            "property": "P131",
+            "property_label": "located in the administrative territorial entity",
+            "value": "Q57052",
+            "entity_ref": "Q57052",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "Jiangxi",
+            "value_label_zh": "江西省"
+          }
+        ],
+        "P625": [
+          {
+            "property": "P625",
+            "property_label": "coordinate location",
+            "value": "29.294167,117.203611",
+            "entity_ref": null,
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q10000",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "yunnan",
+      "expected_type": "PLACE",
+      "qid": "Q43194",
+      "label_en": "Yunnan",
+      "label_zh": "云南省",
+      "label_ja": "雲南省",
+      "description_en": "province of China",
+      "description_zh": "中華人民共和國省份",
+      "aliases_en": [
+        "Younnan",
+        "Yunan",
+        "Yün-nan",
+        "Yun-nan",
+        "Yun Nan"
+      ],
+      "enwiki": "Yunnan",
+      "sitelink_count": 139,
+      "modified": "2026-11-30T20:12:05Z",
+      "lastrevid": 2576432526,
+      "claim_property_count": 103,
+      "claims": {
+        "P31": [
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q1615742",
+            "entity_ref": "Q1615742",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": "Q87326375",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ],
+            "value_label": "province of China",
+            "value_label_zh": "省"
+          }
+        ],
+        "P17": [
+          {
+            "property": "P17",
+            "property_label": "country",
+            "value": "Q148",
+            "entity_ref": "Q148",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": "Q87326375",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ],
+            "value_label": "People's Republic of China",
+            "value_label_zh": "中华人民共和国"
+          }
+        ],
+        "P131": [
+          {
+            "property": "P131",
+            "property_label": "located in the administrative territorial entity",
+            "value": "Q148",
+            "entity_ref": "Q148",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "People's Republic of China",
+            "value_label_zh": "中华人民共和国"
+          }
+        ],
+        "P625": [
+          {
+            "property": "P625",
+            "property_label": "coordinate location",
+            "value": "25.049444444444443,102.7088888888889",
+            "entity_ref": null,
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q328",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "assam",
+      "expected_type": "PLACE",
+      "qid": "Q1164",
+      "label_en": "Assam",
+      "label_zh": "阿萨姆邦",
+      "label_ja": "アッサム州",
+      "description_en": "Indian state",
+      "description_zh": "印度东北部的一个一级行政区",
+      "aliases_en": [
+        "The Land of Red Rivers and Blue Hills",
+        "Axom",
+        "Asom",
+        "IN-AS"
+      ],
+      "enwiki": "Assam",
+      "sitelink_count": 154,
+      "modified": "2026-11-30T10:32:40Z",
+      "lastrevid": 2576314661,
+      "claim_property_count": 138,
+      "claims": {
+        "P31": [
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q12443800",
+            "entity_ref": "Q12443800",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "state of India",
+            "value_label_zh": "印度的邦"
+          }
+        ],
+        "P17": [
+          {
+            "property": "P17",
+            "property_label": "country",
+            "value": "Q668",
+            "entity_ref": "Q668",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "India",
+            "value_label_zh": "印度"
+          }
+        ],
+        "P131": [
+          {
+            "property": "P131",
+            "property_label": "located in the administrative territorial entity",
+            "value": "Q668",
+            "entity_ref": "Q668",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "India",
+            "value_label_zh": "印度"
+          }
+        ],
+        "P571": [
+          {
+            "property": "P571",
+            "property_label": "inception",
+            "value": "1950",
+            "entity_ref": null,
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": []
+          }
+        ],
+        "P625": [
+          {
+            "property": "P625",
+            "property_label": "coordinate location",
+            "value": "26,93",
+            "entity_ref": null,
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q19826574",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ]
+          }
+        ],
+        "P921": [
+          {
+            "property": "P921",
+            "property_label": "main subject",
+            "value": "Q738975",
+            "entity_ref": "Q738975",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q15156406",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ],
+            "value_label": "Assam tea",
+            "value_label_zh": "阿萨姆红茶"
+          }
+        ]
+      }
+    },
+    {
+      "key": "guangzhou",
+      "expected_type": "PLACE",
+      "qid": "Q16572",
+      "label_en": "Guangzhou",
+      "label_zh": "广州市",
+      "label_ja": "広州市",
+      "description_en": "capital city of Guangdong Province, China",
+      "description_zh": "广东省的省会",
+      "aliases_en": [
+        "Canton",
+        "Kwangchow",
+        "Kwongchow",
+        "Kuang-chou",
+        "Can-ton"
+      ],
+      "enwiki": "Guangzhou",
+      "sitelink_count": 171,
+      "modified": "2026-11-28T21:10:53Z",
+      "lastrevid": 2575882854,
+      "claim_property_count": 134,
+      "claims": {
+        "P31": [
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q250811",
+            "entity_ref": "Q250811",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "sub-province-level division",
+            "value_label_zh": "副省级市"
+          },
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q748149",
+            "entity_ref": "Q748149",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "prefecture-level city of China",
+            "value_label_zh": "地级市"
+          },
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q1549591",
+            "entity_ref": "Q1549591",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "big city",
+            "value_label_zh": "大城市"
+          },
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q174844",
+            "entity_ref": "Q174844",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "megacity",
+            "value_label_zh": "巨型都市"
+          }
+        ],
+        "P17": [
+          {
+            "property": "P17",
+            "property_label": "country",
+            "value": "Q148",
+            "entity_ref": "Q148",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q206855",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ],
+            "value_label": "People's Republic of China",
+            "value_label_zh": "中华人民共和国"
+          }
+        ],
+        "P131": [
+          {
+            "property": "P131",
+            "property_label": "located in the administrative territorial entity",
+            "value": "Q15175",
+            "entity_ref": "Q15175",
+            "rank": "preferred",
+            "start": "1949",
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q328",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ],
+            "value_label": "Guangdong",
+            "value_label_zh": "广东省"
+          },
+          {
+            "property": "P131",
+            "property_label": "located in the administrative territorial entity",
+            "value": "Q9574619",
+            "entity_ref": "Q9574619",
+            "rank": "normal",
+            "start": "1912",
+            "end": "1949",
+            "references": [],
+            "value_label": "Kuangtung",
+            "value_label_zh": "廣東省"
+          }
+        ],
+        "P625": [
+          {
+            "property": "P625",
+            "property_label": "coordinate location",
+            "value": "23.13,113.26",
+            "entity_ref": null,
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q328",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ]
+          }
+        ],
+        "P361": [
+          {
+            "property": "P361",
+            "property_label": "part of",
+            "value": "Q1144286",
+            "entity_ref": "Q1144286",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q19826574",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ],
+            "value_label": "Pearl River Delta",
+            "value_label_zh": "珠江三角洲"
+          }
+        ]
+      }
+    },
+    {
+      "key": "boston",
+      "expected_type": "PLACE",
+      "qid": "Q100",
+      "label_en": "Boston",
+      "label_zh": "波士顿",
+      "label_ja": "ボストン",
+      "description_en": "capital city of the U.S. state of Massachusetts and seat of Suffolk County",
+      "description_zh": "美国马萨诸塞州首府及最大城市",
+      "aliases_en": [
+        "Beantown",
+        "The Cradle of Liberty",
+        "The Hub",
+        "The Cradle of Modern America",
+        "The Athens of America"
+      ],
+      "enwiki": "Boston",
+      "sitelink_count": 217,
+      "modified": "2026-11-30T02:48:49Z",
+      "lastrevid": 2576241244,
+      "claim_property_count": 225,
+      "claims": {
+        "P31": [
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q1093829",
+            "entity_ref": "Q1093829",
+            "rank": "preferred",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "city in the United States",
+            "value_label_zh": "美國城市"
+          },
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q1549591",
+            "entity_ref": "Q1549591",
+            "rank": "preferred",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "big city",
+            "value_label_zh": "大城市"
+          },
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q62049",
+            "entity_ref": "Q62049",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "county seat",
+            "value_label_zh": "县城"
+          }
+        ],
+        "P17": [
+          {
+            "property": "P17",
+            "property_label": "country",
+            "value": "Q30",
+            "entity_ref": "Q30",
+            "rank": "preferred",
+            "start": "1776",
+            "end": null,
+            "references": [
+              {
+                "stated_in": "Q265049",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": "2018",
+                "stated_in_label": "archINFORM"
+              }
+            ],
+            "value_label": "United States",
+            "value_label_zh": "美國"
+          },
+          {
+            "property": "P17",
+            "property_label": "country",
+            "value": "Q2079909",
+            "entity_ref": "Q2079909",
+            "rank": "normal",
+            "start": "1692",
+            "end": "1776",
+            "references": [],
+            "value_label": "Province of Massachusetts Bay",
+            "value_label_zh": "英屬麻薩諸塞灣省"
+          },
+          {
+            "property": "P17",
+            "property_label": "country",
+            "value": "Q1191350",
+            "entity_ref": "Q1191350",
+            "rank": "normal",
+            "start": "1628",
+            "end": "1692",
+            "references": [],
+            "value_label": "Massachusetts Bay Colony",
+            "value_label_zh": "馬薩諸塞灣殖民地"
+          }
+        ],
+        "P131": [
+          {
+            "property": "P131",
+            "property_label": "located in the administrative territorial entity",
+            "value": "Q54072",
+            "entity_ref": "Q54072",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "Suffolk County",
+            "value_label_zh": "沙福克縣"
+          }
+        ],
+        "P571": [
+          {
+            "property": "P571",
+            "property_label": "inception",
+            "value": "1630",
+            "entity_ref": null,
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": "http://quod.lib.umich.edu/m/moa/AFJ7482.0001.001/24",
+                "imported_from": null,
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ]
+          }
+        ],
+        "P625": [
+          {
+            "property": "P625",
+            "property_label": "coordinate location",
+            "value": "42.360277777777775,-71.05777777777777",
+            "entity_ref": null,
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q328",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ]
+          }
+        ],
+        "P361": [
+          {
+            "property": "P361",
+            "property_label": "part of",
+            "value": "Q1190137",
+            "entity_ref": "Q1190137",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q19826574",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ],
+            "value_label": "Greater Boston",
+            "value_label_zh": "大波士顿"
+          },
+          {
+            "property": "P361",
+            "property_label": "part of",
+            "value": "Q88098234",
+            "entity_ref": "Q88098234",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": "https://malegislature.gov/Laws/SessionLaws/Acts/2011/Chapter153",
+                "imported_from": null,
+                "retrieved": "2020",
+                "stated_in_label": null
+              },
+              {
+                "stated_in": null,
+                "reference_url": "https://www.sec.state.ma.us/ele/eledist/reps11idx.htm",
+                "imported_from": null,
+                "retrieved": "2020",
+                "stated_in_label": null
+              }
+            ],
+            "value_label": "Massachusetts House of Representatives' 1st Suffolk district",
+            "value_label_zh": null
+          },
+          {
+            "property": "P361",
+            "property_label": "part of",
+            "value": "Q88098344",
+            "entity_ref": "Q88098344",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": "https://malegislature.gov/Laws/SessionLaws/Acts/2011/Chapter153",
+                "imported_from": null,
+                "retrieved": "2020",
+                "stated_in_label": null
+              },
+              {
+                "stated_in": null,
+                "reference_url": "https://www.sec.state.ma.us/ele/eledist/reps11idx.htm",
+                "imported_from": null,
+                "retrieved": "2020",
+                "stated_in_label": null
+              }
+            ],
+            "value_label": "Massachusetts House of Representatives' 2nd Suffolk district",
+            "value_label_zh": null
+          },
+          {
+            "property": "P361",
+            "property_label": "part of",
+            "value": "Q88098527",
+            "entity_ref": "Q88098527",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": "https://malegislature.gov/Laws/SessionLaws/Acts/2011/Chapter153",
+                "imported_from": null,
+                "retrieved": "2020",
+                "stated_in_label": null
+              },
+              {
+                "stated_in": null,
+                "reference_url": "https://www.sec.state.ma.us/ele/eledist/reps11idx.htm",
+                "imported_from": null,
+                "retrieved": "2020",
+                "stated_in_label": null
+              }
+            ],
+            "value_label": "Massachusetts House of Representatives' 3rd Suffolk district",
+            "value_label_zh": null
+          }
+        ],
+        "P793": [
+          {
+            "property": "P793",
+            "property_label": "significant event",
+            "value": "Q1129089",
+            "entity_ref": "Q1129089",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "Great Molasses Flood",
+            "value_label_zh": "波士顿糖蜜灾难"
+          },
+          {
+            "property": "P793",
+            "property_label": "significant event",
+            "value": "Q815128",
+            "entity_ref": "Q815128",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "Siege of Boston",
+            "value_label_zh": "波士顿之围"
+          },
+          {
+            "property": "P793",
+            "property_label": "significant event",
+            "value": "Q19024",
+            "entity_ref": "Q19024",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "Boston Tea Party",
+            "value_label_zh": "波士頓茶葉事件"
+          }
+        ]
+      }
+    },
+    {
+      "key": "china",
+      "expected_type": "PLACE",
+      "qid": "Q29520",
+      "label_en": "China",
+      "label_zh": "中國",
+      "label_ja": "中国",
+      "description_en": "cultural region, ancient civilization, and nation in East Asia; mostly refers to the People's Republic of China in political situation and rarely refers to the Republic of China",
+      "description_zh": "具有歷史、文化意義。現今政治上通常指稱中華人民共和國，少數情形會指涉中華民國",
+      "aliases_en": [
+        "Cathay",
+        "Chunghwa",
+        "Zhongguo",
+        "Chung-kuo",
+        "Zhonghua"
+      ],
+      "enwiki": "China (region)",
+      "sitelink_count": 81,
+      "modified": "2026-11-28T12:12:13Z",
+      "lastrevid": 2575765841,
+      "claim_property_count": 49,
+      "claims": {
+        "P31": [
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q3502482",
+            "entity_ref": "Q3502482",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "cultural region",
+            "value_label_zh": "文化地區"
+          },
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q5284036",
+            "entity_ref": "Q5284036",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "divided region",
+            "value_label_zh": "地理分区"
+          },
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q28171280",
+            "entity_ref": "Q28171280",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "ancient civilization",
+            "value_label_zh": "古代文明"
+          },
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q130533870",
+            "entity_ref": "Q130533870",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "geographic concept",
+            "value_label_zh": null
+          }
+        ],
+        "P279": [
+          {
+            "property": "P279",
+            "property_label": "subclass of",
+            "value": "Q82794",
+            "entity_ref": "Q82794",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "region",
+            "value_label_zh": "地理地区"
+          }
+        ],
+        "P625": [
+          {
+            "property": "P625",
+            "property_label": "coordinate location",
+            "value": "35,105",
+            "entity_ref": null,
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": null,
+                "imported_from": "Q8447",
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "india",
+      "expected_type": "PLACE",
+      "qid": "Q668",
+      "label_en": "India",
+      "label_zh": "印度",
+      "label_ja": "インド",
+      "description_en": "country in South Asia",
+      "description_zh": "亚洲国家",
+      "aliases_en": [
+        "Republic of India",
+        "Bharatvarsh",
+        "Hindustan",
+        "Bharata",
+        "Hindoostan"
+      ],
+      "enwiki": "India",
+      "sitelink_count": 404,
+      "modified": "2026-11-26T11:40:15Z",
+      "lastrevid": 2575126100,
+      "claim_property_count": 393,
+      "claims": {
+        "P31": [
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q6256",
+            "entity_ref": "Q6256",
+            "rank": "preferred",
+            "start": null,
+            "end": null,
+            "references": [
+              {
+                "stated_in": "Q5375741",
+                "reference_url": null,
+                "imported_from": null,
+                "retrieved": null,
+                "stated_in_label": "Encyclopædia Britannica Online"
+              }
+            ],
+            "value_label": "country",
+            "value_label_zh": "地理、地域意义上的国家、地区"
+          },
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q3624078",
+            "entity_ref": "Q3624078",
+            "rank": "preferred",
+            "start": "1947",
+            "end": null,
+            "references": [
+              {
+                "stated_in": null,
+                "reference_url": "https://www.state.gov/independent-states-in-the-world/",
+                "imported_from": null,
+                "retrieved": null,
+                "stated_in_label": null
+              }
+            ],
+            "value_label": "sovereign state",
+            "value_label_zh": "主權國家"
+          },
+          {
+            "property": "P31",
+            "property_label": "instance of",
+            "value": "Q223832",
+            "entity_ref": "Q223832",
+            "rank": "normal",
+            "start": "1947",
+            "end": "1950",
+            "references": [],
+            "value_label": "dominion of the British Empire",
+            "value_label_zh": "自治領"
+          }
+        ],
+        "P17": [
+          {
+            "property": "P17",
+            "property_label": "country",
+            "value": "Q668",
+            "entity_ref": "Q668",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "India",
+            "value_label_zh": "印度"
+          }
+        ],
+        "P571": [
+          {
+            "property": "P571",
+            "property_label": "inception",
+            "value": "1947",
+            "entity_ref": null,
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": []
+          }
+        ],
+        "P625": [
+          {
+            "property": "P625",
+            "property_label": "coordinate location",
+            "value": "22.8,83",
+            "entity_ref": null,
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": []
+          }
+        ],
+        "P1344": [
+          {
+            "property": "P1344",
+            "property_label": "participant in",
+            "value": "Q795464",
+            "entity_ref": "Q795464",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "BASIC countries",
+            "value_label_zh": "G4集團"
+          },
+          {
+            "property": "P1344",
+            "property_label": "participant in",
+            "value": "Q838116",
+            "entity_ref": "Q838116",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "G4 nations",
+            "value_label_zh": "四國聯盟"
+          },
+          {
+            "property": "P1344",
+            "property_label": "participant in",
+            "value": "Q2720495",
+            "entity_ref": "Q2720495",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "Group of Five",
+            "value_label_zh": "五国集团"
+          },
+          {
+            "property": "P1344",
+            "property_label": "participant in",
+            "value": "Q1413732",
+            "entity_ref": "Q1413732",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "Kashmir conflict",
+            "value_label_zh": "克什米爾衝突"
+          }
+        ],
+        "P793": [
+          {
+            "property": "P793",
+            "property_label": "significant event",
+            "value": "Q124728912",
+            "entity_ref": "Q124728912",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "independence of India",
+            "value_label_zh": null
+          },
+          {
+            "property": "P793",
+            "property_label": "significant event",
+            "value": "Q3519674",
+            "entity_ref": "Q3519674",
+            "rank": "normal",
+            "start": "1947",
+            "end": "1975",
+            "references": [],
+            "value_label": "political integration of India",
+            "value_label_zh": null
+          },
+          {
+            "property": "P793",
+            "property_label": "significant event",
+            "value": "Q2726232",
+            "entity_ref": "Q2726232",
+            "rank": "normal",
+            "start": "1975",
+            "end": "1977",
+            "references": [],
+            "value_label": "Emergency",
+            "value_label_zh": "紧急状态"
+          }
+        ],
+        "P155": [
+          {
+            "property": "P155",
+            "property_label": "follows",
+            "value": "Q129286",
+            "entity_ref": "Q129286",
+            "rank": "normal",
+            "start": null,
+            "end": null,
+            "references": [],
+            "value_label": "British Raj",
+            "value_label_zh": "英属印度"
+          }
+        ]
+      }
+    }
+  ],
+  "referenced_labels": {
+    "Q61951": {
+      "en": "infusion",
+      "zh": "输注"
+    },
+    "Q19359564": {
+      "en": "hot beverage",
+      "zh": "熱飲料"
+    },
+    "Q1365365": {
+      "en": "stimulant foodstuff",
+      "zh": null
+    },
+    "Q11090700": {
+      "en": "tea",
+      "zh": null
+    },
+    "Q245009": {
+      "en": "tea-time",
+      "zh": "茶餐"
+    },
+    "Q40050": {
+      "en": "drink",
+      "zh": "饮料"
+    },
+    "Q1359655": {
+      "en": "tea ceremony",
+      "zh": "茶道"
+    },
+    "Q11616000": {
+      "en": null,
+      "zh": "藝道"
+    },
+    "Q17": {
+      "en": "Japan",
+      "zh": "日本"
+    },
+    "Q5": {
+      "en": "human",
+      "zh": "人類"
+    },
+    "Q19938912": {
+      "en": "BnF authorities",
+      "zh": "Bnf名称规范"
+    },
+    "Q71468": {
+      "en": "Tianmen",
+      "zh": "天门市"
+    },
+    "Q1026476": {
+      "en": "Wuxing District",
+      "zh": "吴兴区"
+    },
+    "Q3294867": {
+      "en": "Faceted Application of Subject Terminology",
+      "zh": "分面應用主題詞表"
+    },
+    "Q22673": {
+      "en": "Project Gutenberg",
+      "zh": "古腾堡计划"
+    },
+    "Q259153": {
+      "en": "The Classic of Tea",
+      "zh": "茶经"
+    },
+    "Q49757": {
+      "en": "poet",
+      "zh": "诗人"
+    },
+    "Q36180": {
+      "en": "writer",
+      "zh": "作家"
+    },
+    "Q2303143": {
+      "en": "recluse",
+      "zh": "居隐"
+    },
+    "Q38283": {
+      "en": "Yokohama",
+      "zh": "橫濱市"
+    },
+    "Q5375741": {
+      "en": "Encyclopædia Britannica Online",
+      "zh": "大英百科全书在线版"
+    },
+    "Q11447085": {
+      "en": "Myōkōkōgen",
+      "zh": null
+    },
+    "Q2494649": {
+      "en": "Union List of Artist Names",
+      "zh": "艺术家联合名录"
+    },
+    "Q29861311": {
+      "en": "SNAC",
+      "zh": "社交網絡及存檔內容"
+    },
+    "Q2877812": {
+      "en": "Babelio",
+      "zh": null
+    },
+    "Q7719311": {
+      "en": "The Book of Tea",
+      "zh": null
+    },
+    "Q4164507": {
+      "en": "art critic",
+      "zh": "藝術評論家"
+    },
+    "Q265049": {
+      "en": "archINFORM",
+      "zh": "archINFORM"
+    },
+    "Q674426": {
+      "en": "curator",
+      "zh": "策展人"
+    },
+    "Q1792450": {
+      "en": "art historian",
+      "zh": "美術史學家"
+    },
+    "Q17166797": {
+      "en": "Dictionary of Art Historians",
+      "zh": null
+    },
+    "Q11609357": {
+      "en": null,
+      "zh": null
+    },
+    "Q922063": {
+      "en": "International Plant Names Index",
+      "zh": "国际植物名称索引"
+    },
+    "Q786649": {
+      "en": "Berwickshire",
+      "zh": "貝里克郡"
+    },
+    "Q84": {
+      "en": "London",
+      "zh": "倫敦"
+    },
+    "Q2374149": {
+      "en": "botanist",
+      "zh": "植物學家"
+    },
+    "Q36578": {
+      "en": "Integrated Authority File",
+      "zh": "整合规范文档"
+    },
+    "Q19098835": {
+      "en": "Library of the World's Best Literature",
+      "zh": "世界最佳文学精选"
+    },
+    "Q2083925": {
+      "en": "botanical collector",
+      "zh": null
+    },
+    "Q64446405": {
+      "en": "Bionomia",
+      "zh": null
+    },
+    "Q98544732": {
+      "en": "scientific collector",
+      "zh": null
+    },
+    "Q7725634": {
+      "en": "literary work",
+      "zh": "文學作品"
+    },
+    "Q948270": {
+      "en": "Lu Yu",
+      "zh": "陆羽"
+    },
+    "Q193495": {
+      "en": "monograph",
+      "zh": "專論"
+    },
+    "Q30": {
+      "en": "United States",
+      "zh": "美國"
+    },
+    "Q942995": {
+      "en": "Okakura Kakuzō",
+      "zh": "岡倉天心"
+    },
+    "Q6097": {
+      "en": "tea",
+      "zh": "茶"
+    },
+    "Q273120": {
+      "en": "protest",
+      "zh": "抗議"
+    },
+    "Q12890393": {
+      "en": "incident",
+      "zh": "大事件"
+    },
+    "Q100": {
+      "en": "Boston",
+      "zh": "波士顿"
+    },
+    "Q213283": {
+      "en": "diplomatic mission",
+      "zh": "外交代表機構"
+    },
+    "Q748149": {
+      "en": "prefecture-level city of China",
+      "zh": "地级市"
+    },
+    "Q1549591": {
+      "en": "big city",
+      "zh": "大城市"
+    },
+    "Q148": {
+      "en": "People's Republic of China",
+      "zh": "中华人民共和国"
+    },
+    "Q57052": {
+      "en": "Jiangxi",
+      "zh": "江西省"
+    },
+    "Q1615742": {
+      "en": "province of China",
+      "zh": "省"
+    },
+    "Q87326375": {
+      "en": null,
+      "zh": null
+    },
+    "Q12443800": {
+      "en": "state of India",
+      "zh": "印度的邦"
+    },
+    "Q668": {
+      "en": "India",
+      "zh": "印度"
+    },
+    "Q738975": {
+      "en": "Assam tea",
+      "zh": "阿萨姆红茶"
+    },
+    "Q250811": {
+      "en": "sub-province-level division",
+      "zh": "副省级市"
+    },
+    "Q174844": {
+      "en": "megacity",
+      "zh": "巨型都市"
+    },
+    "Q15175": {
+      "en": "Guangdong",
+      "zh": "广东省"
+    },
+    "Q9574619": {
+      "en": "Kuangtung",
+      "zh": "廣東省"
+    },
+    "Q1144286": {
+      "en": "Pearl River Delta",
+      "zh": "珠江三角洲"
+    },
+    "Q1093829": {
+      "en": "city in the United States",
+      "zh": "美國城市"
+    },
+    "Q62049": {
+      "en": "county seat",
+      "zh": "县城"
+    },
+    "Q2079909": {
+      "en": "Province of Massachusetts Bay",
+      "zh": "英屬麻薩諸塞灣省"
+    },
+    "Q1191350": {
+      "en": "Massachusetts Bay Colony",
+      "zh": "馬薩諸塞灣殖民地"
+    },
+    "Q54072": {
+      "en": "Suffolk County",
+      "zh": "沙福克縣"
+    },
+    "Q1190137": {
+      "en": "Greater Boston",
+      "zh": "大波士顿"
+    },
+    "Q88098234": {
+      "en": "Massachusetts House of Representatives' 1st Suffolk district",
+      "zh": null
+    },
+    "Q88098344": {
+      "en": "Massachusetts House of Representatives' 2nd Suffolk district",
+      "zh": null
+    },
+    "Q88098527": {
+      "en": "Massachusetts House of Representatives' 3rd Suffolk district",
+      "zh": null
+    },
+    "Q1129089": {
+      "en": "Great Molasses Flood",
+      "zh": "波士顿糖蜜灾难"
+    },
+    "Q815128": {
+      "en": "Siege of Boston",
+      "zh": "波士顿之围"
+    },
+    "Q19024": {
+      "en": "Boston Tea Party",
+      "zh": "波士頓茶葉事件"
+    },
+    "Q3502482": {
+      "en": "cultural region",
+      "zh": "文化地區"
+    },
+    "Q5284036": {
+      "en": "divided region",
+      "zh": "地理分区"
+    },
+    "Q28171280": {
+      "en": "ancient civilization",
+      "zh": "古代文明"
+    },
+    "Q130533870": {
+      "en": "geographic concept",
+      "zh": null
+    },
+    "Q82794": {
+      "en": "region",
+      "zh": "地理地区"
+    },
+    "Q6256": {
+      "en": "country",
+      "zh": "地理、地域意义上的国家、地区"
+    },
+    "Q3624078": {
+      "en": "sovereign state",
+      "zh": "主權國家"
+    },
+    "Q223832": {
+      "en": "dominion of the British Empire",
+      "zh": "自治領"
+    },
+    "Q795464": {
+      "en": "BASIC countries",
+      "zh": "G4集團"
+    },
+    "Q838116": {
+      "en": "G4 nations",
+      "zh": "四國聯盟"
+    },
+    "Q2720495": {
+      "en": "Group of Five",
+      "zh": "五国集团"
+    },
+    "Q1413732": {
+      "en": "Kashmir conflict",
+      "zh": "克什米爾衝突"
+    },
+    "Q124728912": {
+      "en": "independence of India",
+      "zh": null
+    },
+    "Q3519674": {
+      "en": "political integration of India",
+      "zh": null
+    },
+    "Q2726232": {
+      "en": "Emergency",
+      "zh": "紧急状态"
+    },
+    "Q129286": {
+      "en": "British Raj",
+      "zh": "英属印度"
+    }
+  },
+  "met_candidates": [
+    {
+      "search_key": "teapot-china",
+      "search_query": "Jingdezhen teapot",
+      "objectID": 46895,
+      "accessionNumber": "79.2.745a, b",
+      "title": "Teapot",
+      "objectDate": "19th century",
+      "objectBeginDate": 1800,
+      "objectEndDate": 1899,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Porcelain with relief decoration, painted in overglaze polychrome enamels (Jingdezhen ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Purchase by subscription, 1879",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/46895",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/79_2_745ab_O1_sf.jpg",
+      "metadataDate": "2026-05-12T04:56:55.423Z",
+      "matches_search_intent": true
+    },
+    {
+      "search_key": "teapot-china",
+      "search_query": "Jingdezhen teapot",
+      "objectID": 47879,
+      "accessionNumber": "79.2.189a, b",
+      "title": "Teapot",
+      "objectDate": "late 17th–early 18th century",
+      "objectBeginDate": 1667,
+      "objectEndDate": 1733,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Porcelain painted with cobalt blue under transparent glaze (Jingdezhen ware); European mount",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Purchase by subscription, 1879",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/47879",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP-14606-040.jpg",
+      "metadataDate": "2025-09-18T04:50:50.07Z",
+      "matches_search_intent": true
+    },
+    {
+      "search_key": "teapot-china",
+      "search_query": "Jingdezhen teapot",
+      "objectID": 49420,
+      "accessionNumber": "2002.447.120a, b",
+      "title": "Teapot with Landscape",
+      "objectDate": "early 18th century",
+      "objectBeginDate": 1700,
+      "objectEndDate": 1733,
+      "culture": "Japan",
+      "country": "",
+      "region": "",
+      "medium": "Porcelain painted with cobalt blue under transparent glaze (Jingdezhen ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Dr. and Mrs. Roger G. Gerry Collection, Bequest of Dr. and Mrs. Roger G. Gerry, 2000",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/49420",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP-14606-011.jpg",
+      "metadataDate": "2025-10-20T04:51:47.577Z",
+      "matches_search_intent": false
+    },
+    {
+      "search_key": "teapot-china",
+      "search_query": "Jingdezhen teapot",
+      "objectID": 47545,
+      "accessionNumber": "79.2.510a, b",
+      "title": "Teapot",
+      "objectDate": "18th century",
+      "objectBeginDate": 1700,
+      "objectEndDate": 1799,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Porcelain painted in underglaze blue and overglaze polychrome enamels of a later date (Jingdezhen ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Purchase by subscription, 1879",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/47545",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/28350.jpg",
+      "metadataDate": "2026-08-19T04:48:40.16Z",
+      "matches_search_intent": true
+    },
+    {
+      "search_key": "teapot-china",
+      "search_query": "Jingdezhen teapot",
+      "objectID": 52889,
+      "accessionNumber": "24.80.209a, b",
+      "title": "Teapot with peaches",
+      "objectDate": "18th century",
+      "objectBeginDate": 1700,
+      "objectEndDate": 1799,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Porcelain painted with pink enamels over black (Jingdezhen ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Bequest of Mary Clark Thompson, 1923",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/52889",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/24_80_209ab_O1_sf.jpg",
+      "metadataDate": "2026-10-13T15:03:29.687Z",
+      "matches_search_intent": true
+    },
+    {
+      "search_key": "teapot-china",
+      "search_query": "Jingdezhen teapot",
+      "objectID": 46894,
+      "accessionNumber": "79.2.703a, b",
+      "title": "Teapot with lotus",
+      "objectDate": "late 18th century",
+      "objectBeginDate": 1768,
+      "objectEndDate": 1795,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Porcelain with relief decoration and painted in overglaze polychrome enamels (Jingdezhen ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Purchase by subscription, 1879",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/46894",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/79_2_703ab_O1_sf.jpg",
+      "metadataDate": "2025-03-06T04:54:30Z",
+      "matches_search_intent": true
+    },
+    {
+      "search_key": "teapot-china",
+      "search_query": "Jingdezhen teapot",
+      "objectID": 48095,
+      "accessionNumber": "79.2.144a, b",
+      "title": "Teapot with scholar objects",
+      "objectDate": "early 18th century",
+      "objectBeginDate": 1700,
+      "objectEndDate": 1733,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Porcelain painted in underglaze blue with \"powder-blue\" glaze (Jingdezhen ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Purchase by subscription, 1879",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/48095",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/27912.jpg",
+      "metadataDate": "2026-08-19T04:48:40.16Z",
+      "matches_search_intent": true
+    },
+    {
+      "search_key": "teapot-china",
+      "search_query": "Jingdezhen teapot",
+      "objectID": 51185,
+      "accessionNumber": "79.2.1202a, b",
+      "title": "Teapot with geometric pattern",
+      "objectDate": "19th century",
+      "objectBeginDate": 1800,
+      "objectEndDate": 1899,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Porcelain painted in underglaze cobalt blue and overglaze polychrome enamels (Jingdezhen ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Purchase by subscription, 1879",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/51185",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/79_2_1202ab_O1_sf.jpg",
+      "metadataDate": "2026-10-02T04:59:41.64Z",
+      "matches_search_intent": true
+    },
+    {
+      "search_key": "teapot-china",
+      "search_query": "Jingdezhen teapot",
+      "objectID": 52708,
+      "accessionNumber": "24.80.210a, b",
+      "title": "Covered teapot with flowers",
+      "objectDate": "mid-18th century",
+      "objectBeginDate": 1734,
+      "objectEndDate": 1766,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Porcelain painted in overglaze polychrome enamels, gilt, and brown ground (Jingdezhen ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Bequest of Mary Clark Thompson, 1923",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/52708",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/24_80_210_56787.jpg",
+      "metadataDate": "2026-11-18T04:56:55.587Z",
+      "matches_search_intent": true
+    },
+    {
+      "search_key": "teapot-china",
+      "search_query": "Jingdezhen teapot",
+      "objectID": 52899,
+      "accessionNumber": "22.86a–c",
+      "title": "Teapot with flowers and butterflies",
+      "objectDate": "",
+      "objectBeginDate": 1662,
+      "objectEndDate": 1722,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Porcelain painted in overglaze polychrome enamels (Jingdezhen ware), wooden lid",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Rogers Fund, 1922",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/52899",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/50389.jpg",
+      "metadataDate": "2026-10-13T15:03:29.687Z",
+      "matches_search_intent": true
+    },
+    {
+      "search_key": "teapot-china",
+      "search_query": "Jingdezhen teapot",
+      "objectID": 52902,
+      "accessionNumber": "24.80.220a, b",
+      "title": "Covered teapot with floral pattern",
+      "objectDate": "18th century",
+      "objectBeginDate": 1700,
+      "objectEndDate": 1799,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Porcelain painted in overglaze polychrome enamels (Jingdezhen ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Bequest of Mary Clark Thompson, 1923",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/52902",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/24_80_220ab_S1_sf.jpg",
+      "metadataDate": "2026-10-13T15:03:29.687Z",
+      "matches_search_intent": true
+    },
+    {
+      "search_key": "teapot-china",
+      "search_query": "Jingdezhen teapot",
+      "objectID": 52904,
+      "accessionNumber": "24.80.212a, b",
+      "title": "Covered teapot with flowers and butterflies",
+      "objectDate": "",
+      "objectBeginDate": 1662,
+      "objectEndDate": 1722,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Porcelain painted in overglaze polychrome enamels (Jingdezhen ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Bequest of Mary Clark Thompson, 1923",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/52904",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/24_80_212_56699.jpg",
+      "metadataDate": "2026-10-13T15:03:29.687Z",
+      "matches_search_intent": true
+    },
+    {
+      "search_key": "teapot-yixing",
+      "search_query": "Yixing teapot",
+      "objectID": 200756,
+      "accessionNumber": "50.211.37a, b",
+      "title": "Teapot",
+      "objectDate": "1671–1708",
+      "objectBeginDate": 1671,
+      "objectEndDate": 1708,
+      "culture": "",
+      "country": "",
+      "region": "",
+      "medium": "Red earthenware, silver",
+      "classification": "Ceramics-Pottery",
+      "department": "European Sculpture and Decorative Arts",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Gift of R. Thornton Wilson, in memory of Florence Ellsworth Wilson, 1950",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/200756",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP349123.jpg",
+      "metadataDate": "2025-01-31T04:54:36.6Z",
+      "matches_search_intent": false
+    },
+    {
+      "search_key": "teapot-yixing",
+      "search_query": "Yixing teapot",
+      "objectID": 671534,
+      "accessionNumber": "2014.712.11a, b",
+      "title": "Teapot",
+      "objectDate": "1671–1708",
+      "objectBeginDate": 1671,
+      "objectEndDate": 1708,
+      "culture": "",
+      "country": "",
+      "region": "",
+      "medium": "Red earthenware, silver mounts",
+      "classification": "Ceramics-Pottery",
+      "department": "European Sculpture and Decorative Arts",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Robert A. Ellison Jr. Collection, Gift of Robert A. Ellison Jr., 2014",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/671534",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP-12587-004.jpg",
+      "metadataDate": "2025-01-31T04:54:36.6Z",
+      "matches_search_intent": false
+    },
+    {
+      "search_key": "teapot-yixing",
+      "search_query": "Yixing teapot",
+      "objectID": 42323,
+      "accessionNumber": "1982.362a, b",
+      "title": "Teapot in the Shape of a Plum Blossom",
+      "objectDate": "early 17th century",
+      "objectBeginDate": 1600,
+      "objectEndDate": 1633,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Stoneware (Yixing ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Purchase, Ann Eden Woodward Foundation Gift, 1982",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/42323",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP342745.jpg",
+      "metadataDate": "2026-10-09T04:58:20.95Z",
+      "matches_search_intent": true
+    },
+    {
+      "search_key": "teapot-yixing",
+      "search_query": "Yixing teapot",
+      "objectID": 50499,
+      "accessionNumber": "1993.480.2a, b",
+      "title": "Teapot",
+      "objectDate": "20th century",
+      "objectBeginDate": 1900,
+      "objectEndDate": 1999,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Stoneware (Yixing ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Gift of Paul Singer, 1993",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/50499",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/1993_480_2.JPG",
+      "metadataDate": "2021-06-04T04:43:13.757Z",
+      "matches_search_intent": true
+    },
+    {
+      "search_key": "teapot-yixing",
+      "search_query": "Yixing teapot",
+      "objectID": 46027,
+      "accessionNumber": "44.39.1a, b",
+      "title": "Teapot",
+      "objectDate": "19th century",
+      "objectBeginDate": 1800,
+      "objectEndDate": 1899,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Red stoneware (Yixing ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Gift of Mrs. Russell S. Carter, 1944",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/46027",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/132657.jpg",
+      "metadataDate": "2026-04-23T04:57:37.81Z",
+      "matches_search_intent": true
+    },
+    {
+      "search_key": "teapot-yixing",
+      "search_query": "Yixing teapot",
+      "objectID": 50500,
+      "accessionNumber": "1993.480.1a, b",
+      "title": "Square Teapot",
+      "objectDate": "20th century",
+      "objectBeginDate": 1900,
+      "objectEndDate": 1999,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Stoneware (Yixing ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Gift of Paul Singer, 1993",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/50500",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/1993_480_1.JPG",
+      "metadataDate": "2026-04-23T04:57:37.81Z",
+      "matches_search_intent": true
+    },
+    {
+      "search_key": "teapot-yixing",
+      "search_query": "Yixing teapot",
+      "objectID": 49367,
+      "accessionNumber": "58.147a, b",
+      "title": "Teapot",
+      "objectDate": "19th century",
+      "objectBeginDate": 1800,
+      "objectEndDate": 1899,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Stoneware with relief decoration (Yixing ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Gift of Mrs. J. H. Kirkpatrick, 1958",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/49367",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/167256.jpg",
+      "metadataDate": "2026-04-22T04:57:36.72Z",
+      "matches_search_intent": true
+    },
+    {
+      "search_key": "teapot-yixing",
+      "search_query": "Yixing teapot",
+      "objectID": 48505,
+      "accessionNumber": "44.39.2a, b",
+      "title": "Teapot with chi dragons and character of longevity (shou)",
+      "objectDate": "19th century",
+      "objectBeginDate": 1800,
+      "objectEndDate": 1899,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Stoneware with slip decoration (Yixing ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Gift of Mrs. Russell S. Carter, 1944",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/48505",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/132658.jpg",
+      "metadataDate": "2025-10-22T04:50:15.297Z",
+      "matches_search_intent": true
+    },
+    {
+      "search_key": "tea-bowl-japan",
+      "search_query": "tea bowl Japan",
+      "objectID": 8289,
+      "accessionNumber": "69.194.13",
+      "title": "Tea bowl",
+      "objectDate": "ca. 1876",
+      "objectBeginDate": 1873,
+      "objectEndDate": 1876,
+      "culture": "American",
+      "country": "United States",
+      "region": "Mid-Atlantic",
+      "medium": "Porcelain",
+      "classification": "",
+      "department": "The American Wing",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Gift of Mr. and Mrs. Franklin Chace, 1969",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/8289",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/DP223043.jpg",
+      "metadataDate": "2026-03-31T09:41:00.23Z",
+      "matches_search_intent": false
+    },
+    {
+      "search_key": "tea-bowl-japan",
+      "search_query": "tea bowl Japan",
+      "objectID": 62649,
+      "accessionNumber": "93.1.94",
+      "title": "Tea Bowl with Chrysanthemum Decoration",
+      "objectDate": "probably second half of the 17th century",
+      "objectBeginDate": 1650,
+      "objectEndDate": 1699,
+      "culture": "Japan",
+      "country": "",
+      "region": "",
+      "medium": "Stoneware with inlaid and stamped design (Kyoto ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Gift of Mr. and Mrs. Samuel Colman, 1893",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/62649",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP239803.jpg",
+      "metadataDate": "2026-08-22T04:59:23.56Z",
+      "matches_search_intent": true
+    },
+    {
+      "search_key": "tea-bowl-japan",
+      "search_query": "tea bowl Japan",
+      "objectID": 42457,
+      "accessionNumber": "29.100.226",
+      "title": "Tea bowl",
+      "objectDate": "11th–12th century",
+      "objectBeginDate": 1000,
+      "objectEndDate": 1199,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Stoneware with iron-oxide glaze (Jian ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/42457",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/29_100_226_O1_sf.jpg",
+      "metadataDate": "2026-08-18T04:48:11.003Z",
+      "matches_search_intent": false
+    },
+    {
+      "search_key": "tea-bowl-japan",
+      "search_query": "tea bowl Japan",
+      "objectID": 62898,
+      "accessionNumber": "17.118.74",
+      "title": "Black Raku Tea Bowl",
+      "objectDate": "early 17th century",
+      "objectBeginDate": 1600,
+      "objectEndDate": 1615,
+      "culture": "Japan",
+      "country": "",
+      "region": "",
+      "medium": "Earthenware with black raku glaze (Raku ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Rogers Fund, 1917",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/62898",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP247421.jpg",
+      "metadataDate": "2025-03-06T04:54:30Z",
+      "matches_search_intent": true
+    },
+    {
+      "search_key": "tea-bowl-japan",
+      "search_query": "tea bowl Japan",
+      "objectID": 62645,
+      "accessionNumber": "93.1.88",
+      "title": "Tea Bowl with Peony Decoration",
+      "objectDate": "19th century",
+      "objectBeginDate": 1800,
+      "objectEndDate": 1899,
+      "culture": "Japan",
+      "country": "",
+      "region": "",
+      "medium": "Stoneware with inlaid design (Yatsushiro ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Gift of Mr. and Mrs. Samuel Colman, 1893",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/62645",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP239573.jpg",
+      "metadataDate": "2026-08-22T04:59:23.56Z",
+      "matches_search_intent": true
+    },
+    {
+      "search_key": "tea-bowl-japan",
+      "search_query": "tea bowl Japan",
+      "objectID": 78392,
+      "accessionNumber": "2013.174",
+      "title": "Tea Bowl with Splashed Decoration",
+      "objectDate": "12th–13th century",
+      "objectBeginDate": 1100,
+      "objectEndDate": 1299,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Stoneware with brown glaze and slip decoration",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Purchase, Friends of Asian Art Gifts, 2013",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/78392",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP344325.jpg",
+      "metadataDate": "2025-08-06T04:50:55.473Z",
+      "matches_search_intent": false
+    },
+    {
+      "search_key": "tea-bowl-japan",
+      "search_query": "tea bowl Japan",
+      "objectID": 51074,
+      "accessionNumber": "29.100.230",
+      "title": "Tea bowl",
+      "objectDate": "11th–12th century",
+      "objectBeginDate": 1000,
+      "objectEndDate": 1199,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Stoneware with iron-oxide glaze, metal rim (Jian ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/51074",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP-17856-001.jpg",
+      "metadataDate": "2026-08-18T04:48:11.003Z",
+      "matches_search_intent": false
+    },
+    {
+      "search_key": "tea-bowl-japan",
+      "search_query": "tea bowl Japan",
+      "objectID": 51226,
+      "accessionNumber": "93.1.2",
+      "title": "Tea bowl",
+      "objectDate": "13th century",
+      "objectBeginDate": 1200,
+      "objectEndDate": 1279,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Stoneware with painted decoration on dark brown glaze, tortoise-shell glaze on reverse (Jizhou ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Gift of Mr. and Mrs. Samuel Colman, 1893",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/51226",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/93_1_2_O1_sf.jpg",
+      "metadataDate": "2026-08-18T04:48:11.003Z",
+      "matches_search_intent": false
+    },
+    {
+      "search_key": "tea-bowl-japan",
+      "search_query": "tea bowl Japan",
+      "objectID": 39564,
+      "accessionNumber": "23.183.1",
+      "title": "Tea bowl",
+      "objectDate": "13th–14th century",
+      "objectBeginDate": 1200,
+      "objectEndDate": 1399,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Stoneware with tortoiseshell glaze (Jizhou ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Rogers Fund, 1923",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/39564",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/23_183_1_O1_sf.jpg",
+      "metadataDate": "2026-08-18T04:48:11.003Z",
+      "matches_search_intent": false
+    },
+    {
+      "search_key": "tea-bowl-japan",
+      "search_query": "tea bowl Japan",
+      "objectID": 51078,
+      "accessionNumber": "29.100.225",
+      "title": "Tea bowl",
+      "objectDate": "11th–12th century",
+      "objectBeginDate": 1000,
+      "objectEndDate": 1199,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Brown clay with streaked dark brown glaze (Jian ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/51078",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/75966.jpg",
+      "metadataDate": "2026-08-18T04:48:11.003Z",
+      "matches_search_intent": false
+    },
+    {
+      "search_key": "tea-caddy",
+      "search_query": "tea caddy",
+      "objectID": 8260,
+      "accessionNumber": "24.109.19a, b",
+      "title": "Tea Caddy",
+      "objectDate": "ca. 1810",
+      "objectBeginDate": 1810,
+      "objectEndDate": 1810,
+      "culture": "American",
+      "country": "United States",
+      "region": "Mid-Atlantic",
+      "medium": "Silver",
+      "classification": "",
+      "department": "The American Wing",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Bequest of Charles Allen Munn, 1924",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/8260",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/DP239723.jpg",
+      "metadataDate": "2026-03-31T09:41:00.23Z",
+      "matches_search_intent": false
+    },
+    {
+      "search_key": "tea-caddy",
+      "search_query": "tea caddy",
+      "objectID": 686631,
+      "accessionNumber": "2015.93.2a, b",
+      "title": "Tea Caddy",
+      "objectDate": "ca. 1720",
+      "objectBeginDate": 1715,
+      "objectEndDate": 1725,
+      "culture": "",
+      "country": "United States",
+      "region": "Mid-Atlantic",
+      "medium": "Silver",
+      "classification": "",
+      "department": "The American Wing",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Purchase, Nancy Dunn Revocable Trust Gift, 2015",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/686631",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/DP350314.jpg",
+      "metadataDate": "2025-01-30T04:54:21.21Z",
+      "matches_search_intent": false
+    },
+    {
+      "search_key": "tea-caddy",
+      "search_query": "tea caddy",
+      "objectID": 8263,
+      "accessionNumber": "64.249.5a, b",
+      "title": "Tea Caddy",
+      "objectDate": "1725–40",
+      "objectBeginDate": 1725,
+      "objectEndDate": 1740,
+      "culture": "American",
+      "country": "United States",
+      "region": "Mid-Atlantic",
+      "medium": "Silver",
+      "classification": "",
+      "department": "The American Wing",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Gift of E. M. Newlin, 1964",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/8263",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/DP225341.jpg",
+      "metadataDate": "2026-10-31T04:54:23.977Z",
+      "matches_search_intent": false
+    },
+    {
+      "search_key": "tea-caddy",
+      "search_query": "tea caddy",
+      "objectID": 8262,
+      "accessionNumber": "59.30a, b",
+      "title": "Tea Caddy",
+      "objectDate": "1762–63",
+      "objectBeginDate": 1762,
+      "objectEndDate": 1763,
+      "culture": "British",
+      "country": "England",
+      "region": "",
+      "medium": "Silver",
+      "classification": "",
+      "department": "The American Wing",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Gift of William S. Verplanck, 1959",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/8262",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/DP107556.jpg",
+      "metadataDate": "2026-03-31T09:41:00.23Z",
+      "matches_search_intent": true
+    },
+    {
+      "search_key": "tea-caddy",
+      "search_query": "tea caddy",
+      "objectID": 206591,
+      "accessionNumber": "1977.22.2",
+      "title": "Tea caddy",
+      "objectDate": "1747",
+      "objectBeginDate": 1747,
+      "objectEndDate": 1747,
+      "culture": "",
+      "country": "",
+      "region": "",
+      "medium": "Tin-glazed earthenware",
+      "classification": "Ceramics-Pottery",
+      "department": "European Sculpture and Decorative Arts",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Bequest of Mrs. Jean Mauzé, 1977",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/206591",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/216375.jpg",
+      "metadataDate": "2024-10-10T04:53:14.647Z",
+      "matches_search_intent": false
+    },
+    {
+      "search_key": "tea-caddy",
+      "search_query": "tea caddy",
+      "objectID": 203302,
+      "accessionNumber": "64.101.415a, b",
+      "title": "Tea caddy",
+      "objectDate": "1745–50",
+      "objectBeginDate": 1745,
+      "objectEndDate": 1750,
+      "culture": "",
+      "country": "",
+      "region": "",
+      "medium": "Soft-paste porcelain",
+      "classification": "Ceramics-Porcelain",
+      "department": "European Sculpture and Decorative Arts",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Gift of Irwin Untermyer, 1964",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/203302",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP-12496-021.jpg",
+      "metadataDate": "2026-08-06T04:51:07.753Z",
+      "matches_search_intent": false
+    },
+    {
+      "search_key": "tea-caddy",
+      "search_query": "tea caddy",
+      "objectID": 191751,
+      "accessionNumber": "11.117.14",
+      "title": "Tea caddy",
+      "objectDate": "third quarter 18th century",
+      "objectBeginDate": 1750,
+      "objectEndDate": 1775,
+      "culture": "",
+      "country": "",
+      "region": "",
+      "medium": "Straw on wood, silver paper",
+      "classification": "Natural Substances",
+      "department": "European Sculpture and Decorative Arts",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Rogers Fund, 1911",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/191751",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP-13853-012.jpg",
+      "metadataDate": "2025-10-30T04:51:32.82Z",
+      "matches_search_intent": false
+    },
+    {
+      "search_key": "tea-caddy",
+      "search_query": "tea caddy",
+      "objectID": 893744,
+      "accessionNumber": "2023.441.87a, b",
+      "title": "Tea caddy",
+      "objectDate": "ca. 1765–70",
+      "objectBeginDate": 1760,
+      "objectEndDate": 1775,
+      "culture": "",
+      "country": "",
+      "region": "",
+      "medium": "Enamel on copper",
+      "classification": "Enamels-Painted",
+      "department": "European Sculpture and Decorative Arts",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Gift of Mrs. James M. Kellogg, in memory of her husband, 2023",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/893744",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP-32203-001.jpg",
+      "metadataDate": "2025-05-14T04:49:24.82Z",
+      "matches_search_intent": false
+    },
+    {
+      "search_key": "tea-caddy",
+      "search_query": "tea caddy",
+      "objectID": 203644,
+      "accessionNumber": "64.101.831a, b",
+      "title": "Tea caddy",
+      "objectDate": "ca. 1765–70",
+      "objectBeginDate": 1760,
+      "objectEndDate": 1775,
+      "culture": "",
+      "country": "",
+      "region": "",
+      "medium": "Enamel on copper",
+      "classification": "Enamels-Painted",
+      "department": "European Sculpture and Decorative Arts",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Gift of Irwin Untermyer, 1964",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/203644",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP-16194-241.jpg",
+      "metadataDate": "2026-08-06T04:51:07.753Z",
+      "matches_search_intent": false
+    },
+    {
+      "search_key": "tea-caddy",
+      "search_query": "tea caddy",
+      "objectID": 203645,
+      "accessionNumber": "64.101.832a, b",
+      "title": "Tea caddy",
+      "objectDate": "ca. 1765–70",
+      "objectBeginDate": 1760,
+      "objectEndDate": 1775,
+      "culture": "",
+      "country": "",
+      "region": "",
+      "medium": "Enamel on copper",
+      "classification": "Enamels-Painted",
+      "department": "European Sculpture and Decorative Arts",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Gift of Irwin Untermyer, 1964",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/203645",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP-16194-246.jpg",
+      "metadataDate": "2026-08-06T04:51:07.753Z",
+      "matches_search_intent": false
+    },
+    {
+      "search_key": "tea-caddy",
+      "search_query": "tea caddy",
+      "objectID": 893674,
+      "accessionNumber": "2023.441.10",
+      "title": "Tea caddy",
+      "objectDate": "1750s",
+      "objectBeginDate": 1750,
+      "objectEndDate": 1759,
+      "culture": "",
+      "country": "",
+      "region": "",
+      "medium": "Enamel on copper",
+      "classification": "Enamels-Painted",
+      "department": "European Sculpture and Decorative Arts",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Gift of Mrs. James M. Kellogg, in memory of her husband, 2023",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/893674",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP-32189-001.jpg",
+      "metadataDate": "2025-05-14T04:49:24.82Z",
+      "matches_search_intent": false
+    }
+  ],
+  "selected_met_objects": [
+    {
+      "search_key": "teapot-yixing",
+      "search_query": "Yixing teapot",
+      "objectID": 42323,
+      "accessionNumber": "1982.362a, b",
+      "title": "Teapot in the Shape of a Plum Blossom",
+      "objectDate": "early 17th century",
+      "objectBeginDate": 1600,
+      "objectEndDate": 1633,
+      "culture": "China",
+      "country": "",
+      "region": "",
+      "medium": "Stoneware (Yixing ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Purchase, Ann Eden Woodward Foundation Gift, 1982",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/42323",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP342745.jpg",
+      "metadataDate": "2026-10-09T04:58:20.95Z",
+      "matches_search_intent": true
+    },
+    {
+      "search_key": "tea-bowl-japan",
+      "search_query": "tea bowl Japan",
+      "objectID": 62898,
+      "accessionNumber": "17.118.74",
+      "title": "Black Raku Tea Bowl",
+      "objectDate": "early 17th century",
+      "objectBeginDate": 1600,
+      "objectEndDate": 1615,
+      "culture": "Japan",
+      "country": "",
+      "region": "",
+      "medium": "Earthenware with black raku glaze (Raku ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Rogers Fund, 1917",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/62898",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP247421.jpg",
+      "metadataDate": "2025-03-06T04:54:30Z",
+      "matches_search_intent": true
+    },
+    {
+      "search_key": "tea-bowl-japan",
+      "search_query": "tea bowl Japan",
+      "objectID": 62649,
+      "accessionNumber": "93.1.94",
+      "title": "Tea Bowl with Chrysanthemum Decoration",
+      "objectDate": "probably second half of the 17th century",
+      "objectBeginDate": 1650,
+      "objectEndDate": 1699,
+      "culture": "Japan",
+      "country": "",
+      "region": "",
+      "medium": "Stoneware with inlaid and stamped design (Kyoto ware)",
+      "classification": "Ceramics",
+      "department": "Asian Art",
+      "repository": "Metropolitan Museum of Art, New York, NY",
+      "creditLine": "Gift of Mr. and Mrs. Samuel Colman, 1893",
+      "rightsAndReproduction": "",
+      "isPublicDomain": true,
+      "objectURL": "https://www.metmuseum.org/art/collection/search/62649",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP239803.jpg",
+      "metadataDate": "2026-08-22T04:59:23.56Z",
+      "matches_search_intent": true
+    }
+  ],
+  "unresolved": [],
+  "rate_limit_events": [
+    {
+      "at": "2026-12-01T12:51:20.090Z",
+      "status": 429,
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Jingdezhen&language=en&uselang=en&type=item&limit=10&format=json",
+      "retry_after_header": "41",
+      "waited_ms": 41186,
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-01T12:52:20.675Z",
+      "status": 429,
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q3519674|Q2726232|Q129286&props=labels&languages=en%7Czh&format=json",
+      "retry_after_header": "40",
+      "waited_ms": 40306,
+      "attempt": 1
+    }
+  ],
+  "request_delay_ms": 1200
+}

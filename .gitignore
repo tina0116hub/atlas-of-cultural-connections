@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# Local npm state (project-local cache configured in .npmrc)
+.npm-cache/
+.npm/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment / secrets — never commit credentials.
+# The site is fully static and must not need any API key.
+.env
+.env.*
+!.env.example
+
+# Data staging areas: raw downloads and worked files stay out of version control.
+scripts/**/raw/
+scripts/**/_staging/
+data-raw/
+
+# Build-time caches (Natural Earth download, project-local temp for esbuild)
+.cache/
+
+# Phase 03 acquisition artefacts
+data/raw/
+data/staging/

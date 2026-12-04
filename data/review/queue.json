@@ -1,0 +1,251 @@
+{
+  "generated_at": "2026-12-03",
+  "items": [
+    {
+      "id": "object:met-117564",
+      "type": "OBJECT",
+      "reasons": [
+        "record is region-unclassified"
+      ]
+    },
+    {
+      "id": "object:met-126673",
+      "type": "OBJECT",
+      "reasons": [
+        "anonymous/group maker attribution"
+      ]
+    },
+    {
+      "id": "object:met-141762",
+      "type": "OBJECT",
+      "reasons": [
+        "record is region-unclassified"
+      ]
+    },
+    {
+      "id": "object:met-241305",
+      "type": "OBJECT",
+      "reasons": [
+        "record is region-unclassified"
+      ]
+    },
+    {
+      "id": "object:met-241307",
+      "type": "OBJECT",
+      "reasons": [
+        "record is region-unclassified"
+      ]
+    },
+    {
+      "id": "object:met-311197",
+      "type": "OBJECT",
+      "reasons": [
+        "anonymous/group maker attribution"
+      ]
+    },
+    {
+      "id": "object:met-311950",
+      "type": "OBJECT",
+      "reasons": [
+        "anonymous/group maker attribution"
+      ]
+    },
+    {
+      "id": "object:met-313623",
+      "type": "OBJECT",
+      "reasons": [
+        "anonymous/group maker attribution"
+      ]
+    },
+    {
+      "id": "object:met-313626",
+      "type": "OBJECT",
+      "reasons": [
+        "anonymous/group maker attribution"
+      ]
+    },
+    {
+      "id": "object:met-313628",
+      "type": "OBJECT",
+      "reasons": [
+        "anonymous/group maker attribution"
+      ]
+    },
+    {
+      "id": "object:met-313647",
+      "type": "OBJECT",
+      "reasons": [
+        "anonymous/group maker attribution"
+      ]
+    },
+    {
+      "id": "person:master-of-the-heraldic-ship",
+      "type": "PERSON",
+      "reasons": [
+        "person has no ULAN identifier"
+      ]
+    },
+    {
+      "id": "person:mir-ali-al-husaini",
+      "type": "PERSON",
+      "reasons": [
+        "person has no ULAN identifier"
+      ]
+    },
+    {
+      "id": "person:muhammad-shafi-known-as-vesal-i-shirazi",
+      "type": "PERSON",
+      "reasons": [
+        "person has no ULAN identifier"
+      ]
+    },
+    {
+      "id": "person:muhammad-zaman-al-munajjim-al-asturlabi",
+      "type": "PERSON",
+      "reasons": [
+        "person has no ULAN identifier"
+      ]
+    },
+    {
+      "id": "person:regiomontanus",
+      "type": "PERSON",
+      "reasons": [
+        "person has no ULAN identifier",
+        "record is region-unclassified"
+      ]
+    },
+    {
+      "id": "person:umar-ibn-yusuf-ibn-umar-ibn-ali-ibn-rasul-al-muzaffari",
+      "type": "PERSON",
+      "reasons": [
+        "person has no ULAN identifier"
+      ]
+    },
+    {
+      "id": "person:yuan-xilian",
+      "type": "PERSON",
+      "reasons": [
+        "person has no ULAN identifier"
+      ]
+    },
+    {
+      "id": "place:australia",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:china",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:england",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:guatemala",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:india",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:indonesia",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:iran",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:new-zealand",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:nigeria",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:papua-new-guinea",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:peru",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:spain",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:turkey",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:united-states",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:uzbekistan",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:yemen",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "work:met-12928",
+      "type": "WORK",
+      "reasons": [
+        "anonymous/group maker attribution"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,545 @@
+{
+  "schema": "phase-04a-relation-candidates-1",
+  "generated_at": "2026-12-04",
+  "public_data_modified": false,
+  "note": "Research candidates only. Nothing here has an official entity/relation ID, and nothing has been written to public/data. A = source explicitly supports the relation; B = partial/generic support; C = rejected or insufficient.",
+  "candidate_status_counts": {
+    "A": 6,
+    "B": 5,
+    "C": 4
+  },
+  "candidates": [
+    {
+      "candidate_id": "p04a-A1-pazyryk-silk",
+      "theme": "A",
+      "status": "A",
+      "source_entity": {
+        "id": "candidate:object-pazyryk-silk-textiles",
+        "label": "Silk textiles from China preserved in Pazyryk burials",
+        "exists_in_atlas": false
+      },
+      "relation_type": "TRANSPORTED",
+      "target_entity": {
+        "id": "candidate:place-altai-pazyryk",
+        "label": "Altai Mountains / Pazyryk burials",
+        "exists_in_atlas": false
+      },
+      "historical_period": "ca. 5th–4th century B.C. (as stated by the source)",
+      "geographic_scope": "China to the Altai Mountains, Central Asia",
+      "source_record": {
+        "source_id": "met-toah-central-north-asia-04nc",
+        "title": "Central and North Asia, 1000 B.C.–1 A.D.",
+        "institution": "The Metropolitan Museum of Art",
+        "url": "https://82nd-and-fifth.metmuseum.org/toah/ht/04/nc.html"
+      },
+      "source_tier": "T3",
+      "source_location": "Key Events, entry 'ca. 5th–4th century B.C.'",
+      "supporting_quote_or_paraphrase": "\"These frozen burials preserve silk textiles from China, pile carpets from far to the west...\"",
+      "evidence_note": "The source explicitly says Chinese silk textiles were preserved in Pazyryk burials; physical presence at the findspot supports a transport relation, but not a named route, carrier or transaction.",
+      "scope_note": "Evidence for the presence/movement of a class of textiles, not for a specific object, merchant, or date of journey. The Pazyryk attribution and chronology are as given by the source and need specialist verification.",
+      "attestation_candidate": "source-stated",
+      "confidence": "medium",
+      "unresolved_questions": [
+        "Which specific textile(s) and museum/accession records?",
+        "What independent archaeological publication dates and identifies the silk?",
+        "Was the movement trade, gift, tribute, or exchange?"
+      ],
+      "existing_entity_check": "No existing object/place ID; candidate only."
+    },
+    {
+      "candidate_id": "p04a-A2-xuanzang-travel",
+      "theme": "A",
+      "status": "A",
+      "source_entity": {
+        "id": "candidate:person-xuanzang",
+        "label": "Xuanzang (Chinese Buddhist pilgrim)",
+        "exists_in_atlas": false
+      },
+      "relation_type": "TRAVELLED_TO",
+      "target_entity": {
+        "id": "place:india",
+        "label": "India",
+        "exists_in_atlas": true
+      },
+      "historical_period": "629–645 (as stated by the source)",
+      "geographic_scope": "Tang China to India and Southeast Asia",
+      "source_record": {
+        "source_id": "met-toah-china-06eac",
+        "title": "China, 500–1000 A.D.",
+        "institution": "The Metropolitan Museum of Art",
+        "url": "https://82nd-and-fifth.metmuseum.org/toah/ht/06/eac.html"
+      },
+      "source_tier": "T3",
+      "source_location": "Key Events, entry '629–645'",
+      "supporting_quote_or_paraphrase": "\"Famous pilgrim Xuanzang travels to India and Southeast Asia.\"",
+      "evidence_note": "The source directly states the journey. It does not identify a route, itinerary or the source of the account.",
+      "scope_note": "A documented journey, not evidence that Xuanzang alone transmitted a doctrine or text. The existing place:india record is unchanged.",
+      "attestation_candidate": "source-stated",
+      "confidence": "high",
+      "unresolved_questions": [
+        "Which itinerary/route source (e.g. the Records of the Western Regions) supports the trip?",
+        "Which parts of the journey are the source's summary vs Xuanzang's own account?"
+      ],
+      "existing_entity_check": "place:india exists in public data; no modification."
+    },
+    {
+      "candidate_id": "p04a-A3-shubun-korea",
+      "theme": "A",
+      "status": "A",
+      "source_entity": {
+        "id": "candidate:person-tensho-shubun",
+        "label": "Tenshō Shūbun",
+        "exists_in_atlas": false
+      },
+      "relation_type": "TRAVELLED_TO",
+      "target_entity": {
+        "id": "candidate:place-korea",
+        "label": "Korea",
+        "exists_in_atlas": false
+      },
+      "historical_period": "1423 (as stated by the source)",
+      "geographic_scope": "Muromachi Japan to Korea",
+      "source_record": {
+        "source_id": "met-toah-japan-08eaj",
+        "title": "Japan, 1400–1600 A.D.",
+        "institution": "The Metropolitan Museum of Art",
+        "url": "https://82nd-and-fifth.metmuseum.org/toah/ht/08/eaj.html"
+      },
+      "source_tier": "T3",
+      "source_location": "Key Events, entry '1423'",
+      "supporting_quote_or_paraphrase": "\"Tenshō Shūbun ... travels to Korea as part of a diplomatic mission charged by the shōgun with acquiring a copy of the Korean version of the complete Buddhist canon (Tripitaka Koreana).\"",
+      "evidence_note": "Direct statement of a journey with a documented purpose (acquiring a canon copy).",
+      "scope_note": "A diplomatic/acquisition journey; it does not show that Shūbun transmitted Japanese art to Korea. The canon acquisition is a separate potential relation.",
+      "attestation_candidate": "source-stated",
+      "confidence": "high",
+      "unresolved_questions": [
+        "Which primary/diplomatic record documents the mission?",
+        "Did the canon copy survive, and where?"
+      ],
+      "existing_entity_check": "No existing person/place ID; candidate only."
+    },
+    {
+      "candidate_id": "p04a-A4-shubun-continental-influence",
+      "theme": "A",
+      "status": "A",
+      "source_entity": {
+        "id": "candidate:work-southern-song-yuan-landscape",
+        "label": "Southern Song and Yuan landscape painting (continental examples)",
+        "exists_in_atlas": false
+      },
+      "relation_type": "INFLUENCED",
+      "target_entity": {
+        "id": "candidate:work-shubun-landscape",
+        "label": "Shūbun's ink-monochrome landscape paintings",
+        "exists_in_atlas": false
+      },
+      "historical_period": "15th century (source context: Shūbun active 1414–before 1463)",
+      "geographic_scope": "China (Southern Song/Yuan) to Muromachi Japan",
+      "source_record": {
+        "source_id": "met-toah-japan-08eaj",
+        "title": "Japan, 1400–1600 A.D.",
+        "institution": "The Metropolitan Museum of Art",
+        "url": "https://82nd-and-fifth.metmuseum.org/toah/ht/08/eaj.html"
+      },
+      "source_tier": "T3",
+      "source_location": "Key Events, entry '1423', second paragraph",
+      "supporting_quote_or_paraphrase": "\"Shūbun's atmospheric and expressionistic ink-monochrome landscapes, like those of his contemporaries, are inspired by continental examples, specifically Southern Song and Yuan landscape paintings.\"",
+      "evidence_note": "The source states influence and names the source tradition and target painter. It does not analyse a specific motif or mechanism.",
+      "scope_note": "Direction is China → Japan and the target is Shūbun's landscape practice; this is not evidence about any single existing object in the atlas.",
+      "attestation_candidate": "source-stated",
+      "confidence": "medium",
+      "unresolved_questions": [
+        "Which specific painting(s) and comparative evidence?",
+        "Was the influence through imported paintings, prints, teachers, or texts?"
+      ],
+      "existing_entity_check": "No existing work IDs; candidate only."
+    },
+    {
+      "candidate_id": "p04a-A5-voc-tea-shipping",
+      "theme": "C",
+      "status": "A",
+      "source_entity": {
+        "id": "candidate:object-tea-commodity",
+        "label": "Tea as a shipped commodity",
+        "exists_in_atlas": false
+      },
+      "relation_type": "TRANSPORTED",
+      "target_entity": {
+        "id": "candidate:place-dutch-republic",
+        "label": "Dutch Republic",
+        "exists_in_atlas": false
+      },
+      "historical_period": "1757–1781 (as stated by the source)",
+      "geographic_scope": "Canton (China) to the Dutch Republic",
+      "source_record": {
+        "source_id": "leiden-liu-2006-tea",
+        "title": "The Dutch East India Company's tea trade with China, 1757–1781",
+        "institution": "Leiden University",
+        "url": "https://hdl.handle.net/1887/5421"
+      },
+      "source_tier": "T2",
+      "source_location": "Abstract, paragraph 1",
+      "supporting_quote_or_paraphrase": "\"...when a direct shipping link was established between Canton and the Dutch Republic in the second half of the eighteenth century.\"",
+      "evidence_note": "The thesis abstract explicitly identifies a direct shipping link and the VOC tea trade. It supports transport of tea at the level of the trade system, not a named cask or vessel.",
+      "scope_note": "Trade-system evidence from an abstract; full chapters were not opened. No object-level cargo record or page-level citation is claimed.",
+      "attestation_candidate": "source-stated",
+      "confidence": "medium",
+      "unresolved_questions": [
+        "Which chapter/page documents a specific cargo and route?",
+        "Which VOC archive series supports the direct link?",
+        "Can the relation be represented with OBJECT tea, or does it require an ORGANIZATION-level trade relation?"
+      ],
+      "existing_entity_check": "No existing tea commodity/place ID; candidate only."
+    },
+    {
+      "candidate_id": "p04a-A6-zen-japan",
+      "theme": "B",
+      "status": "A",
+      "source_entity": {
+        "id": "candidate:concept-zen-buddhism",
+        "label": "Zen Buddhism",
+        "exists_in_atlas": false
+      },
+      "relation_type": "PRACTISED_IN",
+      "target_entity": {
+        "id": "candidate:place-japan",
+        "label": "Japan",
+        "exists_in_atlas": false
+      },
+      "historical_period": "13th century onward (source says 'beginning in the thirteenth century' and 'between the fourteenth and sixteenth centuries')",
+      "geographic_scope": "China to Japan",
+      "source_record": {
+        "source_id": "met-toah-japan-07eaj",
+        "title": "Japan, 1000–1400 A.D.",
+        "institution": "The Metropolitan Museum of Art",
+        "url": "https://82nd-and-fifth.metmuseum.org/toah/ht/07/eaj.html"
+      },
+      "source_tier": "T3",
+      "source_location": "Overview, paragraph 3; Key Events '1191'",
+      "supporting_quote_or_paraphrase": "\"Beginning in the thirteenth century, the meditative Zen school of Buddhism takes root in Japan, brought to the country in part by Chinese monks fleeing the Mongol invasion.\"",
+      "evidence_note": "Direct statement that Zen took root in Japan and was brought partly by Chinese monks. The practice is asserted at country scale, not at a specific site.",
+      "scope_note": "Country-level religious history; no single monastery, lineage, or named monk except Eisai in the 1191 entry. It does not replace a sect-level source.",
+      "attestation_candidate": "source-stated",
+      "confidence": "medium",
+      "unresolved_questions": [
+        "Which lineages/monasteries and Chinese monks?",
+        "How do Japanese sources describe the transmission?"
+      ],
+      "existing_entity_check": "No existing concept/place ID; candidate only."
+    },
+    {
+      "candidate_id": "p04a-B1-buddhism-greco-bactria",
+      "theme": "A",
+      "status": "B",
+      "source_entity": {
+        "id": "candidate:concept-buddhism",
+        "label": "Buddhism",
+        "exists_in_atlas": false
+      },
+      "relation_type": "PRACTISED_IN",
+      "target_entity": {
+        "id": "candidate:place-greco-bactrian-kingdom",
+        "label": "Greco-Bactrian kingdom",
+        "exists_in_atlas": false
+      },
+      "historical_period": "3rd century B.C. (as stated by the source)",
+      "geographic_scope": "India to the Greco-Bactrian kingdom (Central Asia/Afghanistan)",
+      "source_record": {
+        "source_id": "met-toah-central-north-asia-04nc",
+        "title": "Central and North Asia, 1000 B.C.–1 A.D.",
+        "institution": "The Metropolitan Museum of Art",
+        "url": "https://82nd-and-fifth.metmuseum.org/toah/ht/04/nc.html"
+      },
+      "source_tier": "T3",
+      "source_location": "Key Events, entry '3rd century B.C.'",
+      "supporting_quote_or_paraphrase": "\"Buddhism is brought to the Greco-Bactrian kingdom by Indian traders.\"",
+      "evidence_note": "The source states introduction by traders. It does not state that Buddhism was practised, institutionalised, or adopted at a specific site; 'PRACTISED_IN' is therefore stronger than the quote.",
+      "scope_note": "B because the relation type overclaims: introduction ≠ documented practice. A better future source would name a monastery, inscription or ruler.",
+      "attestation_candidate": "source-stated",
+      "confidence": "low",
+      "unresolved_questions": [
+        "What archaeological/epigraphic evidence of Buddhist practice?",
+        "Which traders, routes and chronology?"
+      ],
+      "existing_entity_check": "No existing IDs; candidate only."
+    },
+    {
+      "candidate_id": "p04a-B2-abbasid-translation",
+      "theme": "B",
+      "status": "B",
+      "source_entity": {
+        "id": "candidate:work-greco-roman-persian-indian-texts",
+        "label": "Greco-Roman, Persian and Indian texts (corpus)",
+        "exists_in_atlas": false
+      },
+      "relation_type": "TRANSLATED",
+      "target_entity": {
+        "id": "candidate:work-arabic-translations",
+        "label": "Arabic translations of important texts",
+        "exists_in_atlas": false
+      },
+      "historical_period": "813–833 (reign of al-Ma'mun, as stated by the source)",
+      "geographic_scope": "Baghdad, Abbasid caliphate",
+      "source_record": {
+        "source_id": "met-toah-iraq-06wam",
+        "title": "Iraq (Mesopotamia), 500–1000 A.D.",
+        "institution": "The Metropolitan Museum of Art",
+        "url": "https://82nd-and-fifth.metmuseum.org/toah/ht/06/wam.html"
+      },
+      "source_tier": "T3",
+      "source_location": "Key Events, entry '813–833'",
+      "supporting_quote_or_paraphrase": "\"...the encounter with Greco-Roman, Persian, and Indian traditions and the translation of important texts into Arabic.\"",
+      "evidence_note": "The source explicitly states translation activity into Arabic in Baghdad. It does not name a work, translator, patron or source language for any individual translation.",
+      "scope_note": "B because the endpoints are generic corpora. A specific TRANSLATED relation requires a named work and translator.",
+      "attestation_candidate": "source-stated",
+      "confidence": "medium",
+      "unresolved_questions": [
+        "Which specific text and translator (e.g. from the Ḥunayn circle)?",
+        "Which manuscript/edition documents the translation?"
+      ],
+      "existing_entity_check": "No existing work IDs; candidate only."
+    },
+    {
+      "candidate_id": "p04a-B3-xuanzang-translation",
+      "theme": "B",
+      "status": "B",
+      "source_entity": {
+        "id": "candidate:person-xuanzang",
+        "label": "Xuanzang",
+        "exists_in_atlas": false
+      },
+      "relation_type": "TRANSLATED",
+      "target_entity": {
+        "id": "candidate:work-buddhist-texts",
+        "label": "Buddhist texts translated into Chinese",
+        "exists_in_atlas": false
+      },
+      "historical_period": "629–645 (source context)",
+      "geographic_scope": "India/China",
+      "source_record": {
+        "source_id": "met-toah-china-06eac",
+        "title": "China, 500–1000 A.D.",
+        "institution": "The Metropolitan Museum of Art",
+        "url": "https://82nd-and-fifth.metmuseum.org/toah/ht/06/eac.html"
+      },
+      "source_tier": "T3",
+      "source_location": "Key Events, entry '629–645'",
+      "supporting_quote_or_paraphrase": "\"His translations of texts help spur the development of Buddhism in China.\"",
+      "evidence_note": "The source names Xuanzang as translator and links the translations to Buddhism in China, but does not name a specific text, source language or edition.",
+      "scope_note": "B because the target is a generic corpus and direction/source language is not explicit in this sentence.",
+      "attestation_candidate": "source-stated",
+      "confidence": "medium",
+      "unresolved_questions": [
+        "Which canonical text and edition?",
+        "Which Sanskrit/Chinese colophon documents the translation?"
+      ],
+      "existing_entity_check": "No existing person/work ID; candidate only."
+    },
+    {
+      "candidate_id": "p04a-B4-tea-japan",
+      "theme": "C",
+      "status": "B",
+      "source_entity": {
+        "id": "candidate:concept-tea-practice",
+        "label": "Tea drinking as a leisure practice",
+        "exists_in_atlas": false
+      },
+      "relation_type": "PRACTISED_IN",
+      "target_entity": {
+        "id": "candidate:place-japan",
+        "label": "Japan",
+        "exists_in_atlas": false
+      },
+      "historical_period": "early 9th century (as stated by the source)",
+      "geographic_scope": "China to Japan",
+      "source_record": {
+        "source_id": "met-toah-china-06eac",
+        "title": "China, 500–1000 A.D.",
+        "institution": "The Metropolitan Museum of Art",
+        "url": "https://82nd-and-fifth.metmuseum.org/toah/ht/06/eac.html"
+      },
+      "source_tier": "T3",
+      "source_location": "Key Events, entry '733–804'",
+      "supporting_quote_or_paraphrase": "\"the drinking of tea as a leisure activity becomes popular in the eighth century and spreads to Japan in the early ninth.\"",
+      "evidence_note": "The source says tea drinking spread to Japan, but does not document a specific Japanese practice, site, or text.",
+      "scope_note": "B because 'spreads' is not the same as documented practice at a place; no Japanese source is cited.",
+      "attestation_candidate": "source-stated",
+      "confidence": "medium",
+      "unresolved_questions": [
+        "Which Japanese court/temple record documents tea drinking?",
+        "Who carried the practice?"
+      ],
+      "existing_entity_check": "No existing concept/place ID; candidate only."
+    },
+    {
+      "candidate_id": "p04a-B5-china-export-influence",
+      "theme": "C",
+      "status": "B",
+      "source_entity": {
+        "id": "candidate:concept-chinese-export-goods",
+        "label": "Chinese export goods (tea, silk, porcelain)",
+        "exists_in_atlas": false
+      },
+      "relation_type": "INFLUENCED",
+      "target_entity": {
+        "id": "candidate:concept-european-visual-arts",
+        "label": "European visual arts (architecture, textiles, ceramics)",
+        "exists_in_atlas": false
+      },
+      "historical_period": "1600–1800 (source scope)",
+      "geographic_scope": "China to Europe",
+      "source_record": {
+        "source_id": "met-toah-china-09eac",
+        "title": "China, 1600–1800 A.D.",
+        "institution": "The Metropolitan Museum of Art",
+        "url": "https://82nd-and-fifth.metmuseum.org/toah/ht/09/eac.html"
+      },
+      "source_tier": "T3",
+      "source_location": "Overview, paragraph 2",
+      "supporting_quote_or_paraphrase": "\"The widespread export of Chinese goods has a profound effect on the visual arts of much of Europe, influencing architecture, textiles, and ceramics...\"",
+      "evidence_note": "The source asserts a broad influence from exports on European visual arts. It does not identify a specific object, design, maker or mechanism.",
+      "scope_note": "B because the endpoints are broad categories; it cannot become an INFLUENCED edge without a named source and target.",
+      "attestation_candidate": "source-stated",
+      "confidence": "low",
+      "unresolved_questions": [
+        "Which specific European object/design shows the influence?",
+        "Which art-historical study argues the direction and mechanism?"
+      ],
+      "existing_entity_check": "No existing IDs; candidate only."
+    },
+    {
+      "candidate_id": "p04a-C1-korean-potters",
+      "theme": "A",
+      "status": "C",
+      "source_entity": {
+        "id": "candidate:person-korean-potters",
+        "label": "Korean potters abducted to Japan",
+        "exists_in_atlas": false
+      },
+      "relation_type": "TRAVELLED_TO",
+      "target_entity": {
+        "id": "candidate:place-japan",
+        "label": "Japan",
+        "exists_in_atlas": false
+      },
+      "historical_period": "1596 and aftermath (as stated by the source)",
+      "geographic_scope": "Korea to Japan",
+      "source_record": {
+        "source_id": "met-toah-japan-08eaj",
+        "title": "Japan, 1400–1600 A.D.",
+        "institution": "The Metropolitan Museum of Art",
+        "url": "https://82nd-and-fifth.metmuseum.org/toah/ht/08/eaj.html"
+      },
+      "source_tier": "T3",
+      "source_location": "Key Events, entry '1596'",
+      "supporting_quote_or_paraphrase": "\"large numbers of Korean craftsmen are abducted and transported to Japan. Skillful Korean potters play a crucial role in establishing such new pottery types as Satsuma, Arita, and Hagi ware in Japan.\"",
+      "evidence_note": "The source directly describes forced transport and a craft consequence. But the nearest schema type, TRAVELLED_TO, is wrong (it implies a journey, not forced relocation), and MIGRATED_TO was explicitly not added.",
+      "scope_note": "C — rejected for this phase. This is a schema gap, not a weak source. Do not publish a TRAVELLED_TO edge.",
+      "attestation_candidate": "source-stated",
+      "confidence": "medium",
+      "unresolved_questions": [
+        "Should a future schema add a coercion-aware migration type?",
+        "Which Korean/Japanese sources document individuals and destinations?"
+      ],
+      "existing_entity_check": "No existing IDs; no relation created."
+    },
+    {
+      "candidate_id": "p04a-C2-tea-caddy-trade",
+      "theme": "C",
+      "status": "C",
+      "source_entity": {
+        "id": "candidate:object-cleveland-tea-caddy",
+        "label": "Cleveland Tea Caddy, 1943.179",
+        "exists_in_atlas": false
+      },
+      "relation_type": "TRADED",
+      "target_entity": {
+        "id": "candidate:place-europe",
+        "label": "Europe",
+        "exists_in_atlas": false
+      },
+      "historical_period": "1741–42 (object date)",
+      "geographic_scope": "London/Europe",
+      "source_record": {
+        "source_id": "cleveland-1943-179",
+        "title": "Tea Caddy (accession 1943.179)",
+        "institution": "Cleveland Museum of Art",
+        "url": "https://openaccess-api.clevelandart.org/api/artworks/122920"
+      },
+      "source_tier": "T1",
+      "source_location": "JSON description field",
+      "supporting_quote_or_paraphrase": "\"Tea was likewise a highly valued commodity...\"",
+      "evidence_note": "The object record supports tea's value and the caddy's British manufacture; it does not document a tea transaction or the caddy's movement.",
+      "scope_note": "C — no exchange relation. Using the object as evidence of trade would be an inference from consumption, not a documented TRADED relation.",
+      "attestation_candidate": "inferred",
+      "confidence": "low",
+      "unresolved_questions": [
+        "Which trade/provenance record documents the caddy's movement?",
+        "Is the object relevant to tea trade or only to elite consumption?"
+      ],
+      "existing_entity_check": "Not in public data (the Met Tea Caddy is object:met-8262, a different object); no modification."
+    },
+    {
+      "candidate_id": "p04a-C3-papermaking-samarkand",
+      "theme": "B",
+      "status": "C",
+      "source_entity": {
+        "id": "candidate:concept-papermaking",
+        "label": "Papermaking",
+        "exists_in_atlas": false
+      },
+      "relation_type": "PRACTISED_IN",
+      "target_entity": {
+        "id": "candidate:place-samarkand",
+        "label": "Samarkand",
+        "exists_in_atlas": false
+      },
+      "historical_period": "not established by an opened source",
+      "geographic_scope": "China to Central Asia (hypothesis only)",
+      "source_record": null,
+      "source_tier": null,
+      "source_location": null,
+      "supporting_quote_or_paraphrase": null,
+      "evidence_note": "No opened source in this audit states papermaking practice in Samarkand. The candidate is recorded to show a research gap, not to imply support.",
+      "scope_note": "C — evidence not found. Do not create the relation or claim a route.",
+      "attestation_candidate": "inferred",
+      "confidence": "low",
+      "unresolved_questions": [
+        "Which primary/archaeological source documents papermaking at Samarkand?",
+        "What is the earliest securely dated evidence?"
+      ],
+      "existing_entity_check": "No existing IDs; no relation created."
+    },
+    {
+      "candidate_id": "p04a-C4-astrolabe-transmission",
+      "theme": "B",
+      "status": "C",
+      "source_entity": {
+        "id": "candidate:concept-astrolabe",
+        "label": "Astrolabe",
+        "exists_in_atlas": false
+      },
+      "relation_type": "INFLUENCED",
+      "target_entity": {
+        "id": "candidate:work-astrolabe-treatise",
+        "label": "Astrolabe treatise/instrument tradition",
+        "exists_in_atlas": false
+      },
+      "historical_period": "not established by an opened source",
+      "geographic_scope": "Islamic world to Europe (hypothesis only)",
+      "source_record": null,
+      "source_tier": null,
+      "source_location": null,
+      "supporting_quote_or_paraphrase": null,
+      "evidence_note": "The existing Met astrolabe object record (object:met-444408) proves an object and holder only. No opened source argues a direction of influence.",
+      "scope_note": "C — evidence not found; object similarity is not influence.",
+      "attestation_candidate": "inferred",
+      "confidence": "low",
+      "unresolved_questions": [
+        "Which treatise/instrument and which scholarly argument?",
+        "Which source establishes direction rather than parallel development?"
+      ],
+      "existing_entity_check": "object:met-444408 exists in public data; no modification."
+    }
+  ]
+}

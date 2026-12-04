@@ -1,0 +1,91 @@
+.desktop {
+  display: block;
+}
+
+.list {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.75rem, 1.6vw, 1.65rem);
+}
+
+.link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding-block: 0.45rem;
+  color: var(--color-ink-soft);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: color var(--duration-fast) ease;
+}
+
+.link::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  background: var(--color-accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--duration-base) var(--ease-out);
+}
+
+.link:hover {
+  color: var(--color-ink);
+}
+
+.link:hover::after,
+.active::after {
+  transform: scaleX(1);
+}
+
+.active {
+  color: var(--color-accent-strong);
+}
+
+/* ---- Mobile sheet ------------------------------------------------------ */
+
+.mobile {
+  display: block;
+}
+
+.mobile .list {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+}
+
+.mobile .linkMobile {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
+  padding-block: var(--space-4);
+  border-bottom: var(--border-hairline);
+  text-transform: none;
+}
+
+.mobile .linkMobile::after {
+  display: none;
+}
+
+.mobile .label {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.mobile .active .label {
+  color: var(--color-accent-strong);
+}
+
+.hint {
+  color: var(--color-ink-faint);
+  font-size: var(--text-sm);
+  letter-spacing: 0.01em;
+}

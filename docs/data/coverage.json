@@ -1,0 +1,207 @@
+{
+  "generated_at": "2026-12-04T13:21:40.319Z",
+  "manifest": {
+    "schema_version": "1.2.0",
+    "atlas_version": "0.5.0",
+    "entities": 264,
+    "relations": 376
+  },
+  "by_type": {
+    "OBJECT": 202,
+    "ORGANIZATION": 5,
+    "PERSON": 17,
+    "PLACE": 16,
+    "WORK": 24
+  },
+  "by_region": {
+    "central-america": 9,
+    "central-asia": 35,
+    "east-asia": 53,
+    "europe": 13,
+    "north-africa": 5,
+    "north-america": 11,
+    "oceania": 11,
+    "south-america": 10,
+    "south-asia": 38,
+    "southeast-asia": 25,
+    "sub-saharan-africa": 3,
+    "unclassified": 17,
+    "west-asia": 34
+  },
+  "by_topic": {
+    "art": 55,
+    "knowledge": 12,
+    "maritime": 9,
+    "religions": 3,
+    "tea": 3,
+    "words": 1
+  },
+  "by_century": {
+    "1 CE": 3,
+    "11 BCE": 1,
+    "11 CE": 2,
+    "12 BCE": 1,
+    "12 CE": 4,
+    "13 CE": 2,
+    "14 BCE": 2,
+    "14 CE": 5,
+    "15 BCE": 1,
+    "15 CE": 12,
+    "16 CE": 26,
+    "17 CE": 18,
+    "18 CE": 91,
+    "19 CE": 43,
+    "2 BCE": 1,
+    "2 CE": 1,
+    "20 CE": 1,
+    "3 BCE": 1,
+    "4 BCE": 1,
+    "48 BCE": 1,
+    "5 BCE": 2,
+    "5 CE": 1,
+    "6 BCE": 2,
+    "6 CE": 1,
+    "7 BCE": 1,
+    "7 CE": 2,
+    "9 BCE": 1
+  },
+  "by_evidence": {
+    "VERIFIED": 376
+  },
+  "by_relation_type": {
+    "CREATED": 19,
+    "HELD_BY": 226,
+    "SOURCE_RECORDED_COUNTRY": 131
+  },
+  "by_source_tier": {
+    "T1": 264
+  },
+  "relation_sources": {
+    "Cleveland Museum of Art": 35,
+    "Rijksmuseum": 12,
+    "The Metropolitan Museum of Art": 329
+  },
+  "image_licenses": {
+    "CC0-1.0": 214,
+    "PD": 12
+  },
+  "image_count": 226,
+  "regions_covered": 12,
+  "regions_empty": [],
+  "centuries_covered": 27,
+  "bce_centuries": 12,
+  "region_rows": [
+    {
+      "slug": "east-asia",
+      "name": "East Asia",
+      "entities": 53,
+      "relations": 73,
+      "topics": [
+        "The Spread of Knowledge",
+        "Art Across Borders",
+        "Religions in Motion"
+      ]
+    },
+    {
+      "slug": "central-asia",
+      "name": "Central Asia",
+      "entities": 35,
+      "relations": 66,
+      "topics": [
+        "The Spread of Knowledge",
+        "Maritime Connections",
+        "Art Across Borders"
+      ]
+    },
+    {
+      "slug": "south-asia",
+      "name": "South Asia",
+      "entities": 38,
+      "relations": 40,
+      "topics": [
+        "Art Across Borders"
+      ]
+    },
+    {
+      "slug": "southeast-asia",
+      "name": "Southeast Asia",
+      "entities": 25,
+      "relations": 46,
+      "topics": [
+        "Religions in Motion"
+      ]
+    },
+    {
+      "slug": "west-asia",
+      "name": "West Asia",
+      "entities": 34,
+      "relations": 55,
+      "topics": [
+        "The Spread of Knowledge",
+        "Art Across Borders",
+        "The Movement of Words"
+      ]
+    },
+    {
+      "slug": "north-africa",
+      "name": "North Africa",
+      "entities": 5,
+      "relations": 5,
+      "topics": []
+    },
+    {
+      "slug": "sub-saharan-africa",
+      "name": "Sub-Saharan Africa",
+      "entities": 3,
+      "relations": 3,
+      "topics": [
+        "Maritime Connections"
+      ]
+    },
+    {
+      "slug": "europe",
+      "name": "Europe",
+      "entities": 13,
+      "relations": 16,
+      "topics": [
+        "The Journey of Tea",
+        "The Spread of Knowledge",
+        "Maritime Connections",
+        "Art Across Borders"
+      ]
+    },
+    {
+      "slug": "north-america",
+      "name": "North America",
+      "entities": 11,
+      "relations": 230,
+      "topics": [
+        "The Journey of Tea",
+        "Art Across Borders"
+      ]
+    },
+    {
+      "slug": "central-america",
+      "name": "Central America",
+      "entities": 9,
+      "relations": 16,
+      "topics": []
+    },
+    {
+      "slug": "south-america",
+      "name": "South America",
+      "entities": 10,
+      "relations": 16,
+      "topics": [
+        "The Spread of Knowledge"
+      ]
+    },
+    {
+      "slug": "oceania",
+      "name": "Oceania",
+      "entities": 11,
+      "relations": 16,
+      "topics": []
+    }
+  ]
+}

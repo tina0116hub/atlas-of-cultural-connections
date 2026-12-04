@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-04",
+  "counts": {
+    "entities": 264,
+    "relations": 376,
+    "met_entities": 215,
+    "new_entities": 49
+  },
+  "providers": [
+    "Cleveland Museum of Art",
+    "The Metropolitan Museum of Art",
+    "Rijksmuseum"
+  ],
+  "regions": [
+    "central-america",
+    "central-asia",
+    "east-asia",
+    "europe",
+    "north-africa",
+    "north-america",
+    "oceania",
+    "south-america",
+    "south-asia",
+    "southeast-asia",
+    "sub-saharan-africa",
+    "west-asia"
+  ],
+  "note": "First multi-source batch: Met (215) + Cleveland + Rijksmuseum; machine-checked, human review pending."
+}

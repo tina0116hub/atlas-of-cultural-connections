@@ -1,0 +1,41 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.16rem 0.5rem;
+  border: 1px solid currentColor;
+  border-radius: var(--radius-pill);
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.badge[data-compact='true'] {
+  padding: 0.1rem 0.4rem;
+  font-size: 0.58rem;
+}
+
+.mark {
+  width: 0.35rem;
+  height: 0.35rem;
+  border-radius: var(--radius-pill);
+  background: currentColor;
+}
+
+.badge[data-tone='VERIFIED'] {
+  color: var(--color-verified);
+  background: color-mix(in srgb, var(--color-verified) 10%, transparent);
+}
+
+.badge[data-tone='DISPUTED'] {
+  color: var(--color-disputed);
+  background: color-mix(in srgb, var(--color-disputed) 10%, transparent);
+}
+
+.badge[data-tone='INFERRED'] {
+  color: var(--color-inferred);
+  background: color-mix(in srgb, var(--color-inferred) 12%, transparent);
+}

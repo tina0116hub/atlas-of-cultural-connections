@@ -1,0 +1,634 @@
+{
+  "generated_at": "2026-12-01T12:44:37.464Z",
+  "user_agent": "ATLAS-OF-CULTURAL-CONNECTIONS/0.2 (Phase 02A source feasibility study; Node.js; contact: project maintainer)",
+  "node_version": "v24.21.0",
+  "probes": [
+    {
+      "id": "wikidata-search-tea",
+      "source": "Wikidata",
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=tea&language=en&uselang=en&type=item&limit=10&format=json",
+      "method": "GET",
+      "started_at": "2026-12-01T12:44:37.467Z",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 988,
+      "bytes": 4611,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "mw-api-ext.codfw.main-7bf85598c9-v2568",
+        "x-cache": "cp5024 miss, cp5024 pass",
+        "x-cache-status": "pass",
+        "age": "0"
+      },
+      "json_parsed": true,
+      "saved_sample": "samples/wikidata-search-tea.json",
+      "extract": {
+        "result_count": 10,
+        "first_results": [
+          {
+            "id": "Q15885810",
+            "label": "Tea",
+            "description": "female given name",
+            "match": "Tea"
+          },
+          {
+            "id": "Q101815",
+            "label": "Camellia sinensis",
+            "description": "species of plant",
+            "match": "tea plant"
+          },
+          {
+            "id": "Q6097",
+            "label": "tea",
+            "description": "brewed drink made from tea leaves",
+            "match": "tea"
+          },
+          {
+            "id": "Q37226",
+            "label": "teacher",
+            "description": "person who helps others to acquire knowledge, competences or values",
+            "match": "teacher"
+          },
+          {
+            "id": "Q1622272",
+            "label": "university teacher",
+            "description": "person teaching at a university or college",
+            "match": "teaching-focused lecturer"
+          }
+        ],
+        "has_continuation": true
+      }
+    },
+    {
+      "id": "wikidata-entity-tea",
+      "source": "Wikidata",
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q6097&props=labels%7Cdescriptions%7Caliases%7Cclaims%7Csitelinks%7Cinfo&languages=en%7Czh&format=json",
+      "method": "GET",
+      "started_at": "2026-12-01T12:44:39.373Z",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 846,
+      "bytes": 92112,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "mw-api-ext.codfw.migration-5db664ff7-9vd5j",
+        "x-cache": "cp5024 miss, cp5024 pass",
+        "x-cache-status": "pass",
+        "age": "0"
+      },
+      "json_parsed": true,
+      "saved_sample": "samples/wikidata-entity-tea.json",
+      "extract": {
+        "id": "Q6097",
+        "label_en": "tea",
+        "label_zh": "茶",
+        "description_en": "brewed drink made from tea leaves",
+        "alias_count": 0,
+        "claim_properties": 96,
+        "claim_statements": 143,
+        "instance_of": [],
+        "sitelink_count": 261,
+        "lastrevid": 2571720533,
+        "modified": "2026-11-18T23:30:33Z"
+      }
+    },
+    {
+      "id": "wikidata-sparql-tea",
+      "source": "Wikidata Query Service",
+      "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fproperty%20%3FpropertyLabel%20%3Fvalue%20%3FvalueLabel%20WHERE%20%7B%0A%20%20VALUES%20%3Fitem%20%7B%20wd%3AQ6097%20%7D%0A%20%20%3Fitem%20%3Fprop%20%3Fvalue%20.%0A%20%20%3Fproperty%20wikibase%3AdirectClaim%20%3Fprop%20.%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22.%20%7D%0A%7D%20LIMIT%2025",
+      "method": "GET",
+      "started_at": "2026-12-01T12:44:41.130Z",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 1487,
+      "bytes": 12080,
+      "headers": {
+        "content-type": "application/sparql-results+json;charset=utf-8",
+        "server": "nginx/1.22.1",
+        "x-cache": "cp5024 miss, cp5024 pass",
+        "x-cache-status": "pass",
+        "age": "1",
+        "x-served-by": "wdqs2013",
+        "access-control-allow-origin": "*"
+      },
+      "json_parsed": true,
+      "saved_sample": "samples/wikidata-sparql-tea.json",
+      "extract": {
+        "row_count": 25,
+        "variables": [
+          "property",
+          "propertyLabel",
+          "value",
+          "valueLabel"
+        ],
+        "sample": [
+          {
+            "property": "OpenStreetMap Wiki item ID",
+            "value": "Q10211"
+          },
+          {
+            "property": "image",
+            "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Tea%20in%20different%20grade%20of%20fermentation.jpg"
+          },
+          {
+            "property": "audio",
+            "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Boiling%20water%20being%20poured%20into%20a%20mug%20for%20tea.ogg"
+          },
+          {
+            "property": "made from material",
+            "value": "water"
+          },
+          {
+            "property": "made from material",
+            "value": "sugar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "met-v1-search-retired",
+      "source": "The Met",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/search?q=teapot&hasImages=true",
+      "method": "GET",
+      "started_at": "2026-12-01T12:44:45.655Z",
+      "status": 410,
+      "ok": false,
+      "duration_ms": 1044,
+      "bytes": 438,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "json_parsed": true,
+      "saved_sample": "samples/met-v1-search-retired.json",
+      "extract": {
+        "message": "/public/collection/v1/search was retired on 2026-10-01. It was backed by Solr and returned every matching object ID in one response; use /public/collection/v1.1/search, which is Elastic-backed and pag"
+      }
+    },
+    {
+      "id": "met-v11-search-teapot",
+      "source": "The Met",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1.1/search?q=teapot&hasImages=true",
+      "method": "GET",
+      "started_at": "2026-12-01T12:44:47.607Z",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 413,
+      "bytes": 652,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "json_parsed": true,
+      "saved_sample": "samples/met-v11-search-teapot.json",
+      "extract": {
+        "total": 1023,
+        "returned_ids": 100,
+        "first_ids": [
+          8356,
+          200114,
+          8371,
+          8337,
+          687439
+        ],
+        "keys": [
+          "total",
+          "objectIDs"
+        ]
+      }
+    },
+    {
+      "id": "met-v11-search-teapot-publicdomain",
+      "source": "The Met",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1.1/search?q=teapot&hasImages=true&isPublicDomain=true",
+      "method": "GET",
+      "started_at": "2026-12-01T12:44:48.928Z",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 1121,
+      "bytes": 652,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "json_parsed": true,
+      "saved_sample": "samples/met-v11-search-teapot-publicdomain.json",
+      "extract": {
+        "total": 1023,
+        "parameter_honoured": false,
+        "first_ids": [
+          8356,
+          200114,
+          8371,
+          8337,
+          687439
+        ]
+      }
+    },
+    {
+      "id": "met-v11-search-page2",
+      "source": "The Met",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1.1/search?q=teapot&hasImages=true&offset=100&limit=20",
+      "method": "GET",
+      "started_at": "2026-12-01T12:44:50.953Z",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 357,
+      "bytes": 162,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "json_parsed": true,
+      "saved_sample": "samples/met-v11-search-page2.json",
+      "extract": {
+        "total": 1023,
+        "returned_ids": 20,
+        "first_ids": [
+          205481,
+          207360,
+          207853,
+          208290,
+          8338
+        ],
+        "differs_from_page1": true
+      }
+    },
+    {
+      "id": "met-v11-search-tea-caddy",
+      "source": "The Met",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1.1/search?q=tea%20caddy&hasImages=true&limit=10",
+      "method": "GET",
+      "started_at": "2026-12-01T12:44:52.220Z",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 497,
+      "bytes": 91,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "json_parsed": true,
+      "saved_sample": "samples/met-v11-search-tea-caddy.json",
+      "extract": {
+        "total": 182,
+        "first_ids": [
+          8260,
+          686631,
+          8263,
+          8262,
+          206591
+        ]
+      }
+    },
+    {
+      "id": "met-v11-search-yixing",
+      "source": "The Met",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1.1/search?q=Yixing%20teapot&hasImages=true&limit=10",
+      "method": "GET",
+      "started_at": "2026-12-01T12:44:53.621Z",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 466,
+      "bytes": 91,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "json_parsed": true,
+      "saved_sample": "samples/met-v11-search-yixing.json",
+      "extract": {
+        "total": 10,
+        "first_ids": [
+          200756,
+          671534,
+          42323,
+          50499,
+          490157
+        ]
+      }
+    },
+    {
+      "id": "met-object-8356",
+      "source": "The Met",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/8356",
+      "method": "GET",
+      "started_at": "2026-12-01T12:44:54.998Z",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 404,
+      "bytes": 2108,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "json_parsed": true,
+      "saved_sample": "samples/met-object-8356.json",
+      "extract": {
+        "objectID": 8356,
+        "accessionNumber": "33.120.523",
+        "title": "Teapot",
+        "objectDate": "ca. 1787–99",
+        "objectBeginDate": 1782,
+        "objectEndDate": 1800,
+        "culture": "American",
+        "country": "United States",
+        "region": "Mid-Atlantic",
+        "subregion": "",
+        "locale": "",
+        "medium": "Silver",
+        "classification": "",
+        "department": "The American Wing",
+        "repository": "Metropolitan Museum of Art, New York, NY",
+        "isPublicDomain": true,
+        "isHighlight": false,
+        "creditLine": "Bequest of Alphonso T. Clearwater, 1933",
+        "rightsAndReproduction": "",
+        "objectURL": "https://www.metmuseum.org/art/collection/search/8356",
+        "has_primary_image": true,
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/DP164167.jpg",
+        "metadata_date": "2026-03-31T09:41:00.23Z",
+        "tags": []
+      }
+    },
+    {
+      "id": "met-object-200114",
+      "source": "The Met",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/200114",
+      "method": "GET",
+      "started_at": "2026-12-01T12:44:56.320Z",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 446,
+      "bytes": 2387,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "json_parsed": true,
+      "saved_sample": "samples/met-object-200114.json",
+      "extract": {
+        "objectID": 200114,
+        "accessionNumber": "48.187.78",
+        "title": "Teapot",
+        "objectDate": "1699–1700",
+        "objectBeginDate": 1699,
+        "objectEndDate": 1700,
+        "culture": "",
+        "country": "",
+        "region": "",
+        "subregion": "",
+        "locale": "",
+        "medium": "Silver, ebony",
+        "classification": "Metalwork-Silver",
+        "department": "European Sculpture and Decorative Arts",
+        "repository": "Metropolitan Museum of Art, New York, NY",
+        "isPublicDomain": true,
+        "isHighlight": false,
+        "creditLine": "Bequest of Catherine D. Wentworth, 1948",
+        "rightsAndReproduction": "",
+        "objectURL": "https://www.metmuseum.org/art/collection/search/200114",
+        "has_primary_image": true,
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP103146.jpg",
+        "metadata_date": "2025-01-31T04:54:36.6Z",
+        "tags": []
+      }
+    },
+    {
+      "id": "met-object-8371",
+      "source": "The Met",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/8371",
+      "method": "GET",
+      "started_at": "2026-12-01T12:44:57.673Z",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 345,
+      "bytes": 2147,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "json_parsed": true,
+      "saved_sample": "samples/met-object-8371.json",
+      "extract": {
+        "objectID": 8371,
+        "accessionNumber": "33.120.101",
+        "title": "Teapot",
+        "objectDate": "1810–20",
+        "objectBeginDate": 1810,
+        "objectEndDate": 1820,
+        "culture": "American",
+        "country": "United States",
+        "region": "Mid-Atlantic",
+        "subregion": "",
+        "locale": "",
+        "medium": "Silver",
+        "classification": "",
+        "department": "The American Wing",
+        "repository": "Metropolitan Museum of Art, New York, NY",
+        "isPublicDomain": true,
+        "isHighlight": false,
+        "creditLine": "Bequest of Alphonso T. Clearwater, 1933",
+        "rightsAndReproduction": "",
+        "objectURL": "https://www.metmuseum.org/art/collection/search/8371",
+        "has_primary_image": true,
+        "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/98150.jpg",
+        "metadata_date": "2026-03-31T09:41:00.23Z",
+        "tags": []
+      }
+    },
+    {
+      "id": "commons-category-tea",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category%3ATea&gcmtype=file&gcmlimit=6&prop=imageinfo&iiprop=url%7Cextmetadata%7Cuser%7Ctimestamp&iiextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CCredit%7CAttributionRequired%7CImageDescription%7CDateTimeOriginal%7CUsageTerms%7CCopyrighted",
+      "method": "GET",
+      "started_at": "2026-12-01T12:44:58.925Z",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 625,
+      "bytes": 11858,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "mw-api-ext.codfw.main-7bf85598c9-x48xx",
+        "x-cache": "cp5024 miss, cp5024 hit/1",
+        "x-cache-status": "hit-front",
+        "age": "74"
+      },
+      "json_parsed": true,
+      "saved_sample": "samples/commons-category-tea.json",
+      "extract": {
+        "file_count": 6,
+        "distinct_licenses": [
+          "CC BY-SA 4.0",
+          "Public domain",
+          "CC0",
+          "CC BY 4.0"
+        ],
+        "files": [
+          {
+            "title": "File:3 копия.png",
+            "description_url": "https://commons.wikimedia.org/wiki/File:3_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.png",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/3_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "uploader": "Nektarpng",
+            "upload_timestamp": "2020-06-11T00:41:48Z",
+            "license_short": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "attribution_required": "true",
+            "artist": "Nektarpng",
+            "credit": "Own work",
+            "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+            "copyrighted": "True"
+          },
+          {
+            "title": "File:Patents for inventions - Abridgments of specifications relating to tea, coffee, chicory, chocolate, cocoa, etc. (comprising their manufacture, but not the preparation of drinks therefrom) (IA b21528755).pdf",
+            "description_url": "https://commons.wikimedia.org/wiki/File:Patents_for_inventions_-_Abridgments_of_specifications_relating_to_tea,_coffee,_chicory,_chocolate,_cocoa,_etc._(comprising_their_manufacture,_but_not_the_preparation_of_drinks_therefrom)_(IA_b21528755).pdf",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Patents_for_inventions_-_Abridgments_of_specifications_relating_to_tea%2C_coffee%2C_chicory%2C_chocolate%2C_cocoa%2C_etc._%28comprising_their_manufacture%2C_but_not_the_preparation_of_drinks_therefrom%29_%28IA_b21528755%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "uploader": "Fæ",
+            "upload_timestamp": "2020-08-13T10:46:58Z",
+            "license_short": "Public domain",
+            "license_url": null,
+            "attribution_required": "false",
+            "artist": "Great Britain. Patents Office University of Leeds. Library",
+            "credit": "Internet Archive identifier: b21528755 https://archive.org/download/b21528755/b21528755.pdf",
+            "usage_terms": "Public domain",
+            "copyrighted": "False"
+          },
+          {
+            "title": "File:A warm tray with tea cups a clay teapot golden tea and a small snack creates a peaceful traditional tea setting.jpg",
+            "description_url": "https://commons.wikimedia.org/wiki/File:A_warm_tray_with_tea_cups_a_clay_teapot_golden_tea_and_a_small_snack_creates_a_peaceful_traditional_tea_setting.jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/A_warm_tray_with_tea_cups_a_clay_teapot_golden_tea_and_a_small_snack_creates_a_peaceful_traditional_tea_setting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "uploader": "Testtestaaa",
+            "upload_timestamp": "2025-11-24T07:22:41Z",
+            "license_short": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "attribution_required": "false",
+            "artist": "Testtestaaa",
+            "credit": "Own work",
+            "usage_terms": "Creative Commons Zero, Public Domain Dedication",
+            "copyrighted": "True"
+          },
+          {
+            "title": "File:\"Paxta gulli\" piyola.png",
+            "description_url": "https://commons.wikimedia.org/wiki/File:%22Paxta_gulli%22_piyola.png",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/%22Paxta_gulli%22_piyola.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "uploader": "AIDEPCUL",
+            "upload_timestamp": "2026-08-07T09:16:28Z",
+            "license_short": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0",
+            "attribution_required": "true",
+            "artist": "AIDEPCUL",
+            "credit": "Own work",
+            "usage_terms": "Creative Commons Attribution 4.0",
+            "copyrighted": "True"
+          },
+          {
+            "title": "File:2026-11-09 Jack Bean Tea - Tea bags for 500ml (30 count),Small Pack16-pack of tagged tea bags for 200ml,なた豆茶 500ml用のティーバッグ（30個入） Small Pack200ml用のひも付きティーバッグ（16個入）.png",
+            "description_url": "https://commons.wikimedia.org/wiki/File:2026-11-09_Jack_Bean_Tea_-_Tea_bags_for_500ml_(30_count),Small_Pack16-pack_of_tagged_tea_bags_for_200ml,%E3%81%AA%E3%81%9F%E8%B1%86%E8%8C%B6_500ml%E7%94%A8%E3%81%AE%E3%83%86%E3%82%A3%E3%83%BC%E3%83%90%E3%83%83%E3%82%B0%EF%BC%8830%E5%80%8B%E5%85%A5%EF%BC%89_Small_Pack200ml%E7%94%A8%E3%81%AE%E3%81%B2%E3%82%82%E4%BB%98%E3%81%8D%E3%83%86%E3%82%A3%E3%83%BC%E3%83%90%E3%83%83%E3%82%B0%EF%BC%8816%E5%80%8B%E5%85%A5%EF%BC%89.png",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/2026-11-09_Jack_Bean_Tea_-_Tea_bags_for_500ml_%2830_count%29%2CSmall_Pack16-pack_of_tagged_tea_bags_for_200ml%2C%E3%81%AA%E3%81%9F%E8%B1%86%E8%8C%B6_500ml%E7%94%A8%E3%81%AE%E3%83%86%E3%82%A3%E3%83%BC%E3%83%90%E3%83%83%E3%82%B0%EF%BC%8830%E5%80%8B%E5%85%A5%EF%BC%89_Small_Pack200ml%E7%94%A8%E3%81%AE%E3%81%B2%E3%82%82%E4%BB%98%E3%81%8D%E3%83%86%E3%82%A3%E3%83%BC%E3%83%90%E3%83%83%E3%82%B0%EF%BC%8816%E5%80%8B%E5%85%A5%EF%BC%89.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "uploader": "Expertise2024",
+            "upload_timestamp": "2026-11-10T05:23:08Z",
+            "license_short": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "attribution_required": "true",
+            "artist": "Expertise2024",
+            "credit": "Own work",
+            "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+            "copyrighted": "True"
+          },
+          {
+            "title": "File:Basic Lemon Tea (1).jpg",
+            "description_url": "https://commons.wikimedia.org/wiki/File:Basic_Lemon_Tea_(1).jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Basic_Lemon_Tea_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "uploader": "TAPAS KUMAR HALDER",
+            "upload_timestamp": "2026-11-17T01:19:21Z",
+            "license_short": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "attribution_required": "true",
+            "artist": "TAPAS KUMAR HALDER",
+            "credit": "Own work",
+            "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
+            "copyrighted": "True"
+          }
+        ]
+      }
+    },
+    {
+      "id": "commons-search-tea-trade",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=tea%20clipper%20painting&gsrnamespace=6&gsrlimit=6&prop=imageinfo&iiprop=url%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CAttributionRequired%7CImageDescription",
+      "method": "GET",
+      "started_at": "2026-12-01T12:45:00.456Z",
+      "status": 200,
+      "ok": true,
+      "duration_ms": 104,
+      "bytes": 8763,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "server": "mw-api-ext.codfw.main-7bf85598c9-mq8f5",
+        "x-cache": "cp5024 miss, cp5024 hit/1",
+        "x-cache-status": "hit-front",
+        "age": "74"
+      },
+      "json_parsed": true,
+      "saved_sample": "samples/commons-search-tea-trade.json",
+      "extract": {
+        "file_count": 6,
+        "files": [
+          {
+            "title": "File:Tea Clipper Foochow - sand painting by Brian Pike.jpg",
+            "license_short": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0",
+            "artist": "Brian Pike The Sandpainter"
+          },
+          {
+            "title": "File:Jack Spurling - Titania (british tea clipper).jpg",
+            "license_short": "Public domain",
+            "license_url": null,
+            "artist": "Jack Spurling"
+          },
+          {
+            "title": "File:Tea Clipper Homeward Bound - Sand Painting.jpg",
+            "license_short": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "artist": "The Sandpainter"
+          },
+          {
+            "title": "File:A tea clipper RMG BHC1291.tiff",
+            "license_short": "Public domain",
+            "license_url": null,
+            "artist": "John Fraser"
+          },
+          {
+            "title": "File:The tea clipper Thermopylae RMG BHC3658.tiff",
+            "license_short": "Public domain",
+            "license_url": null,
+            "artist": "F. I. Sorenson"
+          },
+          {
+            "title": "File:Ariel, tea clipper of the Great Tea Race of 1866.jpg",
+            "license_short": "Public domain",
+            "license_url": null,
+            "artist": "George Horne Russell"
+          }
+        ]
+      }
+    }
+  ],
+  "rate_limit_observation": {
+    "tested_source": "Wikidata action API",
+    "requests": [
+      {
+        "attempt": 1,
+        "status": 200,
+        "duration_ms": 442,
+        "rate_limit_headers": {}
+      },
+      {
+        "attempt": 2,
+        "status": 200,
+        "duration_ms": 390,
+        "rate_limit_headers": {}
+      },
+      {
+        "attempt": 3,
+        "status": 200,
+        "duration_ms": 529,
+        "rate_limit_headers": {}
+      }
+    ],
+    "saw_429": false,
+    "saw_rate_limit_headers": false
+  },
+  "notes": []
+}

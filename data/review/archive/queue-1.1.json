@@ -1,0 +1,208 @@
+{
+  "generated_at": "2026-12-03",
+  "items": [
+    {
+      "id": "place:china",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:uzbekistan",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:indonesia",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:iran",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:turkey",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:guatemala",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:peru",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:papua-new-guinea",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:australia",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:new-zealand",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:spain",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:england",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:yemen",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:nigeria",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:united-states",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "place:india",
+      "type": "PLACE",
+      "reasons": [
+        "place has no coordinates"
+      ]
+    },
+    {
+      "id": "person:peruvian-artist",
+      "type": "PERSON",
+      "reasons": [
+        "artist has no ULAN identifier; identity rests on the museum name string",
+        "no start date"
+      ]
+    },
+    {
+      "id": "person:mabuiag-island-artist",
+      "type": "PERSON",
+      "reasons": [
+        "artist has no ULAN identifier; identity rests on the museum name string",
+        "no start date"
+      ]
+    },
+    {
+      "id": "person:maori-artist",
+      "type": "PERSON",
+      "reasons": [
+        "artist has no ULAN identifier; identity rests on the museum name string",
+        "no start date"
+      ]
+    },
+    {
+      "id": "person:regiomontanus",
+      "type": "PERSON",
+      "reasons": [
+        "artist has no ULAN identifier; identity rests on the museum name string"
+      ]
+    },
+    {
+      "id": "person:muhammad-zaman-al-munajjim-al-asturlabi",
+      "type": "PERSON",
+      "reasons": [
+        "artist has no ULAN identifier; identity rests on the museum name string"
+      ]
+    },
+    {
+      "id": "person:umar-ibn-yusuf-ibn-umar-ibn-ali-ibn-rasul-al-muzaffari",
+      "type": "PERSON",
+      "reasons": [
+        "artist has no ULAN identifier; identity rests on the museum name string"
+      ]
+    },
+    {
+      "id": "person:master-of-the-heraldic-ship",
+      "type": "PERSON",
+      "reasons": [
+        "artist has no ULAN identifier; identity rests on the museum name string",
+        "no start date"
+      ]
+    },
+    {
+      "id": "person:yuan-xilian",
+      "type": "PERSON",
+      "reasons": [
+        "artist has no ULAN identifier; identity rests on the museum name string",
+        "no start date"
+      ]
+    },
+    {
+      "id": "person:muhammad-shafi-known-as-vesal-i-shirazi",
+      "type": "PERSON",
+      "reasons": [
+        "artist has no ULAN identifier; identity rests on the museum name string"
+      ]
+    },
+    {
+      "id": "person:mir-ali-al-husaini",
+      "type": "PERSON",
+      "reasons": [
+        "artist has no ULAN identifier; identity rests on the museum name string",
+        "no start date"
+      ]
+    },
+    {
+      "id": "person:chinese-painter",
+      "type": "PERSON",
+      "reasons": [
+        "artist has no ULAN identifier; identity rests on the museum name string",
+        "no start date"
+      ]
+    },
+    {
+      "id": "person:umar-aqta",
+      "type": "PERSON",
+      "reasons": [
+        "no start date"
+      ]
+    }
+  ]
+}

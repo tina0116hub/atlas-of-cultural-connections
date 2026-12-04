@@ -1,0 +1,12 @@
+.fallback {
+  display: grid;
+  place-items: center;
+  min-height: 120px;
+  background:
+    linear-gradient(135deg, rgb(198 161 101 / 12%), transparent 60%),
+    var(--color-surface-raised);
+  color: var(--color-accent-strong);
+  font-family: var(--font-display);
+  font-size: 2rem;
+  letter-spacing: 0.08em;
+}

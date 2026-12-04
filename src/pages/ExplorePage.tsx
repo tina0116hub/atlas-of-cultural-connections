@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { SafeImage } from '../components/media/SafeImage';
 import { loadEntities, loadManifest } from '../data/loadDataset';
-import { REGIONS, TOPICS } from '../data/topics';
+import { REGIONS, TOPICS, regionName } from '../data/topics';
 import type { AtlasEntity, AtlasManifest } from '../types';
 import styles from './ExplorePage.module.css';
 
@@ -219,14 +219,21 @@ export function ExplorePage() {
                       fallback={entity.name.slice(0, 2)}
                     />
                   </span>
-                  <span className={styles.browseType}>{entity.entity_type} · {entity.editorial_region?.region ?? 'unclassified'}</span>
+                  <span className={styles.browseType}>{entity.entity_type} · {entity.editorial_region?.region ? regionName(entity.editorial_region.region) : 'unclassified'}</span>
                   <span className={styles.browseTitle}>{entity.name}</span>
                   <span className={styles.browseMeta}>{entity.start_date ?? entity.end_date ?? 'Date not established'}</span>
                 </Link>
               ))}
             </div>
           )}
-          <Link to={`/database?region=${browseRegion}&kind=${kind}`} className={styles.browseAll}>
+          <Link
+            to={`/database?${new URLSearchParams({
+              ...(browseRegion !== 'all' ? { region: browseRegion } : {}),
+              ...(kind !== 'all' ? { type: kind } : {}),
+              ...(topic !== 'all' ? { topic } : {}),
+            }).toString()}`}
+            className={styles.browseAll}
+          >
             Open the full database <ArrowUpRight size={14} strokeWidth={1.6} aria-hidden="true" />
           </Link>
         </section>

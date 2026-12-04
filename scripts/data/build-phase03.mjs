@@ -85,10 +85,13 @@ const parseYear = (value) => {
 function regionFor(text) {
   const value = String(text ?? '');
   const map = [
-    [/china|chinese|hongshan|zhou|han|qi|ming/i, 'east-asia'],
-    [/japan|japanese|momoyama|heian|muromachi|asuka/i, 'east-asia'],
-    [/india|indian|mathura|bharhut|pahari|kushan|shunga/i, 'south-asia'],
+    // Test specific country/culture names before broad dynasty words. In the
+    // original order "Isfahan" and "Kushan" matched the substring "han" and
+    // were misclassified as East Asia.
     [/iran|persia|seljuq|safavid|ilkhanid|kashan|luristan/i, 'west-asia'],
+    [/india|indian|mathura|bharhut|pahari|kushan|shunga/i, 'south-asia'],
+    [/china|chinese|hongshan|zhou dynasty|\bhan\b|\bqi\b|\bming\b/i, 'east-asia'],
+    [/japan|japanese|momoyama|heian|muromachi|asuka/i, 'east-asia'],
     [/egypt|egyptian|ptolemaic/i, 'north-africa'],
     [/peru|andean|moche|chimu|chavín|paracas|recuay/i, 'south-america'],
     [/mexico|maya|olmec|zapotec|mesoamerica/i, 'central-america'],

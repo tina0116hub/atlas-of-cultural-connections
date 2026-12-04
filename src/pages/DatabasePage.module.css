@@ -435,3 +435,25 @@
   font-size: 0.7rem;
   letter-spacing: 0.14em;
 }
+
+.cardImage {
+  width: 4.25rem;
+  min-height: 4.25rem;
+  height: 4.25rem;
+  flex: none;
+  font-size: 0.56rem;
+  letter-spacing: 0.04em;
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  background: var(--color-bg-sunken);
+}
+
+.figureImage {
+  width: 100%;
+  max-height: 16rem;
+  font-size: 0.8rem;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  background: var(--color-bg-sunken);
+}

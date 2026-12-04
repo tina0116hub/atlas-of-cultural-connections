@@ -3,11 +3,40 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { SafeImage } from '../components/media/SafeImage';
 import { loadEntities } from '../data/loadDataset';
-import { regionName } from '../data/topics';
+import { TOPICS, regionName } from '../data/topics';
 import type { AtlasEntity } from '../types';
 import styles from './MuseumPage.module.css';
 
 const TYPES = ['all', 'OBJECT', 'WORK'] as const;
+
+const CURATED_PATHS = [
+  {
+    slug: 'silk-road',
+    title: 'Objects of the Silk Road',
+    text: 'Silk, dress, ornament and textiles tagged Silk Road across several regions. A sample of objects, not a route map.',
+  },
+  {
+    slug: 'art',
+    title: 'Art Across Borders',
+    text: 'Textiles, ceramics and images whose materials and motifs crossed political boundaries.',
+  },
+  {
+    slug: 'words',
+    title: 'Writing and the Book',
+    text: 'Calligraphy, manuscript pages and the material life of the written word.',
+  },
+  {
+    slug: 'tea',
+    title: 'Tea and Its Vessels',
+    text: 'A deliberately small group of tea wares and dress; it does not yet support a full history of tea.',
+  },
+] as const;
+
+function topicsOf(entity: AtlasEntity): string[] {
+  return entity.keywords
+    .filter((keyword) => keyword.startsWith('topic:'))
+    .map((keyword) => keyword.slice('topic:'.length));
+}
 
 function displayYear(value: string): string {
   return value.startsWith('-') ? `${value.slice(1)} BCE` : `${value} CE`;
@@ -32,6 +61,7 @@ export function MuseumPage() {
   const [error, setError] = useState<string | null>(null);
   const [query, setQuery] = useState('');
   const [region, setRegion] = useState('all');
+  const [topic, setTopic] = useState('all');
   const [kind, setKind] = useState<(typeof TYPES)[number]>('all');
   const [sort, setSort] = useState<'date' | 'name'>('date');
   const [params, setParams] = useSearchParams();
@@ -57,12 +87,18 @@ export function MuseumPage() {
     [illustrated],
   );
 
+  const topics = useMemo(
+    () => TOPICS.filter((candidate) => illustrated.some((entity) => topicsOf(entity).includes(candidate.slug))),
+    [illustrated],
+  );
+
   const filtered = useMemo(() => {
     const text = query.trim().toLowerCase();
     return illustrated
       .filter((entity) => {
         if (kind !== 'all' && entity.entity_type !== kind) return false;
         if (region !== 'all' && entity.editorial_region?.region !== region) return false;
+        if (topic !== 'all' && !topicsOf(entity).includes(topic)) return false;
         if (!text) return true;
         return `${entity.name} ${entity.description ?? ''} ${entity.cultural_context.label ?? ''}`
           .toLowerCase()
@@ -77,7 +113,7 @@ export function MuseumPage() {
         if (by === null) return -1;
         return ay - by;
       });
-  }, [illustrated, query, kind, region, sort]);
+  }, [illustrated, query, kind, region, topic, sort]);
 
   const selectedId = params.get('entity');
   const selected =
@@ -171,11 +207,53 @@ export function MuseumPage() {
             <option value="all">All regions</option>
             {regions.map((slug) => <option key={slug} value={slug}>{regionName(slug)}</option>)}
           </select>
+          <select value={topic} onChange={(event) => setTopic(event.target.value)} aria-label="Theme">
+            <option value="all">All themes</option>
+            {topics.map((entry) => <option key={entry.slug} value={entry.slug}>{entry.title}</option>)}
+          </select>
           <select value={sort} onChange={(event) => setSort(event.target.value as 'date' | 'name')} aria-label="Sort">
             <option value="date">Sort by date</option>
             <option value="name">Sort by name</option>
           </select>
           <span className={styles.count}>{filtered.length} of {illustrated.length} illustrated</span>
+        </section>
+
+        <section className={styles.curated} aria-labelledby="curated-title">
+          <div className={styles.sectionHead}>
+            <h2 id="curated-title">Curated paths through the collection</h2>
+            <p>
+              Selection rule: published records with an open image and a recorded licence, grouped by
+              existing topic tags. These are lenses, not complete exhibitions; counts include every
+              illustrated record that carries the tag.
+            </p>
+          </div>
+          <div className={styles.curatedGrid}>
+            {CURATED_PATHS.map((path) => {
+              const count = illustrated.filter((entity) => topicsOf(entity).includes(path.slug)).length;
+              return (
+                <button
+                  key={path.slug}
+                  type="button"
+                  className={styles.curatedCard}
+                  data-active={topic === path.slug}
+                  onClick={() => {
+                    setTopic(path.slug);
+                    window.setTimeout(
+                      () => document.getElementById('museum-grid-title')?.scrollIntoView({ behavior: 'smooth', block: 'start' }),
+                      0,
+                    );
+                  }}
+                >
+                  <span className={styles.curatedCount}>{count}</span>
+                  <span className={styles.curatedTitle}>{path.title}</span>
+                  <span className={styles.curatedText}>{path.text}</span>
+                  <span className={styles.curatedMeta}>
+                    Filter collection <ArrowUpRight size={13} strokeWidth={1.6} aria-hidden="true" />
+                  </span>
+                </button>
+              );
+            })}
+          </div>
         </section>
 
         <section aria-labelledby="museum-grid-title">
@@ -217,6 +295,12 @@ export function MuseumPage() {
             These objects are <strong>collection records</strong>. Their images, dates, materials and
             holders are source-attested; their relations in Connections are current holding, attribution
             or recorded country — not a claim that the object travelled or influenced another culture.
+          </p>
+          <p>
+            The museum is not a complete collection: it shows only records with an image and a recorded
+            licence. The <strong>Religions in Motion</strong> theme currently contains three Buddhist
+            objects and no image-bearing Christian, Islamic, Jewish or Hindu object; it is therefore not
+            presented as a balanced exhibition. That gap is recorded in the Phase 07 report.
           </p>
         </section>
       </div>

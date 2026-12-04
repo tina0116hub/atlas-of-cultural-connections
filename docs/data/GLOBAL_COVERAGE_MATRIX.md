@@ -14,11 +14,11 @@
 
 | Region | Entities | Relations (incident) | Topics present | Status |
 |---|---:|---:|---|---|
-| East Asia | 53 | 73 | The Spread of Knowledge, Art Across Borders, Religions in Motion | covered |
+| East Asia | 48 | 68 | The Spread of Knowledge, Art Across Borders, Religions in Motion | covered |
 | Central Asia | 35 | 66 | The Spread of Knowledge, Maritime Connections, Art Across Borders | covered |
-| South Asia | 38 | 40 | Art Across Borders | covered |
+| South Asia | 40 | 42 | Art Across Borders | covered |
 | Southeast Asia | 25 | 46 | Religions in Motion | covered |
-| West Asia | 34 | 55 | The Spread of Knowledge, Art Across Borders, The Movement of Words | covered |
+| West Asia | 37 | 58 | The Spread of Knowledge, Art Across Borders, The Movement of Words | covered |
 | North Africa | 5 | 5 | — | covered |
 | Sub-Saharan Africa | 3 | 3 | Maritime Connections | covered |
 | Europe | 13 | 16 | The Journey of Tea, The Spread of Knowledge, Maritime Connections, Art Across Borders | covered |

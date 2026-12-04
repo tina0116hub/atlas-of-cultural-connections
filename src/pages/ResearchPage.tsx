@@ -245,6 +245,7 @@ export function ResearchPage() {
           <span className={styles.navLabel}>Themes</span>
           <a href="#paper">01 · From Mulberry to Rag</a>
           <a href="#tea">02 · Tea, Bricks and Porcelain</a>
+          <a href="#research-map">Use the research</a>
           <a href="#method">Method &amp; limits</a>
         </div>
       </nav>
@@ -266,6 +267,46 @@ export function ResearchPage() {
               and museum-recorded countries. The thirteen research candidates are kept in staging. They
               are not published, not human-reviewed and not drawn as edges.
             </p>
+          </div>
+        </section>
+
+        <section id="research-map" className={styles.researchMap} aria-labelledby="research-map-title">
+          <div className={styles.researchMapHead}>
+            <p className="eyebrow eyebrow--accent">Use the research</p>
+            <h2 id="research-map-title" className={styles.introTitle}>
+              Follow a question into the atlas.
+            </h2>
+            <p>
+              Research does not create new graph edges. These links carry the same evidence vocabulary
+              into the database, the collection, the graph and the timeline.
+            </p>
+          </div>
+          <div className={styles.researchMapGrid}>
+            <Link to="/database?topic=knowledge">
+              <span>Database</span>
+              <strong>Knowledge records</strong>
+              <small>Paper, printing, astrology and the material book.</small>
+            </Link>
+            <Link to="/database?topic=tea">
+              <span>Database</span>
+              <strong>Tea records</strong>
+              <small>The four objects currently tagged Tea, with their source limits.</small>
+            </Link>
+            <Link to="/museum">
+              <span>Museum</span>
+              <strong>Object collection</strong>
+              <small>Only illustrated, licensed records; curated paths are filters, not complete shows.</small>
+            </Link>
+            <Link to="/connections">
+              <span>Connections</span>
+              <strong>Collection graph</strong>
+              <small>Holding, attribution and recorded-country facts; exchange claims remain under review.</small>
+            </Link>
+            <Link to="/timeline">
+              <span>Timeline</span>
+              <strong>Dated evidence</strong>
+              <small>240 dated records and 24 records with no usable date.</small>
+            </Link>
           </div>
         </section>
 

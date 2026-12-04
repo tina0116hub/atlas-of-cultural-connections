@@ -37,9 +37,9 @@
         "source_record_index": 0
       },
       "editorial_region": {
-        "region": "east-asia",
+        "region": "west-asia",
         "basis": "culture-attribution",
-        "note": "Cleveland cultural/coverage label “Iran, Isfahan, Safavid period (1501-1722)” mapped editorially; this is not a place, origin or findspot."
+        "note": "Source label begins “Iran, Isfahan”; the previous editorial mapper matched the substring “han” and classified it as East Asia. Editorial browse region only; not a place, origin or findspot."
       },
       "external_identifiers": [],
       "media": [
@@ -123,12 +123,13 @@
         "verified_at": "2026-12-04",
         "notes": "Licence for the atlas description, not for the source record or image."
       },
-      "last_updated": "2026-12-04",
+      "last_updated": "2026-12-05",
       "editorial_status": "published",
       "keywords": [
         "cleveland",
         "object",
-        "phase-03"
+        "phase-03",
+        "region:west-asia"
       ],
       "notes": "Source album: iran; department: Textiles."
     },
@@ -687,9 +688,9 @@
         "source_record_index": 0
       },
       "editorial_region": {
-        "region": "east-asia",
+        "region": "west-asia",
         "basis": "culture-attribution",
-        "note": "Cleveland cultural/coverage label “Iran, Kashan, Seljuq period of Iran (1037–1194)” mapped editorially; this is not a place, origin or findspot."
+        "note": "Source label begins “Iran, Kashan”; the previous editorial mapper matched the substring “han” and classified it as East Asia. Editorial browse region only; not a place, origin or findspot."
       },
       "external_identifiers": [],
       "media": [
@@ -773,12 +774,13 @@
         "verified_at": "2026-12-04",
         "notes": "Licence for the atlas description, not for the source record or image."
       },
-      "last_updated": "2026-12-04",
+      "last_updated": "2026-12-05",
       "editorial_status": "published",
       "keywords": [
         "cleveland",
         "object",
-        "phase-03"
+        "phase-03",
+        "region:west-asia"
       ],
       "notes": "Source album: iran; department: Islamic Art."
     },
@@ -1337,9 +1339,9 @@
         "source_record_index": 0
       },
       "editorial_region": {
-        "region": "east-asia",
+        "region": "south-asia",
         "basis": "culture-attribution",
-        "note": "Cleveland cultural/coverage label “India, Mathura, Kushan period” mapped editorially; this is not a place, origin or findspot."
+        "note": "Source label begins “India, Mathura”; the previous editorial mapper matched the substring “han” in “Kushan” and classified it as East Asia. Editorial browse region only; not a place, origin or findspot."
       },
       "external_identifiers": [],
       "media": [
@@ -1423,12 +1425,13 @@
         "verified_at": "2026-12-04",
         "notes": "Licence for the atlas description, not for the source record or image."
       },
-      "last_updated": "2026-12-04",
+      "last_updated": "2026-12-05",
       "editorial_status": "published",
       "keywords": [
         "cleveland",
         "object",
-        "phase-03"
+        "phase-03",
+        "region:south-asia"
       ],
       "notes": "Source album: india; department: Indian and Southeast Asian Art."
     },
@@ -1597,9 +1600,9 @@
         "source_record_index": 0
       },
       "editorial_region": {
-        "region": "east-asia",
+        "region": "south-asia",
         "basis": "culture-attribution",
-        "note": "Cleveland cultural/coverage label “India, Mathura, Kushan period” mapped editorially; this is not a place, origin or findspot."
+        "note": "Source label begins “India, Mathura”; the previous editorial mapper matched the substring “han” in “Kushan” and classified it as East Asia. Editorial browse region only; not a place, origin or findspot."
       },
       "external_identifiers": [],
       "media": [
@@ -1683,12 +1686,13 @@
         "verified_at": "2026-12-04",
         "notes": "Licence for the atlas description, not for the source record or image."
       },
-      "last_updated": "2026-12-04",
+      "last_updated": "2026-12-05",
       "editorial_status": "published",
       "keywords": [
         "cleveland",
         "object",
-        "phase-03"
+        "phase-03",
+        "region:south-asia"
       ],
       "notes": "Source album: india; department: Indian and Southeast Asian Art."
     },
@@ -14366,21 +14370,21 @@
         "verified_at": "2026-12-03",
         "notes": "Licence for the atlas description, not for the source metadata or image."
       },
-      "last_updated": "2026-12-03",
+      "last_updated": "2026-12-05",
       "editorial_status": "published",
       "keywords": [
         "met",
         "object",
         "topic:maritime",
         "source:met",
-        "region:unclassified"
+        "region:mediterranean"
       ],
       "notes": null,
       "creator_attribution": null,
       "editorial_region": {
-        "region": null,
-        "basis": "unclassified",
-        "note": "No reliable country or culture mapping; left unclassified rather than forced."
+        "region": "mediterranean",
+        "basis": "culture-attribution",
+        "note": "The museum culture label is “Cypriot”. Cyprus is treated as a Mediterranean browse region, not as an origin claim. Editorial browse region only; not a place, origin or findspot."
       }
     },
     {
@@ -14504,21 +14508,21 @@
         "verified_at": "2026-12-03",
         "notes": "Licence for the atlas description, not for the source metadata or image."
       },
-      "last_updated": "2026-12-03",
+      "last_updated": "2026-12-05",
       "editorial_status": "published",
       "keywords": [
         "met",
         "object",
         "topic:maritime",
         "source:met",
-        "region:unclassified"
+        "region:mediterranean"
       ],
       "notes": null,
       "creator_attribution": null,
       "editorial_region": {
-        "region": null,
-        "basis": "unclassified",
-        "note": "No reliable country or culture mapping; left unclassified rather than forced."
+        "region": "mediterranean",
+        "basis": "culture-attribution",
+        "note": "The museum culture label is “Cypriot”. Cyprus is treated as a Mediterranean browse region, not as an origin claim. Editorial browse region only; not a place, origin or findspot."
       }
     },
     {
@@ -29927,9 +29931,9 @@
         "source_record_index": 0
       },
       "editorial_region": {
-        "region": "east-asia",
+        "region": "west-asia",
         "basis": "culture-attribution",
-        "note": "Cleveland cultural/coverage label “Iran, Tabriz, Ilkhanid period (1256-1353)” mapped editorially; this is not a place, origin or findspot."
+        "note": "Source label begins “Iran, Tabriz”; the previous editorial mapper matched the substring “han” and classified it as East Asia. Editorial browse region only; not a place, origin or findspot."
       },
       "external_identifiers": [],
       "media": [
@@ -30013,12 +30017,13 @@
         "verified_at": "2026-12-04",
         "notes": "Licence for the atlas description, not for the source record or image."
       },
-      "last_updated": "2026-12-04",
+      "last_updated": "2026-12-05",
       "editorial_status": "published",
       "keywords": [
         "cleveland",
         "work",
-        "phase-03"
+        "phase-03",
+        "region:west-asia"
       ],
       "notes": "Source album: iran; department: Islamic Art."
     },

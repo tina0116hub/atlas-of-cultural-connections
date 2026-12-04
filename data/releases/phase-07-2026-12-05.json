@@ -1,0 +1,63 @@
+{
+  "generated_at": "2026-12-05",
+  "release": "phase-07-region-corrections",
+  "schema_version": "1.2.0",
+  "atlas_version": "0.5.0",
+  "counts": {
+    "entities": 264,
+    "relations": 376,
+    "collections": 0
+  },
+  "changes": [
+    {
+      "id": "object:cle-108857",
+      "name": "Royal Carpet with Silk and Metal Thread",
+      "before": "east-asia",
+      "after": "west-asia",
+      "reason": "Source label begins “Iran, Isfahan”; the previous editorial mapper matched the substring “han” and classified it as East Asia."
+    },
+    {
+      "id": "object:cle-128300",
+      "name": "Luster Dish with Seated Prince",
+      "before": "east-asia",
+      "after": "west-asia",
+      "reason": "Source label begins “Iran, Kashan”; the previous editorial mapper matched the substring “han” and classified it as East Asia."
+    },
+    {
+      "id": "work:cle-123433",
+      "name": "Bahram Gur Arrives at the House of a Merchant, text page (recto), from a Shahnama (Book of Kings) of Firdausi (940–1019 or 1025), known as the Great Mongol Shahnama",
+      "before": "east-asia",
+      "after": "west-asia",
+      "reason": "Source label begins “Iran, Tabriz”; the previous editorial mapper matched the substring “han” and classified it as East Asia."
+    },
+    {
+      "id": "object:cle-145942",
+      "name": "Gateway Bracket",
+      "before": "east-asia",
+      "after": "south-asia",
+      "reason": "Source label begins “India, Mathura”; the previous editorial mapper matched the substring “han” in “Kushan” and classified it as East Asia."
+    },
+    {
+      "id": "object:cle-149101",
+      "name": "Corner Railing Pillar with Drinking Scenes, Yakshis, and Musicians",
+      "before": "east-asia",
+      "after": "south-asia",
+      "reason": "Source label begins “India, Mathura”; the previous editorial mapper matched the substring “han” in “Kushan” and classified it as East Asia."
+    },
+    {
+      "id": "object:met-241305",
+      "name": "Terracotta model of a ship",
+      "before": null,
+      "after": "mediterranean",
+      "reason": "The museum culture label is “Cypriot”. Cyprus is treated as a Mediterranean browse region, not as an origin claim."
+    },
+    {
+      "id": "object:met-241307",
+      "name": "Terracotta model of a ship",
+      "before": null,
+      "after": "mediterranean",
+      "reason": "The museum culture label is “Cypriot”. Cyprus is treated as a Mediterranean browse region, not as an origin claim."
+    }
+  ],
+  "note": "Editorial region corrections only. No entity, relation, source or licence was added, removed or promoted. Mediterranean is an editorial browse region, not a claim of origin."
+}

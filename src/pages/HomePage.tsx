@@ -3,6 +3,7 @@ import type { ComponentType } from 'react';
 import { Link } from 'react-router-dom';
 import { SITE } from '../app/site-config';
 import { WorldMapBackdrop } from '../components/maps/WorldMapBackdrop';
+import { TOPICS } from '../data/topics';
 import { useAtlasManifest } from '../hooks/useAtlasManifest';
 import { ENTITY_TYPE_DEFINITIONS, ENTITY_TYPES, EVIDENCE_STATUSES } from '../types';
 import type { EvidenceStatus } from '../types';
@@ -200,6 +201,37 @@ export function HomePage() {
             <Link to="/timeline">Timeline</Link>
             <Link to="/research">Research</Link>
           </nav>
+        </div>
+      </section>
+
+      <section className={styles.themeSection} aria-labelledby="themes-heading">
+        <div className="container">
+          <div className={styles.sectionHead}>
+            <div>
+              <p className="eyebrow">Start with a question</p>
+              <h2 id="themes-heading" className={styles.sectionTitle}>
+                Eight themes, one pilot
+              </h2>
+            </div>
+            <p className={styles.sectionNote}>
+              Each theme is a filter into the same source-attested records. Small themes stay visibly
+              small; none is padded with unrelated objects.
+            </p>
+          </div>
+          <ul className={styles.themeLinks}>
+            {TOPICS.map((topic, index) => (
+              <li key={topic.slug}>
+                <Link to={`/database?topic=${topic.slug}`}>
+                  <span className={styles.themeIndex}>{String(index + 1).padStart(2, '0')}</span>
+                  <span>
+                    <strong>{topic.title}</strong>
+                    <small>{topic.blurb}</small>
+                  </span>
+                  <ArrowUpRight size={14} strokeWidth={1.6} aria-hidden="true" />
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

@@ -1,7 +1,7 @@
 {
   "atlas_version": "0.5.0",
   "schema_version": "1.2.0",
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-05",
   "counts": {
     "entities": 264,
     "relations": 376,
@@ -13,5 +13,5 @@
     "collections": "collections/collections.json",
     "geography": "geography/places.geojson"
   },
-  "note": "Machine-checked multi-source pilot: 215 Met records + 49 Cleveland/Rijksmuseum records. Human review pending; no cultural-exchange relation was inferred from shared metadata."
+  "note": "Machine-checked multi-source pilot: 215 Met records + 49 Cleveland/Rijksmuseum records. Human review pending; no cultural-exchange relation was inferred from shared metadata. Phase 07 corrected seven editorial browse regions only; entity and relation counts are unchanged."
 }

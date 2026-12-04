@@ -2,8 +2,9 @@ import { Search, X } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { DATA_STATUS } from '../app/data-status';
+import { SafeImage } from '../components/media/SafeImage';
 import { keywordTag, loadEntities, loadManifest, loadRelations } from '../data/loadDataset';
-import { REGIONS, TOPICS } from '../data/topics';
+import { REGIONS, TOPICS, regionName } from '../data/topics';
 import {
   ENTITY_TYPE_DEFINITIONS,
   type AtlasEntity,
@@ -55,8 +56,14 @@ function groupingKey(entity: AtlasEntity, imageCounts: ReadonlyMap<string, numbe
   return `entity:${entity.id}`;
 }
 
+function topicsOf(entity: AtlasEntity): string[] {
+  return entity.keywords
+    .filter((keyword) => keyword.startsWith('topic:'))
+    .map((keyword) => keyword.slice('topic:'.length));
+}
+
 function topicOf(entity: AtlasEntity): string | null {
-  return keywordTag(entity.keywords, 'topic:');
+  return topicsOf(entity)[0] ?? null;
 }
 
 /** The pilot database: browse, filter and read the evidence of every record. */
@@ -94,6 +101,15 @@ export function DatabasePage() {
     return () => controller.abort();
   }, []);
 
+  // Deep links can change while this route is already mounted (e.g. from Explore).
+  // Keep the visible filters in sync with the URL instead of only reading it once.
+  useEffect(() => {
+    setType(params.get('type') ?? 'all');
+    setRegion(params.get('region') ?? 'all');
+    setTopic(params.get('topic') ?? 'all');
+    setSelectedId(params.get('entity'));
+  }, [params]);
+
   const centuries = useMemo(() => {
     const values = new Set<string>();
     for (const entity of entities) {
@@ -114,7 +130,7 @@ export function DatabasePage() {
     [entities],
   );
   const topicsPresent = useMemo(
-    () => TOPICS.filter((candidate) => entities.some((entity) => topicOf(entity) === candidate.slug)),
+    () => TOPICS.filter((candidate) => entities.some((entity) => topicsOf(entity).includes(candidate.slug))),
     [entities],
   );
   const regionsPresent = useMemo(
@@ -131,7 +147,7 @@ export function DatabasePage() {
       .filter((entity) => {
         if (type !== 'all' && entity.entity_type !== type) return false;
         if (region !== 'all' && regionOf(entity) !== region) return false;
-        if (topic !== 'all' && topicOf(entity) !== topic) return false;
+        if (topic !== 'all' && !topicsOf(entity).includes(topic)) return false;
         if (century !== 'all' && centuryOf(entity) !== century) return false;
         if (provider !== 'all' && !entity.source_records.some((record) => record.provider === provider)) return false;
         if (needle && !`${entity.name} ${entity.description ?? ''}`.toLowerCase().includes(needle)) {
@@ -186,13 +202,13 @@ export function DatabasePage() {
       data-selected={entity.id === selectedId}
       onClick={() => setSelectedId(entity.id)}
     >
-      {entity.media[0] ? (
-        <img src={entity.media[0].thumbnail_url ?? entity.media[0].url} alt="" loading="lazy" />
-      ) : (
-        <span className={styles.noImage} aria-hidden="true">
-          {entity.entity_type.slice(0, 2)}
-        </span>
-      )}
+      <SafeImage
+        src={entity.media[0]?.thumbnail_url ?? entity.media[0]?.url}
+        alt={entity.name}
+        loading="lazy"
+        className={styles.cardImage}
+        fallback="No image"
+      />
       <span className={styles.cardBody}>
         <span className={styles.cardKind}>
           {ENTITY_TYPE_DEFINITIONS[entity.entity_type].label} · {dateLabel(entity)}
@@ -355,10 +371,12 @@ export function DatabasePage() {
                 </p>
                 {selected.media[0] ? (
                   <figure className={styles.figure}>
-                    <img
+                    <SafeImage
                       src={selected.media[0].thumbnail_url ?? selected.media[0].url}
                       alt={selected.media[0].caption.en ?? selected.name}
                       loading="lazy"
+                      className={styles.figureImage}
+                      fallback="No image"
                     />
                     <figcaption>
                       {selected.media[0].credit} · {selected.media[0].license.license_id}
@@ -372,7 +390,9 @@ export function DatabasePage() {
                       ) : null}
                     </figcaption>
                   </figure>
-                ) : null}
+                ) : (
+                  <p className={styles.note}>No image supplied by the source record.</p>
+                )}
                 <p className={styles.description}>{selected.description}</p>
                 {selected.cultural_context.label ? (
                   <p className={styles.note}>
@@ -388,7 +408,7 @@ export function DatabasePage() {
                 ) : null}
                 {selected.editorial_region ? (
                   <p className={styles.note}>
-                    Browse region: {selected.editorial_region.region ?? 'unclassified'} ·{' '}
+                    Browse region: {selected.editorial_region.region ? regionName(selected.editorial_region.region) : 'unclassified'} ·{' '}
                     {selected.editorial_region.basis}. {selected.editorial_region.note}
                   </p>
                 ) : null}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:21:40.319Z",
+  "generated_at": "2026-12-04T18:16:56.199Z",
   "manifest": {
     "schema_version": "1.2.0",
     "atlas_version": "0.5.0",
@@ -16,17 +16,18 @@
   "by_region": {
     "central-america": 9,
     "central-asia": 35,
-    "east-asia": 53,
+    "east-asia": 48,
     "europe": 13,
+    "mediterranean": 2,
     "north-africa": 5,
     "north-america": 11,
     "oceania": 11,
     "south-america": 10,
-    "south-asia": 38,
+    "south-asia": 40,
     "southeast-asia": 25,
     "sub-saharan-africa": 3,
-    "unclassified": 17,
-    "west-asia": 34
+    "unclassified": 15,
+    "west-asia": 37
   },
   "by_topic": {
     "art": 55,
@@ -94,8 +95,8 @@
     {
       "slug": "east-asia",
       "name": "East Asia",
-      "entities": 53,
-      "relations": 73,
+      "entities": 48,
+      "relations": 68,
       "topics": [
         "The Spread of Knowledge",
         "Art Across Borders",
@@ -116,8 +117,8 @@
     {
       "slug": "south-asia",
       "name": "South Asia",
-      "entities": 38,
-      "relations": 40,
+      "entities": 40,
+      "relations": 42,
       "topics": [
         "Art Across Borders"
       ]
@@ -134,8 +135,8 @@
     {
       "slug": "west-asia",
       "name": "West Asia",
-      "entities": 34,
-      "relations": 55,
+      "entities": 37,
+      "relations": 58,
       "topics": [
         "The Spread of Knowledge",
         "Art Across Borders",

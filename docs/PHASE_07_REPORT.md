@@ -387,11 +387,30 @@ SafeImage, readable regions.
 
 The existing GitHub Actions workflow remains the deployment mechanism:
 
-`.github/workflows/deploy.yml` builds with the
-repository base, generates `404.html`, uploads `dist`, and deploys through GitHub Pages.
+`.github/workflows/deploy.yml` builds with the repository base, generates `404.html`,
+uploads `dist`, and deploys through GitHub Pages.
 
-The Phase 07 changes are ready to commit and deploy after the final build/test pass. The
-report does **not** claim a new deployment until the new commit has actually run through
-GitHub Actions.
+**Actual Phase 07 deployment**
 
-**Live URL pattern:** `https://tina0116hub.github.io/atlas-of-cultural-connections/`
+- Commit: `b7d5130` — “Phase 07: fix topic filters, region metadata and collection entry points”
+- Workflow run: `47398153679`
+- Build: **success**
+- Deploy: **success**
+- Live URL: `https://tina0116hub.github.io/atlas-of-cultural-connections/`
+
+Live post-deployment verification:
+
+| Check | Live result |
+|---|---|
+| `/database?topic=silk-road` | 29 of 264 records |
+| `/database?topic=people` | 3 of 264 records |
+| `/database?region=mediterranean` | 2 of 264 records; option present |
+| Home theme links | 8 |
+| Explore theme links | 8 |
+| Museum curated paths | 4; Silk Road path filters to 29 illustrated |
+| Research map links | 5 |
+| No-image record | “No image” state present; region reads “North America” |
+| Mobile 390 px | no horizontal overflow on Database/Museum |
+| Console | 0 errors |
+
+**Live URL:** `https://tina0116hub.github.io/atlas-of-cultural-connections/`

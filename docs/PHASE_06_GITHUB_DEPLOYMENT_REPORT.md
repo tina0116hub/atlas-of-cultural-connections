@@ -206,22 +206,60 @@ https://USERNAME.github.io/REPOSITORY/timeline
 https://USERNAME.github.io/REPOSITORY/research
 ```
 
-The workflow’s deployment output supplies the actual URL; it is not claimed here
-because no GitHub repository exists yet.
+Actual deployed site:
+
+```text
+https://tina0116hub.github.io/atlas-of-cultural-connections/
+```
 
 ---
 
-## 9. Deployment readiness
+## 9. Actual deployment record
 
-**Code and build configuration are ready to push.**
+- GitHub repository: `https://github.com/tina0116hub/atlas-of-cultural-connections`
+- Default branch: `main`
+- Initial commit: `341271a` — Initial ATLAS of Cultural Connections deployment
+- Deployment trigger commit: `58310f7` — Trigger GitHub Pages deployment
+- Pages Source: **GitHub Actions**
+- Workflow run 2: `47388880398`
+- Build job: **success**
+- Deploy job: **success**
+- Live site: `https://tina0116hub.github.io/atlas-of-cultural-connections/`
 
-Not done and not claimed:
+Live verification on 2026-12-05:
 
-- No Git repository was initialized.
-- No remote was added.
-- No commit or push was made.
-- No GitHub Actions run occurred.
-- No GitHub Pages deployment succeeded yet.
+| Route | Live result |
+|---|---|
+| `/` | rendered; title and homepage content present |
+| `/explore` | h1 **Eight ways into the network**; 264 records |
+| `/database` | h1 **The museum-derived pilot**; 264 entities |
+| `/connections` | h1 **The shape of exchange**; 264 records / 376 connections |
+| `/museum` | h1 **The museum of objects**; gallery rendered |
+| `/timeline` | h1 **Time, held open.**; 240 dated / 24 undated |
+| `/research` | h1 **Research, before the story.**; 13 candidates |
 
-After the repository is created and the workflow runs, GitHub Pages will serve
-the static build with the correct `/REPOSITORY/` base and the 404 shell fallback.
+No console errors or failed asset requests were observed on the six tested
+sub-routes; the homepage was inspected separately and rendered fully.
+
+### GitHub Pages nested-route limitation
+
+GitHub Pages serves `404.html` for a nested path such as `/museum` with HTTP
+status 404. The 404 shell boots the React application and renders the correct
+Museum page; this is the standard GitHub Pages SPA fallback. It does not leave
+the user on GitHub’s default 404 page, but the HTTP status is still 404.
+
+### Data check live
+
+`https://tina0116hub.github.io/atlas-of-cultural-connections/data/manifest.json`
+returns:
+
+```json
+{
+  "schema_version": "1.2.0",
+  "atlas_version": "0.5.0",
+  "counts": { "entities": 264, "relations": 376, "collections": 0 }
+}
+```
+
+No public data was modified by the deployment.
+

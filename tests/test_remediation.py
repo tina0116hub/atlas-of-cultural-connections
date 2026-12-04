@@ -69,7 +69,7 @@ class RemediationTestCase(unittest.TestCase):
             self.assertIn(region["basis"], {"museum-country", "culture-attribution", "manual", "unclassified"})
         for relation in self.relations:
             self.assertIn(relation["attestation"], {"source-stated", "independently-corroborated", "inferred"})
-            self.assertIn(relation["verification"]["reviewed_by"], {"automated-qa:met-import", "automated-qa:phase03-import"})
+            self.assertIn(relation["verification"]["reviewed_by"], {"automated-qa:met-import", "automated-qa:phase03-import", "automated-qa:phase08-silk-road"})
 
     def test_no_duplicate_accession(self) -> None:
         accessions = [

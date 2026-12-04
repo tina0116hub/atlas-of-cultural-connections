@@ -22561,6 +22561,606 @@
       "last_updated": "2026-12-04",
       "editorial_status": "published",
       "notes": null
+    },
+    {
+      "id": "rel:phase08-changan-china",
+      "source_id": "place:changan",
+      "target_id": "place:china",
+      "relation_type": "LOCATED_IN",
+      "description": "Chang’an is located in north-central China.",
+      "description_translations": {},
+      "start_date": null,
+      "end_date": null,
+      "date_precision": null,
+      "place_id": "place:china",
+      "evidence_note": "Silk Road Seattle describes Chang’an as an ancient capital in what is now Shaanxi Province, China.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Phase 08 documented link. It is not a reconstructed road, itinerary or claim of direct exchange beyond the cited statement.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "automated-qa:phase08-silk-road",
+        "reviewed_at": "2026-12-05"
+      },
+      "source_records": [
+        {
+          "provider": "University of Washington, Silk Road Seattle",
+          "record_id": "changan-xian",
+          "record_url": "https://depts.washington.edu/silkroad/exhibit/tang/essay2.html",
+          "retrieved_at": "2026-12-05",
+          "license": {
+            "license_id": "proprietary",
+            "license_url": null,
+            "attribution_required": true,
+            "attribution_text": null,
+            "commercial_use": "prohibited",
+            "derivatives": "prohibited",
+            "share_alike": false,
+            "verified_at": "2026-12-05",
+            "notes": "Reference consulted for facts; the source page itself is not reproduced."
+          },
+          "attribution": "University of Washington, Silk Road Seattle",
+          "processing_note": "Used for the named place/person/concept and for the relation evidence note; no image was copied.",
+          "source_type": "scholarly-article",
+          "citation": "Daniel C. Waugh, 'Chang'an (Xian)', Silk Road Seattle, University of Washington.",
+          "source_tier": "T2"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-05",
+        "notes": "Licence for the atlas description, not for the source record."
+      },
+      "last_updated": "2026-12-05",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:phase08-dunhuang-china",
+      "source_id": "place:dunhuang",
+      "target_id": "place:china",
+      "relation_type": "LOCATED_IN",
+      "description": "Dunhuang is located in the Gansu Corridor of China.",
+      "description_translations": {},
+      "start_date": null,
+      "end_date": null,
+      "date_precision": null,
+      "place_id": "place:china",
+      "evidence_note": "Penn Museum places Dunhuang on the Gansu Corridor and identifies it as a commercial and garrison town.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Phase 08 documented link. It is not a reconstructed road, itinerary or claim of direct exchange beyond the cited statement.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "automated-qa:phase08-silk-road",
+        "reviewed_at": "2026-12-05"
+      },
+      "source_records": [
+        {
+          "provider": "Penn Museum, Expedition Magazine",
+          "record_id": "silk-roads-in-history",
+          "record_url": "https://www.penn.museum/sites/expedition/the-silk-roads-in-history/",
+          "retrieved_at": "2026-12-05",
+          "license": {
+            "license_id": "proprietary",
+            "license_url": null,
+            "attribution_required": true,
+            "attribution_text": null,
+            "commercial_use": "prohibited",
+            "derivatives": "prohibited",
+            "share_alike": false,
+            "verified_at": "2026-12-05",
+            "notes": "Reference consulted for facts; the source page itself is not reproduced."
+          },
+          "attribution": "Penn Museum, Expedition Magazine",
+          "processing_note": "Used for the named place/person/concept and for the relation evidence note; no image was copied.",
+          "source_type": "scholarly-article",
+          "citation": "Daniel C. Waugh, \"The Silk Roads in History,\" Expedition 52, no. 3 (2010).",
+          "source_tier": "T2"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-05",
+        "notes": "Licence for the atlas description, not for the source record."
+      },
+      "last_updated": "2026-12-05",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:phase08-samarkand-uzbekistan",
+      "source_id": "place:samarkand",
+      "target_id": "place:uzbekistan",
+      "relation_type": "LOCATED_IN",
+      "description": "Samarkand is located in the Zerafshan valley in present-day Uzbekistan.",
+      "description_translations": {},
+      "start_date": null,
+      "end_date": null,
+      "date_precision": null,
+      "place_id": "place:uzbekistan",
+      "evidence_note": "Silk Road Seattle places Samarkand in the Zerafshan River valley in Central Asia, in present-day Uzbekistan.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Phase 08 documented link. It is not a reconstructed road, itinerary or claim of direct exchange beyond the cited statement.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "automated-qa:phase08-silk-road",
+        "reviewed_at": "2026-12-05"
+      },
+      "source_records": [
+        {
+          "provider": "University of Washington, Silk Road Seattle",
+          "record_id": "samarkand",
+          "record_url": "https://depts.washington.edu/silkroad/cities/uz/samarkand/samarkand.html",
+          "retrieved_at": "2026-12-05",
+          "license": {
+            "license_id": "proprietary",
+            "license_url": null,
+            "attribution_required": true,
+            "attribution_text": null,
+            "commercial_use": "prohibited",
+            "derivatives": "prohibited",
+            "share_alike": false,
+            "verified_at": "2026-12-05",
+            "notes": "Reference consulted for facts; the source page itself is not reproduced."
+          },
+          "attribution": "University of Washington, Silk Road Seattle",
+          "processing_note": "Used for the named place/person/concept and for the relation evidence note; no image was copied.",
+          "source_type": "scholarly-article",
+          "citation": "Daniel C. Waugh, 'Samarkand', Silk Road Seattle, University of Washington.",
+          "source_tier": "T2"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-05",
+        "notes": "Licence for the atlas description, not for the source record."
+      },
+      "last_updated": "2026-12-05",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:phase08-samarkand-dunhuang",
+      "source_id": "place:samarkand",
+      "target_id": "place:dunhuang",
+      "relation_type": "ASSOCIATED_WITH",
+      "description": "Sogdian merchant settlements and letters connect Samarkand with Dunhuang.",
+      "description_translations": {},
+      "start_date": null,
+      "end_date": null,
+      "date_precision": null,
+      "place_id": "place:dunhuang",
+      "evidence_note": "Silk Road Seattle states that Sogdian colonies were established at Dunhuang, that letters of 313–314 CE were found there, and that the “home office” of one writer was Samarkand. The relation marks a documented network, not a single road.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Phase 08 documented link. It is not a reconstructed road, itinerary or claim of direct exchange beyond the cited statement.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "automated-qa:phase08-silk-road",
+        "reviewed_at": "2026-12-05"
+      },
+      "source_records": [
+        {
+          "provider": "University of Washington, Silk Road Seattle",
+          "record_id": "samarkand",
+          "record_url": "https://depts.washington.edu/silkroad/cities/uz/samarkand/samarkand.html",
+          "retrieved_at": "2026-12-05",
+          "license": {
+            "license_id": "proprietary",
+            "license_url": null,
+            "attribution_required": true,
+            "attribution_text": null,
+            "commercial_use": "prohibited",
+            "derivatives": "prohibited",
+            "share_alike": false,
+            "verified_at": "2026-12-05",
+            "notes": "Reference consulted for facts; the source page itself is not reproduced."
+          },
+          "attribution": "University of Washington, Silk Road Seattle",
+          "processing_note": "Used for the named place/person/concept and for the relation evidence note; no image was copied.",
+          "source_type": "scholarly-article",
+          "citation": "Daniel C. Waugh, 'Samarkand', Silk Road Seattle, University of Washington.",
+          "source_tier": "T2"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-05",
+        "notes": "Licence for the atlas description, not for the source record."
+      },
+      "last_updated": "2026-12-05",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:phase08-changan-buddhism",
+      "source_id": "place:changan",
+      "target_id": "concept:buddhism",
+      "relation_type": "ASSOCIATED_WITH",
+      "description": "Chang’an was a major centre of Buddhist learning, pilgrimage and translation.",
+      "description_translations": {},
+      "start_date": null,
+      "end_date": null,
+      "date_precision": null,
+      "place_id": "place:changan",
+      "evidence_note": "Silk Road Seattle describes Chang’an as a centre of Buddhist learning where pilgrims and translators including Faxian and Kumarajiva resided around the early fifth century.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Phase 08 documented link. It is not a reconstructed road, itinerary or claim of direct exchange beyond the cited statement.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "automated-qa:phase08-silk-road",
+        "reviewed_at": "2026-12-05"
+      },
+      "source_records": [
+        {
+          "provider": "University of Washington, Silk Road Seattle",
+          "record_id": "changan-xian",
+          "record_url": "https://depts.washington.edu/silkroad/exhibit/tang/essay2.html",
+          "retrieved_at": "2026-12-05",
+          "license": {
+            "license_id": "proprietary",
+            "license_url": null,
+            "attribution_required": true,
+            "attribution_text": null,
+            "commercial_use": "prohibited",
+            "derivatives": "prohibited",
+            "share_alike": false,
+            "verified_at": "2026-12-05",
+            "notes": "Reference consulted for facts; the source page itself is not reproduced."
+          },
+          "attribution": "University of Washington, Silk Road Seattle",
+          "processing_note": "Used for the named place/person/concept and for the relation evidence note; no image was copied.",
+          "source_type": "scholarly-article",
+          "citation": "Daniel C. Waugh, 'Chang'an (Xian)', Silk Road Seattle, University of Washington.",
+          "source_tier": "T2"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-05",
+        "notes": "Licence for the atlas description, not for the source record."
+      },
+      "last_updated": "2026-12-05",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:phase08-dunhuang-buddhism",
+      "source_id": "place:dunhuang",
+      "target_id": "concept:buddhism",
+      "relation_type": "ASSOCIATED_WITH",
+      "description": "The Mogao Caves at Dunhuang preserve a long record of Buddhist art.",
+      "description_translations": {},
+      "start_date": null,
+      "end_date": null,
+      "date_precision": null,
+      "place_id": "place:dunhuang",
+      "evidence_note": "Penn Museum describes the Mogao Caves at Dunhuang as the best-known surviving complex of Silk Road Buddhist cave temples, with a continuous record from the early fifth century to the Yuan period.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Phase 08 documented link. It is not a reconstructed road, itinerary or claim of direct exchange beyond the cited statement.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "automated-qa:phase08-silk-road",
+        "reviewed_at": "2026-12-05"
+      },
+      "source_records": [
+        {
+          "provider": "Penn Museum, Expedition Magazine",
+          "record_id": "silk-roads-in-history",
+          "record_url": "https://www.penn.museum/sites/expedition/the-silk-roads-in-history/",
+          "retrieved_at": "2026-12-05",
+          "license": {
+            "license_id": "proprietary",
+            "license_url": null,
+            "attribution_required": true,
+            "attribution_text": null,
+            "commercial_use": "prohibited",
+            "derivatives": "prohibited",
+            "share_alike": false,
+            "verified_at": "2026-12-05",
+            "notes": "Reference consulted for facts; the source page itself is not reproduced."
+          },
+          "attribution": "Penn Museum, Expedition Magazine",
+          "processing_note": "Used for the named place/person/concept and for the relation evidence note; no image was copied.",
+          "source_type": "scholarly-article",
+          "citation": "Daniel C. Waugh, \"The Silk Roads in History,\" Expedition 52, no. 3 (2010).",
+          "source_tier": "T2"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-05",
+        "notes": "Licence for the atlas description, not for the source record."
+      },
+      "last_updated": "2026-12-05",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:phase08-samarkand-sogdian-network",
+      "source_id": "place:samarkand",
+      "target_id": "concept:sogdian-merchant-network",
+      "relation_type": "ASSOCIATED_WITH",
+      "description": "Samarkand was a home base of the Sogdian merchant network.",
+      "description_translations": {},
+      "start_date": null,
+      "end_date": null,
+      "date_precision": null,
+      "place_id": "place:samarkand",
+      "evidence_note": "Silk Road Seattle identifies the Sogdians of Samarkand and the Zerafshan valley as a major merchant diaspora and cites their letters and settlements from Dunhuang to China.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Phase 08 documented link. It is not a reconstructed road, itinerary or claim of direct exchange beyond the cited statement.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "automated-qa:phase08-silk-road",
+        "reviewed_at": "2026-12-05"
+      },
+      "source_records": [
+        {
+          "provider": "University of Washington, Silk Road Seattle",
+          "record_id": "samarkand",
+          "record_url": "https://depts.washington.edu/silkroad/cities/uz/samarkand/samarkand.html",
+          "retrieved_at": "2026-12-05",
+          "license": {
+            "license_id": "proprietary",
+            "license_url": null,
+            "attribution_required": true,
+            "attribution_text": null,
+            "commercial_use": "prohibited",
+            "derivatives": "prohibited",
+            "share_alike": false,
+            "verified_at": "2026-12-05",
+            "notes": "Reference consulted for facts; the source page itself is not reproduced."
+          },
+          "attribution": "University of Washington, Silk Road Seattle",
+          "processing_note": "Used for the named place/person/concept and for the relation evidence note; no image was copied.",
+          "source_type": "scholarly-article",
+          "citation": "Daniel C. Waugh, 'Samarkand', Silk Road Seattle, University of Washington.",
+          "source_tier": "T2"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-05",
+        "notes": "Licence for the atlas description, not for the source record."
+      },
+      "last_updated": "2026-12-05",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:phase08-xuanzang-changan",
+      "source_id": "person:xuanzang",
+      "target_id": "place:changan",
+      "relation_type": "TRAVELLED_TO",
+      "description": "Xuanzang left from and returned to Chang’an on his pilgrimage.",
+      "description_translations": {},
+      "start_date": null,
+      "end_date": null,
+      "date_precision": null,
+      "place_id": "place:changan",
+      "evidence_note": "Silk Road Seattle states that Xuanzang left Chang’an in 629 and was greeted there on his return in 645; the relation records the documented departure and return, not a reconstructed itinerary.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Phase 08 documented link. It is not a reconstructed road, itinerary or claim of direct exchange beyond the cited statement.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "automated-qa:phase08-silk-road",
+        "reviewed_at": "2026-12-05"
+      },
+      "source_records": [
+        {
+          "provider": "University of Washington, Silk Road Seattle",
+          "record_id": "changan-xian",
+          "record_url": "https://depts.washington.edu/silkroad/exhibit/tang/essay2.html",
+          "retrieved_at": "2026-12-05",
+          "license": {
+            "license_id": "proprietary",
+            "license_url": null,
+            "attribution_required": true,
+            "attribution_text": null,
+            "commercial_use": "prohibited",
+            "derivatives": "prohibited",
+            "share_alike": false,
+            "verified_at": "2026-12-05",
+            "notes": "Reference consulted for facts; the source page itself is not reproduced."
+          },
+          "attribution": "University of Washington, Silk Road Seattle",
+          "processing_note": "Used for the named place/person/concept and for the relation evidence note; no image was copied.",
+          "source_type": "scholarly-article",
+          "citation": "Daniel C. Waugh, 'Chang'an (Xian)', Silk Road Seattle, University of Washington.",
+          "source_tier": "T2"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-05",
+        "notes": "Licence for the atlas description, not for the source record."
+      },
+      "last_updated": "2026-12-05",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:phase08-xuanzang-dunhuang",
+      "source_id": "person:xuanzang",
+      "target_id": "place:dunhuang",
+      "relation_type": "TRAVELLED_TO",
+      "description": "Xuanzang stopped at Dunhuang on his return journey.",
+      "description_translations": {},
+      "start_date": null,
+      "end_date": null,
+      "date_precision": null,
+      "place_id": "place:dunhuang",
+      "evidence_note": "Penn Museum states that Xuanzang stopped at Dunhuang on his return to China after about fifteen years; the source does not give a day-level date for the stop.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Phase 08 documented link. It is not a reconstructed road, itinerary or claim of direct exchange beyond the cited statement.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "automated-qa:phase08-silk-road",
+        "reviewed_at": "2026-12-05"
+      },
+      "source_records": [
+        {
+          "provider": "Penn Museum, Expedition Magazine",
+          "record_id": "silk-roads-in-history",
+          "record_url": "https://www.penn.museum/sites/expedition/the-silk-roads-in-history/",
+          "retrieved_at": "2026-12-05",
+          "license": {
+            "license_id": "proprietary",
+            "license_url": null,
+            "attribution_required": true,
+            "attribution_text": null,
+            "commercial_use": "prohibited",
+            "derivatives": "prohibited",
+            "share_alike": false,
+            "verified_at": "2026-12-05",
+            "notes": "Reference consulted for facts; the source page itself is not reproduced."
+          },
+          "attribution": "Penn Museum, Expedition Magazine",
+          "processing_note": "Used for the named place/person/concept and for the relation evidence note; no image was copied.",
+          "source_type": "scholarly-article",
+          "citation": "Daniel C. Waugh, \"The Silk Roads in History,\" Expedition 52, no. 3 (2010).",
+          "source_tier": "T2"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-05",
+        "notes": "Licence for the atlas description, not for the source record."
+      },
+      "last_updated": "2026-12-05",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:phase08-xuanzang-india",
+      "source_id": "person:xuanzang",
+      "target_id": "place:india",
+      "relation_type": "TRAVELLED_TO",
+      "description": "Xuanzang travelled to India in search of Buddhist scriptures.",
+      "description_translations": {},
+      "start_date": null,
+      "end_date": null,
+      "date_precision": null,
+      "place_id": "place:india",
+      "evidence_note": "Penn Museum describes Xuanzang’s route to the sources of Buddhist wisdom in India, through the Tarim Basin, mountains, Uzbekistan and Afghanistan. The relation records the destination, not a precise route.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Phase 08 documented link. It is not a reconstructed road, itinerary or claim of direct exchange beyond the cited statement.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "automated-qa:phase08-silk-road",
+        "reviewed_at": "2026-12-05"
+      },
+      "source_records": [
+        {
+          "provider": "Penn Museum, Expedition Magazine",
+          "record_id": "silk-roads-in-history",
+          "record_url": "https://www.penn.museum/sites/expedition/the-silk-roads-in-history/",
+          "retrieved_at": "2026-12-05",
+          "license": {
+            "license_id": "proprietary",
+            "license_url": null,
+            "attribution_required": true,
+            "attribution_text": null,
+            "commercial_use": "prohibited",
+            "derivatives": "prohibited",
+            "share_alike": false,
+            "verified_at": "2026-12-05",
+            "notes": "Reference consulted for facts; the source page itself is not reproduced."
+          },
+          "attribution": "Penn Museum, Expedition Magazine",
+          "processing_note": "Used for the named place/person/concept and for the relation evidence note; no image was copied.",
+          "source_type": "scholarly-article",
+          "citation": "Daniel C. Waugh, \"The Silk Roads in History,\" Expedition 52, no. 3 (2010).",
+          "source_tier": "T2"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-05",
+        "notes": "Licence for the atlas description, not for the source record."
+      },
+      "last_updated": "2026-12-05",
+      "editorial_status": "published",
+      "notes": null
     }
   ]
 }

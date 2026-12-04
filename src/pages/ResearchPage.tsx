@@ -282,6 +282,11 @@ export function ResearchPage() {
             </p>
           </div>
           <div className={styles.researchMapGrid}>
+            <Link to="/silk-road">
+              <span>Topic</span>
+              <strong>Silk Road network</strong>
+              <small>Sourced nodes, people and documented links; no reconstructed route.</small>
+            </Link>
             <Link to="/database?topic=knowledge">
               <span>Database</span>
               <strong>Knowledge records</strong>
@@ -305,7 +310,7 @@ export function ResearchPage() {
             <Link to="/timeline">
               <span>Timeline</span>
               <strong>Dated evidence</strong>
-              <small>240 dated records and 24 records with no usable date.</small>
+              <small>Dated records and an explicit band for records without a usable date.</small>
             </Link>
           </div>
         </section>

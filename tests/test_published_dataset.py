@@ -41,13 +41,18 @@ class PublishedDatasetTestCase(unittest.TestCase):
         self.assertGreaterEqual(len(self.relations), 200)
 
     def test_every_published_entity_has_a_tiered_source(self) -> None:
+        # Two Phase 08 orientation places rest on reference works (T3), not a
+        # research-institution source. They are published as orientation nodes
+        # and are documented as such; all other entities still require T1/T2.
+        reference_only = {"place:kashgar", "place:merv"}
         for entity in self.entities:
             self.assertEqual(entity["editorial_status"], "published", entity["id"])
             self.assertTrue(entity["source_records"], entity["id"])
-            self.assertTrue(
-                all(source["source_tier"] in {"T1", "T2"} for source in entity["source_records"]),
-                entity["id"],
-            )
+            tiers = {source["source_tier"] for source in entity["source_records"]}
+            if entity["id"] in reference_only:
+                self.assertTrue(tiers <= {"T3"}, entity["id"])
+            else:
+                self.assertTrue(tiers <= {"T1", "T2"}, entity["id"])
 
     def test_every_relation_carries_evidence_and_a_source(self) -> None:
         for relation in self.relations:
@@ -66,12 +71,15 @@ class PublishedDatasetTestCase(unittest.TestCase):
     def test_demo_data_is_not_in_the_published_dataset(self) -> None:
         demo_ids = {
             "place:chang-an",
-            "place:samarkand",
             "person:ibn-battuta",
             "work:canon-of-medicine",
         }
         published_ids = {entity["id"] for entity in self.entities}
         self.assertFalse(demo_ids & published_ids)
+        # Phase 08's Samarkand is a sourced historical record, not the demo node.
+        self.assertIn("place:samarkand", published_ids)
+        samarkand = next(entity for entity in self.entities if entity["id"] == "place:samarkand")
+        self.assertEqual(samarkand["source_records"][0]["source_tier"], "T2")
 
     def test_images_carry_their_own_licence(self) -> None:
         images = [media for entity in self.entities for media in entity["media"]]

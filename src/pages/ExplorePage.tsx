@@ -250,7 +250,7 @@ export function ExplorePage() {
             {TOPICS.map((topic, index) => {
               const count = topicCounts.get(topic.slug) ?? 0;
               return (
-                <Link key={topic.slug} to={`/database?topic=${topic.slug}`} className={styles.topic}>
+                <Link key={topic.slug} to={topic.slug === 'silk-road' ? '/silk-road' : `/database?topic=${topic.slug}`} className={styles.topic}>
                   <span className={styles.index}>{String(index + 1).padStart(2, '0')}</span>
                   <span className={styles.topicBody}>
                     <span className={styles.topicTitle}>{topic.title}</span>

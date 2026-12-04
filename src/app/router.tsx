@@ -31,6 +31,13 @@ export const router = createBrowserRouter(
           },
         },
         {
+          path: 'silk-road',
+          lazy: async () => {
+            const { SilkRoadPage } = await import('../pages/SilkRoadPage');
+            return { Component: SilkRoadPage };
+          },
+        },
+        {
           path: 'database',
           lazy: async () => {
             const { DatabasePage } = await import('../pages/DatabasePage');

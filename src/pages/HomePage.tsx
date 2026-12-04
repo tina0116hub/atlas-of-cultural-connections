@@ -221,7 +221,7 @@ export function HomePage() {
           <ul className={styles.themeLinks}>
             {TOPICS.map((topic, index) => (
               <li key={topic.slug}>
-                <Link to={`/database?topic=${topic.slug}`}>
+                <Link to={topic.slug === 'silk-road' ? '/silk-road' : `/database?topic=${topic.slug}`}>
                   <span className={styles.themeIndex}>{String(index + 1).padStart(2, '0')}</span>
                   <span>
                     <strong>{topic.title}</strong>

@@ -71,9 +71,18 @@ class MultiSourceTestCase(unittest.TestCase):
         self.assertEqual(self.manifest["schema_version"], "1.2.0")
 
     def test_no_cross_culture_relation_was_manufactured(self) -> None:
-        """The first batch must not claim trade/influence from shared metadata."""
+        """The first museum batch still contains collection facts only; Phase 08 links are separate."""
         allowed = {"CREATED", "HELD_BY", "SOURCE_RECORDED_COUNTRY"}
-        self.assertTrue({relation["relation_type"] for relation in self.relations} <= allowed)
+        museum_relations = [relation for relation in self.relations if not relation["id"].startswith("rel:phase08-")]
+        self.assertTrue({relation["relation_type"] for relation in museum_relations} <= allowed)
+        phase08 = [relation for relation in self.relations if relation["id"].startswith("rel:phase08-")]
+        for relation in phase08:
+            self.assertTrue(relation["source_records"])
+            self.assertEqual(relation["evidence_status"], "VERIFIED")
+            self.assertTrue(
+                all(source["source_tier"] in {"T1", "T2"} for source in relation["source_records"]),
+                relation["id"],
+            )
 
 
 if __name__ == "__main__":

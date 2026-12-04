@@ -1,39 +1,41 @@
 {
-  "generated_at": "2026-12-04T18:16:56.199Z",
+  "generated_at": "2026-12-04T18:51:48.166Z",
   "manifest": {
     "schema_version": "1.2.0",
-    "atlas_version": "0.5.0",
-    "entities": 264,
-    "relations": 376
+    "atlas_version": "0.6.0",
+    "entities": 273,
+    "relations": 386
   },
   "by_type": {
+    "CONCEPT": 2,
     "OBJECT": 202,
     "ORGANIZATION": 5,
-    "PERSON": 17,
-    "PLACE": 16,
+    "PERSON": 18,
+    "PLACE": 22,
     "WORK": 24
   },
   "by_region": {
     "central-america": 9,
-    "central-asia": 35,
-    "east-asia": 48,
+    "central-asia": 37,
+    "east-asia": 52,
     "europe": 13,
     "mediterranean": 2,
     "north-africa": 5,
     "north-america": 11,
     "oceania": 11,
     "south-america": 10,
-    "south-asia": 40,
+    "south-asia": 41,
     "southeast-asia": 25,
     "sub-saharan-africa": 3,
     "unclassified": 15,
-    "west-asia": 37
+    "west-asia": 39
   },
   "by_topic": {
     "art": 55,
     "knowledge": 12,
     "maritime": 9,
     "religions": 3,
+    "silk-road": 9,
     "tea": 3,
     "words": 1
   },
@@ -55,8 +57,8 @@
     "2 BCE": 1,
     "2 CE": 1,
     "20 CE": 1,
-    "3 BCE": 1,
-    "4 BCE": 1,
+    "3 BCE": 2,
+    "4 BCE": 2,
     "48 BCE": 1,
     "5 BCE": 2,
     "5 CE": 1,
@@ -64,23 +66,31 @@
     "6 CE": 1,
     "7 BCE": 1,
     "7 CE": 2,
+    "8 CE": 1,
     "9 BCE": 1
   },
   "by_evidence": {
-    "VERIFIED": 376
+    "VERIFIED": 386
   },
   "by_relation_type": {
+    "ASSOCIATED_WITH": 4,
     "CREATED": 19,
     "HELD_BY": 226,
-    "SOURCE_RECORDED_COUNTRY": 131
+    "LOCATED_IN": 3,
+    "SOURCE_RECORDED_COUNTRY": 131,
+    "TRAVELLED_TO": 3
   },
   "by_source_tier": {
-    "T1": 264
+    "T1": 264,
+    "T2": 7,
+    "T3": 2
   },
   "relation_sources": {
     "Cleveland Museum of Art": 35,
+    "Penn Museum, Expedition Magazine": 4,
     "Rijksmuseum": 12,
-    "The Metropolitan Museum of Art": 329
+    "The Metropolitan Museum of Art": 329,
+    "University of Washington, Silk Road Seattle": 6
   },
   "image_licenses": {
     "CC0-1.0": 214,
@@ -89,15 +99,16 @@
   "image_count": 226,
   "regions_covered": 12,
   "regions_empty": [],
-  "centuries_covered": 27,
+  "centuries_covered": 28,
   "bce_centuries": 12,
   "region_rows": [
     {
       "slug": "east-asia",
       "name": "East Asia",
-      "entities": 48,
-      "relations": 68,
+      "entities": 52,
+      "relations": 76,
       "topics": [
+        "The Silk Road",
         "The Spread of Knowledge",
         "Art Across Borders",
         "Religions in Motion"
@@ -106,9 +117,10 @@
     {
       "slug": "central-asia",
       "name": "Central Asia",
-      "entities": 35,
-      "relations": 66,
+      "entities": 37,
+      "relations": 69,
       "topics": [
+        "The Silk Road",
         "The Spread of Knowledge",
         "Maritime Connections",
         "Art Across Borders"
@@ -117,9 +129,10 @@
     {
       "slug": "south-asia",
       "name": "South Asia",
-      "entities": 40,
-      "relations": 42,
+      "entities": 41,
+      "relations": 45,
       "topics": [
+        "The Silk Road",
         "Art Across Borders"
       ]
     },
@@ -135,9 +148,10 @@
     {
       "slug": "west-asia",
       "name": "West Asia",
-      "entities": 37,
+      "entities": 39,
       "relations": 58,
       "topics": [
+        "The Silk Road",
         "The Spread of Knowledge",
         "Art Across Borders",
         "The Movement of Words"

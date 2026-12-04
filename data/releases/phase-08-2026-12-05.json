@@ -1,0 +1,179 @@
+{
+  "generated_at": "2026-12-05",
+  "release": "phase-08-silk-road",
+  "schema_version": "1.2.0",
+  "atlas_version": "0.6.0",
+  "counts": {
+    "entities": 273,
+    "relations": 386,
+    "collections": 0
+  },
+  "added_entities": [
+    {
+      "id": "place:changan",
+      "entity_type": "PLACE",
+      "name": "Chang’an",
+      "source_provider": "University of Washington, Silk Road Seattle",
+      "source_tier": "T2"
+    },
+    {
+      "id": "place:dunhuang",
+      "entity_type": "PLACE",
+      "name": "Dunhuang",
+      "source_provider": "Penn Museum, Expedition Magazine",
+      "source_tier": "T2"
+    },
+    {
+      "id": "place:kashgar",
+      "entity_type": "PLACE",
+      "name": "Kashgar",
+      "source_provider": "Encyclopaedia Britannica",
+      "source_tier": "T3"
+    },
+    {
+      "id": "place:samarkand",
+      "entity_type": "PLACE",
+      "name": "Samarkand",
+      "source_provider": "University of Washington, Silk Road Seattle",
+      "source_tier": "T2"
+    },
+    {
+      "id": "place:merv",
+      "entity_type": "PLACE",
+      "name": "Merv",
+      "source_provider": "Encyclopaedia Britannica",
+      "source_tier": "T3"
+    },
+    {
+      "id": "place:baghdad",
+      "entity_type": "PLACE",
+      "name": "Baghdad",
+      "source_provider": "Penn Museum, Expedition Magazine",
+      "source_tier": "T2"
+    },
+    {
+      "id": "concept:buddhism",
+      "entity_type": "CONCEPT",
+      "name": "Buddhism",
+      "source_provider": "Penn Museum, Expedition Magazine",
+      "source_tier": "T2"
+    },
+    {
+      "id": "concept:sogdian-merchant-network",
+      "entity_type": "CONCEPT",
+      "name": "Sogdian merchant network",
+      "source_provider": "University of Washington, Silk Road Seattle",
+      "source_tier": "T2"
+    },
+    {
+      "id": "person:xuanzang",
+      "entity_type": "PERSON",
+      "name": "Xuanzang",
+      "source_provider": "Penn Museum, Expedition Magazine",
+      "source_tier": "T2"
+    }
+  ],
+  "added_relations": [
+    {
+      "id": "rel:phase08-changan-china",
+      "source_id": "place:changan",
+      "target_id": "place:china",
+      "relation_type": "LOCATED_IN",
+      "evidence_status": "VERIFIED",
+      "attestation": "source-stated",
+      "source_provider": "University of Washington, Silk Road Seattle",
+      "source_tier": "T2"
+    },
+    {
+      "id": "rel:phase08-dunhuang-china",
+      "source_id": "place:dunhuang",
+      "target_id": "place:china",
+      "relation_type": "LOCATED_IN",
+      "evidence_status": "VERIFIED",
+      "attestation": "source-stated",
+      "source_provider": "Penn Museum, Expedition Magazine",
+      "source_tier": "T2"
+    },
+    {
+      "id": "rel:phase08-samarkand-uzbekistan",
+      "source_id": "place:samarkand",
+      "target_id": "place:uzbekistan",
+      "relation_type": "LOCATED_IN",
+      "evidence_status": "VERIFIED",
+      "attestation": "source-stated",
+      "source_provider": "University of Washington, Silk Road Seattle",
+      "source_tier": "T2"
+    },
+    {
+      "id": "rel:phase08-samarkand-dunhuang",
+      "source_id": "place:samarkand",
+      "target_id": "place:dunhuang",
+      "relation_type": "ASSOCIATED_WITH",
+      "evidence_status": "VERIFIED",
+      "attestation": "source-stated",
+      "source_provider": "University of Washington, Silk Road Seattle",
+      "source_tier": "T2"
+    },
+    {
+      "id": "rel:phase08-changan-buddhism",
+      "source_id": "place:changan",
+      "target_id": "concept:buddhism",
+      "relation_type": "ASSOCIATED_WITH",
+      "evidence_status": "VERIFIED",
+      "attestation": "source-stated",
+      "source_provider": "University of Washington, Silk Road Seattle",
+      "source_tier": "T2"
+    },
+    {
+      "id": "rel:phase08-dunhuang-buddhism",
+      "source_id": "place:dunhuang",
+      "target_id": "concept:buddhism",
+      "relation_type": "ASSOCIATED_WITH",
+      "evidence_status": "VERIFIED",
+      "attestation": "source-stated",
+      "source_provider": "Penn Museum, Expedition Magazine",
+      "source_tier": "T2"
+    },
+    {
+      "id": "rel:phase08-samarkand-sogdian-network",
+      "source_id": "place:samarkand",
+      "target_id": "concept:sogdian-merchant-network",
+      "relation_type": "ASSOCIATED_WITH",
+      "evidence_status": "VERIFIED",
+      "attestation": "source-stated",
+      "source_provider": "University of Washington, Silk Road Seattle",
+      "source_tier": "T2"
+    },
+    {
+      "id": "rel:phase08-xuanzang-changan",
+      "source_id": "person:xuanzang",
+      "target_id": "place:changan",
+      "relation_type": "TRAVELLED_TO",
+      "evidence_status": "VERIFIED",
+      "attestation": "source-stated",
+      "source_provider": "University of Washington, Silk Road Seattle",
+      "source_tier": "T2"
+    },
+    {
+      "id": "rel:phase08-xuanzang-dunhuang",
+      "source_id": "person:xuanzang",
+      "target_id": "place:dunhuang",
+      "relation_type": "TRAVELLED_TO",
+      "evidence_status": "VERIFIED",
+      "attestation": "source-stated",
+      "source_provider": "Penn Museum, Expedition Magazine",
+      "source_tier": "T2"
+    },
+    {
+      "id": "rel:phase08-xuanzang-india",
+      "source_id": "person:xuanzang",
+      "target_id": "place:india",
+      "relation_type": "TRAVELLED_TO",
+      "evidence_status": "VERIFIED",
+      "attestation": "source-stated",
+      "source_provider": "Penn Museum, Expedition Magazine",
+      "source_tier": "T2"
+    }
+  ],
+  "note": "Phase 08 adds only the nine explicitly listed Silk Road records and ten source-stated links. No collection, candidate relation, human-review status or existing entity was removed. The relations are documentation links, not reconstructed routes."
+}

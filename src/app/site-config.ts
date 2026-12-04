@@ -14,10 +14,10 @@ export const SITE = {
   } as const satisfies LocalizedText,
   subtitle: "A Digital Atlas of Humanity's Shared History",
   tagline: 'Explore the Connections That Shaped Our World.',
-  phase: 'Phase 05',
+  phase: 'Phase 08',
   phaseLabel: 'Final delivery',
   statusLabel: 'Machine-checked pilot',
-  version: '0.7.0',
+  version: '0.8.0',
   schemaVersion: '1.2.0',
   schemaPreview: '1.2',
 } as const;

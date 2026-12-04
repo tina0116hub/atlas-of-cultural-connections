@@ -137,7 +137,7 @@ explicitly treated as orientation; no T3 source carries a `VERIFIED` relation.
 
 Validator result: **0 errors, 25 warnings**. The warnings are:
 
-- 17 existing/new place records without coordinates (including the six new places);
+- 22 place records without coordinates (16 existing plus the six new places);
 - 2 Phase 08 T3-only orientation entities (`place:kashgar`, `place:merv`);
 - 1 `ASSOCIATED_WITH_SPECIFIC` warning for the deliberate Samarkand–Dunhuang
   `ASSOCIATED_WITH` relation (it is not a `PART_OF` claim).
@@ -202,7 +202,7 @@ and cross-links, preserving the six-module architecture.
 | Check | Result |
 |---|---|
 | `tsc -b` | passed |
-| `npm run build` | passed (2.71 s) |
+| `npm run build` | passed (2.77 s) |
 | Python tests | **76 / 76 passed** |
 | Data validator | **273 / 386 / 0, 0 errors, 25 warnings** |
 | Public ↔ dist hashes | manifest, entities and relations identical |
@@ -220,18 +220,23 @@ orientation places. All 76 tests pass.
 
 ## 10. Git and deployment
 
-**Deployment target:** existing GitHub Actions → GitHub Pages workflow.
+**Deployment result**
 
-The Phase 08 commit is prepared after the final build/test pass. This report must not be
-read as claiming a successful GitHub Actions run until the actual run has completed.
-The deployment result and live URL are appended in the final delivery message; the
-existing workflow remains `.github/workflows/deploy.yml`.
-
-Expected live topic URL:
+- Commit: `7acf784` — “Phase 08: add sourced Silk Road network and topic page”
+- Workflow run: `47402308678`
+- Conclusion: **success** (build and deploy)
+- Live topic URL:
 
 ```text
 https://tina0116hub.github.io/atlas-of-cultural-connections/silk-road
 ```
+
+Live verification after deployment: 6 key nodes, 10 documented links, 8 object previews,
+5 source cards and 6 cross-module links rendered; 0 console errors, 0 failed requests, no
+horizontal overflow at 1440 px or 390 px. Home and Explore both point to `/silk-road`.
+
+The build and deploy jobs both succeeded; this report does not rely only on the local
+build.
 
 ---
 
@@ -249,7 +254,7 @@ https://tina0116hub.github.io/atlas-of-cultural-connections/silk-road
 - **No `TRADED` or `INFLUENCED` relation.** The sources did not provide a specific object
   transaction or a defensible causal claim, so none was manufactured.
 - **No human review.** All new records remain machine-checked.
-- **17 places lack coordinates.** This is a pre-existing gap plus the new nodes.
+- **22 places lack coordinates.** This is a pre-existing gap plus the six new nodes.
 - **The 13 candidates remain staging.** No exchange edge was added to Connections.
 
 ---

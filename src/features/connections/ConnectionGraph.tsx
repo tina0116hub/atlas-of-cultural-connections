@@ -249,6 +249,34 @@ export const ConnectionGraph = forwardRef<GraphHandle, ConnectionGraphProps>(
       syncRef.current();
     }, [props.visibleNodes, props.visibleEdges, props.selectedNodeId, props.selectedEdgeId]);
 
+    // A restrained pulse only on the selected relation(s). Unrelated edges are
+    // already dimmed by applyState; this is a focus cue, not a whole-canvas
+    // animation. Skipped for reduced motion and narrow/mobile viewports.
+    useEffect(() => {
+      const cy = cyRef.current;
+      if (!cy || status !== 'ready') return;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || window.innerWidth < 720) {
+        return;
+      }
+
+      let frame = 0;
+      let last = 0;
+      const tick = (now: number) => {
+        if (now - last > 90) {
+          const pulse = (Math.sin(now / 850) + 1) / 2;
+          cy.edges('.is-focus').style('opacity', 0.72 + pulse * 0.28);
+          last = now;
+        }
+        frame = requestAnimationFrame(tick);
+      };
+      frame = requestAnimationFrame(tick);
+
+      return () => {
+        cancelAnimationFrame(frame);
+        cy.edges().removeStyle('opacity');
+      };
+    }, [props.selectedNodeId, props.selectedEdgeId, status]);
+
     return (
       <div className={styles.wrap}>
         <div

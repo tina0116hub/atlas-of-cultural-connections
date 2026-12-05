@@ -148,7 +148,7 @@ export function SilkRoadPage() {
       {error ? <div className="container"><p className={styles.error}>{error}</p></div> : null}
 
       <main className={`container ${styles.main}`}>
-        <section className={styles.section} aria-labelledby="nodes-title">
+        <section data-reveal className={styles.section} aria-labelledby="nodes-title">
           <div className={styles.sectionHead}>
             <div>
               <p className="eyebrow">01 · Key nodes</p>
@@ -192,7 +192,7 @@ export function SilkRoadPage() {
           </div>
         </section>
 
-        <section className={styles.section} aria-labelledby="network-title">
+        <section data-reveal className={styles.section} aria-labelledby="network-title">
           <div className={styles.sectionHead}>
             <div>
               <p className="eyebrow">02 · Exchange network</p>
@@ -232,7 +232,7 @@ export function SilkRoadPage() {
           </div>
         </section>
 
-        <section className={styles.split} aria-labelledby="timeline-title">
+        <section data-reveal className={styles.split} aria-labelledby="timeline-title">
           <div>
             <div className={styles.sectionHead}>
               <div>
@@ -263,7 +263,7 @@ export function SilkRoadPage() {
           </aside>
         </section>
 
-        <section className={styles.section} aria-labelledby="objects-title">
+        <section data-reveal className={styles.section} aria-labelledby="objects-title">
           <div className={styles.sectionHead}>
             <div>
               <p className="eyebrow">05 · Objects and cultural evidence</p>
@@ -297,7 +297,7 @@ export function SilkRoadPage() {
           </ul>
         </section>
 
-        <section className={styles.sources} aria-labelledby="sources-title">
+        <section data-reveal className={styles.sources} aria-labelledby="sources-title">
           <div className={styles.sectionHead}>
             <div>
               <p className="eyebrow">06 · Sources and method</p>
@@ -326,7 +326,7 @@ export function SilkRoadPage() {
           </ul>
         </section>
 
-        <section className={styles.crossLinks} aria-labelledby="cross-title">
+        <section data-reveal className={styles.crossLinks} aria-labelledby="cross-title">
           <p className="eyebrow">07 · Continue</p>
           <h2 id="cross-title">Follow the network into the atlas</h2>
           <div>

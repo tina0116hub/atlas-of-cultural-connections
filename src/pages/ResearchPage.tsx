@@ -251,7 +251,7 @@ export function ResearchPage() {
       </nav>
 
       <main className={`container ${styles.main}`}>
-        <section className={styles.intro}>
+        <section data-reveal className={styles.intro}>
           <p className="eyebrow eyebrow--accent">Research, not a finished atlas</p>
           <h2 className={styles.introTitle}>
             The movement of materials is not the same as a documented route.
@@ -270,7 +270,7 @@ export function ResearchPage() {
           </div>
         </section>
 
-        <section id="research-map" className={styles.researchMap} aria-labelledby="research-map-title">
+        <section data-reveal id="research-map" className={styles.researchMap} aria-labelledby="research-map-title">
           <div className={styles.researchMapHead}>
             <p className="eyebrow eyebrow--accent">Use the research</p>
             <h2 id="research-map-title" className={styles.introTitle}>
@@ -315,7 +315,7 @@ export function ResearchPage() {
           </div>
         </section>
 
-        <section id="paper" className={styles.theme} aria-labelledby="paper-title">
+        <section data-reveal id="paper" className={styles.theme} aria-labelledby="paper-title">
           <div className={styles.themeHead}>
             <p className="eyebrow eyebrow--accent">Theme 01 · Paper</p>
             <h2 id="paper-title" className={styles.themeTitle}>
@@ -440,7 +440,7 @@ export function ResearchPage() {
           </div>
         </section>
 
-        <section id="tea" className={styles.theme} aria-labelledby="tea-title">
+        <section data-reveal id="tea" className={styles.theme} aria-labelledby="tea-title">
           <div className={styles.themeHead}>
             <p className="eyebrow eyebrow--accent">Theme 02 · Tea</p>
             <h2 id="tea-title" className={styles.themeTitle}>
@@ -562,7 +562,7 @@ export function ResearchPage() {
           </div>
         </section>
 
-        <section id="method" className={styles.method} aria-labelledby="method-title">
+        <section data-reveal id="method" className={styles.method} aria-labelledby="method-title">
           <p className="eyebrow eyebrow--accent">Method &amp; limits</p>
           <h2 id="method-title" className={styles.methodTitle}>
             What this page is — and is not

@@ -240,7 +240,7 @@ export function ConnectionsPage() {
   return (
     <div className={styles.page}>
       <div className="container container--wide">
-        <header className={styles.header}>
+        <header data-reveal className={styles.header}>
           <div className={styles.headerTop}>
             <div>
               <p className="eyebrow eyebrow--accent">Module 03 · Connections</p>
@@ -301,7 +301,7 @@ export function ConnectionsPage() {
           ) : null}
         </header>
 
-        <div className={styles.workspace}>
+        <div data-reveal className={styles.workspace}>
           <div className={styles.railColumn}>
             <button
               type="button"
@@ -440,7 +440,7 @@ export function ConnectionsPage() {
               : 'No selection'}
         </p>
 
-        <section className={styles.guide} aria-labelledby="graph-guide">
+        <section data-reveal className={styles.guide} aria-labelledby="graph-guide">
           <h2 id="graph-guide" className={styles.guideTitle}>
             Reading the graph
           </h2>

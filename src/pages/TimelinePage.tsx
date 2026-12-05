@@ -1,5 +1,6 @@
 import { ArrowUpRight, Search } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
+import type { CSSProperties } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { loadEntities } from '../data/loadDataset';
 import { regionName } from '../data/topics';
@@ -121,13 +122,13 @@ export function TimelinePage() {
 
         {error ? <p className={styles.error}>{error}</p> : null}
 
-        <div className={styles.summary}>
+        <div data-reveal className={styles.summary}>
           <div><strong>{dated.length}</strong><span>dated records</span></div>
           <div><strong>{undated.length}</strong><span>without a usable date</span></div>
           <div><strong>{groups.length}</strong><span>century bands</span></div>
         </div>
 
-        <section className={styles.controls} aria-label="Filter timeline">
+        <section data-reveal className={styles.controls} aria-label="Filter timeline">
           <label className={styles.search}>
             <Search size={15} strokeWidth={1.6} aria-hidden="true" />
             <span className={styles.srOnly}>Search dated records</span>
@@ -162,8 +163,13 @@ export function TimelinePage() {
             {visibleGroups.length === 0 ? (
               <p className={styles.empty}>No dated records match these filters.</p>
             ) : null}
-            {visibleGroups.map((group) => (
-              <article key={group.year} className={styles.group}>
+            {visibleGroups.map((group, groupIndex) => (
+              <article
+                key={group.year}
+                data-reveal
+                className={styles.group}
+                style={{ '--reveal-delay': `${Math.min(groupIndex, 8) * 55}ms` } as CSSProperties}
+              >
                 <div className={styles.groupHead}>
                   <p className={styles.groupLabel}>{centuryTitle(group.year)}</p>
                   <p>{group.list.length} {group.list.length === 1 ? 'record' : 'records'}</p>
@@ -182,7 +188,7 @@ export function TimelinePage() {
               </article>
             ))}
 
-            <section className={styles.unknown} aria-labelledby="unknown-title">
+            <section data-reveal className={styles.unknown} aria-labelledby="unknown-title">
               <div className={styles.groupHead}>
                 <p className={styles.groupLabel} id="unknown-title">Date not established</p>
                 <p>{filteredUndated.length} records</p>
@@ -202,7 +208,7 @@ export function TimelinePage() {
             </section>
           </section>
 
-          <aside className={styles.detail} aria-label="Selected record">
+          <aside data-reveal className={styles.detail} aria-label="Selected record">
             {selected ? (
               <>
                 <p className={styles.detailKicker}>{selected.entity_type} · {selected.editorial_region?.region ? regionName(selected.editorial_region.region) : 'unclassified'}</p>

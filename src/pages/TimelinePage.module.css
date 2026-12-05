@@ -412,3 +412,45 @@
     padding-left: 0.8rem;
   }
 }
+
+
+/* The century rail draws itself once; individual groups reveal as they enter. */
+.timeline {
+  isolation: isolate;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 -1px;
+  width: 1px;
+  background: linear-gradient(180deg, var(--color-accent), var(--color-line-strong) 65%, transparent);
+  transform-origin: top;
+  animation: timeline-draw 1.4s var(--ease-out) both;
+  pointer-events: none;
+}
+
+.group {
+  border-radius: var(--radius-sm);
+}
+
+.groupHead {
+  scroll-margin-top: 6rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .timeline::before {
+    animation: none;
+  }
+}
+
+@keyframes timeline-draw {
+  from {
+    transform: scaleY(0);
+    opacity: 0;
+  }
+  to {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}

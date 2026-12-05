@@ -732,3 +732,41 @@
     border-right: 0;
   }
 }
+
+
+/* The hero text arrives once, in a single restrained sequence. */
+.heroKicker {
+  animation: hero-rise 720ms var(--ease-out) 80ms both;
+}
+
+.title {
+  animation: hero-rise 920ms var(--ease-out) 150ms both;
+}
+
+.heroLead {
+  animation: hero-rise 820ms var(--ease-out) 300ms both;
+}
+
+.heroFacts {
+  animation: hero-rise 820ms var(--ease-out) 420ms both;
+}
+
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 1rem, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .heroKicker,
+  .title,
+  .heroLead,
+  .heroFacts {
+    animation: none;
+  }
+}

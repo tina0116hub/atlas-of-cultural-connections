@@ -123,7 +123,7 @@ export function HomePage() {
         </div>
       </section>
 
-      <section className={styles.premise} aria-labelledby="premise-heading">
+      <section data-reveal className={styles.premise} aria-labelledby="premise-heading">
         <div className={`container ${styles.premiseGrid}`}>
           <div className={styles.premiseLeft}>
             <p className="eyebrow">The premise</p>
@@ -153,7 +153,7 @@ export function HomePage() {
         </div>
       </section>
 
-      <section className={styles.portalsSection} aria-labelledby="portals-heading">
+      <section data-reveal className={styles.portalsSection} aria-labelledby="portals-heading">
         <div className="container container--wide">
           <div className={styles.sectionHead}>
             <div>
@@ -204,7 +204,7 @@ export function HomePage() {
         </div>
       </section>
 
-      <section className={styles.themeSection} aria-labelledby="themes-heading">
+      <section data-reveal className={styles.themeSection} aria-labelledby="themes-heading">
         <div className="container">
           <div className={styles.sectionHead}>
             <div>
@@ -235,7 +235,7 @@ export function HomePage() {
         </div>
       </section>
 
-      <section className={styles.typesSection} aria-labelledby="types-heading">
+      <section data-reveal className={styles.typesSection} aria-labelledby="types-heading">
         <div className="container">
           <div className={styles.sectionHead}>
             <div>
@@ -264,7 +264,7 @@ export function HomePage() {
         </div>
       </section>
 
-      <section className={styles.evidenceSection} aria-labelledby="evidence-heading">
+      <section data-reveal className={styles.evidenceSection} aria-labelledby="evidence-heading">
         <div className={`container ${styles.evidenceGrid}`}>
           <div>
             <p className="eyebrow">Evidence</p>
@@ -295,7 +295,7 @@ export function HomePage() {
         </div>
       </section>
 
-      <section className={styles.closing}>
+      <section data-reveal className={styles.closing}>
         <div className={`container ${styles.closingInner}`}>
           <p className="eyebrow">Status</p>
           <h2 className={styles.closingTitle}>A machine-checked pilot, not a finished atlas.</h2>

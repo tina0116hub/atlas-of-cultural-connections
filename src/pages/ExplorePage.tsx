@@ -166,7 +166,7 @@ export function ExplorePage() {
           </aside>
         </header>
 
-        <section className={styles.browse} aria-labelledby="browse-title">
+        <section data-reveal className={styles.browse} aria-labelledby="browse-title">
           <div className={styles.sectionHead}>
             <h2 id="browse-title">Browse the pilot</h2>
             <span>{browseEntities.length} records match. Open a record for its sources and relations.</span>
@@ -238,7 +238,7 @@ export function ExplorePage() {
           </Link>
         </section>
 
-        <section aria-labelledby="topics-title">
+        <section data-reveal aria-labelledby="topics-title">
           <div className={styles.sectionHead}>
             <h2 id="topics-title">Topics</h2>
             <span>
@@ -265,7 +265,7 @@ export function ExplorePage() {
           </div>
         </section>
 
-        <section className={styles.columns} aria-labelledby="regions-title">
+        <section data-reveal className={styles.columns} aria-labelledby="regions-title">
           <div>
             <div className={styles.sectionHead}>
               <h2 id="regions-title">Regions in the pilot</h2>
@@ -310,7 +310,7 @@ export function ExplorePage() {
           </div>
         </section>
 
-        <section className={styles.note}>
+        <section data-reveal className={styles.note}>
           <h2>How to read this pilot</h2>
           <p>
             The pilot records come from The Metropolitan Museum of Art&apos;s public collection

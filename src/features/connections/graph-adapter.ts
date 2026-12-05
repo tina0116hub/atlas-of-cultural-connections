@@ -203,6 +203,8 @@ export function buildStyle(palette: GraphPalette): StylesheetJson {
         'text-opacity': 0,
         'min-zoomed-font-size': 7,
         'overlay-opacity': 0,
+        'transition-property': 'opacity, width, line-color',
+        'transition-duration': 220,
       },
     },
     ...evidenceEntries.map(([evidence, visual]) => ({

@@ -1,5 +1,6 @@
 import { ArrowUpRight, Search } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
+import type { CSSProperties } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { SafeImage } from '../components/media/SafeImage';
 import { loadEntities } from '../data/loadDataset';
@@ -142,7 +143,7 @@ export function MuseumPage() {
         {error ? <p className={styles.error}>{error}</p> : null}
 
         {selected ? (
-          <section className={styles.feature} aria-label="Selected object">
+          <section key={selected.id} data-reveal className={styles.feature} aria-label="Selected object">
             <div className={styles.featureImage}>
               <SafeImage
                 src={selected.media[0]?.url}
@@ -187,7 +188,7 @@ export function MuseumPage() {
           <p className={styles.empty}>No image-bearing records are available.</p>
         )}
 
-        <section className={styles.controls} aria-label="Filter museum objects">
+        <section data-reveal className={styles.controls} aria-label="Filter museum objects">
           <label className={styles.search}>
             <Search size={15} strokeWidth={1.6} aria-hidden="true" />
             <span className={styles.srOnly}>Search the museum</span>
@@ -218,7 +219,7 @@ export function MuseumPage() {
           <span className={styles.count}>{filtered.length} of {illustrated.length} illustrated</span>
         </section>
 
-        <section className={styles.curated} aria-labelledby="curated-title">
+        <section data-reveal className={styles.curated} aria-labelledby="curated-title">
           <div className={styles.sectionHead}>
             <h2 id="curated-title">Curated paths through the collection</h2>
             <p>
@@ -256,7 +257,7 @@ export function MuseumPage() {
           </div>
         </section>
 
-        <section aria-labelledby="museum-grid-title">
+        <section data-reveal aria-labelledby="museum-grid-title">
           <div className={styles.sectionHead}>
             <h2 id="museum-grid-title">Objects with an open image</h2>
             <p>Each card links to its full record and its source licence. The image may be cropped here; the record shows the original.</p>
@@ -265,8 +266,13 @@ export function MuseumPage() {
             <p className={styles.empty}>No objects match these filters. Clear a filter or search for a different term.</p>
           ) : (
             <ul className={styles.grid}>
-              {filtered.map((entity) => (
-                <li key={entity.id} data-selected={entity.id === selected?.id}>
+              {filtered.map((entity, index) => (
+                <li
+                  key={entity.id}
+                  data-reveal
+                  data-selected={entity.id === selected?.id}
+                  style={{ '--reveal-delay': `${Math.min(index, 9) * 45}ms` } as CSSProperties}
+                >
                   <button type="button" className={styles.card} onClick={() => choose(entity.id)}>
                     <span className={styles.cardImage}>
                       <SafeImage
@@ -289,7 +295,7 @@ export function MuseumPage() {
           )}
         </section>
 
-        <section className={styles.note}>
+        <section data-reveal className={styles.note}>
           <p className="eyebrow eyebrow--accent">Reading the museum</p>
           <p>
             These objects are <strong>collection records</strong>. Their images, dates, materials and

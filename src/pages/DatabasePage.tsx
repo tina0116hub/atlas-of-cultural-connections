@@ -254,7 +254,7 @@ export function DatabasePage() {
           {manifest?.counts.collections ?? 0} curated collections
         </p>
 
-        <div className={styles.filters}>
+        <div data-reveal className={styles.filters}>
           <label className={styles.search}>
             <Search size={15} strokeWidth={1.7} aria-hidden="true" />
             <input
@@ -321,7 +321,7 @@ export function DatabasePage() {
           {error ? ` · ${error}` : ''}
         </p>
 
-        <div className={styles.workspace}>
+        <div data-reveal className={styles.workspace}>
           <ul className={styles.list}>
             {groups.map((group) =>
               group.members.length === 1 ? (

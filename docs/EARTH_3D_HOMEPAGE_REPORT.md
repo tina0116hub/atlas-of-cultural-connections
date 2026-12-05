@@ -164,9 +164,14 @@ viewport without clipping.
 
 The 3D upgrade is a code and asset change only; no data was modified.
 
-Deployment uses the existing GitHub Actions → GitHub Pages workflow. The final commit and
-Actions run are reported in the delivery message after the workflow completes; local build
-success is not represented as deployed success until the action passes.
+Deployment uses the existing GitHub Actions → GitHub Pages workflow:
+
+- Commit: `36f01d8` — “Add interactive Three.js Earth homepage”
+- Actions run: `47489346166`
+- Build: **success**
+- Deploy: **success**
+- Live topic/homepage verified with a WebGL browser: `canvas=true`,
+  `data-status="live"`, no console errors and no failed texture requests.
 
 **Live URL:** https://tina0116hub.github.io/atlas-of-cultural-connections/
 

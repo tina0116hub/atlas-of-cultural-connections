@@ -770,3 +770,85 @@
     animation: none;
   }
 }
+
+
+/* ---- Interactive Earth hero composition -------------------------------- */
+
+.heroInner {
+  max-width: min(100%, 60rem);
+  pointer-events: none;
+}
+
+.heroInner a,
+.heroInner button {
+  pointer-events: auto;
+}
+
+.heroTop,
+.heroBottom {
+  max-width: 51rem;
+}
+
+.title {
+  max-width: 54rem;
+}
+
+.titleLine {
+  font-size: clamp(3.4rem, 7vw, 7.4rem);
+}
+
+.heroBottom {
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+  max-width: 44rem;
+}
+
+.heroFacts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-3);
+  padding: 0.85rem 0 0;
+  border-top: 1px solid var(--color-line);
+  border-left: 0;
+}
+
+.heroFacts dt {
+  margin-bottom: 0.2rem;
+}
+
+@media (max-width: 760px) {
+  .hero {
+    min-height: 0;
+    flex-direction: column;
+  }
+
+  .heroInner {
+    max-width: 100%;
+    padding-top: var(--space-4);
+  }
+
+  .heroTop,
+  .heroBottom {
+    max-width: 100%;
+  }
+
+  .titleLine {
+    font-size: clamp(2.45rem, 10.4vw, 4.6rem);
+  }
+
+  .heroFacts {
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
+  }
+
+  .heroFacts > div {
+    display: grid;
+    grid-template-columns: 7rem minmax(0, 1fr);
+    gap: 0.6rem;
+    align-items: baseline;
+  }
+
+  .heroFacts dt {
+    margin: 0;
+  }
+}

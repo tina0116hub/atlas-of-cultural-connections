@@ -29,8 +29,9 @@ export default defineConfig({
     assetsDir: 'assets',
     sourcemap: false,
     target: 'es2022',
-    // Large visualisation bundles are code-split per module in a later phase.
-    chunkSizeWarningLimit: 700,
+    // Cytoscape and Three.js are deliberately lazy-loaded. Three's standalone
+    // Earth chunk is ~705 kB minified but never enters the initial page bundle.
+    chunkSizeWarningLimit: 800,
   },
   server: {
     port: 5173,

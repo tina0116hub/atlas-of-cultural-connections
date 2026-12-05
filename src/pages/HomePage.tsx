@@ -2,7 +2,7 @@ import { ArrowRight, ArrowUpRight, Compass, Landmark, Network } from 'lucide-rea
 import type { ComponentType } from 'react';
 import { Link } from 'react-router-dom';
 import { SITE } from '../app/site-config';
-import { WorldMapBackdrop } from '../components/maps/WorldMapBackdrop';
+import { InteractiveEarth } from '../components/earth/InteractiveEarth';
 import { TOPICS } from '../data/topics';
 import { useAtlasManifest } from '../hooks/useAtlasManifest';
 import { ENTITY_TYPE_DEFINITIONS, ENTITY_TYPES, EVIDENCE_STATUSES } from '../types';
@@ -62,7 +62,7 @@ export function HomePage() {
   return (
     <>
       <section className={styles.hero}>
-        <WorldMapBackdrop />
+        <InteractiveEarth />
 
         <div className={`container container--wide ${styles.heroInner}`}>
           <div className={styles.heroTop}>

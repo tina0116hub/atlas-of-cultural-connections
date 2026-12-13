@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 147007,
+    "title": "Winged Beast (Tomb Figure)",
+    "main_reference_number": "1997.337",
+    "date_start": -200,
+    "date_end": -101,
+    "date_display": "Western Han dynasty (206 B.C.–9 A.D.)",
+    "artist_display": "China",
+    "place_of_origin": "China",
+    "description": null,
+    "medium_display": "Gray earthenware, slip-coated with polychrome pigments",
+    "credit_line": "Gift of Stanley Herzman in memory of Gladys Wolfson Herzman; Avery Brundage, Louise Lutz and Russell Tyson Endowments",
+    "is_public_domain": true,
+    "department_title": "Arts of Asia",
+    "classification_title": "earthenware",
+    "image_id": "e4dc27a9-ea6c-0a72-def0-507245f1e44c"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

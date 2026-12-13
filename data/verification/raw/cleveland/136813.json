@@ -1,0 +1,544 @@
+{
+  "data": {
+    "id": 136813,
+    "accession_number": "1961.31",
+    "share_license_status": "CC0",
+    "tombstone": "Head Fragment, c. 900–300 BCE. Mesoamerica, Mexico, Olmec. Jadeite; overall: 7.4 x 6.2 x 5 cm (2 15/16 x 2 7/16 x 1 15/16 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1961.31",
+    "current_location": "233 Mesoamerican and Intermediate Region",
+    "title": "Head Fragment",
+    "creation_date": "c. 900–300 BCE",
+    "creation_date_earliest": -900,
+    "creation_date_latest": -300,
+    "artists_tags": [],
+    "culture": [
+      "Mesoamerica, Mexico, Olmec"
+    ],
+    "technique": "jadeite",
+    "support_materials": [],
+    "department": "Art of the Americas",
+    "collection": "AA - Mesoamerica",
+    "type": "Jade",
+    "measurements": "Overall: 7.4 x 6.2 x 5 cm (2 15/16 x 2 7/16 x 1 15/16 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.074,
+        "height_inch": 2,
+        "height_inch_fraction": 0.9375,
+        "width": 0.062,
+        "width_inch": 2,
+        "width_inch_fraction": 0.4375,
+        "depth": 0.05,
+        "depth_inch": 1,
+        "depth_inch_fraction": 0.9375
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 302039,
+          "title": "Year in Review (1961)",
+          "description": "<i>Year in Review (1961)</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 1-26, 1961).",
+          "opening_date": "1961-11-01T05:00:00"
+        },
+        {
+          "id": 311444,
+          "title": "Object Lessons: Cleveland Creates an Art Museum",
+          "description": "<i>Object Lessons: Cleveland Creates an Art Museum</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 7-September 8, 1991).",
+          "opening_date": "1991-06-07T04:00:00"
+        },
+        {
+          "id": 398482,
+          "title": "The Art of the Olmec Civilization",
+          "description": "<i>The Art of the Olmec Civilization</i>. National Gallery of Art (organizer) (June 30-October 20, 1996).",
+          "opening_date": "1996-06-30T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>Pre-Columbian Art: The Native Art of America Before the Conquest</em>, The Society of the Four Arts, Palm Beach, FL (January 10–February 1,1953).",
+          "opening_date": "1953-01-10T05:00:00Z"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "(John Wise, New York, NY, sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": null,
+        "date": "?-1961",
+        "sortorder": 1
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "1961-",
+        "sortorder": 2
+      }
+    ],
+    "find_spot": null,
+    "related_works": [
+      {
+        "id": 137109,
+        "description": "Drawing of Olmec Jade Head, 1930–57. Miguel Covarrubias (Mexican, 1904–1957). Pen and ink over graphite; image: 7.2 x 4.2 cm (2 13/16 x 1 5/8 in.); sheet: 9.9 x 10.7 cm (3 7/8 x 4 3/16 in.). The Cleveland Museum of Art, Gift of John Wise, 1961.77",
+        "relationship": null
+      },
+      {
+        "id": 137110,
+        "description": "Drawing of Olmec Jade Head, mid-1900s. Miguel Covarrubias (Mexican, 1904–1957). Pen and ink over graphite; image: 14.8 x 6.5 cm (5 13/16 x 2 9/16 in.); sheet: 16.9 x 8.4 cm (6 5/8 x 3 5/16 in.). The Cleveland Museum of Art, Gift of John Wise, 1961.78",
+        "relationship": null
+      }
+    ],
+    "former_accession_numbers": [],
+    "did_you_know": "In ancient Mesoamerica, jade was more valuable than gold.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "This sensual head fragment may come from a seated or standing figure like those shown nearby, though much larger. The carving is exceptionally fine, from the slight under-eye puffiness to the delineation of the fleshy lips and the teeth. The profile face of supernatural being is incised just in front of each ear, perhaps indicating that the subject had special power.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60759174"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1961.31-head-fragment"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Society of the Four Arts (Palm Beach, Fla.), and Gordon F. Ekholm. Pre-Columbian Art, the Native Art of America Before the Conquest: Jan. 10-Feb. 1, 1953. Palm Beach: Society of the Four Arts, 1952.",
+        "page_number": "Cat. No. 9",
+        "url": null
+      },
+      {
+        "citation": "Hawley, Henry H. \"An Olmec Jade Head.\" <em>The Bulletin of the Cleveland Museum of Art</em> 48, no. 8 (1961).",
+        "page_number": "pp. 212-215",
+        "url": "https://www.jstor.org/stable/25142469"
+      },
+      {
+        "citation": "Lee, Sherman E. \"Year in Review 1961.\" <em>The Bulletin of the Cleveland Museum of Art</em> 48, no. 9 (1961).",
+        "page_number": "p. 238, no. 16",
+        "url": "https://www.jstor.org/stable/25142473"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 290",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n314"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 290",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n314"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 393",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n413"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art</em>. Cleveland, OH: The Cleveland Museum of Art, 1991.",
+        "page_number": "Reproduced: p. 6",
+        "url": "https://archive.org/details/CMAHandbook1991/page/n21"
+      },
+      {
+        "citation": "Benson, Elizabeth P., Beatriz de la Fuente, and Marcia Castro-Leal Espino. <em>Olmec Art of Ancient Mexico</em>. Washington, D.C.: National Gallery of Art, 1996.",
+        "page_number": "p. 221, Cat. No. 59",
+        "url": null
+      },
+      {
+        "citation": "Bergh, Susan E. \"'The Art of Those Who Lived Here Before the White Man Came': Collecting the Ancient Americas at the Cleveland Museum of Art.\" In <em>Collecting the “Other Americas”: Ancient Americas Collections in American Art Museums, </em>edited by Victoria I. Lyall, and Ellen Hoobler, 67- 82. Denver, Colorado: Mayer Center for Ancient and Latin American Art at the Denver Art Museum, 2025.",
+        "page_number": "Mentioned and reproduced: p. 75-76, fig. 14",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1961.31",
+    "images": {
+      "annotation": "2025 Photography, Remastered 2026",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_web.jpg",
+        "width": "900",
+        "height": "858",
+        "filesize": "116921",
+        "filename": "1961.31_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_print.jpg",
+        "width": "3400",
+        "height": "3242",
+        "filesize": "1151415",
+        "filename": "1961.31_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_full.tif",
+        "width": "8098",
+        "height": "7721",
+        "filesize": "187601452",
+        "filename": "1961.31_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt0_web.jpg",
+          "width": "872",
+          "height": "900",
+          "filesize": "114335"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt0_print.jpg",
+          "width": "3296",
+          "height": "3400",
+          "filesize": "1136944"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt0_full.tif",
+          "width": "8098",
+          "height": "8354",
+          "filesize": "202979392"
+        },
+        "date_created": "2025-01-24T16:59:09",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt1_web.jpg",
+          "width": "875",
+          "height": "900",
+          "filesize": "113405"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt1_print.jpg",
+          "width": "3305",
+          "height": "3400",
+          "filesize": "1132339"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt1_full.tif",
+          "width": "8098",
+          "height": "8331",
+          "filesize": "202420672"
+        },
+        "date_created": "2025-01-24T17:02:14",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt2_web.jpg",
+          "width": "869",
+          "height": "900",
+          "filesize": "113987"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt2_print.jpg",
+          "width": "3281",
+          "height": "3400",
+          "filesize": "1136452"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt2_full.tif",
+          "width": "8098",
+          "height": "8392",
+          "filesize": "203902612"
+        },
+        "date_created": "2025-01-24T17:07:40",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt3_web.jpg",
+          "width": "872",
+          "height": "900",
+          "filesize": "108892"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt3_print.jpg",
+          "width": "3296",
+          "height": "3400",
+          "filesize": "1093880"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt3_full.tif",
+          "width": "8098",
+          "height": "8353",
+          "filesize": "202954832"
+        },
+        "date_created": "2025-01-24T17:17:00",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt4_web.jpg",
+          "width": "870",
+          "height": "900",
+          "filesize": "106738"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt4_print.jpg",
+          "width": "3285",
+          "height": "3400",
+          "filesize": "1051308"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt4_full.tif",
+          "width": "8098",
+          "height": "8382",
+          "filesize": "203659396"
+        },
+        "date_created": "2025-01-24T17:22:45",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt5_web.jpg",
+          "width": "871",
+          "height": "900",
+          "filesize": "108168"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt5_print.jpg",
+          "width": "3290",
+          "height": "3400",
+          "filesize": "1143269"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt5_full.tif",
+          "width": "8098",
+          "height": "8368",
+          "filesize": "203319132"
+        },
+        "date_created": "2025-01-24T17:26:24",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt6_web.jpg",
+          "width": "900",
+          "height": "750",
+          "filesize": "105923"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt6_print.jpg",
+          "width": "3400",
+          "height": "2832",
+          "filesize": "1053926"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt6_full.tif",
+          "width": "8098",
+          "height": "6744",
+          "filesize": "163865660"
+        },
+        "date_created": "2025-01-24T17:58:58",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt7_web.jpg",
+          "width": "900",
+          "height": "755",
+          "filesize": "91787"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt7_print.jpg",
+          "width": "3400",
+          "height": "2854",
+          "filesize": "876467"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt7_full.tif",
+          "width": "8098",
+          "height": "6797",
+          "filesize": "165153108"
+        },
+        "date_created": "2025-01-24T18:04:49",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt8_web.jpg",
+          "width": "898",
+          "height": "893",
+          "filesize": "366375"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt8_print.jpg",
+          "width": "3400",
+          "height": "3381",
+          "filesize": "6084665"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt8_full.tif",
+          "width": "3455",
+          "height": "3436",
+          "filesize": "35652292"
+        },
+        "date_created": "2011-10-12T18:10:39",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt9_web.jpg",
+          "width": "955",
+          "height": "893",
+          "filesize": "382331"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt9_print.jpg",
+          "width": "3400",
+          "height": "3178",
+          "filesize": "5766809"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt9_full.tif",
+          "width": "3673",
+          "height": "3434",
+          "filesize": "37872116"
+        },
+        "date_created": "2011-10-12T18:24:00",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt10_web.jpg",
+          "width": "863",
+          "height": "893",
+          "filesize": "369120"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt10_print.jpg",
+          "width": "3284",
+          "height": "3400",
+          "filesize": "6319528"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt10_full.tif",
+          "width": "3253",
+          "height": "3367",
+          "filesize": "32893448"
+        },
+        "date_created": "2011-10-12T18:32:46",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt11_web.jpg",
+          "width": "900",
+          "height": "893",
+          "filesize": "355640"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt11_print.jpg",
+          "width": "3400",
+          "height": "3372",
+          "filesize": "6176124"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt11_full.tif",
+          "width": "3566",
+          "height": "3537",
+          "filesize": "37870256"
+        },
+        "date_created": "2011-10-12T18:41:49",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt12_web.jpg",
+          "width": "872",
+          "height": "893",
+          "filesize": "365230"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt12_print.jpg",
+          "width": "3319",
+          "height": "3400",
+          "filesize": "6287297"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt12_full.tif",
+          "width": "3223",
+          "height": "3301",
+          "filesize": "31947844"
+        },
+        "date_created": "2011-10-12T18:45:05",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt13_web.jpg",
+          "width": "871",
+          "height": "893",
+          "filesize": "376821"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt13_print.jpg",
+          "width": "3318",
+          "height": "3400",
+          "filesize": "6494568"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt13_full.tif",
+          "width": "3154",
+          "height": "3231",
+          "filesize": "30606468"
+        },
+        "date_created": "2011-10-12T18:48:00",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt14_web.jpg",
+          "width": "731",
+          "height": "893",
+          "filesize": "352894"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt14_print.jpg",
+          "width": "1536",
+          "height": "1876",
+          "filesize": "1626564"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.31/1961.31_alt14_full.tif",
+          "width": "1536",
+          "height": "1876",
+          "filesize": "8647796"
+        },
+        "annotation": ""
+      }
+    ],
+    "creditline": "Purchase from the J. H. Wade Fund",
+    "image_credit": null,
+    "sketchfab_id": "dfdf78ec92d84112837590f1c1da7eb4",
+    "sketchfab_url": "https://sketchfab.com/models/dfdf78ec92d84112837590f1c1da7eb4",
+    "models": {
+      "mobile": {
+        "url": "https://3d.clevelandart.org/1961.31/mobile/1961.31.glb",
+        "sha256": "9b7294a4380a2eb9224476dd721c600966a7d1fa7c55ac694e12116d7752057d",
+        "updated_at": "2026-11-18T21:41:25"
+      }
+    },
+    "gallery_donor_text": null,
+    "athena_id": 136813,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1961-02-20T00:00:00",
+    "sortable_date": -900,
+    "date_added_to_oa": null,
+    "date_text": "c. 900–300 BCE",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": true,
+    "updated_at": "2026-12-11 22:33:25.746000"
+  }
+}

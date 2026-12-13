@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 184326,
+    "title": "Plate",
+    "main_reference_number": "2004.723",
+    "date_start": 1866,
+    "date_end": 1875,
+    "date_display": "1866/75",
+    "artist_display": "Designed by Félix Bracquemond (French, 1833-1914) for François-Eugène Rousseau (French, 1827-1891)\nMade by Creil et Montereau Manufactory (French, founded 1797)",
+    "place_of_origin": "France",
+    "description": null,
+    "medium_display": "Tin-glazed earthenware, stenciled and enameled",
+    "credit_line": "Gift of Patricia and Martin Levy",
+    "is_public_domain": true,
+    "department_title": "Applied Arts of Europe",
+    "classification_title": "plate (general, dish)",
+    "image_id": "b96b2132-9e0b-2162-df68-32238aafc6ed"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

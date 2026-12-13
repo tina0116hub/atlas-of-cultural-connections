@@ -4,8 +4,7 @@ import type { AtlasEntity, AtlasRelation, LocalizedText, MediaReference } from '
 export type ArtifactRelationKind =
   | 'SAME_CIVILIZATION'
   | 'SAME_MUSEUM'
-  | 'SAME_OBJECT_TYPE'
-  | 'SAME_FUNCTION';
+  | 'SAME_OBJECT_TYPE';
 
 export interface RelationDefinition {
   readonly labelZh: string;
@@ -36,13 +35,6 @@ export const RELATION_DEFINITIONS: Readonly<Record<ArtifactRelationKind, Relatio
     descriptionZh: '依据馆藏名称的编辑分类；用于比较，不表示传播。',
     color: '#63b6a7',
     lineStyle: 'solid',
-  },
-  SAME_FUNCTION: {
-    labelZh: '同一功能',
-    labelEn: 'Same function',
-    descriptionZh: '依据器物类型的编辑功能分类；用于比较，不是历史证据。',
-    color: '#c78b5d',
-    lineStyle: 'dashed',
   },
 };
 
@@ -186,11 +178,7 @@ const CIVILIZATION_LABELS: Readonly<Record<string, TypeLabel>> = {
 const MUSEUM_LABELS: Readonly<Record<string, TypeLabel>> = {
   'org:metropolitan-museum-of-art': { zh: '大都会艺术博物馆', en: 'The Metropolitan Museum of Art' },
   'org:cleveland-museum-of-art': { zh: '克利夫兰艺术博物馆', en: 'Cleveland Museum of Art' },
-  'org:rijksmuseum': { zh: '荷兰国立博物馆', en: 'Rijksmuseum' },
   'org:art-institute-of-chicago': { zh: '芝加哥艺术博物馆', en: 'Art Institute of Chicago' },
-  'org:penn-museum': { zh: '宾夕法尼亚大学博物馆', en: 'Penn Museum' },
-  'org:university-of-washington': { zh: '华盛顿大学', en: 'University of Washington' },
-  'org:encyclopaedia-britannica': { zh: '《大英百科全书》', en: 'Encyclopaedia Britannica' },
 };
 
 export interface Artifact {
@@ -610,7 +598,7 @@ export function buildArtifactGraph(
       const rawThemes = entity.keywords
         .filter((keyword) => keyword.startsWith('topic:'))
         .map((keyword) => keyword.slice(6));
-      const coreKey = taxonomy?.civilization ?? null;
+      const coreKey = taxonomy?.civilization || taxonomy?.source_culture || null;
       const media: MediaReference | undefined = entity.media.find((item) => item.is_primary) ?? entity.media[0];
       const source = sourceOf(entity);
       const museumId = entity.repository?.organization_id ?? null;
@@ -628,17 +616,13 @@ export function buildArtifactGraph(
       );
       // Core-region records enter on their region evidence. AIC has no culture
       // field; it may enter only as a country/place record, never as a guessed
-      // civilization. The final display is capped at 800 below.
-      const countryOnlyAic = Boolean(
-        museumId === 'org:art-institute-of-chicago' && taxonomy?.source_geography,
-      );
+      // civilization. The first-version display cap is 1,000.
       const quality = Boolean(
         hasSourceContext &&
           media?.url &&
           source.url &&
           sourceType &&
-          entity.repository?.accession_number &&
-          (coreKey || countryOnlyAic),
+          entity.repository?.accession_number,
       );
       return {
         id: entity.id,
@@ -683,8 +667,8 @@ export function buildArtifactGraph(
     .filter((artifact) => artifact.quality)
     .filter((artifact, index, list) => list.findIndex((candidate) => candidate.id === artifact.id) === index);
 
-  // Keep the public graph within the agreed 500–800 quality envelope. Core
-  // regions first, then described AIC records, then the remaining AIC records.
+  // First-version scope: all 1,000 selected records are displayable. Ordering
+  // keeps core regions first, then described records, for a readable initial view.
   const orderedArtifacts = [...artifacts].sort((a, b) => {
     const core = Number(a.civilizationKey !== 'unknown') - Number(b.civilizationKey !== 'unknown');
     if (core !== 0) return -core;
@@ -692,7 +676,7 @@ export function buildArtifactGraph(
     if (described !== 0) return -described;
     return a.id.localeCompare(b.id);
   });
-  const displayedArtifacts = orderedArtifacts.slice(0, 800);
+  const displayedArtifacts = orderedArtifacts.slice(0, 1000);
   const artifactById = new Map(displayedArtifacts.map((artifact) => [artifact.id, artifact]));
   const relationKeys = new Set<string>();
   const relationList: ArtifactRelation[] = [];
@@ -744,21 +728,13 @@ export function buildArtifactGraph(
                 ? `馆藏文明归属均为「${label}」；代表边，仅表示同组，不表示历史传播。`
                 : kind === 'SAME_MUSEUM'
                   ? `同为「${label}」收藏；代表边，仅表示当前收藏机构相同。`
-                  : kind === 'SAME_OBJECT_TYPE'
-                    ? `器物类型均为「${label}」（依据馆藏名称的编辑分类）。`
-                    : kind === 'SAME_FUNCTION'
-                      ? `功能分类均为「${label}」（依据器物类型的编辑分类）。`
-                      : `共享主题「${label}」（来自馆藏主题标签）。`,
+                  : `器物类型均为「${label}」（依据馆藏名称的编辑分类）。`,
             basisEn:
               kind === 'SAME_CIVILIZATION'
                 ? `Same recorded cultural attribution; representative edge within a group of ${group.length}, not a claim of historical transmission.`
                 : kind === 'SAME_MUSEUM'
                   ? `Same current holding institution; representative edge within a group of ${group.length}.`
-                  : kind === 'SAME_OBJECT_TYPE'
-                    ? `Same object type from the editorial classification of the museum object name; for comparison, not a transmission claim.`
-                    : kind === 'SAME_FUNCTION'
-                      ? `Same editorial function category derived from the object type; for comparison, not historical evidence.`
-                      : `Shared theme tag recorded in the museum metadata.`,
+                  : `Same object type from the editorial classification of the museum object name; for comparison, not a transmission claim.`,
           });
         }
       }
@@ -783,13 +759,6 @@ export function buildArtifactGraph(
     (artifact) => artifact.objectTypeLabel.zh,
     3,
   );
-  addGroupEdges(
-    'SAME_FUNCTION',
-    (artifact) => artifact.functionKey,
-    (artifact) => artifact.functionLabel.zh,
-    2,
-  );
-
   const relationsByArtifact = new Map<string, ArtifactRelation[]>();
   for (const relation of relationList) {
     for (const id of [relation.source, relation.target]) {

@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 246,
+    "title": "Oinochoe (Pitcher)",
+    "main_reference_number": "1889.88",
+    "date_start": -300,
+    "date_end": -201,
+    "date_display": "end of 4th century BCE",
+    "artist_display": "Attributed to the Mattinata Painter\nGreek; Apulia, Italy",
+    "place_of_origin": "Greece",
+    "description": "<p>This vase depicts a woman wearing a chiton, a himation and a white sakkos (hat) sitting on an elaborate four-tier rock, holding a phiale (dish) out in her right hand and a large bunch of grapes back in her left.  By her legs is a large and elaborate tambourine; to the far right is an elaborate sprouting floral.</p>\n",
+    "medium_display": "terracotta, red-figure",
+    "credit_line": "The Art Institute of Chicago",
+    "is_public_domain": true,
+    "department_title": "Arts of Greece, Rome, and Byzantium",
+    "classification_title": "pitcher (vessel)",
+    "image_id": "44abac03-4d36-aac6-f44e-ffe1d57dfb03"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

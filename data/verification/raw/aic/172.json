@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 172,
+    "title": "Oinochoe (Pitcher)",
+    "main_reference_number": "1889.19",
+    "date_start": -550,
+    "date_end": -500,
+    "date_display": "550-500 BCE",
+    "artist_display": "Etruscan",
+    "place_of_origin": "Etruria",
+    "description": "<p>This pitcher for wine is called an oinochoe, a combination of the Greek oînos, &quot;wine&quot; and khéō, &quot;I pour&quot;. The shiny black glaze is the result of a technique invented by the Etruscans, a powerful ancient civilization in ancient Italy - near modern day Tuscany -  with whom the Greeks regularly traded. The glossy black pottery later known as Bucchero ware was made from the 7th century to the late 5th century BC. Produced for both domestic and funerary uses, Bucchero ware was popular locally and across the Mediterranean. Potters achieved the signature shiny black surface by firing the pottery in a reduced-oxygen kiln, where restricted ventilation caused the iron oxide in the coarse Tuscan clay to turn black. Before firing, the clay was burnished, or polished with a smooth stone, resulting in the sought-after sheen, which mimicked the gleam of bronze vessels.</p>\n",
+    "medium_display": "terracotta, Bucchero sottile ware",
+    "credit_line": "Gift of Philip D. Armour and Charles L. Hutchinson",
+    "is_public_domain": true,
+    "department_title": "Arts of Greece, Rome, and Byzantium",
+    "classification_title": "pitcher (vessel)",
+    "image_id": "09690ae8-43b3-4814-793e-af5ce930eea8"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

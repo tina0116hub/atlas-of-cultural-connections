@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 183,
+    "title": "Kantharos (Wine Cup)",
+    "main_reference_number": "1889.26",
+    "date_start": -310,
+    "date_end": -280,
+    "date_display": "310-280 BCE",
+    "artist_display": "Greek; Apulia, Italy \nprobably made in Canosa, said to have been found in Tarento, Italy",
+    "place_of_origin": "Apulia",
+    "description": "<p>This style of cup, with its tall, thin stem and symmetrical handles, is called a kantharos. The form was extremely popular for drinking wine in ancient Greece. An inscription near the lip reads [i]Aphrodites[/i], dedicating the vessel “to Aphrodite.” This represents a fitting tribute to the goddess of pleasure and beauty, who was also romantically linked to the wine god, Dionysos.</p>\n",
+    "medium_display": "Terracotta with traces of gilding",
+    "credit_line": "Gift of Philip D. Armour and Charles L. Hutchinson",
+    "is_public_domain": true,
+    "department_title": "Arts of Greece, Rome, and Byzantium",
+    "classification_title": "drinking vessel",
+    "image_id": "bde56de2-6202-62ab-dd2b-1018148ba349"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

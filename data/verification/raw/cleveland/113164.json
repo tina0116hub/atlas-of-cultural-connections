@@ -1,0 +1,924 @@
+{
+  "data": {
+    "id": 113164,
+    "accession_number": "1932.179",
+    "share_license_status": "CC0",
+    "tombstone": "A Bridal Couple, c. 1470. Southern Germany, 15th century. Oil on panel; framed: 77.5 x 51 x 8.1 cm (30 1/2 x 20 1/16 x 3 3/16 in.); unframed: 62.3 x 36.5 cm (24 1/2 x 14 3/8 in.). The Cleveland Museum of Art, Delia E. Holden and L. E. Holden Funds, 1932.179",
+    "current_location": null,
+    "title": "A Bridal Couple",
+    "creation_date": "c. 1470",
+    "creation_date_earliest": 1465,
+    "creation_date_latest": 1475,
+    "artists_tags": [],
+    "culture": [
+      "Southern Germany, 15th century"
+    ],
+    "technique": "oil on panel",
+    "support_materials": [],
+    "department": "Medieval Art",
+    "collection": "MED - Medieval Art",
+    "type": "Painting",
+    "measurements": "Framed: 77.5 x 51 x 8.1 cm (30 1/2 x 20 1/16 x 3 3/16 in.); Unframed: 62.3 x 36.5 cm (24 1/2 x 14 3/8 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 0.775,
+        "height_inch": 30,
+        "height_inch_fraction": 0.5,
+        "width": 0.51,
+        "width_inch": 20,
+        "width_inch_fraction": 0.0625,
+        "depth": 0.081,
+        "depth_inch": 3,
+        "depth_inch_fraction": 0.1875
+      },
+      "unframed": {
+        "height": 0.623,
+        "height_inch": 24,
+        "height_inch_fraction": 0.5,
+        "width": 0.365,
+        "width_inch": 14,
+        "width_inch_fraction": 0.375
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 312517,
+          "title": "The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition",
+          "description": "<i>The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 26-October 4, 1936).",
+          "opening_date": "1936-06-26T04:00:00"
+        },
+        {
+          "id": 312374,
+          "title": "Masterpieces of Art from the New York and San Francisco World's Fairs",
+          "description": "<i>Masterpieces of Art from the New York and San Francisco World's Fairs</i>. The Cleveland Museum of Art, Cleveland, OH (February 7-March 7, 1940).",
+          "opening_date": "1940-02-07T05:00:00"
+        },
+        {
+          "id": 312341,
+          "title": "The Silver Jubilee Exhibition",
+          "description": "<i>The Silver Jubilee Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-September 28, 1941).",
+          "opening_date": "1941-06-23T04:00:00"
+        },
+        {
+          "id": 213494,
+          "title": "Jahreszeiten der Gefühle - Das Gothaer Liebespaar und die Kunst der Hohen Minne im Spätmittelalter",
+          "description": "<i>Jahreszeiten der Gefühle - Das Gothaer Liebespaar und die Kunst der Hohen Minne im Spätmittelalter</i>. Schlossmuseum, Gotha (organizer) (May 2-June 28, 1998).",
+          "opening_date": "1998-05-02T00:00:00"
+        },
+        {
+          "id": 184466,
+          "title": "Object in Focus:  A Bridal Couple",
+          "description": "<i>Object in Focus:  A Bridal Couple</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 12-May 12, 2002).",
+          "opening_date": "2002-03-12T00:00:00"
+        },
+        {
+          "id": 180667,
+          "title": "Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art",
+          "description": "<i>Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art</i>. National Museum of Bavaria, Munich, Germany (May 10-September 16, 2007); J. Paul Getty Museum, Los Angeles, CA (October 30, 2007-January 20, 2008); Frist Art Museum, Nashville, TN (February 13-June 7, 2009).",
+          "opening_date": "2007-05-10T00:00:00"
+        },
+        {
+          "id": 681998,
+          "title": "Spectrum of Desire: Love Sex and Gender in the Middle Ages",
+          "description": "<i>Spectrum of Desire: Love Sex and Gender in the Middle Ages</i>. The Metropolitan Museum of Art, New York, NY (organizer) (October 16, 2025-March 29, 2026) https://www.metmuseum.org/exhibitions/spectrum-of-desire-love-sex-and-gender-in-the-middle-ages.",
+          "opening_date": "2025-10-16T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>European Art 1450-1500</em>, Brooklyn Museum, New York, NY, (May 8- June 8,1936).",
+          "opening_date": "1936-01-01T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "L. Schutzenberger, Strasbourg, France",
+        "citations": [],
+        "footnotes": [],
+        "date": "1825-1903",
+        "sortorder": 1
+      },
+      {
+        "description": "André Weil, Paris, France",
+        "citations": [],
+        "footnotes": [],
+        "date": "1903-?",
+        "sortorder": 2
+      },
+      {
+        "description": "(Wildenstein & Co., NY, New York), sold to the Cleveland Museum of Art",
+        "citations": [],
+        "footnotes": [],
+        "date": "?-1932",
+        "sortorder": 3
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": "1932-",
+        "sortorder": 4
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "This painting inspired internationally renowned Finnish composer Kaija Saariaho to write a piece of music titled \"Orion\" after she visited the museum.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "This painting depicting a recently married aristocratic couple is filled with symbolism. The various floral elements represent love and fertility, while the colors of their clothes suggest not only their relationship but also chastity, love, and modesty. What details might you choose to symbolize a young couple in love?",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q27214233"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1932.179-a-bridal-couple"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Burger, Fritz, Hermann Schmitz, and Ignaz Beth.<em> Die deutsche Malerei vom ausgehenden Mittelalter bis zum Fnde der Renaissance. </em>Berlin-Neubabelsberg: Akademische Verlagsgesellschaft Athenaion m.b.h, 1913.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "<em>Art Digest</em> (November. 1, 1932).",
+        "page_number": "p. 6",
+        "url": null
+      },
+      {
+        "citation": "\"Two New Paintings—Cleveland.\" <em>The American Magazine of Art</em> 25, no. 6 (1932).",
+        "page_number": "p. 357",
+        "url": "https://www.jstor.org/stable/23954776"
+      },
+      {
+        "citation": "<em>Illustrated London News</em> (Nov. 5, 1932).",
+        "page_number": "p. 708",
+        "url": null
+      },
+      {
+        "citation": "<em>Art News</em> (October 22, 1932).",
+        "page_number": "p. 4",
+        "url": null
+      },
+      {
+        "citation": "H. S. F. \"A German Primitive of the Swabian School.\" <em>The Bulletin of the Cleveland Museum of Art</em> 19, no. 8 (1932)",
+        "page_number": "pp. 127-131",
+        "url": "https://www.jstor.org/stable/25137494"
+      },
+      {
+        "citation": "<em>Magazine of Art </em>(October 1932).",
+        "page_number": "p. 4",
+        "url": null
+      },
+      {
+        "citation": "<em>Creative Art</em> (November 1932).",
+        "page_number": "p. 72, cover",
+        "url": null
+      },
+      {
+        "citation": "<em>Gazette des Beaux-Arts</em> (December 1932).",
+        "page_number": "p. 328",
+        "url": null
+      },
+      {
+        "citation": "<em>Pantheon</em> (April 1933).",
+        "page_number": "p. 132",
+        "url": null
+      },
+      {
+        "citation": "<em>Beaux-Arts</em> (January 6, 1933).",
+        "page_number": "p. 4",
+        "url": null
+      },
+      {
+        "citation": "Tietze, Hans. <em>Meisterwerke europäischer Malerei in Amerika, mit über 300 Kupfertiefdrucktafeln.</em> Wien: Phaidon-Verlag, 1935.",
+        "page_number": "p. 198",
+        "url": null
+      },
+      {
+        "citation": "Naumann, Hans Heinrich \"Le premier élève de Martin Schongauer: Mathias Nithart,\" <em>Archives alsaciennes</em>, XIV (1935).",
+        "page_number": "pp. 7, 61-64, 145",
+        "url": null
+      },
+      {
+        "citation": "<em>Art News</em> (May 16, 1936).",
+        "page_number": "p. 6",
+        "url": null
+      },
+      {
+        "citation": "<em>Art News</em> (June 13, 1936).",
+        "page_number": "p. 11",
+        "url": null
+      },
+      {
+        "citation": "<em>Brooklyn Museum Quarterly</em> (1936).",
+        "page_number": "pp. 124-5, 134, 136",
+        "url": null
+      },
+      {
+        "citation": "Kuhn, Charles Louis, and Arthur Burkhard. <em>A Catalogue of German Paintings of the Middle Ages and Renaissance in American Collections</em>. Cambridge, Mass: Harvard University Press, 1936.",
+        "page_number": "no. 244",
+        "url": null
+      },
+      {
+        "citation": "Thieme, Ulrich, and Hans Vollmer.<em> Allgemeines Lexikon der bildenden Künstler von der Antike bis zur Gegenwart 29/30 29/30</em>. Leipzig: Seemann, 1999.",
+        "page_number": "p. 251",
+        "url": null
+      },
+      {
+        "citation": "Brooklyn Museum. <em>An Exhibition of European Art, 1450-1500.</em> 1936.",
+        "page_number": "cat. no. 38",
+        "url": ""
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>Catalogue of the Twentieth Anniversary Exhibition of the Cleveland Museum of Art: The Official Art Exhibit of the Great Lakes Exposition : June Twenty-Sixth to October Fourth 1936.</em> [Cleveland, Ohio]: [Cleveland Museum of Art], 1936.",
+        "page_number": "cat. no. 190, pl. XLII",
+        "url": ""
+      },
+      {
+        "citation": "\"Les Amants Trépassés, Peinture de Grünewald,\" <em>Aesculape</em>, XXVI (1937).",
+        "page_number": "p. 192",
+        "url": null
+      },
+      {
+        "citation": "Musée des beaux arts de Strasbourg. <em>Catalogue des peintures anciennes</em>. Strasbourg: Édition des Musées de la Ville, 1938.",
+        "page_number": "p. 11, cat. no. 10",
+        "url": null
+      },
+      {
+        "citation": "<em>Life Magazine</em> (February 7, 1938).",
+        "page_number": "p. 30",
+        "url": null
+      },
+      {
+        "citation": "Marquand, Eleanor C. \"Plant Symbolism in the Unicorn Tapestries.\" <em>Parnassus</em> 10, no. 5 (1938).",
+        "page_number": "p. 3",
+        "url": "https://www.jstor.org/stable/771669"
+      },
+      {
+        "citation": "<em>Bulletin of the Cleveland Museum of Art</em> (July 1939).",
+        "page_number": "p. 127",
+        "url": null
+      },
+      {
+        "citation": "Tietze, Hans. M<em>asterpieces of European Painting in America</em>. New York: Oxford University Press, 1939.",
+        "page_number": "p. 198",
+        "url": null
+      },
+      {
+        "citation": "<em>Masterpieces of Art</em> (official souvenir, guide, and picture book of exhibition at World Fair (publ. By Art News, New York, 1939).",
+        "page_number": "pl. 52",
+        "url": null
+      },
+      {
+        "citation": "Francis, Henry. \"Loans to Important Exhibitions.\" <em>The Bulletin of the Cleveland Museum of Art </em>26, no. 7 (July 1939): 123",
+        "page_number": "Mentioned: p. 123; Reproduced: p. 127",
+        "url": "https://www.jstor.org/stable/25138029"
+      },
+      {
+        "citation": "Janson, Horst W. \"A \"Memento Mori\" among Early Italian Prints.\" <em>Journal of the Warburg and Courtauld Institutes</em> 3, no. 3/4 (1940).",
+        "page_number": "p. 246",
+        "url": "https://www.jstor.org/stable/750277"
+      },
+      {
+        "citation": "Cleveland Museum of Art, and William Mathewson Milliken.<em> Masterpieces of Art from the New York and San Francisco World's Fairs; The Cleveland Museum of Art, February 7 Through March 7, 1940.</em> 1940.",
+        "page_number": "cat. no. 140",
+        "url": ""
+      },
+      {
+        "citation": "Milliken, William. \"Silver Jubilee Exhibition.\" <em>The Bulletin of the Cleveland Museum of Art </em>28, no.6 (June 1941): 88-108",
+        "page_number": "Mentioned: p. 92",
+        "url": "https://www.jstor.org/stable/25140932"
+      },
+      {
+        "citation": "Gibson, Katharine. <em>Pictures to Grow Up With.</em> New York: Studio Publications, 1942.",
+        "page_number": "p. 108",
+        "url": null
+      },
+      {
+        "citation": "Shoolman, Regina, and Charles E. Slatkin. <em>The Enjoyment of Art in America, A Survey of the Permanent Collections of Painting, Sculpture, Ceramics &amp; Decorative Arts in American and Canadian Museums: Being an Introduction to the Masterpieces of Art from Prehistoric to Modern Times.</em> Philadelphia: Lippincott, 1942.",
+        "page_number": "pl. 41",
+        "url": null
+      },
+      {
+        "citation": "Francis, Henry S. \"The Lovers: A Swabian Gothic Picture of Secular Life in the Fifteenth Century,\" <em>Gazette des Beaux-Arts</em> XXIV (1943).",
+        "page_number": "pp. 343-354",
+        "url": null
+      },
+      {
+        "citation": "Kertesz, M. Wagner de. <em>Historia universal de las joyas. </em>Buenos Aires: Ediciones Centurion, 1945.",
+        "page_number": "p. 387",
+        "url": null
+      },
+      {
+        "citation": "<em>Paintings in the Cleveland Museum of Art.</em> [Cleveland]: The Cleveland Museum of Art, 1945.",
+        "page_number": "Reproduced: p. 42",
+        "url": "https://archive.org/details/CMAPaintings1945/page/n50"
+      },
+      {
+        "citation": "Musper, Heinrich Theodor \"Ein Ulmer Verlöbnisbild,\" <em>Die Kunst und das Schöne Heim</em> XLVII (1949).",
+        "page_number": "pp. 204-5",
+        "url": null
+      },
+      {
+        "citation": "Lewis, L. \"Pictures of Germany in New York,\" <em>Staats-Zeiting und Herold</em> (Oct. 11, 1949).",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Wentzel, Hans. <em>Form und Inhalt; kunstgeschichtliche Studien, Otto Schmitt zum 60. Geburtstag am 13. Dezember 1950 dargebracht von seinen Freunden.</em> Stuttgart: W. Kohlhammer, 1950.",
+        "page_number": "p. 260",
+        "url": null
+      },
+      {
+        "citation": "Syndicus, Eduard \"Hochzeit und Tod - ein wiederentdecktes Bild,\" <em>Zeitschrift für Kunstwissenschaft</em> VI (1952).",
+        "page_number": "pp. 48-9",
+        "url": null
+      },
+      {
+        "citation": "Baldass, Ludwig. <em>Jan Van Eyck.</em> New York: Phaidon Publishers; distributed by Garden City Books, 1952.",
+        "page_number": "p. 73, n. 3",
+        "url": null
+      },
+      {
+        "citation": "Castelli, Enrico.<em> Cristianesimo e ragion di stato: l'umanesimo e il demoniaco nell'arte : atti del II. Congresso Internazionale di Studi Umanistici</em>. Roma: Bocca, 1953.",
+        "page_number": "p. 254, pl. 28",
+        "url": null
+      },
+      {
+        "citation": "Stange, Alfred.<em> Deutsche Malerei der Gotik.</em> Berlin: Deutscher Kunstverlag, 1952.",
+        "page_number": "pp. 8, 9, 36, pl. 13",
+        "url": null
+      },
+      {
+        "citation": "Buchner, Ernst.<em> Das deutsche Bildnis der Spätgotik und der frühen Dürerzeit. </em>Berlin: Deutscher Verein für Kunstwissenschaft, 1953.",
+        "page_number": "pp. 170-1",
+        "url": null
+      },
+      {
+        "citation": "Haug, Hans, \"Les Origines de l'element demoniaque: Grunewald,\" <em>Ati del II Congresso Internazionale di Studi Umanistici. Part II: l'Umanesimo e il Demoniaco nell'arte </em>(Rome 1953).",
+        "page_number": "p. 254, pl. 28",
+        "url": ""
+      },
+      {
+        "citation": "Francis, Henry S. \"Early German Painting in the Cleveland Museum of Art,\" <em>American-German Review </em>XXI/2 (1954-55).",
+        "page_number": "p. 8",
+        "url": null
+      },
+      {
+        "citation": "Bergström, Ingvar \"Disguised Symbolism in Madonna Pictures and Still Life Part II”, <em>Burlington Magazine</em> XCVII (1955).",
+        "page_number": "p. 346, n.40",
+        "url": null
+      },
+      {
+        "citation": "Rubens, Peter Paul, and Wolfgang Schöne.<em> DIE GEISSBLATTLAUBE</em>. STUTTGART: RECLAM, 1956.",
+        "page_number": "p. 12",
+        "url": null
+      },
+      {
+        "citation": "Swarzenski, Hanns. \"A Painting of the Man of Sorrows.\" <em>Bulletin of the Museum of Fine Arts</em> 54, no. 298 (1956).",
+        "page_number": "pp. 82-7",
+        "url": "https://www.jstor.org/stable/4171249"
+      },
+      {
+        "citation": "Behling, Lottlisa. <em>Die Pflanze in der mittelalterlichen Tafelmalerei. </em>Weimar: H. Böhlaus Nachfolger, 1957.",
+        "page_number": "p. 77, pl. 86",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+        "page_number": "Mentioned and Reproduced: cat. no. 457",
+        "url": "https://archive.org/details/CMAHandbook1958/page/n84"
+      },
+      {
+        "citation": "<em>Art News</em> (March 1958).",
+        "page_number": "p. 25",
+        "url": null
+      },
+      {
+        "citation": "Hutchison, Jane Campbell. <em>The Development of the Double Portrait in Northern European Painting of the Fifteenth Century. </em>1958.",
+        "page_number": "pp. 58-64, pl. XXX",
+        "url": null
+      },
+      {
+        "citation": "Frankfurter, Alfred \"Cleveland: Model Museum for a Modern Cosmopolis,\" <em>Art News</em> LVII (March 1958).",
+        "page_number": "p. 25, fig. 3",
+        "url": null
+      },
+      {
+        "citation": "Victor Beyer, \"La Peinture Alsacienne à L'Aube du XVIe Siècle,\" <em>L'Information D'Histoire de L'Art</em> V (1960).",
+        "page_number": "pp. 18, 20",
+        "url": null
+      },
+      {
+        "citation": "Musper, H. Theodor.<em> Gotische Malerei nördlich der Alpen. </em>Köln: M. DuMont Schauberg, 1961.",
+        "page_number": "pp. 90-1",
+        "url": null
+      },
+      {
+        "citation": "<em>Book of the Month Club News</em> (Mid-summer, 1961).",
+        "page_number": "p. 11 & front cover",
+        "url": null
+      },
+      {
+        "citation": "Koepf, Hans. <em>Schwäbische Kunstgeschichte</em> Bd. 3. Bd. 3. 1963.",
+        "page_number": "p. 108",
+        "url": null
+      },
+      {
+        "citation": "Schloss, Martin F. \"Grünewald and the Chicago Portrait,\" <em>The Art Journal</em> XXIII (Fall 1963).",
+        "page_number": "pp. 11-12",
+        "url": null
+      },
+      {
+        "citation": "Mann, Thomas, and Klaus Schröter.<em> In Selbstzeugnissen und Bilddokumenten</em>. Reinbek: Rowohlt, 1964.",
+        "page_number": "p. 147",
+        "url": null
+      },
+      {
+        "citation": "Payne, Blanche.<em> History of Costume: From the Ancient Egyptians to the Twentieth Century</em>. New York: Harper &amp; Row, 1965.",
+        "page_number": "pp. 228-9",
+        "url": null
+      },
+      {
+        "citation": "Stange, Alfred.<em> Deutsche spätgotische Malerei, 1430-1500. </em>Königstein im Taunus: Langewiesche, 1965.",
+        "page_number": "pp. 7, 40",
+        "url": null
+      },
+      {
+        "citation": "Boucher, François.<em> Histoire du costume en Occident, de l'antiquité a nos jours,</em> [par] Franc̜ois Boucher. [Paris]: Flammarion, 1965.",
+        "page_number": "p. 214, fig. 412",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 67",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n91"
+      },
+      {
+        "citation": "Wolfgang Beeh, \"Eine spätgotische mittelrheinische Handschrift Über die Liebe zu erwerben und die Liebe zu verschmähen,\" <em>Kunst in Hessen und am Mittelrhein</em> VI (1966).",
+        "page_number": "pp. 59-60, fig. 3",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>Selected Works: Cleveland Museum of Art. </em>1967.",
+        "page_number": "p. 109",
+        "url": null
+      },
+      {
+        "citation": "<em>Storia Della Musica</em> CXLV (Milano, 1967).",
+        "page_number": "p. 26",
+        "url": null
+      },
+      {
+        "citation": "Moore, Janet Gaylord. <em>The Many Ways of Seeing: An Introduction to the Pleasures of Art</em>. 1968.",
+        "page_number": "p. 30",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 67",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n91"
+      },
+      {
+        "citation": "Unesco. <em>Catalogue de reproductions de peintures, 1860 à 1969 </em>= Catalogue of reproductions of paintings, 1860 to 1969 = Catálogo de reproducciones de pinturas, 1860-1969. Paris: Unesco, 1969.",
+        "page_number": "p. 91, no. 9",
+        "url": null
+      },
+      {
+        "citation": "\"The Home Forum,\" <em>Christian Science Monitor</em> (May 6, 1969).",
+        "page_number": "p. 8",
+        "url": null
+      },
+      {
+        "citation": "Schädler, Alfred \"Beiträge zum Werk Hans Multschers,\" <em>Anzeiger des Germanischen Nationalmuseums </em>(1969).",
+        "page_number": "p. 61, n. 72",
+        "url": null
+      },
+      {
+        "citation": "Musper, H. Theodor.<em> Altdeutsche Malerei</em>. [Köln]: M. DuMont Schauberg, 1970.",
+        "page_number": "p. 20, pl. 13",
+        "url": null
+      },
+      {
+        "citation": "Deneke, Bernward. <em>Hochzeit</em>. München: Prestel-Verlag, 1971.",
+        "page_number": "p. 17, pl. 1",
+        "url": null
+      },
+      {
+        "citation": "Ursula Binder-Hagelstange, \"Tod in Strassburg. Drei Begegnungen<em>,\" Frankfurter Allgemeine Zeitung </em>(January 1, 1972).",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "New York Garphic Society. <em>Fine Art Reproductions of Old &amp; Modern Masters: A Comprehensive Illustrated Catalog of Art Through the Ages</em>. New York: New York Graphic Society, 1972.",
+        "page_number": "p. 58",
+        "url": null
+      },
+      {
+        "citation": "\"At the Turn of the Year\" <em>International Scala</em> (Frankfurt, January 1972).",
+        "page_number": "p. 8",
+        "url": null
+      },
+      {
+        "citation": "Harksen, Sibylle.<em> Die Frau im Mittelalter. </em>Leipzig: Edition Leipzig, 1974.",
+        "page_number": "plate 111",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>European Painting Before 1500: Catalogue of Paintings.</em> Cleveland: Cleveland Museum of Art, 1974.",
+        "page_number": "cat. no. 12",
+        "url": null
+      },
+      {
+        "citation": "Mann, Thomas, Hans Wysling, and Yvonne Schmidlin. <em>Bild und Text bei Thomas Mann: eine Dokumentation</em>. 1975.",
+        "page_number": "p. 408",
+        "url": null
+      },
+      {
+        "citation": "Cloisters (Museum), and Margaret B. Freeman. <em>The Unicorn Tapestries. </em>New York: Metropolitan Museum of Art : distributed by Dutton, 1976.",
+        "page_number": "p. 114, fig. 141",
+        "url": null
+      },
+      {
+        "citation": "Johnson, Mark M. \"Portrait Painting-An Image of Man,\" <em>Arts and Activities</em> (September 1977).",
+        "page_number": "pp. 33-4, fig. 2",
+        "url": null
+      },
+      {
+        "citation": "Blakey, G. G. <em>The Diamond.</em> New York: Paddington Press, 1977.",
+        "page_number": "p. 10",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 77",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n97"
+      },
+      {
+        "citation": "Hagstrum, Jean \"Esteem enlivened by Desire. The Ideal of Friendship between Men and Women in Western Culture,\" <em>Arts and Sciences</em> (Northwestern University, Fall 1978).",
+        "page_number": "p. 17",
+        "url": null
+      },
+      {
+        "citation": "Kauffmann, Hans.<em> Peter Paul Rubens: Bildgedanke und künstlerische Form : Aufsätze und Reden</em>. Berlin: Gebr. Mann, 1978.",
+        "page_number": "pp. 35-6, n. 7, fig. 13",
+        "url": null
+      },
+      {
+        "citation": "Wirth, Jean. <em>La Jeune fille et la mort: recherches sur les thèmes macabres dans l'art germanique de la Renaissance. </em>Genève: Droz, 1979.",
+        "page_number": "pp. 41, 42, no. 98, fig. 31",
+        "url": null
+      },
+      {
+        "citation": "Smith, David R.<em> The Dutch Double and Pair Portrait: Studies in the Imagery of Marriage in the Seventeenth Century</em>. Ann Arbor, Mich: University Microfilms International, 1979.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Titian. <em>Tiziano e Venezia: convegno internazionale di studi, Venezia, 1976.</em> 370 illustrazioni in nero e 16 a colori. Vicenza: N. Pozza, 1980.",
+        "page_number": "p. 49, n. 11",
+        "url": null
+      },
+      {
+        "citation": "Wallraf-Richartz-Museum. <em>Zur Kunst des 19. Jahrhunderts: 24 Bildwerke im Wallraf-Richartz-Museum</em>. Köln: Museen der Stadt, 1980.",
+        "page_number": "p. 60",
+        "url": null
+      },
+      {
+        "citation": "Rumsey, Thomas R. <em>Men and Women of the Renaissance and Reformation, 1300-1600.</em> Wellesley Hills, Mass: Independent School Press, 1981.",
+        "page_number": "p. 351",
+        "url": null
+      },
+      {
+        "citation": "Horn, Marilyn J., and Lois M. Gurel. <em>The Second Skin: An Interdisciplinary Study of Clothing. </em>Boston [etc.]: Houghton Mifflin, 1981.",
+        "page_number": "p. 79, fig. 3.29",
+        "url": null
+      },
+      {
+        "citation": "Lawrence, Mary. <em>Lovers, 100 Works of Art Celebrating Romantic Love, with Commentaries by the Distinguished and the Great</em>. New York: A &amp; W Publishers, 1982.",
+        "page_number": "pp. 42-3",
+        "url": null
+      },
+      {
+        "citation": "Russell, Douglas A. <em>Costume History and Style.</em> Englewood Cliffs, N.J.: Prentice-Hall, 1983.",
+        "page_number": "p. 165, fig. 10-3",
+        "url": null
+      },
+      {
+        "citation": "Anzelewsky, Fedja.<em> Dürer-Studien: Untersuchungen zu den ikonographischen und geistesgeschichtlichen Grundlagen seiner Werke zwischen den beiden Italienreisen.</em> Berlin: Deutscher Verlag für Kunstwissenschaft, 1983.",
+        "page_number": "pp. 138, 139, fig. 69",
+        "url": null
+      },
+      {
+        "citation": "Martin Nagy, Rebecca. <em>Textiles in Daily Life in the Middle Ages. </em>Cleveland, Ohio: Cleveland Museum of Art in cooperation with Indiana University Press, 1985.",
+        "page_number": "pp. 48-51, fig. 35, no. 27-29",
+        "url": null
+      },
+      {
+        "citation": "Forker, Charles R.<em> Skull Beneath the Skin: The Achievement of John Webster.</em> Carbondale: Ill, 1986.",
+        "page_number": "fig. 6",
+        "url": null
+      },
+      {
+        "citation": "Jedding-Gesterling, Maria. <em>Hairstyles: A Cultural History of Fashions in Hair from Antiquity Up to the Present Day </em>; Illustrated with Objects D'art from the Schwarzkopf Collection and International Museums. Hamburg: Hans Schwarzkopf, 1988.",
+        "page_number": "p. 62, no. 98",
+        "url": null
+      },
+      {
+        "citation": "<em>Bertelsmann-Universal-Lexikon</em> \"Deutschland\" Bd. 4. Bd. 4. 1988.",
+        "page_number": "p. 254",
+        "url": null
+      },
+      {
+        "citation": "Kidwell, Claudia Brush, and Valerie Steele.<em> Men and Women: Dressing the Part.</em> Washington, D.C.: Smithsonian Institution Press, 1989.",
+        "page_number": "p. 7",
+        "url": null
+      },
+      {
+        "citation": "Campbell, Lorne.<em> Renaissance Portraits: European Portrait-Painting in the 14th, 15th, and 16th Centuries. </em>1990.",
+        "page_number": "p. 53, fig. 58",
+        "url": null
+      },
+      {
+        "citation": "Dülberg, Angelica. <em>Privatporträts: Geschichte und Ikonologie einer Gattung im 15. und 16. Jahrhundert. </em>1990.",
+        "page_number": "p. 250, no. 213, Tafel 126, no. 266-7",
+        "url": null
+      },
+      {
+        "citation": "Bertani, Bruna. <em>Il diamante e la sposa: storia del gioiello e dell'abito nuziale.</em> [Milan?]: Edizioni Condé Nast, 1991.",
+        "page_number": "p. 6",
+        "url": null
+      },
+      {
+        "citation": "Šebková-Thaller, Zuzana<em>. Sünde und Versöhnung in Jan van Eycks Hochzeitsbild</em>. Markt Berolzheim: Hernoul-le-Fin Verlag, 1992.",
+        "page_number": "p. 207, tafel 185 (#2)",
+        "url": null
+      },
+      {
+        "citation": "Payne, Blanche, Geitel Winakor, and Jane Farrell-Beck.<em> The History of Costume: From Ancient Mesopotamia Through the Twentieth Century.</em> 1992.",
+        "page_number": "p. 239, fig. 10-4",
+        "url": null
+      },
+      {
+        "citation": "Lightbown, R. W.<em> Mediaeval European Jewellery: With a Catalogue of the Collection in the Victoria &amp; Albert Museum. </em>[London]: Published by the Victoria &amp; Albert Museum, 1992.",
+        "page_number": "p. 10",
+        "url": null
+      },
+      {
+        "citation": "Šebková-Thaller, Zuzana. <em>Sünde und Versöhnung in Jan van Eycks Hochzeitsbild</em>. Markt Berolzheim: Hernoul-le-Fin Verlag, 1992.",
+        "page_number": "p. 207, pl. 185, no. 2",
+        "url": null
+      },
+      {
+        "citation": "Meadow, Mark A., and Albrecht Dürer. 1992. \"The Observant Pedestrian and Albrecht Dürer's Promenade\". <em>Art History. </em>151992: 197-222.",
+        "page_number": "pp. 212-214, 216",
+        "url": null
+      },
+      {
+        "citation": "Payne, Blanche, Geitel Winakor, and Jane Farrell-Beck. <em>The History of Costume: From Ancient Mesopotamia Through the Twentieth Century. </em>1992.",
+        "page_number": "pp. 248, 252, fig. 10-4",
+        "url": null
+      },
+      {
+        "citation": "Seidel, Linda. <em>Jan Van Eyck's Arnolfini Portrait: Stories of an Icon. </em>Cambridge [England]: Cambridge University Press, 1993.",
+        "page_number": "p. 107, fig. 50",
+        "url": null
+      },
+      {
+        "citation": "Mellinkoff, Ruth. <em>Outcasts: Signs of Otherness in Northern European Art of the Late Middle Ages</em>. Berkeley: University of California Press, 1993.",
+        "page_number": "Vol. 2, pl. I.50",
+        "url": null
+      },
+      {
+        "citation": "Seidel, Linda<em>. Jan Van Eyck's Arnolfini Portrait: Stories of an Icon</em>. Cambridge [England]: Cambridge University Press, 1993.",
+        "page_number": "pp. 106-7, fig. 50",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art, and Alan Chong. <em>European &amp; American Painting in the Cleveland Museum of Art: A Summary Catalogue.</em> Cleveland, Ohio: Cleveland Museum of Art, 1993.",
+        "page_number": "p. 268",
+        "url": null
+      },
+      {
+        "citation": "Mackrell, Alice. <em>An Illustrated History of Fashion: 500 Years of Fashion Illustration</em>. London: B.T. Batsford, 1997.",
+        "page_number": "p. 10",
+        "url": null
+      },
+      {
+        "citation": "Sato, shoichi, and shunichi Ikegami. <em>Nishi yoroppa sekai no keisei. </em>1997.",
+        "page_number": "p. 357",
+        "url": null
+      },
+      {
+        "citation": "Camille, Michael. <em>The Medieval Art of Love: Objects and Subjects of Desire. </em>New York: Abrams, 1998.",
+        "page_number": "p. 160, no. 146",
+        "url": null
+      },
+      {
+        "citation": "Schuttwolf, Allmuth, and Angelica Dülberg.<em> Jahreszeiten der Gefühle: das Gothaer Liebespaar und die Minne im Spätmittelalter.</em> Ostfildern bei Stuttgart: G. Hatje, 1998.",
+        "page_number": "pp. 168-9, cat. no. 83",
+        "url": null
+      },
+      {
+        "citation": "Koster, Margaret L. \"The Arnolfini double portrait: A simple solution.\" <em>Apollo</em>. Vol. 158, no. 499 (Sept. 2003).",
+        "page_number": "fig. 10, p. 7",
+        "url": null
+      },
+      {
+        "citation": "Society for the Study of Myth and Tradition, and Southwest Museum (Los Angeles, Calif.).<em> Parabola, Myth, Tradition, and the Search for Meaning: Marriage,</em> Spring 2004. Denville, N.J.: Society for the Study of Myth and Tradition, 2004.",
+        "page_number": "Vol. 19, No. 1, p. 63, 126",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art, and Holger A. Klein. <em>Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art.</em> Cleveland, Ohio: Cleveland Museum of Art, 2007.",
+        "page_number": "p. 240, cat. no. 89",
+        "url": null
+      },
+      {
+        "citation": "Eikelmann, Renate, Holger A. Klein, Stephen N. Fliegel, and Virginia Brilliant. <em>The Cleveland Museum of Art: Meisterwerke von 300 bis 1550</em>. München: Hirmer, 2007.",
+        "page_number": "pp. 260-261, no. 97",
+        "url": null
+      },
+      {
+        "citation": "Mcdougal. Mcdougal Littell <em>Literature Grade 9</em>: Mcdougal Littell Literature Arizona. [Place of publication not identified]: Holt Mcdougal, 2008.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Musée de l'Œuvre Notre-Dame (Strasbourg, France), Cécile Dupeux, Barbara Gatineau, and Camille Broucke. <em>Musée de l'Œuvre Notre-Dame: arts du Moyen Âge et de la Renaissance.</em> 2013.",
+        "page_number": "p. 167",
+        "url": null
+      },
+      {
+        "citation": "Brilliant, Virginia. \"Art and Love in the Middle Ages.\" In <em>A Feast for the Senses: Art and Experience in Medieval Europe</em>. Baltimore: The Walters Art Museum, 2016.",
+        "page_number": "Mentioned: p. 117-131; Reproduced; p. 126, fig. 8.10",
+        "url": null
+      },
+      {
+        "citation": "Poeschel, Sabine.<em> Die Kunst der Liebe: Meisterwerke aus 2000 Jahren.</em> Darmstadt: WBG, (Wissenschaftliche Buchgesellschaft), 2018.",
+        "page_number": "Mentioned: p. 54; Reproduced: p. 55, abb. 36.",
+        "url": null
+      },
+      {
+        "citation": "Gertsman, Elina and Barbara H. Rosenwein. <em>The Middle Ages in 50 Objects</em>. Cambridge: Cambridge University Press, 2018.",
+        "page_number": "Mentioned: p. 200-203; Reproduced: p. 201",
+        "url": null
+      },
+      {
+        "citation": "Mikolic, Amanda. <em>CMA Collection Highlight: A Bridal Couple and the Enduring Legend of the Forget-Me-Not. </em>The Cleveland Museum of Art CMA Thinker Blog. (2018)",
+        "page_number": null,
+        "url": "https://medium.com/cma-thinker/cma-collection-highlight-a-bridal-couple-and-the-enduring-legend-of-the-forget-me-not-cd0d89cb7539"
+      },
+      {
+        "citation": "Büchsel, Martin, Hilja Droste and Berit Wagner. <em>Kunsttransfer und Formgenese in der Kunst am Mittelrhein: 1400-1500. </em>Berlin: Gebr. Mann Verlag,2019.",
+        "page_number": "Reproduced: p. 178, taf. 17; p. 242, Abb. 4; Mentioned: p. 241",
+        "url": null
+      },
+      {
+        "citation": "<em>Les Amants Trepasses, </em>Musées de la Ville de Strasbourg (2019).",
+        "page_number": null,
+        "url": "https://www.musees.strasbourg.eu/oeuvre-musee-oeuvre-notre-dame/-/entity/id/672888"
+      },
+      {
+        "citation": "Nogueira, Alison Manges. \"Uncovering Renaissance Portraits.\" In <em>Hidden Faces: Covered Portraits of the Renaissance</em>. Edited by Alison Manges Nogueira. New York: The Metropolitan Museum of Art, 2024.",
+        "page_number": "Mentioned and reproduced: p. 23, fig. 11",
+        "url": ""
+      },
+      {
+        "citation": "Miller, Scott D. \"Love in Mortal Time.\" In <em>Spectrum of Desire: Love, Sex, and Gender in the Middle Ages, </em>edited by Melanie Holcomb and Nancy Thebaut<em>, </em>118-120. New York: The Metropolitan Museum of Art, 2025.",
+        "page_number": "Mentioned and reproduced: p. 118-120, pl. 48, fig. 36",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1932.179",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1932.179/1932.179_web.jpg",
+        "width": "526",
+        "height": "893",
+        "filesize": "405007",
+        "filename": "1932.179_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1932.179/1932.179_print.jpg",
+        "width": "2003",
+        "height": "3400",
+        "filesize": "6013630",
+        "filename": "1932.179_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1932.179/1932.179_full.tif",
+        "width": "3678",
+        "height": "6241",
+        "filesize": "68891668",
+        "filename": "1932.179_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1932.179/1932.179_alt0_web.jpg",
+          "width": "560",
+          "height": "893",
+          "filesize": "347164"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1932.179/1932.179_alt0_print.jpg",
+          "width": "2131",
+          "height": "3400",
+          "filesize": "5605374"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1932.179/1932.179_alt0_full.tif",
+          "width": "4092",
+          "height": "6526",
+          "filesize": "80140212"
+        },
+        "date_created": "2011-10-19T19:03:46",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1932.179/1932.179_alt1_web.jpg",
+          "width": "596",
+          "height": "893",
+          "filesize": "453300"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1932.179/1932.179_alt1_print.jpg",
+          "width": "2269",
+          "height": "3400",
+          "filesize": "6643875"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1932.179/1932.179_alt1_full.tif",
+          "width": "4280",
+          "height": "6411",
+          "filesize": "82351764"
+        },
+        "date_created": "2011-10-19T19:23:32",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1932.179/1932.179_alt2_web.jpg",
+          "width": "558",
+          "height": "893",
+          "filesize": "407663"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1932.179/1932.179_alt2_print.jpg",
+          "width": "2123",
+          "height": "3400",
+          "filesize": "5096582"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1932.179/1932.179_alt2_full.tif",
+          "width": "3498",
+          "height": "5601",
+          "filesize": "58808616"
+        },
+        "date_created": "2006-10-16T15:10:49",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Delia E. Holden and L. E. Holden Funds",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 113164,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1932-05-24T00:00:00",
+    "sortable_date": 1465,
+    "date_added_to_oa": null,
+    "date_text": "c. 1470",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "A Bridal Pair",
+      "A Young Couple",
+      "The Two Lovers"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-11-19 13:19:00.633000"
+  }
+}

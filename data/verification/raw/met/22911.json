@@ -1,0 +1,87 @@
+{
+  "objectID": 22911,
+  "isHighlight": false,
+  "accessionNumber": "26.145.159a, b",
+  "accessionYear": "1926",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/aa/original/DP157693.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/aa/web-large/DP157693.jpg",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/aa/original/DP157694.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/26.145.159_008jan2015.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/26.145.159_012jan2015.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/DP157691.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/DP157692.jpg"
+  ],
+  "constituents": null,
+  "department": "Arms and Armor",
+  "objectName": "Dagger with sheath",
+  "title": "Dagger with Sheath",
+  "culture": "blade, Turkish; hilt and scabbard, European, possibly Italian",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "blade, mid-16th century; hilt and scabbard, probably mid-16th century",
+  "objectBeginDate": 1500,
+  "objectEndDate": 1600,
+  "medium": "Steel, iron, wood, leather, gold",
+  "dimensions": "Wt. of dagger and scabbard 9 oz (246 g); Dagger: L. 10 3/8 in. (26.34 cm); L. of blade, 6 1/4 in. (16.0 cm); W. of blade, 7/8 in. (2.21 cm) Wt. 7 oz. (191 g); Scabbard: L. 7 1/4 in. (18.5 cm); Wt. 2 oz. (55 g)",
+  "measurements": [
+    {
+      "elementName": "Other",
+      "elementDescription": "Width of blade",
+      "elementMeasurements": {
+        "Width": 2.21
+      }
+    },
+    {
+      "elementName": "Other",
+      "elementDescription": "Length blade",
+      "elementMeasurements": {
+        "Length": 18.72
+      }
+    },
+    {
+      "elementName": "Other",
+      "elementDescription": "Length overall",
+      "elementMeasurements": {
+        "Length": 26.34
+      }
+    }
+  ],
+  "creditLine": "Gift of Jean Jacques Reubell, in memory of his mother, Julia C. Coster, and of his wife, Adeline E. Post, both of New York City, 1926",
+  "geographyType": "Country of Origin",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "possibly Italy",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Daggers",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-03-06T04:54:30Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/22911",
+  "tags": null,
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116323531",
+  "isTimelineWork": false,
+  "GalleryNumber": "379"
+}

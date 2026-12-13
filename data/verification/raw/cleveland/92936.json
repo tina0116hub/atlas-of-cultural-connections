@@ -1,0 +1,484 @@
+{
+  "data": {
+    "id": 92936,
+    "accession_number": "1922.1132",
+    "share_license_status": "CC0",
+    "tombstone": "Maine Coast, 1907. Rockwell Kent (American, 1882–1971). Oil on canvas; framed: 104.5 x 130.2 x 6.5 cm (41 1/8 x 51 1/4 x 2 9/16 in.); unframed: 86.4 x 111.7 cm (34 x 44 in.). The Cleveland Museum of Art, Hinman B. Hurlbut Collection, 1922.1132",
+    "current_location": "208 American Gilded Age and Realism",
+    "title": "Maine Coast",
+    "creation_date": "1907",
+    "creation_date_earliest": 1907,
+    "creation_date_latest": 1907,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "United States"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "American Painting and Sculpture",
+    "collection": "American - Painting",
+    "type": "Painting",
+    "measurements": "Framed: 104.5 x 130.2 x 6.5 cm (41 1/8 x 51 1/4 x 2 9/16 in.); Unframed: 86.4 x 111.7 cm (34 x 44 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 1.045,
+        "height_inch": 41,
+        "height_inch_fraction": 0.125,
+        "width": 1.302,
+        "width_inch": 51,
+        "width_inch_fraction": 0.25,
+        "depth": 0.065,
+        "depth_inch": 2,
+        "depth_inch_fraction": 0.5625
+      },
+      "unframed": {
+        "height": 0.864,
+        "height_inch": 34,
+        "height_inch_fraction": 0.0,
+        "width": 1.117,
+        "width_inch": 44,
+        "width_inch_fraction": 0.0
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "signed lower left:  Rockwell Kent / 1907.",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 616736,
+          "title": "Second Exhibition of Contemporary American Painting",
+          "description": "<i>Second Exhibition of Contemporary American Painting</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 8-July 10, 1922).",
+          "opening_date": "1922-06-08T00:00:00"
+        },
+        {
+          "id": 312462,
+          "title": "Exhibition of American Painting from 1860 Until Today",
+          "description": "<i>Exhibition of American Painting from 1860 Until Today</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-October 4, 1937).",
+          "opening_date": "1937-06-23T04:00:00"
+        },
+        {
+          "id": 312341,
+          "title": "The Silver Jubilee Exhibition",
+          "description": "<i>The Silver Jubilee Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-September 28, 1941).",
+          "opening_date": "1941-06-23T04:00:00"
+        },
+        {
+          "id": 311898,
+          "title": "35th Anniversary Exhibition",
+          "description": "<i>35th Anniversary Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 20-September 30, 1951).",
+          "opening_date": "1951-06-20T04:00:00"
+        },
+        {
+          "id": 300832,
+          "title": "Western Landscape Painting and Drawing",
+          "description": "<i>Western Landscape Painting and Drawing</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 29, 1954-January 6, 1955).",
+          "opening_date": "1954-10-29T04:00:00"
+        },
+        {
+          "id": 310299,
+          "title": "Reckoning with Winslow Homer: His Late Works and Their Influence",
+          "description": "<i>Reckoning with Winslow Homer: His Late Works and Their Influence</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 19-November 25, 1990); Columbus Museum of Art, Columbus, OH (December 16, 1990-February 10, 1991); Corcoran Gallery of Art, Washington, DC (March 16-May 12, 1991).",
+          "opening_date": "1990-09-19T04:00:00"
+        },
+        {
+          "id": 214577,
+          "title": "Blanketed in Snow:  American Winter Scenes",
+          "description": "<i>Blanketed in Snow:  American Winter Scenes</i>. Norton Museum of Art (December 6, 1997-February 22, 1998); Newark Museum (March 7-May 31, 1998); Columbus Museum of Art (July 10-September 13, 1998).",
+          "opening_date": "1997-12-06T00:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>Rockwell Kent: A Retrospective Loan Exhibition of Paintings, Lithographs, and Woodcuts</em>. Syracuse Museum of Fine Arts, Syracuse, NY (January 6–February 7, 1937)",
+          "opening_date": "1937-01-06T00:00:00"
+        },
+        {
+          "description": "<em>Made in the U.S.A.</em> Hackley Art Gallery, Muskegen, MI (–November 29, 1950)",
+          "opening_date": "1950-11-01T00:00:00"
+        },
+        {
+          "description": "<em>Picture of the Month</em>. Thiel College, Greenville, PA (April 1–30, 1960)",
+          "opening_date": "1960-04-01T00:00:00"
+        },
+        {
+          "description": "<em>Maine: 100 Artists of the 20th Century</em>. Colby College Museum of Art, Waterville, ME(June 25–September 30, 1964) illus. p. 3, listed p. 34.",
+          "opening_date": "1964-06-25T00:00:00"
+        },
+        {
+          "description": "<em>Rockwell Kent: The Early Years.</em> Walker Art Museum, Bowdoin College, Brunswick, ME (August 15–October 15, 1969)",
+          "opening_date": "1969-08-15T00:00:00"
+        },
+        {
+          "description": "<em>The American Landscape</em>. Mansfield, OH, The Mansfield Art Center,  (8 March-5 April 1981)",
+          "opening_date": "1981-03-08T00:00:00"
+        },
+        {
+          "description": "Santa Barbara, Santa Barbara Museum of Art, \"An Enkindled Eye:\" The Paintings of Rockwell Kent: A Retrospective Exhibition (29 June-1 September 1985); traveled to Columbus, Columbus Museum of Art (12 October-13 November 1985); to Portland, ME, Portland Museum of Art (21 January-2 March 1986); to Syracuse, NY, Everson Museum of Art (11 April-18 May 1986), pp. 15-25, cat. no. 10, illus. p. 37.",
+          "opening_date": "1985-06-29T00:00:00"
+        },
+        {
+          "description": "Cleveland, The Cleveland Museum of Art, Reckoning with Winslow Homer: His Late Paintings and Their Influence (19 September-18 November 1990); traveled to Columbus, Columbus Museum of Art (16 December 1990-10 February 1991); to Washington, D.C., The Corcoran Gallery of Art (16 March-12 May 1991), pp. 101-106, 182-183, cat. no. 74, illus. p. 102.",
+          "opening_date": "1990-09-19T00:00:00"
+        },
+        {
+          "description": "New York, The Metropolitan Museum of Art, American Impressionism and Realism: The Painting of Modern Life, 1885-1915 (2 May-24 July 1994); traveled to Fort Worth, Amon Carter Museum (22 August-30 October 1994); to Denver, Denver Art Museum (28 November 1994-5 February 1995); to Los Angeles, Los Angeles County Museum of Art (6 March-14 May 1995).",
+          "opening_date": "1994-05-02T00:00:00"
+        },
+        {
+          "description": "Richmond, VA, Virginia Museum of Fine Arts, America Around 1900: Impressionism, Realism, and Modern Life (12 June-17 September 1995 )",
+          "opening_date": "1995-06-12T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "(Mrs. Albert (Marie) Sterner [1880-1953], New York, NY sold to the Cleveland Museum of Art, Cleveland, OH)",
+        "citations": [],
+        "footnotes": null,
+        "date": "-1922",
+        "sortorder": 1
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "1922-",
+        "sortorder": 2
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [
+      "1058.1922",
+      "1132.1922"
+    ],
+    "did_you_know": "Kent loved to paint landscapes in cold, remote areas, including Maine, Alaska, Newfoundland, and Greenland.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Located off the coast of Maine, Monhegan Island has long drawn artists attracted to its rugged headlands, brooding forests, and dramatic ocean vistas. Unlike most colleagues who visited during summer, Kent built a home and lived there year-round, working as a well digger, lobsterman, and carpenter from 1906–8. This boldly rendered winter scene was painted from his studio window.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q106799690",
+        "https://www.wikidata.org/wiki/Q60502095"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1922.1132-maine-coast"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Brunswick, ME, Walker Art Museum, Bowdoin College, <em>Rockwell Kent: The Early Years</em> (15 August-15 October 1969)",
+        "page_number": "cat. no. 4, illus.",
+        "url": ""
+      },
+      {
+        "citation": "Milliken, William M. \"The Second Exhibition of Contemporary American Painting.\" <em>The Bulletin of the Cleveland Museum of Art</em> 9:6 (June 1922): 95-98.",
+        "page_number": "Mentioned: p. 97",
+        "url": null
+      },
+      {
+        "citation": "Glasier, Jessie C. \"Museum Gets Prize-Winning Canvases: Bellows Subject, Kent Landscape Are Acquisitions.\" <em>The Plain Dealer </em>(Cleveland, OH), June 18, 1922.",
+        "page_number": "Mentioned: p. 3",
+        "url": null
+      },
+      {
+        "citation": "\"Cleveland Museum Acquires Typical Pictures by Bellows and Kent.\" <em>American Art News</em> 20:37 (24 June 1922).",
+        "page_number": "Reproduced: p. 6",
+        "url": null
+      },
+      {
+        "citation": "\"Painter Exchanges Maine Pines for Scenes in South America.\" <em>The Plain Dealer </em>(Cleveland, OH), Sept. 2, 1922.",
+        "page_number": "Reproduced: p. 48",
+        "url": null
+      },
+      {
+        "citation": "Milliken, William M. \"Two Examples of Modern Painting: The Maine Coast, by Rockwell Kent.\" <em>The Bulletin of the Cleveland Museum of Art</em>. 9:10 (December, 1922). pp. 171-175.",
+        "page_number": "Mentioned: p. 171-172",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art</em>. Cleveland, OH: The Cleveland Museum of Art, 1925.",
+        "page_number": "Reproduced: p. 36",
+        "url": "https://archive.org/details/CMAHandbook_80839/page/n38"
+      },
+      {
+        "citation": "<em>The American Magazine of Art</em>. 16 (July, 1925).",
+        "page_number": "Reproduced: p. 347",
+        "url": null
+      },
+      {
+        "citation": "Isham, Samuel, and Royal Cortissoz. <em>The History of American Painting</em>. New York, NY: Macmillan Company, 1927.",
+        "page_number": "Mentioned: p. 563-564, 588-589; Reproduced: pl. 136",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art</em>. Cleveland, OH: The Cleveland Museum of Art, 1928.",
+        "page_number": "Reproduced: p. 44",
+        "url": "https://archive.org/details/CMAHandbook1928/page/n48"
+      },
+      {
+        "citation": "Neuhaus, Eugen. <em>The History and Ideals of American Art</em>. Stanford University, CA: Stanford University Press; London: Oxford University Press, 1931.",
+        "page_number": "Mentioned: p. 358-359",
+        "url": null
+      },
+      {
+        "citation": "Pollak, Frances M., and Greta A. Cornell. \"Rockwell Kent-Painter and Graver.\" <em>The Index of Twentieth Century Artists</em>. New York, NY: Research Institute of the College Art Association, 1934.",
+        "page_number": "Mentioned: p. 97, 104-110",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>Catalogue of an Exhibition of American Painting from 1860 until Today at the Cleveland Museum of Art.</em> [Cleveland]: [Printed by the Artcraft Printing Co.], 1937.",
+        "page_number": "Mentioned: p. 30, no. 112",
+        "url": ""
+      },
+      {
+        "citation": "<em>Rockwell Kent: A Retrospective Loan Exhibition of Paintings, Lithographs, and Woodcuts</em>. Syracuse Museum of Fine Arts, Syracuse, NY (January 6–February 7, 1937)",
+        "page_number": "cat. no. 5, not illus.",
+        "url": ""
+      },
+      {
+        "citation": "<em>Maine: 100 Artists of the 20th Century</em>. Colby College Museum of Art, Waterville, ME (June 25–September 30, 1964)",
+        "page_number": "illus. p. 3, listed p. 34.",
+        "url": ""
+      },
+      {
+        "citation": "Young, Mahonri Sharp. <em>American Realists, Homer to Hopper</em>. New York, NY: Watson-Guptill Publications, 1977.",
+        "page_number": "Mentioned: p. 182; Reproduced: p. 183",
+        "url": null
+      },
+      {
+        "citation": "West, Richard V. \"Rockwell Kent Reconsidered.\" <em>American Art Review</em>. 4:3 (December, 1977).",
+        "page_number": "Mentioned: p. 84-93, 130-136",
+        "url": null
+      },
+      {
+        "citation": "<em>The American Landscape</em>. Mansfield, OH, The Mansfield Art Center,  (8 March-5 April 1981)",
+        "page_number": "cat. no. 41, not illus",
+        "url": ""
+      },
+      {
+        "citation": "Johnson, Fridolf. <em>Rockwell Kent: An Anthology of His Works</em>. New York, NY: Knopf, 1982.",
+        "page_number": "Mentioned: p. 33-34, 107-115; Reproduced: p. 244",
+        "url": null
+      },
+      {
+        "citation": "Clark, Jeff. \"The Return of Rockwell Kent: A Portland Retrospective Recalls an Adventurous and Controversial Life.\" <em>Down East</em>, March 1986.",
+        "page_number": "Mentioned: p. 24-28; Reproduced: pl. 26.",
+        "url": null
+      },
+      {
+        "citation": "Chong, Alan. <em>European &amp; American Painting in the Cleveland Museum of Art: A Summary Catalogue</em>. Cleveland, OH: Cleveland Museum of Art, 1993.",
+        "page_number": "Reproduced: p. 121",
+        "url": null
+      },
+      {
+        "citation": "<em>Antiques</em>. vol. 143 (April, 1993).",
+        "page_number": "Mentioned: p. 503",
+        "url": null
+      },
+      {
+        "citation": "Weinberg, H. Barbara, Doreen Bolger, and David Park Curry. <em>American Impressionism and Realism: The Painting of Modern Life, 1885-1915</em>. New York, NY: Metropolitan Museum of Art, distributed by H.N. Abrams, 1994.",
+        "page_number": "Reproduced: fig. 73; Mentioned: p. 86",
+        "url": null
+      },
+      {
+        "citation": "Cummer Gallery of Art, Jacksonville. \"Exhibition Reviews: Fort Worth: American Impressionsim and Realism.\" <em>The Burlington Magazine</em>. 136:1100 (November, 1994). pp. 786-787.",
+        "page_number": "Mentioned: p. 787; Reproduced: p. 787",
+        "url": null
+      },
+      {
+        "citation": "Ferris, Scott R. \"The Bestowal.\" In <em>Rockwell Kent's Forgotten Landscapes</em>. Camden, ME: Down East Books, 1998.",
+        "page_number": "Mentioned: pp. 22, 76-78.",
+        "url": null
+      }
+    ],
+    "url": "https://clevelandart.org/art/1922.1132",
+    "images": {
+      "annotation": "Unframed",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1922.1132/1922.1132_web.jpg",
+        "width": "900",
+        "height": "689",
+        "filesize": "223341",
+        "filename": "1922.1132_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1922.1132/1922.1132_print.jpg",
+        "width": "3400",
+        "height": "2603",
+        "filesize": "3023615",
+        "filename": "1922.1132_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1922.1132/1922.1132_full.tif",
+        "width": "10490",
+        "height": "8032",
+        "filesize": "252796696",
+        "filename": "1922.1132_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1922.1132/1922.1132_alt0_web.jpg",
+          "width": "900",
+          "height": "725",
+          "filesize": "236574"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1922.1132/1922.1132_alt0_print.jpg",
+          "width": "3400",
+          "height": "2738",
+          "filesize": "3068717"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1922.1132/1922.1132_alt0_full.tif",
+          "width": "12246",
+          "height": "9860",
+          "filesize": "362268488"
+        },
+        "date_created": "2026-05-11T14:14:30",
+        "annotation": "Framed"
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1922.1132/1922.1132_alt1_web.jpg",
+          "width": "900",
+          "height": "694",
+          "filesize": "143060"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1922.1132/1922.1132_alt1_print.jpg",
+          "width": "3400",
+          "height": "2620",
+          "filesize": "1876057"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1922.1132/1922.1132_alt1_full.tif",
+          "width": "10887",
+          "height": "8389",
+          "filesize": "274021588"
+        },
+        "date_created": "2026-05-11T14:30:37",
+        "annotation": "Back - Unframed"
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1922.1132/1922.1132_alt2_web.jpg",
+          "width": "900",
+          "height": "697",
+          "filesize": "186857"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1922.1132/1922.1132_alt2_print.jpg",
+          "width": "3400",
+          "height": "2634",
+          "filesize": "2813615"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1922.1132/1922.1132_alt2_full.tif",
+          "width": "10987",
+          "height": "8512",
+          "filesize": "280590948"
+        },
+        "date_created": "2026-05-11T14:33:35",
+        "annotation": "Back - Framed"
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1922.1132/1922.1132_alt3_web.jpg",
+          "width": "1111",
+          "height": "893",
+          "filesize": "725097"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1922.1132/1922.1132_alt3_print.jpg",
+          "width": "3400",
+          "height": "2732",
+          "filesize": "6618550"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1922.1132/1922.1132_alt3_full.tif",
+          "width": "4336",
+          "height": "3484",
+          "filesize": "45361336"
+        },
+        "date_created": "2008-08-13T14:04:08",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1922.1132/1922.1132_alt4_web.jpg",
+          "width": "1175",
+          "height": "893",
+          "filesize": "642669"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1922.1132/1922.1132_alt4_print.jpg",
+          "width": "3400",
+          "height": "2584",
+          "filesize": "4664022"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1922.1132/1922.1132_alt4_full.tif",
+          "width": "4961",
+          "height": "3771",
+          "filesize": "56144648"
+        },
+        "date_created": "2004-08-23T19:59:43",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Hinman B. Hurlbut Collection",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "The Cleveland Foundation Gallery",
+    "athena_id": 92936,
+    "creators": [
+      {
+        "id": 14219,
+        "description": "Rockwell Kent (American, 1882–1971)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1882",
+        "death_year": "1971",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1922-06-09T00:00:00",
+    "sortable_date": 1907,
+    "date_added_to_oa": 20261117,
+    "date_text": "1907",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-12-10 06:43:36.719000"
+  }
+}

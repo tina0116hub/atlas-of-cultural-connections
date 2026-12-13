@@ -1,0 +1,527 @@
+{
+  "data": {
+    "id": 122349,
+    "accession_number": "1942.645",
+    "share_license_status": "CC0",
+    "tombstone": "Portrait of the Ladies Amabel and Mary Jemima Yorke, c. 1761. Joshua Reynolds (British, 1723–1792). Oil on canvas; framed: 224.5 x 201.3 x 11.4 cm (88 3/8 x 79 1/4 x 4 1/2 in.); unframed: 196 x 170 cm (77 3/16 x 66 15/16 in.); former: 223.5 x 198 x 9 cm (88 x 77 15/16 x 3 9/16 in.). The Cleveland Museum of Art, Bequest of John L. Severance, 1942.645",
+    "current_location": null,
+    "title": "Portrait of the Ladies Amabel and Mary Jemima Yorke",
+    "creation_date": "c. 1761",
+    "creation_date_earliest": 1756,
+    "creation_date_latest": 1766,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "England, 18th century"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "European Painting and Sculpture",
+    "collection": "P - British before 1800",
+    "type": "Painting",
+    "measurements": "Framed: 224.5 x 201.3 x 11.4 cm (88 3/8 x 79 1/4 x 4 1/2 in.); Unframed: 196 x 170 cm (77 3/16 x 66 15/16 in.); Former: 223.5 x 198 x 9 cm (88 x 77 15/16 x 3 9/16 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 2.245,
+        "height_inch": 88,
+        "height_inch_fraction": 0.375,
+        "width": 2.013,
+        "width_inch": 79,
+        "width_inch_fraction": 0.25,
+        "depth": 0.114,
+        "depth_inch": 4,
+        "depth_inch_fraction": 0.5
+      },
+      "unframed": {
+        "height": 1.96,
+        "height_inch": 77,
+        "height_inch_fraction": 0.1875,
+        "width": 1.7,
+        "width_inch": 66,
+        "width_inch_fraction": 0.9375
+      },
+      "former": {
+        "height": 2.235,
+        "height_inch": 88,
+        "height_inch_fraction": 0.0,
+        "width": 1.98,
+        "width_inch": 77,
+        "width_inch_fraction": 0.9375,
+        "depth": 0.09,
+        "depth_inch": 3,
+        "depth_inch_fraction": 0.5625
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 706840,
+          "title": "Anglo-Saxon Tradition",
+          "description": "<i>Anglo-Saxon Tradition</i>. Kenyon College, Gambier, OH (October 1-15, 1946).",
+          "opening_date": "1946-10-01T05:00:00"
+        },
+        {
+          "id": 300859,
+          "title": "The Venetian Tradition",
+          "description": "<i>The Venetian Tradition</i>. The Cleveland Museum of Art, Cleveland, OH (November 8, 1956-January 1, 1957).",
+          "opening_date": "1956-11-08T05:00:00"
+        },
+        {
+          "id": 304248,
+          "title": "Style, Truth and the Portrait",
+          "description": "<i>Style, Truth and the Portrait</i>. The Cleveland Museum of Art, Cleveland, OH (October 1-November 19, 1963).",
+          "opening_date": "1963-10-01T04:00:00"
+        },
+        {
+          "id": 442098,
+          "title": "Sir Joshua Reynolds",
+          "description": "<i>Sir Joshua Reynolds</i>. Royal Academy of Arts, London, United Kingdom of Great Britain and Northern Ireland (organizer) (January 16-March 31, 1986).",
+          "opening_date": "1985-10-09T04:00:00"
+        },
+        {
+          "id": 181714,
+          "title": "CMA @ Oberlin (second rotation)",
+          "description": "<i>CMA @ Oberlin (second rotation)</i>. Allen Memorial Art Museum, Oberlin, OH (April 3-June 5, 2006).",
+          "opening_date": "2006-04-03T00:00:00"
+        },
+        {
+          "id": 306699,
+          "title": "British Gallery Reinstallation  (June 2020)",
+          "description": "<i>British Gallery Reinstallation  (June 2020)</i>. The Cleveland Museum of Art (organizer).",
+          "opening_date": "2020-06-30T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "British Institution, London, United Kingdom (1813).",
+          "opening_date": null
+        },
+        {
+          "description": "Suffolk Street, London, United Kingdom (1833).",
+          "opening_date": null
+        },
+        {
+          "description": "<em>Family Portraits</em>,Royal Academy, Burlington House, London, United Kingdom (1875).",
+          "opening_date": null
+        },
+        {
+          "description": "<em>Old Masters Exhibition</em>, Grafton Gallery, London, United Kingdom (1895).",
+          "opening_date": null
+        },
+        {
+          "description": "<em>Second National Exhibition, Woman and Child in Art</em>, London, United Kingdom (1913-1914).",
+          "opening_date": "1913-01-01T00:00:00"
+        },
+        {
+          "description": "<em>The Twentieth Anniversary Exhibition of The Cleveland Museum of Art.</em> Cleveland Museum of Art (1936).",
+          "opening_date": "1936-01-01T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Philip Yorke, Viscount Royston, later Second Earl of Hardwicke [1720-1790], St. James Square, London, by descent to his daughter Amabel Yorke, later Hume-Campbell, 1st Countess de Grey",
+        "citations": [],
+        "footnotes": [],
+        "date": "c. 1761-1790",
+        "sortorder": 1
+      },
+      {
+        "description": "Amabel Hume-Campbell, 1st Countess de Grey [1751-1833], by descent to her great niece Anne Florence de Grey",
+        "citations": [],
+        "footnotes": [],
+        "date": "1790-1833",
+        "sortorder": 2
+      },
+      {
+        "description": "Anne Florence de Grey, Baroness Lucas [died 1880], by descent to her son, Francis Thomas de Grey",
+        "citations": [],
+        "footnotes": [],
+        "date": "1833-1880",
+        "sortorder": 3
+      },
+      {
+        "description": "Francis Thomas de Grey, Seventh Earl Cowper, Seventh Baron Lucas and Tenth Baron Dingwall [1834-1905], by descent to his nephew Auberon Thomas Herbert",
+        "citations": [],
+        "footnotes": [],
+        "date": "1880-1905",
+        "sortorder": 4
+      },
+      {
+        "description": "Auberon Thomas Herbert, Eighth Baron Lucas and Eleventh Baron Dingwall [1876-1916], by descent to his sister Nan Ino Cooper",
+        "citations": [],
+        "footnotes": [],
+        "date": "1905-1916",
+        "sortorder": 5
+      },
+      {
+        "description": "Nan Ino Cooper, Ninth Baroness Lucas and Twelfth Baroness Dingwall [1880-1958], consigned to sale at Christie's London",
+        "citations": [],
+        "footnotes": [],
+        "date": "1916-1922",
+        "sortorder": 6
+      },
+      {
+        "description": "(Christies’s, London, May 26, 1922, lot 78)",
+        "citations": [],
+        "footnotes": [],
+        "date": "1922",
+        "sortorder": 7
+      },
+      {
+        "description": "(Agnew, London)",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 8
+      },
+      {
+        "description": "(M. Knoedler & Co., New York)",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 9
+      },
+      {
+        "description": "John L. Severance, Cleveland, OH, by bequest to the Cleveland Museum of Art",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 10
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": "1942-",
+        "sortorder": 11
+      }
+    ],
+    "find_spot": null,
+    "related_works": [
+      {
+        "id": 154630,
+        "description": "The Ladies Amabel and Mary Jemima Yorke, c. 1761. Edward Fisher (British, 1722–1785), after Joshua Reynolds (British, 1723–1792). Mezzotint; image: 41.7 x 36.3 cm (16 7/16 x 14 5/16 in.). The Cleveland Museum of Art, Bequest of Mrs. Severance A. Millikin 1989.236",
+        "relationship": null
+      }
+    ],
+    "former_accession_numbers": [],
+    "did_you_know": "Her family affectionately referred to Mary Jemima (at right) as \"Mouse.\"",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Sisters Amabel (left) and Mary Jemima are shown playing on the grounds of their family’s country estate outside London. They wear loose, flowing garments invented specifically for the portrait rather than their usual outdoor dresses. Their father commissioned the painting to hang in the family’s city home in London’s St. James Square and it highlights their status as landowners. Joshua Reynolds painted this portrait after his return from Italy, where his studies inspired him to incorporate classical references. The famous ancient Roman <em>Statue of a Girl with a Dove </em>is echoed in Mary Jemima’s pose as she shields a dove from the family dog.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60514841"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1942.645-portrait-of-the-ladi"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Cotton, W., and John Burnet. <em>Sir Joshua Reynolds and His Works</em>. London, 1856.",
+        "page_number": "Mentioned: P. 36",
+        "url": null
+      },
+      {
+        "citation": "Cook, Clarence. <em>Art and Artists of Our Time</em>. New York, NY: Selmar Hess, 1888.",
+        "page_number": "Reproduced: p. 37; Mentioned: p. 37-38",
+        "url": null
+      },
+      {
+        "citation": "Graves, Algernon, and William Vine Cronin. <em>A History of the Works of Sir Joshua Reynolds</em>. [With Plates.]. London: H. Graves &amp; Co, 1899.",
+        "page_number": "Mentioned: P. 1084",
+        "url": null
+      },
+      {
+        "citation": "Armstrong, Walter. <em>Sir Joshua Reynolds, First President of the Royal Academy</em>. London, United Kingdom: W. Heinemann, 1900.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Bryan, Michael, and George Charles Williamson. <em>Bryan's Dictionary of Painters and Engravers</em>. New York, NY: Macmillan, 1903.",
+        "page_number": "Reproduced: p. 219",
+        "url": null
+      },
+      {
+        "citation": "Baldry, A. L. <em>Sir Joshua Reynolds</em>. London: George Newnes, 1905.",
+        "page_number": "Mentioned: P. xxxii",
+        "url": null
+      },
+      {
+        "citation": "Graves, Algernon. <em>Century of Loan Exhibitions 1813-1912</em>. London, United Kingdom: Graves, 1913.",
+        "page_number": "Mentioned: pgs. 1020, 1041, 1054, 1085, 1091, vol. 3",
+        "url": null
+      },
+      {
+        "citation": "\"American Art News, Vol. 20, No. 31.\" <em>American Art News</em> 20, no. 31 (May 13, 1922): 1-10.",
+        "page_number": "Reproduced: P. 4",
+        "url": "http://www.jstor.org/stable/25589970."
+      },
+      {
+        "citation": "Marillier, H. C. <em>\"Christie's\" 1766 to 1925</em>. London: Constable &amp; Company, Ltd, 1926.",
+        "page_number": "Mentioned: P. 196",
+        "url": null
+      },
+      {
+        "citation": "Toynbee, Paget. \"Horace Walpole's Journals of Visits to Country Seats, etc.\" <em>The Walpole Society</em>, XVI (1927--28)",
+        "page_number": "Reproduced: p. 40",
+        "url": null
+      },
+      {
+        "citation": "Waterhouse, Ellis Kirkham. <em>Reynolds</em>. London, United Kingdom: K. Paul, Trench, Trubner &amp; Co, 1941.",
+        "page_number": "Mentioned: p. 117; Reproduced: p. 121, pl. 70",
+        "url": null
+      },
+      {
+        "citation": "<em>Catalogue of the John L. Severance Collection: Bequest of John L. Severance, 1936.</em> [Cleveland, Ohio]: Cleveland Museum of Art, 1942.",
+        "page_number": "Reproduced: p. [18], Plate VI, cat. no. 14; Mentioned: p. 22, cat. no. 14",
+        "url": "https://archive.org/details/SeveranceBequest/page/n26"
+      },
+      {
+        "citation": "Francis, Henry S. \"Bequest of John L. Severance, 1936.\" <em>The Bulletin of The Cleveland Museum of Art XXIX</em>, no. 9 (November, 1942):131-136.",
+        "page_number": "Reproduced: p. 133; Mentioned: p. 136",
+        "url": null
+      },
+      {
+        "citation": "Richard, Edgar P. \"Recent Acquisitions: Ladies Amabel and Mary Jemima Yorke, by Reynolds.\" <em>The Art Quarterly </em>VI, no. 2 (Spring 1943): 146-149.",
+        "page_number": "Mentioned and reproduced: P. 146-149",
+        "url": null
+      },
+      {
+        "citation": "<em>Paintings in the Cleveland Museum of Art.</em> [Cleveland]: The Cleveland Museum of Art, 1945.",
+        "page_number": "Reproduced: p. 18",
+        "url": "https://archive.org/details/CMAPaintings1945/page/n26"
+      },
+      {
+        "citation": "Flexner, James Thomas. <em>John Singleton Copley</em>. Boston, MA: Houghton Mifflin Co, 1948.",
+        "page_number": "Mentioned: p. 32, 132; Reproduced: pl. 3",
+        "url": null
+      },
+      {
+        "citation": "Coe, Nancy. <em>The History of the Collecting of European Paintings and Drawings in the City of Cleveland</em>. 1955.",
+        "page_number": "Mentioned: p. 234-235, vol. II; Reproduced: no. 14, XLVII",
+        "url": null
+      },
+      {
+        "citation": "Francis, Henry Sayles. <em>Venetian Tradition: Catalogue of the Exhibition.</em> [Cleveland, Ohio]: The Cleveland Museum of Art, 1956.",
+        "page_number": "Mentioned: p. 30, no. 38",
+        "url": ""
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+        "page_number": "Mentioned and Reproduced: cat. no. 469",
+        "url": "https://archive.org/details/CMAHandbook1958/page/n86"
+      },
+      {
+        "citation": "Milliken, William Mathewson. <em>The Cleveland Museum of Art</em>. New York, NY: H.N. Abrams, 1958.",
+        "page_number": "Reproduced: p. 47",
+        "url": null
+      },
+      {
+        "citation": "Argan, Giulio Carlo. \"Reynolds.\" In <em>Encyclopedia of World Art</em>. Bernard S. Myers, ed., 202-207. New York: McGraw-Hill, 1959.",
+        "page_number": "Mentioned: P. 206",
+        "url": null
+      },
+      {
+        "citation": "Gimpel, René. <em>Journal d'un collectionneur, marchand de tableaux</em>. [Paris]: Calmann-Lévy, 1963.",
+        "page_number": "Mentioned: P. 236",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 154",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n178"
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>Selected Works: Cleveland Museum of Art.</em> Cleveland: The Cleveland Museum of Art, 1967.",
+        "page_number": "Reproduced: no. 194",
+        "url": null
+      },
+      {
+        "citation": "Cormack, Malcolm, \"The Ledgers of Sir Joshua Reynolds.\" <em>The Walpole Society</em>, XLII (1968-70)",
+        "page_number": "Reproduced: p. 121",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 154",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n178"
+      },
+      {
+        "citation": "Talbot, William S. \"Thomas Gainsborough: George Pitt, First Lord Rivers.\" <em>The Bulletin of The Cleveland Museum of Art LVIII</em>, no. 11 (November, 1971): 258-268.",
+        "page_number": "Reproduced: p. 259, fig. 2",
+        "url": null
+      },
+      {
+        "citation": "Hamilton, Edward. <em>The Engraved Works, of Sir Joshua Reynolds; A Catalogue Raisonné of the Engravings Made After His Paintings from 1755-1822, with Descriptions of the States of Each Plate, Biographical Sketches of the Persons Represented, a List of Pictures Which Have Been Engraved, Names of the Possessors, and Other Particulars</em>. Amsterdam, Netherlands: G.W. Hissink, 1973.",
+        "page_number": "Reproduced: p. 139",
+        "url": null
+      },
+      {
+        "citation": "Waterhouse, Ellis Kirkham. <em>Reynolds</em>. New York, NY: Phaidon; [distributed by Praeger], 1973.",
+        "page_number": "Reproduced: pl. 26",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 192",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n212"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Catalogue of Paintings, Part 3: European Paintings of the 16th, 17th, and 18th Centuries</em>. Cleveland, OH: The Cleveland Museum of Art, 1982.",
+        "page_number": "Mentioned: p. 210-212; Reproduced: p. 211",
+        "url": null
+      },
+      {
+        "citation": "Buckley, Barbara A. “Sir Joshua Reynolds, the Ladies Amabel and Mary Jemima Yorke.” <em>The Bulletin of the Cleveland Museum of Art</em> 73, no. 9 (November 1986): 349–371.",
+        "page_number": "Mentioned and reproduced: p. 349-371, Cover, figs. 4-7, 9, 11",
+        "url": "http://www.jstor.org/stable/25159961"
+      },
+      {
+        "citation": "Flexner, James Thomas. <em>John Singleton Copley</em>. New York, NY: Fordham University Press, 1993.",
+        "page_number": "Pl. 11",
+        "url": null
+      },
+      {
+        "citation": "Kirsh, Andrea, and Rustin S. Levenson. <em>Seeing Through Paintings: Physical Examination in Art Historical Studies</em>. New Haven, CT: Yale University Press, 2000.",
+        "page_number": "Reproduced: p. 167, no. 174",
+        "url": null
+      },
+      {
+        "citation": "Wiles, Stephanie, \"British Invasion\", Cleveland Museum of Art. <em>Cleveland Art: The Cleveland Museum of Art Members Magazine</em>. Vol. 46 no. 04, April 2006",
+        "page_number": "Mentioned & reproduced: 8-9",
+        "url": "https://archive.org/details/CMAMM2006-04/page/8"
+      },
+      {
+        "citation": "Humfrey, Peter. \"The Picture Collection of the 2nd Earl de Gray at 4 St Jame's Square, London.\" <em>Artibus et Historiae : An Art Anthology</em> 90 (2024): 179-228.",
+        "page_number": "Mentioned: p. 197, 201, 211, 214, 218, 219; Reproduced: p. 200, fig. 25",
+        "url": ""
+      },
+      {
+        "citation": "Humfrey, Peter.<em> Regency Collectors: Buying and Displaying Old Masters in Early Nineteenth-Century England.</em> London: Ad Ilissvm, 2025.",
+        "page_number": "Mentioned and reproduced: p. 55-57, fig. 2.10",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1942.645",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1942.645/1942.645_web.jpg",
+        "width": "777",
+        "height": "893",
+        "filesize": "480021",
+        "filename": "1942.645_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1942.645/1942.645_print.jpg",
+        "width": "2960",
+        "height": "3400",
+        "filesize": "6549504",
+        "filename": "1942.645_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1942.645/1942.645_full.tif",
+        "width": "4788",
+        "height": "5500",
+        "filesize": "79035068",
+        "filename": "1942.645_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1942.645/1942.645_alt0_web.jpg",
+          "width": "788",
+          "height": "893",
+          "filesize": "527818"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1942.645/1942.645_alt0_print.jpg",
+          "width": "3000",
+          "height": "3400",
+          "filesize": "6475509"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1942.645/1942.645_alt0_full.tif",
+          "width": "3552",
+          "height": "4026",
+          "filesize": "42943624"
+        },
+        "date_created": "2009-12-01T16:45:22",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1942.645/1942.645_alt1_web.jpg",
+          "width": "782",
+          "height": "893",
+          "filesize": "564869"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1942.645/1942.645_alt1_print.jpg",
+          "width": "2469",
+          "height": "2820",
+          "filesize": "4814434"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1942.645/1942.645_alt1_full.tif",
+          "width": "2469",
+          "height": "2820",
+          "filesize": "20930684"
+        },
+        "date_created": "2007-11-26T00:00:00",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Bequest of John L. Severance",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 122349,
+    "creators": [
+      {
+        "id": 2541,
+        "description": "Joshua Reynolds (British, 1723–1792)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1723",
+        "death_year": "1792",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1942-07-24T00:00:00",
+    "sortable_date": 1756,
+    "date_added_to_oa": null,
+    "date_text": "c. 1761",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "The Ladies Amabel and Mary Jemima Yorke"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-12-12 12:07:14.068000"
+  }
+}

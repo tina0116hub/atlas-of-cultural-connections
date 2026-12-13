@@ -1,0 +1,157 @@
+{
+  "data": {
+    "id": 101363,
+    "accession_number": "1920.1976",
+    "share_license_status": "CC0",
+    "tombstone": "Fragment of an Inlay Headdress, c. 1353–1295 BCE. Egypt, New Kingdom (1540–1069 BCE), Dynasty 18. Lavender blue faience with deep blue overglaze; overall: 6.7 x 7.7 x 2.8 cm (2 5/8 x 3 1/16 x 1 1/8 in.). The Cleveland Museum of Art, Gift of the John Huntington Art and Polytechnic Trust, 1920.1976",
+    "current_location": "107 Egyptian",
+    "title": "Fragment of an Inlay Headdress",
+    "creation_date": "c. 1353–1295 BCE",
+    "creation_date_earliest": -1353,
+    "creation_date_latest": -1295,
+    "artists_tags": [],
+    "culture": [
+      "Egypt, New Kingdom (1540–1069 BCE), Dynasty 18"
+    ],
+    "technique": "lavender blue faience with deep blue overglaze",
+    "support_materials": [],
+    "department": "Egyptian and Ancient Near Eastern Art",
+    "collection": "Egypt - New Kingdom",
+    "type": "Ceramic",
+    "measurements": "Overall: 6.7 x 7.7 x 2.8 cm (2 5/8 x 3 1/16 x 1 1/8 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.067,
+        "height_inch": 2,
+        "height_inch_fraction": 0.625,
+        "width": 0.077,
+        "width_inch": 3,
+        "width_inch_fraction": 0.0625,
+        "depth": 0.028,
+        "depth_inch": 1,
+        "depth_inch_fraction": 0.125
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 207517,
+          "title": "Gifts of the Nile: Ancient Egyptian Faience",
+          "description": "<i>Gifts of the Nile: Ancient Egyptian Faience</i>. The Cleveland Museum of Art, Cleveland, OH (May 10-July 5, 1998); Museum of Art, Rhode Island School of Design, RI (August 25, 1998-January 3, 1999).",
+          "opening_date": "1998-05-10T00:00:00"
+        },
+        {
+          "id": 188842,
+          "title": "Conserving the Past for the Future",
+          "description": "<i>Conserving the Past for the Future</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 4-May 6, 2001).",
+          "opening_date": "2001-03-04T00:00:00"
+        },
+        {
+          "id": 281475,
+          "title": "Pharaoh: King of Ancient Egypt",
+          "description": "<i>Pharaoh: King of Ancient Egypt</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 13-June 12, 2016).",
+          "opening_date": "2016-03-13T05:00:00"
+        }
+      ],
+      "legacy": []
+    },
+    "provenance": [
+      {
+        "description": "Said to come from el-Amarna. Purchased from P. Kytikas, Cairo, through Howard Carter",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": null
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [
+      "3943.20"
+    ],
+    "did_you_know": "It has been suggested that this fragment was part of a headdress that belonged to a queen. The fine, carved details of this headdress attest to the great skill of its maker and the luster of the blue lapis lazuli faience would have been appropriate for Egyptian royalty.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "This fragment is part of the curled headdress of an inlay figure, probably of a queen, assembled of various materials fit together like the pieces of a jigsaw puzzle. The front part of the headdress (directly over the forehead) is to the left, followed by the ear tab and part of the cutout above the ear. The luster of the faience is marvelously preserved. Blue, primarily associated with lapis lazuli, was an appropriate color for kings' and gods' hair and was part of the apparatus signaling them as otherworldly beings.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60753875"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1920.1976-fragment-of-an-inlay"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Cooney, John D. “Amarna Art in the Cleveland Museum.” <em>The Bulletin of the Cleveland Museum of Art</em> 55, no. 1 (January 1968): 2–17.",
+        "page_number": "Mentioned and reproduced: p. 16, fig. 16",
+        "url": "http://www.jstor.org/stable/25152189"
+      },
+      {
+        "citation": "Berman, Lawrence M., and Kenneth J. Bohač.<em> Catalogue of Egyptian Art: The Cleveland Museum of Art.</em> Cleveland, OH: Cleveland Museum of Art, 1999",
+        "page_number": "Reproduced: p. 306; Mentioned: p. 306-307",
+        "url": null
+      },
+      {
+        "citation": "Vandenbeusch, Marie, Aude Semat, and Margaret Maitland. <em>Pharaoh: King of Ancient Egypt</em>. Cleveland: The Cleveland Museum of Art ; London : The British Museum, 2016.",
+        "page_number": "Reproduced: p. 163, fig. 72",
+        "url": null
+      }
+    ],
+    "url": "https://clevelandart.org/art/1920.1976",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1920.1976/1920.1976_web.jpg",
+        "width": "1228",
+        "height": "893",
+        "filesize": "543947",
+        "filename": "1920.1976_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1920.1976/1920.1976_print.jpg",
+        "width": "3400",
+        "height": "2472",
+        "filesize": "3856566",
+        "filename": "1920.1976_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1920.1976/1920.1976_full.tif",
+        "width": "3919",
+        "height": "2849",
+        "filesize": "33526524",
+        "filename": "1920.1976_full.tif"
+      }
+    },
+    "alternate_images": [],
+    "creditline": "Gift of the John Huntington Art and Polytechnic Trust",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 101363,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1920-12-30T00:00:00",
+    "sortable_date": -1353,
+    "date_added_to_oa": null,
+    "date_text": "c. 1353–1295 BCE",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-05-29 05:28:55.216000"
+  }
+}

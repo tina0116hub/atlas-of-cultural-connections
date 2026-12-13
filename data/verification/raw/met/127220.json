@@ -1,0 +1,80 @@
+{
+  "objectID": 127220,
+  "isHighlight": false,
+  "accessionNumber": "C.I.62.55.4",
+  "accessionYear": "1962",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/is/original/CI62.55.4_F.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/is/web-large/CI62.55.4_F.jpg",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/is/original/CI62.55.4_B.jpg",
+    "https://images.metmuseum.org/CRDImages/is/original/CI62.55.4_S.jpg",
+    "https://images.metmuseum.org/CRDImages/is/original/CI62.55.4_d.jpg"
+  ],
+  "constituents": [
+    {
+      "constituentID": 164930,
+      "role": "Department Store",
+      "name": "Liberty &amp; Co.",
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500330302",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q3237793",
+      "gender": ""
+    }
+  ],
+  "department": "Islamic Art",
+  "objectName": "Coat",
+  "title": "Coat",
+  "culture": "",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "Department Store",
+  "artistPrefix": "",
+  "artistDisplayName": "Liberty & Co.",
+  "artistDisplayBio": "British, founded London, 1875",
+  "artistSuffix": "",
+  "artistAlphaSort": "Liberty & Co.",
+  "artistNationality": "British",
+  "artistBeginDate": "1875",
+  "artistEndDate": "2050",
+  "artistGender": "",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q3237793",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500330302",
+  "objectDate": "19th century",
+  "objectBeginDate": 1800,
+  "objectEndDate": 1899,
+  "medium": "Cotton",
+  "dimensions": "L. 54 in. (137.2 cm)",
+  "measurements": [
+    {
+      "elementName": "Length",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Length": 137.1603
+      }
+    }
+  ],
+  "creditLine": "Gift of Mr. and Mrs. Clarence Stein, 1962",
+  "geographyType": "Made in",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "Iran",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Outerwear-Menswear",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-03-06T04:54:30Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/127220",
+  "tags": null,
+  "objectWikidata_URL": "",
+  "isTimelineWork": false,
+  "GalleryNumber": ""
+}

@@ -1,0 +1,574 @@
+{
+  "data": {
+    "id": 147020,
+    "accession_number": "1972.50",
+    "share_license_status": "CC0",
+    "tombstone": "Samson, 1630–31. Valentin de Boulogne (French, 1591–1632). Oil on canvas; framed: 157 x 125 x 7 cm (61 13/16 x 49 3/16 x 2 3/4 in.); unframed: 135.6 x 102.8 cm (53 3/8 x 40 1/2 in.). The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund, 1972.50",
+    "current_location": "217 Italian Baroque",
+    "title": "Samson",
+    "creation_date": "1630–31",
+    "creation_date_earliest": 1630,
+    "creation_date_latest": 1631,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "France"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "European Painting and Sculpture",
+    "collection": "P - French 17th Century",
+    "type": "Painting",
+    "measurements": "Framed: 157 x 125 x 7 cm (61 13/16 x 49 3/16 x 2 3/4 in.); Unframed: 135.6 x 102.8 cm (53 3/8 x 40 1/2 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 1.57,
+        "height_inch": 61,
+        "height_inch_fraction": 0.8125,
+        "width": 1.25,
+        "width_inch": 49,
+        "width_inch_fraction": 0.1875,
+        "depth": 0.07,
+        "depth_inch": 2,
+        "depth_inch_fraction": 0.75
+      },
+      "unframed": {
+        "height": 1.356,
+        "height_inch": 53,
+        "height_inch_fraction": 0.375,
+        "width": 1.028,
+        "width_inch": 40,
+        "width_inch_fraction": 0.5
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 301752,
+          "title": "Year in Review: 1972",
+          "description": "<i>Year in Review: 1972</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 27-March 18, 1973).",
+          "opening_date": "1973-02-27T05:00:00"
+        },
+        {
+          "id": 222394,
+          "title": "Masterpieces of European Painting from The Cleveland Museum of Art",
+          "description": "<i>Masterpieces of European Painting from The Cleveland Museum of Art</i>. Frick Collection, New York, NY (organizer) (November 8, 2006-January 28, 2007).",
+          "opening_date": "2006-11-08T00:00:00"
+        },
+        {
+          "id": 179662,
+          "title": "Masterpieces of European Painting from the Cleveland Museum of Art",
+          "description": "<i>Masterpieces of European Painting from the Cleveland Museum of Art</i>. Maltz Museum of Jewish Heritage, Beachwood, OH (March 29-July 8, 2007).",
+          "opening_date": "2007-03-29T00:00:00"
+        },
+        {
+          "id": 217143,
+          "title": "Valentin de Boulogne: Beyond Caravaggio",
+          "description": "<i>Valentin de Boulogne: Beyond Caravaggio</i>. The Metropolitan Museum of Art, New York, NY (organizer) (October 4, 2016-January 22, 2017); Musée du Louvre, Paris, France (February 22-May 22, 2017).",
+          "opening_date": "2016-10-04T00:00:00"
+        },
+        {
+          "id": 441198,
+          "title": "La mirabil congiuntura': Urbano VIII, i Barberini, le arti, la cultura",
+          "description": "<i>La mirabil congiuntura': Urbano VIII, i Barberini, le arti, la cultura</i>. Palazzo Barberini, Rome, Italy (organizer) (March 15-July 30, 2023).",
+          "opening_date": "2023-03-15T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>Masterpieces of European Painting from the Cleveland Museum of Art.</em> Maltz Museum of Jewish Heritage, Beachwood, OH (March 29, 2007 - July 8, 2007)",
+          "opening_date": "2007-03-29T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, Ohio",
+        "citations": [],
+        "footnotes": null,
+        "date": "1972–present",
+        "sortorder": 1
+      },
+      {
+        "description": "Edoardo Almagià [b. 1928], Rome, sold to the Cleveland Museum of Art",
+        "citations": [],
+        "footnotes": null,
+        "date": "probably 1921–1947",
+        "sortorder": 2
+      },
+      {
+        "description": "Probably Roberto Almagià [1883-1947], by descent to his son, Edoardo Almagià.",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->There is no evidence that Roberto Almagià owned this painting, other than the likelihood that he inherited the painting from his father before it passed to his own son, Edoardo, who would later sell it to the Cleveland Museum of Art.</div><div><!--block--><br></div><ul><li><!--block--><br></li></ul>"
+        ],
+        "date": "probably 1921–1947",
+        "sortorder": 3
+      },
+      {
+        "description": "Ing. Dr. Edoardo Almagià [b. 1841], Rome, by descent to his son Roberto Almagià, or grandson, Edoardo Almagià.",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->Almagià, a prominent engineer, appears to have acquired many of the Sciarra paintings prior to the 1899 sale, most likely in lieu of payments against outstanding debts, but seven of the Almagià paintings did come from the sale, including the Cleveland picture. &nbsp; A manuscript catalogue of Almagià’s collection attributes to the painting (No. 15) to Caroselli.&nbsp; &nbsp;</div>"
+        ],
+        "date": "c. 1899–1921",
+        "sortorder": 4
+      },
+      {
+        "description": "(Galleria Sangiorgi, Rome, Sciarra sale, March 28, 1899, fifth sale, no. 363, sold to Edoardo Almagià).",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->The painting is attributed to Caroselli in the sale catalogue. &nbsp;</div>"
+        ],
+        "date": "1899",
+        "sortorder": 5
+      },
+      {
+        "description": "Colonna di Sciarra family, Rome.",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->In 1728, Cornelia Barberini, the family heiress, married Giulio Cesare Colonna di Sciarra, and from that point on, the family was known as Barberini-Colonna, or Colonna di Sciarra.&nbsp; In 1812, after complicated litigation, the property of the Barberini family was divided between the Barberini and Sciarra branches of the family, and the Valentin entered the Colonna di Sciarra collection in Rome.&nbsp; Eventually, the painting ended up in the possession of Maffeo Barberini Colonna di Sciarra, who in 1891-1892 sold part of his collection illegally for export.&nbsp; He was heavily fined and sentenced to three months in jail.&nbsp; The decision was appealed, but his activities led to the financial ruin of the family.&nbsp; In 1897, Sciarra owed nearly two million lire to four parties, including Ing.&nbsp; Dr. Edoardo Almagià.&nbsp; 126 paintings were to be accepted as payment against Sciarra’s debts; however, for unknown reasons, the contract was never signed, and instead, 133 pictures were sold at auction at Galleria Sangiorgi in March 1899. &nbsp;</div>"
+        ],
+        "date": "1812–1899",
+        "sortorder": 6
+      },
+      {
+        "description": "Cardinals Francesco [1597–1679] and Antonio Barberini [1607–1671], by inheritance within the Barberini family, Rome.",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->This painting was commissioned by Cardinal Francesco Barberini in December 1630: “A <em>Valentino </em>Pittore sc. 5 m.ta mettere in ord.e la Tela, e colori da far Un Sansone p S. Em.za –5 [III. MC. 26-31 136v.].&nbsp; In July 1631, 25 scudi were paid to Valentin: “A Valentino Pittore per resto dell Quadro del Sansone a 25 sc.—18” [III. Gius. 1501-1750. 1508] (see Doc. 345 in Marilyn Lavin’s “Barberini Inventories,” 1975).&nbsp; One month later, the painting was incorrectly inventoried as by Poussin [III.inv. 26-31 and III.Barb.Lat. 5635; no. 482].&nbsp; In 1633 the painting was inventoried, together with Valentin’s <em>David with the Head of Goliath, </em>as in the collection of Cardinal Antonio Barberini, Francesco’s younger brother, and in 1649, the painting was apparently again in the collection of Francesco [III.inv. 49; no. 676], as Valentin.&nbsp; The painting was incorrectly inventoried again, this time as by Andrea Camassei, in 1738 [Arch. Barb. Ind. II, cred. VI, cas. 70, Maz. LXXXIX, Lett. I, no. 32]. &nbsp;</div>"
+        ],
+        "date": "1631–1812",
+        "sortorder": 7
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "The figure of Samson was likely a self-portrait of the artist.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "The Old Testament hero Samson rests his head on his hand in a pensive, even melancholic pose. Objects on the table recall two of his heroic deeds: he killed a lion with his bare hands, and liberated the Israelites by slaughtering a thousand Philistines with a donkey’s jawbone. Samson’s cuirass, or breastplate, is joined at the shoulder by a clasp in the form of two bees—the emblem of the Barberini family, who commissioned the painting around 1630. In 1627, the Barberini had engaged Valentin to paint another biblical hero, David victorious with the head of Goliath; the canvas depicting Samson was designed to be its pendant.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60472329"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1972.50-samson"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "“A Grandi Costruttori…Impresa Almagià”",
+        "page_number": null,
+        "url": "http://sh1.webring.com/people/va/arcigno20000/almagia.htm"
+      },
+      {
+        "citation": "Ramdohr, Friedrich Wilhelm Basilius von. <em>Ueber Mahlerei und Bildhauerarbeit in Rom: für Liebhaber des Schoenen in der Kunst</em>. Leipzig, Germany: Bei Weibmanns Erben und Reich, 1787.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Nibby, A. <em>Itinéraire de Rome et de Ses Environs</em>. Rome: [publisher not identified], 1842.",
+        "page_number": "Mentioned: Vol. I, p. 34",
+        "url": "https://hdl.handle.net/2027/mdp.39015057087879"
+      },
+      {
+        "citation": "Pistolesi, Erasmo.<em> Descrizione di Roma e suoi contorni: con nuovo metodo breve e facile per vedere la città in otto giorni : adorna di incisioni dè primi bulini.</em> Roma: G. Gallarini, 1856.",
+        "page_number": "Mentioned: p. 94",
+        "url": "https://hdl.handle.net/2027/hvd.32044004590881"
+      },
+      {
+        "citation": "Mariotti, Filippo. <em>La Legislazione delle Belle Arti.</em> Roma: Unione Cooper. editr, 1892.",
+        "page_number": "Mentioned: p. 135, no. 46",
+        "url": null
+      },
+      {
+        "citation": "Filippo Mariotti, “Galleria Colonna di Sciarra,” <em>La Legislazione delle Belle Arti </em>(1892): 135.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Galleria Sangiorgi. <em>Tableaux, objets d'art. </em>Rome: 1899.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Orbaan, Johannes Albertus Franciscus. <em>Documenti sul barocco in Roma</em>. Rome, Italy: 1920.",
+        "page_number": "Reproduced: p. 511",
+        "url": null
+      },
+      {
+        "citation": "Haskell, Francis. <em>Patrons and Painters; A Study in the Relations between Italian Art and Society in the Age of the Baroque</em>. London, United Kingdom: Chatto &amp; Windus, 1963.",
+        "page_number": "Reproduced: p. 45",
+        "url": null
+      },
+      {
+        "citation": "Blunt, Anthony. <em>The Paintings of Nicolas Poussin. Critical Catalogue</em>. London: Phaidon, 1966.",
+        "page_number": "Mentioned: Vol. 1, p. 158, no. L4",
+        "url": null
+      },
+      {
+        "citation": "Vivian, Frances. \"Poussin and Claude Seen from the Archivio Barberini.\" <em>The Burlington Magazine</em> 111, no. 801 (December 1969): 719–26.",
+        "page_number": "Mentioned: p. 721–22",
+        "url": "http://www.jstor.org/stable/876165."
+      },
+      {
+        "citation": "Minneapolis Institute of Arts. <em>Catalogue of European Paintings in the Minneapolis Institute of Arts</em>. Minneapolis, MN: Institute of Arts, 1971.",
+        "page_number": "Reproduced: p. 163",
+        "url": null
+      },
+      {
+        "citation": "Spear, Richard E. <em>Renaissance and Baroque Paintings from the Sciarra and Fiano Collections.</em> University Park: Pennsylvania State University Press, 1972.",
+        "page_number": "Mentioned: p. 32, no. 14",
+        "url": null
+      },
+      {
+        "citation": "Spear, Richard. \"Unknown Pictures by the Caraggisti (with Notes on Caravaggio and His Followers).\" <em>Storia dell'Arte </em>14 (1972): 149–61.",
+        "page_number": "Mentioned: pp. 151–2, no. 72",
+        "url": null
+      },
+      {
+        "citation": "Borea, Evelina. \"Considerazione sulla Mostra 'Caravaggio e i suoi Seguaci' a Cleveland.\" Bollettino d'Arte LVII (1972): 154–64.",
+        "page_number": "Mentioned: p. 162",
+        "url": null
+      },
+      {
+        "citation": "Pepper, Stephen D. \"Caravaggio Rivedute e Coretto: La Mostra di Cleveland.\" <em>Arte Illustrata</em> V (1972).",
+        "page_number": "Mentioned: p. 171; Reproduced: p. 175, fig. 8",
+        "url": null
+      },
+      {
+        "citation": "Nicolson, Benedict. \"Caravaggesques at Cleveland.\" <em>The Burlington Magazine</em> 114, no. 827 (February 1972): 112–17.",
+        "page_number": "Mentioned: p. 114",
+        "url": "http://www.jstor.org/stable/876893."
+      },
+      {
+        "citation": "Held, Julius S. “Caravaggio and His Followers.” <em>Art in America</em> 60 (March 1972): 40–47.",
+        "page_number": "Mentioned: p. 44",
+        "url": null
+      },
+      {
+        "citation": "Edoardo Almagià, invoice, June 15, 1972, in CMA curatorial file.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Brejon de Lavergnée, Arnauld, and Jean Pierre Cuzin.<em> I Caravaggeschi Francesi.</em> Roma: De Luca, 1973.",
+        "page_number": "Mentioned: pp. 88, 123, 126, 168",
+        "url": null
+      },
+      {
+        "citation": "Enggass, Robert. \"Review of Spear's Caravaggio and His Followers.\" <em>The Art Bulletin</em> 55, no. 3 (September 1973): 460–2.",
+        "page_number": "Mentioned: p. 462",
+        "url": "https://www.jstor.org/stable/3049145"
+      },
+      {
+        "citation": "Thuillier, Jacques. <em>L'Opera Completa di Poussin.</em> Milano: Rizzoli, 1974.",
+        "page_number": "Mentioned and Reproduced: p. 119, no. R21",
+        "url": null
+      },
+      {
+        "citation": "Lavin, Marilyn Aronberg. <em>Seventeenth-Century Barberini Documents and Inventories of Art</em>. New York. NY: New York University Press, 1975.",
+        "page_number": "Mentioned: pp. 43, 98, 114, 242, 530, 695",
+        "url": null
+      },
+      {
+        "citation": "Biblioteca apostolica vaticana, and Marilyn Aronberg Lavin. <em>Seventeenth-Century Barberini Documents and Inventories of Art</em>. New York: New York University Press, 1975.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 171",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n191"
+      },
+      {
+        "citation": "Nicolson, Benedict. <em>The International Caravaggesque Movement: Lists of Pictures by Caravaggio and His Followers Throughout Europe from 1590 to 1650</em>. Oxford, United Kingdom: Phaidon, 1979.",
+        "page_number": "Reproduced: p. 104",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Catalogue of Paintings, Part 3: European Paintings of the 16th, 17th, and 18th Centuries</em>. Cleveland, OH: The Cleveland Museum of Art, 1982.",
+        "page_number": "Mentioned: pp. 147–50; Reproduced: p. 148",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>European Paintings of the 16th, 17th, and 18th Centuries</em>. Cleveland: Cleveland Museum of Art, 1982.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>European Paintings of the 16th, 17th, and 18th Centuries</em>. Cleveland: Cleveland Museum of Art, 1982.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Rosenberg, Pierre. <em>France in the Golden Age: Seventeenth-Century French Paintings in American Collections</em>. New York: Metropolitan Museum of Art, 1982.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>European Paintings of the 16th, 17th, and 18th Centuries</em>. Cleveland: Cleveland Museum of Art, 1982.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Rosenberg, Pierre. <em>France in the Golden Age: Seventeenth-Century French Paintings in American Collections</em>. New York: Metropolitan Museum of Art, 1982.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Wine, Humphrey. <em>The Seventeenth Century French Paintings</em>. London, United Kingdom: National Gallery: Distributed by Yale University Press, 2001.",
+        "page_number": "Reproduced: p. 395, fig. 5",
+        "url": null
+      },
+      {
+        "citation": "Rosenberg, Pierre, and Jean-Pierre Caillet. <em>La peinture française</em>. Paris, France: Mengès, 2001.",
+        "page_number": "Reproduced: p. 245",
+        "url": null
+      },
+      {
+        "citation": "Iacono, Margaret. <em>Masterpieces of European Painting from the Cleveland Museum of Art</em>. New York, NY: The Frick Collection, 2006.",
+        "page_number": "Mentioned: pp. 40–43, Reproduced: no. 7",
+        "url": null
+      },
+      {
+        "citation": "Fried, Michael. <em>The Moment of Caravaggio</em>. Princeton, NJ: Princeton University Press, 2010.",
+        "page_number": "Reproduced: p. 175",
+        "url": null
+      },
+      {
+        "citation": "Franklin, David, and Sebastian Schütze. <em>Caravaggio &amp; His Followers in Rome</em>. New Haven, CT: Yale University Press, 2011.",
+        "page_number": "Reproduced: p. 120, fig. 46",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and Reproduced: p. 182",
+        "url": ""
+      },
+      {
+        "citation": "Keith Christiansen, email to Victoria Sears Goldman, Oct. 27, 2015, in CMA curatorial file.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Theiler, Esther. \"Valentin de Boulogne's Portraits of Raffaello Menicucci -- The Buffoon Count of Monte San Savino.\" <em>Studiolo: Revue d'histoire de l'art de l'Académie de France à Rome</em>. 13 (2016): 130–145.",
+        "page_number": "Mentioned and Reproduced: p. 136, fig. 5",
+        "url": null
+      },
+      {
+        "citation": "Sman, Gert Jan van der.<em> Carravaggio and the Painters of the North.</em> [Madrid]: Museo Thyssen-Bornemisza, 2016.",
+        "page_number": "Reproduced: p. 44, fig. 24",
+        "url": null
+      },
+      {
+        "citation": "Lemoine, Annick, Keith Christiansen, Patrizia Cavazzini, Jean-Pierre Cuzin, and Gianni Papi. <em>Valentin De Boulogne: Beyond Caravaggio</em>. New York, NY: The Metropolitan Museum of Art, New Haven, CT : Distributed by Yale University Press, 2016.",
+        "page_number": "Mentioned and Reproduced: pp. 220–23; cover",
+        "url": null
+      },
+      {
+        "citation": "Cavazzini, P. \"La Cattive Compagnie di Valentin 'L'Amador'.\" <em>Il giornale dell'arte</em> 34, no.368 (October 2016): Vernissage suppl. 16–17.",
+        "page_number": "Reproduced: Vernissage suppl. p. 16",
+        "url": null
+      },
+      {
+        "citation": "Spear, Richard E. \"An Invisible Web: Art Historians Behind the Collecting of Italian Baroque Art.\" In <em>Buying Baroque: Italian Seventeenth-Century Paintings Come to America</em>. Edited by Edgar Peters Bowron, 54–65. University Park, Pennsylvania: The Frick Collection, The Pennsylvania State University Press, 2017.",
+        "page_number": "Mentioned and Reproduced: pp. 54–5",
+        "url": null
+      },
+      {
+        "citation": "Massari, Anna Maria Ambrosini, ed. <em>Il Mestiere del Conoscitore, Roberto Longhi. </em>Bologna: Fondazione Federico Zeri, Università di Bologna, 2017.",
+        "page_number": "Mentioned: p. 353; Reproduced: p. 361; cat. 8",
+        "url": null
+      },
+      {
+        "citation": "Cicconi, Maurizia, Flaminia Gennari Santori, and Sebastian Schütze. L'immagine sovrana: Urbano VIII e i Barberini. Roma : Officina libraria, 2023.",
+        "page_number": "Mentioned and Reproduced: pp. 230–31, cat. 25",
+        "url": ""
+      },
+      {
+        "citation": "Rosenberg, Pierre. <em>France in the Golden Age: Seventeenth-Century French Paintings in American Collections</em>. New York: Metropolitan Museum of Art, 1982.",
+        "page_number": null,
+        "url": null
+      }
+    ],
+    "url": "https://clevelandart.org/art/1972.50",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1972.50/1972.50_web.jpg",
+        "width": "683",
+        "height": "900",
+        "filesize": "199837",
+        "filename": "1972.50_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1972.50/1972.50_print.jpg",
+        "width": "2580",
+        "height": "3400",
+        "filesize": "2472500",
+        "filename": "1972.50_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1972.50/1972.50_full.tif",
+        "width": "11085",
+        "height": "14608",
+        "filesize": "485828968",
+        "filename": "1972.50_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.50/1972.50_alt0_print.jpg",
+          "width": "2568",
+          "height": "3400",
+          "filesize": "1617445"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.50/1972.50_alt0_full.tif",
+          "width": "10952",
+          "height": "14500",
+          "filesize": "476448968"
+        },
+        "date_created": "2015-08-21T12:04:17",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.50/1972.50_alt1_web.jpg",
+          "width": "680",
+          "height": "900",
+          "filesize": "150296"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.50/1972.50_alt1_print.jpg",
+          "width": "2569",
+          "height": "3400",
+          "filesize": "1946204"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.50/1972.50_alt1_full.tif",
+          "width": "10965",
+          "height": "14510",
+          "filesize": "477335364"
+        },
+        "date_created": "2015-08-21T11:19:22",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.50/1972.50_alt2_web.jpg",
+          "width": "698",
+          "height": "900",
+          "filesize": "165821"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.50/1972.50_alt2_print.jpg",
+          "width": "2635",
+          "height": "3400",
+          "filesize": "1880580"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.50/1972.50_alt2_full.tif",
+          "width": "5405",
+          "height": "6975",
+          "filesize": "113129660"
+        },
+        "date_created": "2015-08-21T10:41:29",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.50/1972.50_alt3_web.jpg",
+          "width": "673",
+          "height": "893",
+          "filesize": "92656"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.50/1972.50_alt3_print.jpg",
+          "width": "2562",
+          "height": "3400",
+          "filesize": "1154039"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.50/1972.50_alt3_full.tif",
+          "width": "3648",
+          "height": "4840",
+          "filesize": "53002212"
+        },
+        "date_created": "2013-10-21T15:56:37",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.50/1972.50_alt4_web.jpg",
+          "width": "670",
+          "height": "893",
+          "filesize": "342625"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.50/1972.50_alt4_print.jpg",
+          "width": "2551",
+          "height": "3400",
+          "filesize": "4185714"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.50/1972.50_alt4_full.tif",
+          "width": "3751",
+          "height": "5000",
+          "filesize": "56295064"
+        },
+        "date_created": "2006-04-11T14:38:26",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Mr. and Mrs. William H. Marlatt Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "Donna and James Reid Gallery",
+    "athena_id": 147020,
+    "creators": [
+      {
+        "id": 1973,
+        "description": "Valentin de Boulogne (French, 1591–1632)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1591",
+        "death_year": "1632",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1972-06-12T00:00:00",
+    "sortable_date": 1630,
+    "date_added_to_oa": null,
+    "date_text": "1630–31",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "cover",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": true,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-07-25 11:42:21.134000"
+  }
+}

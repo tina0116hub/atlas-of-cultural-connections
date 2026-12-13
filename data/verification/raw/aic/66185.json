@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 66185,
+    "title": "Anti-Slavery Medallion",
+    "main_reference_number": "1912.326",
+    "date_start": 1787,
+    "date_end": 1787,
+    "date_display": "1787",
+    "artist_display": "Wedgwood Manufactory (1759–present)\nProbably modeled by William Hackwood (born England, about 1753–1836)\nEtruria, Staffordshire, England",
+    "place_of_origin": "Burslem",
+    "description": "<p>This small plaque featuring a kneeling figure of an enslaved African man beneath the words <em>Am I not a man and a brother?</em> became a symbol of the British antislavery movement. Wedgwood distributed these plaques to advance the abolitionist message; the figure’s supplicant posture was intended to stir benevolence and support for abolition among the white recipients of this token. Made from Josiah Wedgwood’s fashionable jasperware ceramic, more typically used to emulate ancient cameos, the plaque is framed by cut-steel “gems” and set in ivory from Africa. Despite its abolitionist slogan, the medallion embodies the entanglement of British taste, industrial innovation, and colonial exploitation in the late 1700s.</p>\n",
+    "medium_display": "Stoneware (jasperware and black basalt), cut steel, and ivory",
+    "credit_line": "Amelia Blanxius Memorial Collection, gift of Mrs. Emma B. Hodge and Mrs. Jene E. Bell",
+    "is_public_domain": true,
+    "department_title": "Applied Arts of Europe",
+    "classification_title": "accessories (object genre)",
+    "image_id": "0c54ee71-99aa-379d-963f-3e4792a37d44"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

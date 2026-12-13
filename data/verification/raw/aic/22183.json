@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 22183,
+    "title": "Charger",
+    "main_reference_number": "1964.1063",
+    "date_start": 1670,
+    "date_end": 1680,
+    "date_display": "c. 1675",
+    "artist_display": "London, England",
+    "place_of_origin": "Lambeth",
+    "description": "<p>This charger, or large plate, is an example of English delftware, a kind of tin-glazed earthenware made with techniques similar to those used to produce ceramics in the town of Delft in Holland. The scene on the charger shows the serpent compelling Eve to tempt Adam, resulting in their expulsion from the Garden of Eden. Striking visual characteristics of this dish include the speckled trunk of the tree and the fact that both Adam and Eve have similarly rounded bellies and bosoms.</p>\n<p>The charger’s color scheme, dominated by blues, yellows, and greens on a white background, is typical of English delftware of the period. The serpent, with its striped body and dragon-like face, appears ready to bite the fruit out of Eve’s outstretched left hand. The coloring of the Tree of Knowledge has a kind of storybook charm, with a green trunk and blue foliage and large yellow orbs of fruit, resembling oranges or Asian pears. It is possible that this piece was made for someone associated with the Worshipful Company of Fruiterers, one of the London guilds, whose coat of arms included a representation of Adam and Eve with the forbidden fruit.</p>\n",
+    "medium_display": "Tin-glazed earthenware",
+    "credit_line": "Mary E. Hipple Memorial Fund",
+    "is_public_domain": true,
+    "department_title": "Applied Arts of Europe",
+    "classification_title": "earthenware",
+    "image_id": "c3e3a641-d7a6-c261-8d2a-b02bb82791ea"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

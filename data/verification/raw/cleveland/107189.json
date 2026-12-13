@@ -1,0 +1,467 @@
+{
+  "data": {
+    "id": 107189,
+    "accession_number": "1925.1188",
+    "share_license_status": "CC0",
+    "tombstone": "Venus and Cupid in a Chariot, 1615–17. Guercino (Italian, 1591–1666). Pen and brown ink and brush and brown wash over red chalk; sheet: 25.5 x 39.4 cm (10 1/16 x 15 1/2 in.). The Cleveland Museum of Art, Dudley P. Allen Fund, 1925.1188",
+    "current_location": null,
+    "title": "Venus and Cupid in a Chariot",
+    "creation_date": "1615–17",
+    "creation_date_earliest": 1615,
+    "creation_date_latest": 1617,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "Italy, Bologna"
+    ],
+    "technique": "Pen and brown ink and brush and brown wash over red chalk",
+    "support_materials": [
+      {
+        "description": "cream(3) laid paper",
+        "watermarks": []
+      }
+    ],
+    "department": "Drawings",
+    "collection": "DR - Italian",
+    "type": "Drawing",
+    "measurements": "Sheet: 25.5 x 39.4 cm (10 1/16 x 15 1/2 in.)",
+    "dimensions": {
+      "sheet": {
+        "height": 0.255,
+        "height_inch": 10,
+        "height_inch_fraction": 0.0625,
+        "width": 0.394,
+        "width_inch": 15,
+        "width_inch_fraction": 0.5
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "upper right, in brown ink: 44 .",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 357112,
+          "title": "Master Drawings Selected from the Museums and Private Collections of America",
+          "description": "<i>Master Drawings Selected from the Museums and Private Collections of America</i>. Buffalo AKG Art Museum, Buffalo, NY (organizer) (January 1-31, 1935).",
+          "opening_date": "1935-01-01T05:00:00"
+        },
+        {
+          "id": 356272,
+          "title": "Drawings from the Museum Collection",
+          "description": "<i>Drawings from the Museum Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (May 28-December 9, 1937).",
+          "opening_date": "1937-05-28T04:00:00"
+        },
+        {
+          "id": 312437,
+          "title": "Drawings from the Collection of Sir Robert Witt, London",
+          "description": "<i>Drawings from the Collection of Sir Robert Witt, London</i>. The Cleveland Museum of Art, Cleveland, OH (September 30-October 30, 1938).",
+          "opening_date": "1938-09-30T05:00:00"
+        },
+        {
+          "id": 346109,
+          "title": "Old Master Drawings from the Museum Collection",
+          "description": "<i>Old Master Drawings from the Museum Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 4-March 26, 1939).",
+          "opening_date": "1939-01-04T05:00:00"
+        },
+        {
+          "id": 347295,
+          "title": "Drawings by Old Italian Masters",
+          "description": "<i>Drawings by Old Italian Masters</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 5, 1940-February 25, 1941).",
+          "opening_date": "1940-06-05T04:00:00"
+        },
+        {
+          "id": 347343,
+          "title": "Drawings from the Museum Collection",
+          "description": "<i>Drawings from the Museum Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 4-April 27, 1941).",
+          "opening_date": "1941-03-04T05:00:00"
+        },
+        {
+          "id": 347389,
+          "title": "Drawings from the Museum Collection",
+          "description": "<i>Drawings from the Museum Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 22-October 26, 1941).",
+          "opening_date": "1941-07-22T04:00:00"
+        },
+        {
+          "id": 356654,
+          "title": "Italian Drawings, 1330-1780",
+          "description": "<i>Italian Drawings, 1330-1780</i>. Smith College Museum of Art, Northampton, MA (organizer) (December 1-20, 1941).",
+          "opening_date": "1941-12-01T05:00:00"
+        },
+        {
+          "id": 347490,
+          "title": "Drawings from the Museum Collection",
+          "description": "<i>Drawings from the Museum Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 17-August 24, 1942).",
+          "opening_date": "1942-06-17T04:00:00"
+        },
+        {
+          "id": 357520,
+          "title": "50th Anniversary of the Museum's Opening",
+          "description": "<i>50th Anniversary of the Museum's Opening</i>. Worcester Art Museum, Worcester, MA (organizer) (April 9-May 16, 1948).",
+          "opening_date": "1948-04-09T05:00:00"
+        },
+        {
+          "id": 357541,
+          "title": "Seventy Master Drawings",
+          "description": "<i>Seventy Master Drawings</i>. Fogg Art Museum/Harvard University, Cambridge, MA (organizer) (November 27, 1948-January 6, 1949).",
+          "opening_date": "1948-11-27T05:00:00"
+        },
+        {
+          "id": 356677,
+          "title": "Old Master Drawings from Midwestern Museums",
+          "description": "<i>Old Master Drawings from Midwestern Museums</i>. The Detroit Institute of Arts, Detroit, MI (organizer) (June 1-September 15, 1950).",
+          "opening_date": "1950-06-01T04:00:00"
+        },
+        {
+          "id": 301184,
+          "title": "Department of Prints and Drawings Opening Exhibition",
+          "description": "<i>Department of Prints and Drawings Opening Exhibition</i>. The Cleveland Museum of Art (organizer) (March 3, 1958-October 11, 1959).",
+          "opening_date": "1958-03-03T05:00:00"
+        },
+        {
+          "id": 301678,
+          "title": "Italian and French Drawings",
+          "description": "<i>Italian and French Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 13, 1959-February 2, 1960).",
+          "opening_date": "1959-10-13T04:00:00"
+        },
+        {
+          "id": 301689,
+          "title": "Drawings from the Museum Collection: 15th-17th Centuries",
+          "description": "<i>Drawings from the Museum Collection: 15th-17th Centuries</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (May 18-October 11, 1960).",
+          "opening_date": "1960-05-18T04:00:00"
+        },
+        {
+          "id": 304645,
+          "title": "Drawings",
+          "description": "<i>Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 11-September 10, 1963).",
+          "opening_date": "1963-01-11T05:00:00"
+        },
+        {
+          "id": 350002,
+          "title": "Old Master Drawings",
+          "description": "<i>Old Master Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 10-31, 1964).",
+          "opening_date": "1964-03-10T05:00:00"
+        },
+        {
+          "id": 520993,
+          "title": "Art in Italy, 1600-1700",
+          "description": "<i>Art in Italy, 1600-1700</i>. The Detroit Institute of Arts, Detroit, MI (organizer) (April 6-May 9, 1965).",
+          "opening_date": "1965-04-06T05:00:00"
+        },
+        {
+          "id": 348912,
+          "title": "Art in Italy, 1600-1700",
+          "description": "<i>Art in Italy, 1600-1700</i>. The Detroit Institute of Arts, Detroit, MI (organizer) (April 6-May 9, 1965).",
+          "opening_date": "1965-04-06T05:00:00"
+        },
+        {
+          "id": 350752,
+          "title": "Old Master Prints and Drawings",
+          "description": "<i>Old Master Prints and Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 29, 1966-February 28, 1967).",
+          "opening_date": "1966-07-29T04:00:00"
+        },
+        {
+          "id": 351065,
+          "title": "Drawings from the Museum Collection",
+          "description": "<i>Drawings from the Museum Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 9, 1967-January 1, 1968).",
+          "opening_date": "1967-06-09T04:00:00"
+        },
+        {
+          "id": 351103,
+          "title": "Italian Prints and Drawings",
+          "description": "<i>Italian Prints and Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 30-March 26, 1968).",
+          "opening_date": "1968-01-30T05:00:00"
+        },
+        {
+          "id": 351191,
+          "title": "Drawings",
+          "description": "<i>Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 11-October 21, 1968).",
+          "opening_date": "1968-06-11T04:00:00"
+        },
+        {
+          "id": 304546,
+          "title": "Connoisseurship in Italian Figural Compositions",
+          "description": "<i>Connoisseurship in Italian Figural Compositions</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 21, 1980-February 15, 1981).",
+          "opening_date": "1980-10-21T04:00:00"
+        },
+        {
+          "id": 309655,
+          "title": "National Schools of Style",
+          "description": "<i>National Schools of Style</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 14-September 18, 1983).",
+          "opening_date": "1983-06-14T04:00:00"
+        },
+        {
+          "id": 309864,
+          "title": "Baroque Imagery",
+          "description": "<i>Baroque Imagery</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 6, 1984-January 6, 1985).",
+          "opening_date": "1984-11-06T05:00:00"
+        },
+        {
+          "id": 310010,
+          "title": "Italian Drawings from the Permanent Collection",
+          "description": "<i>Italian Drawings from the Permanent Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 16, 1986-March 1, 1987).",
+          "opening_date": "1986-12-16T05:00:00"
+        },
+        {
+          "id": 311441,
+          "title": "Guercino: Master Draftsman: Works from North American Collections",
+          "description": "<i>Guercino: Master Draftsman: Works from North American Collections</i>. Harvard University Art Museums/Arthur M. Sackler Museum, Cambridge, MA (organizer) (February 15-March 31, 1991); National Gallery of Canada, Ottawa, Ont.,, Canada (May 3-June 16, 1991); The Cleveland Museum of Art, Cleveland, OH (August 27-October 13, 1991).",
+          "opening_date": "1991-02-15T05:00:00"
+        },
+        {
+          "id": 192019,
+          "title": "Master Drawings from the Cleveland Museum of Art",
+          "description": "<i>Master Drawings from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 27-October 17, 2000); The Morgan Library & Museum, New York, NY (May 23-August 19, 2001); Museum of Fine Arts, Houston, Houston, TX (October 14, 2001-January 6, 2002).",
+          "opening_date": "2000-08-27T00:00:00"
+        }
+      ],
+      "legacy": []
+    },
+    "provenance": [
+      {
+        "description": "(P. & D. Colnaghi & Co., London, England)",
+        "citations": [],
+        "footnotes": null,
+        "date": "?-1925",
+        "sortorder": 1
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "December 8, 1925",
+        "sortorder": 2
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Two miniscule female forms appear at the bottom edge of the sheet and may pertain to an earlier idea for the composition or to one of many other compositions Guercino conceived for the commission.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Giovanni Francesco Barbiere, called Guercino, was a prolific draftsman who used drawing not only to prepare for his many painting commissions but also to record and explore his ideas for future use. This preparatory drawing, made early in his career, reflects Guercino's nonlinear preparatory process and his simultaneous work on different compositions. It relates in format to the painted decoration at the Casa Pannini in his native town of Cento, but it features Venus instead of Diana as in the finished fresco. Guercino's combination of rapid and sure pen lines with ink wash, applied with expert variegation to create deep shadows and bright highlights, is a paradigm of the artist's exuberant high Baroque style.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q79894696"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1925.1188-venus-and-cupid-in-a"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Washburn, Gordon Bailey, and Agnes Mongan. <em>Master Drawings, Selected from the Museums and Private Collections of America; January, 1935, the Buffalo Fine Arts Academy, Albright Art Gallery, Buffalo, New York</em>. [Buffalo, N.Y.]: [F.W. Burow], 1935.",
+        "page_number": "Mentioned and reproduced: cat. no. 38",
+        "url": null
+      },
+      {
+        "citation": "Kennedy, Ruth Wedgwood. <em>Italian Drawing, 1330-1780, Smith College Museum of Art</em>. [Northampton, MA.]: [Press-work by A. Wilson], 1941.",
+        "page_number": "Mentioned: cat. no. 42",
+        "url": null
+      },
+      {
+        "citation": "Tietze, Hans. <em>European Master Drawings in the United States</em>. New York: J.J. Augustin, 1947.",
+        "page_number": "Mentioned: p. 114, n. 57; Reproduced: p. 115",
+        "url": null
+      },
+      {
+        "citation": "Worcester Art Museum. <em>Fiftieth Anniversary Exhibition of the Art of Europe During the XVIth-XVIIth Centuries. April 11 to May 16, 1948</em>.",
+        "page_number": "Mentioned: cat. no. 45",
+        "url": null
+      },
+      {
+        "citation": "Mongan, Agnes. <em>One Hundred Master Drawings</em>. Cambridge, MA: Harvard University Press, 1949.",
+        "page_number": "Mentioned: p. 72; Reproduced: p. 73",
+        "url": null
+      },
+      {
+        "citation": "Detroit Institute of Arts. <em>Loan Exhibition of Old Master Drawings from Midwestern Museums: Detroit Institute of Arts, June 1-September 15, 1950</em>. Detroit: Detroit Institute of Arts, 1950.",
+        "page_number": "Mentioned: cat. no. 21",
+        "url": null
+      },
+      {
+        "citation": "Marangoni, Matteo. <em>Guercino</em>. Milano: Aldo Martello, 1959.",
+        "page_number": "Mentioned: p. 11, n. 8; Reproduced: n. 8",
+        "url": null
+      },
+      {
+        "citation": "Lurie, Ann Tzeutschler. \"Old and Modern Drawings: A Drawing by Guercino.\" <em>The Art Quarterly </em>26 (Summer 1963): 217-233.",
+        "page_number": "Mentioned: pp. 217-233; Reproduced: p. 219, n. 1",
+        "url": null
+      },
+      {
+        "citation": "Cummings, Frederick J. <em>Art in Italy, 1600-1700</em>. Detroit: Detroit Institute of Arts, 1965.",
+        "page_number": "Mentioned: p. 101; Reproduced: p. 100",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 115",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n139"
+      },
+      {
+        "citation": "Roli, Renato. <em>I fregi centesi del Guercino.</em> Bologna: R. Pàtron, 1968.",
+        "page_number": "Mentioned: p. 77, note 89",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 115",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n139"
+      },
+      {
+        "citation": "Mahon, Denis. <em>Il Guercino (Giovanni Francesco Barbieri, 1591-1666): catalogo critico dei disegni: Bologna, Palazzo dell'Archiginnasio, 1 settembre-18 novembre 1968</em>. Bologna: Alfa, 1969.",
+        "page_number": "Mentioned: p. 48",
+        "url": null
+      },
+      {
+        "citation": "Bottari, Stefano, Renato Roli, and Anna Ottani Cavina. <em>Guercino: Disegni</em>. Florence: La Nuova Italia, 1972.",
+        "page_number": "Mentioned: p. 4, n. 21",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 136",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n156"
+      },
+      {
+        "citation": "Schloder, John E. <em>Baroque Imagery</em>. Cleveland: Cleveland Museum of Art, 1984.",
+        "page_number": "Mentioned: pp. 51-52; Reproduced: p. 52, n. 23",
+        "url": null
+      },
+      {
+        "citation": "Bagni, Prisco. <em>Guercino a Cento: Le decorazioni di Casa Pannini</em>. Bologna: Nuova Alfa, 1984.",
+        "page_number": "Mentioned: pp. 141-150, 165, n. 119; Reproduced: p. 151",
+        "url": null
+      },
+      {
+        "citation": "Salerno, Luigi. <em>I dipinti del Guercin</em>o. Rome: Ugo Bozzi, 1988.",
+        "page_number": "pp. 102-103",
+        "url": null
+      },
+      {
+        "citation": "Mahon, Denis, and Nicholas Turner. <em>The Drawings of Guercino in the Collection of Her Majesty the Queen at Windsor Castle</em>. Cambridge: Cambrdige University Press, 1989.",
+        "page_number": "Mentioned: p. 1",
+        "url": null
+      },
+      {
+        "citation": "Stone, David Marshall. \"Theory and Practice in Seicento Art: The Example of Guercino.\" PhD diss., Harvard University, 1989.",
+        "page_number": "Mentioned: pp. 233-236; Reproduced: fig. 40",
+        "url": null
+      },
+      {
+        "citation": "Stone, David M. <em>Guercino, Master Draftsman: Works from North American Collections</em>. Cambridge, MA: Harvard University Art Museums, 1991.",
+        "page_number": "Mentioned: p. 4; Reproduced: p. 5",
+        "url": null
+      },
+      {
+        "citation": "Mahon, Denis. <em>Giovanni Francesco Barbieri, Il Guercino, 1591-1666: Disegni: Bologna, Museo civico archeologico, Cento, Pinacoteca civica e Chiesa del Rosario, 6 settembre-10 novembre 1991</em>. Bologna: Nuova Alfa, 1991.",
+        "page_number": "Mentioned: p. 28",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art.</em> Cleveland: The Cleveland Museum of Art, 1991.",
+        "page_number": "Reproduced: p. 88",
+        "url": null
+      },
+      {
+        "citation": "Turner, Nicholas, Carol Plazzotta. <em>Drawings by Guercino from British Collections, with an Appendix Describing the Drawings by Guercino, His School and His Followers in the British Museum</em>. London: British Museum Press, 1991.",
+        "page_number": "Mentioned: pp. 35-36",
+        "url": null
+      },
+      {
+        "citation": "Stone, David M. <em>Guercino: Catalogo completo dei dipinti</em>. Florence: Cantini, 1991.",
+        "page_number": "Mentioned: p. 38",
+        "url": null
+      },
+      {
+        "citation": "DeGrazia, Diane, and Carter E. Foster. <em>Master Drawings from the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art in association with Rizzoli International Publications, New York, 2000.",
+        "page_number": "Mentioned: pp. 3, 48-49, 285; Reproduced p. 49, n. 14",
+        "url": null
+      },
+      {
+        "citation": "Turner, Nicholas. The Paintings of Guercino: A Revised and Expanded Catalogue Raisonné. Roma: Ugo Bozzi Editore s.r.l., 2017.",
+        "page_number": "Mentioned; p.289, cat. 30.87",
+        "url": null
+      }
+    ],
+    "url": "https://clevelandart.org/art/1925.1188",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1925.1188/1925.1188_web.jpg",
+        "width": "1263",
+        "height": "827",
+        "filesize": "182950",
+        "filename": "1925.1188_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1925.1188/1925.1188_print.jpg",
+        "width": "3400",
+        "height": "2227",
+        "filesize": "1661370",
+        "filename": "1925.1188_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1925.1188/1925.1188_full.tif",
+        "width": "7471",
+        "height": "4894",
+        "filesize": "109711280",
+        "filename": "1925.1188_full.tif"
+      }
+    },
+    "alternate_images": [],
+    "creditline": "Dudley P. Allen Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 107189,
+    "creators": [
+      {
+        "id": 1190,
+        "description": "Guercino (Italian, 1591–1666)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1591",
+        "death_year": "1666",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1925-12-08T00:00:00",
+    "sortable_date": 1615,
+    "date_added_to_oa": null,
+    "date_text": "1615–17",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Venus and Cupid",
+      "Venus and Cupid Drawn through the Clouds by a Dove"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-12-08 16:47:48.827000"
+  }
+}

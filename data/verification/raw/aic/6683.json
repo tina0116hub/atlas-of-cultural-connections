@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 6683,
+    "title": "Pitcher",
+    "main_reference_number": "1922.5330",
+    "date_start": 1810,
+    "date_end": 1820,
+    "date_display": "1810-20",
+    "artist_display": "Staffordshire, England",
+    "place_of_origin": "Staffordshire",
+    "description": null,
+    "medium_display": "Lead-glazed earthenware with lustre decoration",
+    "credit_line": "The Lucy Maud Buckingham Collection",
+    "is_public_domain": true,
+    "department_title": "Applied Arts of Europe",
+    "classification_title": "pitcher (vessel)",
+    "image_id": "0c7b35fe-7d05-b888-4f2d-a238c6d85da2"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

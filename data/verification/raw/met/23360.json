@@ -1,0 +1,77 @@
+{
+  "objectID": 23360,
+  "isHighlight": false,
+  "accessionNumber": "32.75.248a–e, g–l",
+  "accessionYear": "1932",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/aa/original/DP153624.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/aa/web-large/DP153624.jpg",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/aa/original/DP153625.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/DP153626.jpg"
+  ],
+  "constituents": null,
+  "department": "Arms and Armor",
+  "objectName": "Armor for man and horse",
+  "title": "Armor for Man and Horse",
+  "culture": "Turkish",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "ca. 1450–1550",
+  "objectBeginDate": 1425,
+  "objectEndDate": 1575,
+  "medium": "Steel, iron, leather",
+  "dimensions": "Wt. of man's armor, 31 lb. 2 oz. (14.12 kg); Wt. of horse armor, 71 lb. 15 oz. (32.63 kg)",
+  "measurements": [
+    {
+      "elementName": "Other",
+      "elementDescription": "Weight of armor for horse",
+      "elementMeasurements": {
+        "Weight": 32.63
+      }
+    },
+    {
+      "elementName": "Other",
+      "elementDescription": "Weight of armor for man",
+      "elementMeasurements": {
+        "Weight": 14.118
+      }
+    }
+  ],
+  "creditLine": "The Collection of Giovanni P. Morosini, presented by his daughter Giulia, 1932",
+  "geographyType": "Country of Origin",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "Turkey",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Armor for Horse and Man",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-12-20T04:50:39.43Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/23360",
+  "tags": null,
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116325679",
+  "isTimelineWork": false,
+  "GalleryNumber": "379"
+}

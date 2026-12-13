@@ -1,0 +1,109 @@
+{
+  "objectID": 22011,
+  "isHighlight": false,
+  "accessionNumber": "04.3.456b",
+  "accessionYear": "1904",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/aa/original/DP147287.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/aa/web-large/DP147287.jpg",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/aa/original/04.3.456b_054mar2014.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/04.3.456b_004mar2014.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/04.3.456b_009mar2014.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/04.3.456b_012mar2014.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/04.3.456b_013mar2014.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/04.3.456b_018mar2014.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/04.3.456b_023mar2014.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/04.3.456b_025mar2014.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/04.3.456b_031mar2014.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/04.3.456b_032mar2014.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/04.3.456b_033mar2014.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/04.3.456b_035mar2014.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/04.3.456b_039mar2014.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/04.3.456b_042mar2014.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/04.3.456b_046mar2014.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/04.3.456b_050mar2014.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/04.3.456b_051mar2014.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/DP147284.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/DP147285.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/DP147286.jpg"
+  ],
+  "constituents": null,
+  "department": "Arms and Armor",
+  "objectName": "Shirt of mail and plate",
+  "title": "Shirt of Mail and Plate",
+  "culture": "Iranian or Turkish",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "15th–16th century",
+  "objectBeginDate": 1401,
+  "objectEndDate": 1600,
+  "medium": "Steel, iron, copper alloy, gold, silver, leather",
+  "dimensions": "H. 39 1/4 in. (99.7 cm); W. at shoulders 19 in. (48.26 cm); L. of metal plate at waist 8 1/2 in. (21.59 cm); W. of metal plate at waist 10 1/2 in. (26.67 cm); Wt. 25 lb. 10 oz. (11.61 kg)",
+  "measurements": [
+    {
+      "elementName": "Other",
+      "elementDescription": "Height of metal plate at waist",
+      "elementMeasurements": {
+        "Height": 21.59
+      }
+    },
+    {
+      "elementName": "Other",
+      "elementDescription": "Length of metal plate at waist",
+      "elementMeasurements": {
+        "Length": 26.67
+      }
+    },
+    {
+      "elementName": "Other",
+      "elementDescription": "Shoulder width of mail shirt",
+      "elementMeasurements": {
+        "Width": 48.26
+      }
+    },
+    {
+      "elementName": "Other",
+      "elementDescription": "Overall height of mail shirt",
+      "elementMeasurements": {
+        "Height": 78.74
+      }
+    }
+  ],
+  "creditLine": "Rogers Fund, 1904",
+  "geographyType": "Country of Origin",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "Turkey",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Armor for Man",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-12-20T04:50:39.43Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/22011",
+  "tags": null,
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116322339",
+  "isTimelineWork": false,
+  "GalleryNumber": "379"
+}

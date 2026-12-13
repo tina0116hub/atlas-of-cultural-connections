@@ -1,0 +1,1227 @@
+{
+  "data": {
+    "id": 112876,
+    "accession_number": "1931.462",
+    "share_license_status": "CC0",
+    "tombstone": "Portable Altar of Countess Gertrude, c. 1045. Germany, Lower Saxony?, Romanesque period, 11th century. Gold, cloisonné enamel, porphyry, gems, pearls, niello, wood core; overall: 10.5 x 27.5 x 21 cm (4 1/8 x 10 13/16 x 8 1/4 in.). The Cleveland Museum of Art, Gift of the John Huntington Art and Polytechnic Trust, 1931.462",
+    "current_location": "106C Medieval Treasury",
+    "title": "Portable Altar of Countess Gertrude",
+    "creation_date": "c. 1045",
+    "creation_date_earliest": 1040,
+    "creation_date_latest": 1050,
+    "artists_tags": [],
+    "culture": [
+      "Germany, Lower Saxony?, Romanesque period, 11th century"
+    ],
+    "technique": "gold, cloisonné enamel, porphyry, gems, pearls, niello, wood core",
+    "support_materials": [],
+    "department": "Medieval Art",
+    "collection": "MED - Romanesque",
+    "type": "Metalwork",
+    "measurements": "Overall: 10.5 x 27.5 x 21 cm (4 1/8 x 10 13/16 x 8 1/4 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.105,
+        "height_inch": 4,
+        "height_inch_fraction": 0.125,
+        "width": 0.275,
+        "width_inch": 10,
+        "width_inch_fraction": 0.8125,
+        "depth": 0.21,
+        "depth_inch": 8,
+        "depth_inch_fraction": 0.25
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "GERDRVDIS XPO FELIX VT | VIVAT IN IPSO OBTVLIT HVNC LAPIDEM GEMMIS | AVROQ NITENTEM",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      },
+      {
+        "inscription": "SIGISMVNDVS, CONSTANTIVS, SANCTA CRVX, SCA ELENA, SCA ADALHEIT",
+        "inscription_translation": "Sigismund, Constantine, True Cross, Saint Helena, Saint Adelheid",
+        "inscription_remark": "Short Side, Right of Front,",
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 312517,
+          "title": "The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition",
+          "description": "<i>The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 26-October 4, 1936).",
+          "opening_date": "1936-06-26T04:00:00"
+        },
+        {
+          "id": 312341,
+          "title": "The Silver Jubilee Exhibition",
+          "description": "<i>The Silver Jubilee Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-September 28, 1941).",
+          "opening_date": "1941-06-23T04:00:00"
+        },
+        {
+          "id": 311444,
+          "title": "Object Lessons: Cleveland Creates an Art Museum",
+          "description": "<i>Object Lessons: Cleveland Creates an Art Museum</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 7-September 8, 1991).",
+          "opening_date": "1991-06-07T04:00:00"
+        },
+        {
+          "id": 317631,
+          "title": "Gold & Glory: Gifts for Eternity",
+          "description": "<i>Gold & Glory: Gifts for Eternity</i>. Kunstmuseum Basel, Basel, Switzerland (October 11, 2019-January 19, 2020).",
+          "opening_date": "2019-10-11T04:00:00"
+        }
+      ],
+      "legacy": []
+    },
+    "provenance": [
+      {
+        "description": "Treasury, Cathedral of St. Blaise, Brunswick",
+        "citations": [],
+        "footnotes": [],
+        "date": "1045-?",
+        "sortorder": null
+      },
+      {
+        "description": "House of Brunswick-Lüneburg",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 2
+      },
+      {
+        "description": "(Goldschmidt Galleries, New York, NY, sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": [],
+        "date": "?-1931",
+        "sortorder": 3
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": "1931-",
+        "sortorder": 4
+      }
+    ],
+    "find_spot": null,
+    "related_works": [
+      {
+        "id": 112021,
+        "description": "Medallion with the Bust of Christ (\"The Cumberland Medallion\"), from the Guelph Treasure, late 700s. Germany, Weserraum, Migration period, late 8th century. Cloisonné enamel and gold on copper; diameter: 5.1 x 0.2 cm (2 x 1/16 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund 1930.504",
+        "relationship": null
+      },
+      {
+        "id": 112022,
+        "description": "Monstrance with the \"Paten of Saint Bernward\", c. 1180–1190. Saint Oswald Reliquary Workshop (German). Silver, gilded silver, niello, rock crystal; overall: 34.5 x 15.9 x 14 cm (13 9/16 x 6 1/4 x 5 1/2 in.); part 1: 13.5 cm (5 5/16 in.); part 2: 34.3 cm (13 1/2 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund with additional gift from Mrs. R. Henry Norweb, 1930.505",
+        "relationship": null
+      },
+      {
+        "id": 112316,
+        "description": "Arm Reliquary of the Apostles, c. 1190. Germany, Lower Saxony, Hildesheim, Romanesque period, late 12th century. Gilt silver, champlevé enamel, oak; overall: 51 x 14 x 9.2 cm (20 1/16 x 5 1/2 x 3 5/8 in.). The Cleveland Museum of Art, Gift of the John Huntington Art and Polytechnic Trust 1930.739",
+        "relationship": null
+      },
+      {
+        "id": 112318,
+        "description": "The So-called Horn of Saint Blaise, 1100–1200. South Italy or Sicily, 12th century. Ivory; overall: 12 cm (4 3/4 in.). The Cleveland Museum of Art, Gift of the John Huntington Art and Polytechnic Trust 1930.740",
+        "relationship": null
+      },
+      {
+        "id": 112958,
+        "description": "Ceremonial Cross of Countess Gertrude, 1038 or shortly after. Germany, Lower Saxony?, 11th century. Gold: worked in repoussé; cloisonné enamel, intaglio gems, pearls, wood core; overall: 24.2 x 21.6 cm (9 1/2 x 8 1/2 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund with the addition of a gift from Mrs. Edward B. Greene 1931.55",
+        "relationship": null
+      },
+      {
+        "id": 112971,
+        "description": "Monstrance with a Relic of Saint Sebastian, 1484. Germany, Lower Saxony, Brunswick, Gothic period, 15th century. Gilded silver, rock crystal, bone, parchment; overall: 47 cm (18 1/2 in.). The Cleveland Museum of Art, Gift of Julius F. Goldschmidt, Z. M. Hackenbroch, and J. Rosenbaum in memory of the Exhibition of the Guelph Treasure held in the Cleveland Museum of Art from 10 January to 1 February 1931, 1931.65",
+        "relationship": null
+      },
+      {
+        "id": 112875,
+        "description": "Ceremonial Cross of Count Liudolf, shortly after 1038. Germany, Lower Saxony?, Romanesque period, 11th century. Gold: worked in repoussé; cloisonné enamel; intaglio gems; pearls; wood core; overall: 24.2 x 21.6 cm (9 1/2 x 8 1/2 in.). The Cleveland Museum of Art, Gift of the John Huntington Art and Polytechnic Trust 1931.461",
+        "relationship": null
+      },
+      {
+        "id": 112318,
+        "description": "The So-called Horn of Saint Blaise, 1100–1200. South Italy or Sicily, 12th century. Ivory; overall: 12 cm (4 3/4 in.). The Cleveland Museum of Art, Gift of the John Huntington Art and Polytechnic Trust 1930.740",
+        "relationship": null
+      }
+    ],
+    "former_accession_numbers": [],
+    "did_you_know": "On the bottom of this altar is a trap door that opened to reveal small relics of saints wrapped in silk.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Commissioned by Countess Gertrude of Brunswick, this portable altar is one of the Guelph Treasure’s earliest and most sumptuous objects. The choice of white-speckled porphyry as the altar stone signals Gertrude’s worldly aspirations; an imperial color since classical antiquity, porphyry was only used by the imperial family. Historical figures of royal and imperial rank are depicted with Christ, the Virgin, apostles, and archangels along the altar’s sides, stressing the countess’s political ambitions and claim of imperial lineage for her own dynasty. The Latin inscription surrounding the altar stone reads, \"Gertrude offers to Christ, to live joyfully in him, this stone that glistens with gems and gold.\"",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60779219"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1931.462-portable-altar-of-co"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "W. M. M. “The Acquisition of Six Objects from the Guelph Treasure for the Cleveland Museum of Art: Foreword.” <em>The Bulletin of the Cleveland Museum of Art</em> 17, no. 9 (November 1930): 163–165.",
+        "page_number": "Mentioned: p. 163-165",
+        "url": "http://www.jstor.org/stable/25137331"
+      },
+      {
+        "citation": "W. M. M. “The Acquisition of Six Objects from the Guelph Treasure for the Cleveland Museum of Art.” <em>The Bulletin of the Cleveland Museum of Art</em> 17, no. 9 (November 1930): 165–178, 183.",
+        "page_number": "Mentioned: p. 169-170; Reproduced: p. 171",
+        "url": "http://www.jstor.org/stable/25137332"
+      },
+      {
+        "citation": "Milliken, William M. \"The Gertrudis Altar and Two Crosses.\" <em>The Bulletin of the Cleveland Museum of Art </em>18, no. 2 (February 1931).",
+        "page_number": "pp. 31-33",
+        "url": "https://www.jstor.org/stable/25137357"
+      },
+      {
+        "citation": "Milliken, William. \"Silver Jubilee Exhibition.\" <em>The Bulletin of the Cleveland Museum of Art </em>28, no.6 (June 1941): 88-108",
+        "page_number": "Reproduced: p. 102; Mentioned: p. 105",
+        "url": "https://www.jstor.org/stable/25140932"
+      },
+      {
+        "citation": "Milliken, William. \"Exhibition of Gold.\" <em>The Bulletin of the Cleveland Museum of Art </em>34, no. 9 (November 1947): 211-212.",
+        "page_number": "Mentioned: p. 211-212; Reproduced: p. 226",
+        "url": "https://www.jstor.org/stable/25141408"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+        "page_number": "Mentioned and Reproduced: cat. no. 95",
+        "url": "https://archive.org/details/CMAHandbook1958/page/n31"
+      },
+      {
+        "citation": "Corbet, Patrick. “L'autel portatif de la comtesse Gertrude de Braunschweig (vers 1040): Tradition royale de Bourgogne et conscience aristocratique dans l'Empire des Saliens.” <em>Cahiers de Civilisation Médiévale</em>, 34e année (n°134), (1991).",
+        "page_number": "pp. 97-120, fig 1-5 (pl. 1-2)",
+        "url": "https://www.persee.fr/doc/ccmed_0007-9731_1991_num_34_134_2488"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 45",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n69"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 45",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n67"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 50",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n70"
+      },
+      {
+        "citation": "De Winter, Patrick M. \"The Sacral Treasure of the Guelphs.\" <em>The Bulletin of the Cleveland Museum of Art</em> 72, no. 1 (1985).",
+        "page_number": "pp. 30, 36-37, 39-40, 41, 43, 47, 67, 74, 117, 134-136, 139 no. 4, no. 22, figs. 38-39; color plates V-IX",
+        "url": "https://www.jstor.org/stable/25159893"
+      },
+      {
+        "citation": "Lasko, Peter. <em>Ars Sacra, 800-1200. </em>New Haven: Yale University Press, 1994.",
+        "page_number": "pp. 135-137, 139",
+        "url": ""
+      },
+      {
+        "citation": "Luckhardt, Jochen, and Franz Niehoff. <em>Heinrich der Löwe und seine Zeit: Herrschaft und Repräsentation der Welfen 1125-1235</em> : Katalog der Ausstellung, Braunschweig 1995. München: Hirmer, 1995.",
+        "page_number": "no. 120, p. 226; no. 121, p. 227; no. 386, p. 513",
+        "url": null
+      },
+      {
+        "citation": "Boockmann, Andrea. <em>Die verlorenen Teile des 'Welfenschätzes': eine Übersicht anhand des Reliquienverzeichnisses von 1482 der Stiftskirche St. Blasius in Braunschweig. </em>Göttingen: Vandenhoeck &amp; Ruprecht, 1997.",
+        "page_number": "pp. 30, 54, 56, 70, 75, 77, 101, 130f",
+        "url": null
+      },
+      {
+        "citation": "Ehlers, Joachim, and Dietrich Kötzsche. <em>Der Welfenschatz und sein Umkreis.</em> Mainz: P. von Zabern, 1998.",
+        "page_number": "p. 55; abb. 6, p. 56; abb. 5, p. 56; abb. 6, 56; abb. 7, p. 295.",
+        "url": null
+      },
+      {
+        "citation": "Budde, Michael. <em>Altare portatile: Kompendium der Tragaltäre des Mittelalters, 600-1600</em>. Münster/Westf: Werne a.d. Lippe, 1998.",
+        "page_number": "Vol. I p 168; Vol. II pp 90-98",
+        "url": ""
+      },
+      {
+        "citation": "Colloque international du Centre d'études médiévales, Patrick Corbet, Monique Goullet, Dominique Iogna-Prat, Chantal Palluet, and Daniel Russo. <em>Adélaïde de Bourgogne: genèse et représentations d'une sainteté impériale</em>. Paris: Editions de l'Université de Dijon, 2002.",
+        "page_number": "p. 157, fig. 4",
+        "url": null
+      },
+      {
+        "citation": "<em>Athanor</em> XVIII. Florida State University Department of Art History, vol. 18, (2000).",
+        "page_number": "p. 15, fig. 7",
+        "url": null
+      },
+      {
+        "citation": "Brüsch, Tania.<em> Die Brunonen, ihre Grafschaften und die sächsische Geschichte: Herrschaftsbildung und Adelsbewusstsein im 11. Jahrhundert</em>. Husum: Matthiesen Verlag, 2000.",
+        "page_number": "pp 88-92",
+        "url": ""
+      },
+      {
+        "citation": "May, Sally Ruth, Jane Takac, and Barbara J. Bradley. <em>Knockouts: A Pocket Guide. </em>Cleveland: Cleveland Museum of Art, 2001.",
+        "page_number": "Reproduced: no. 19, p. 24",
+        "url": null
+      },
+      {
+        "citation": "Peter, Michael.<em> Der Gertrudistragaltar aus dem Welfenschatz: eine stilgeschichtliche</em> <em>Untersuchung</em>. Mainz: Von Zabern, 2001.",
+        "page_number": "Fig. 1, 2, p. 22, Fig. 1, 2, 3, 4, 5, 7-17, pp. 22-29",
+        "url": null
+      },
+      {
+        "citation": "Stiegemann, Christoph, and Hiltrud Westermann-Angerhausen. <em>Schatzkunst am Aufgang der Romanik: der Paderborner Dom-Tragaltar und sein Umkreis</em>. München: Hirmer, 2006.",
+        "page_number": "p. 82, fig. 2",
+        "url": null
+      },
+      {
+        "citation": "Eikelmann, Renate, Holger A. Klein, Stephen N. Fliegel, and Virginia Brilliant. T<em>he Cleveland Museum of Art: Meisterwerke von 300 bis 1550.</em> München: Hirmer, 2007.",
+        "page_number": "p. 114, repr. p. 115-116, no. 36",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art, and Holger A. Klein. <em>Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art. </em>Cleveland, Ohio: Cleveland Museum of Art, 2007.",
+        "page_number": "Mentioned and reproduced: P. 116-118, no. 36",
+        "url": null
+      },
+      {
+        "citation": "Palazzo, Eric.<em> L'espace rituel et le sacré dans le Christianisme: la liturgie de l'autel portatif dans l'Antiquité et au Moyen Âge.</em> Turnhout: Brepols, 2008.",
+        "page_number": "pp. 158, 163, 165-66, 179",
+        "url": ""
+      },
+      {
+        "citation": "Fliegel, Stephen N. <em>Resplendent Faith: Liturgical Treasuries of the Middle Ages. </em>Kent, Ohio: Kent State University Press, 2009.",
+        "page_number": "pp. 18, fig. 11",
+        "url": null
+      },
+      {
+        "citation": "Klein, Holger A. \"Himmlische Schatze.\" <em>das munster</em> (Jan. 2010).",
+        "page_number": "p. 376, fig. 5",
+        "url": null
+      },
+      {
+        "citation": "Bagnoli, Martina. <em>Treasures of Heaven: Saints, Relics, and Devotion in Medieval Europe. </em>[Cleveland, Ohio]: Cleveland Museum of Art, 2010.",
+        "page_number": "Reproduced: fig. 42, p.86",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art, David Franklin, and C. Griffith Mann. <em>Treasures from the Cleveland Museum of Art. </em>Cleveland, OH: Cleveland Museum of Art, 2012.",
+        "page_number": "pp. 88-89",
+        "url": null
+      },
+      {
+        "citation": "Hahn, Cynthia J. <em>Strange Beauty: Issues in the Making and Meaning of Reliquaries, 400-Circa 1204.</em> University Park, Pa: Pennsylvania State University Press, 2012.",
+        "page_number": "p. 97, fig. 44",
+        "url": null
+      },
+      {
+        "citation": "Smith, Julia M. H. <em>Portable Christianity: Relics in the Medieval West (C. 700-1200).</em> Oxford: Published for the British Academy by Oxford University Press, 2012.",
+        "page_number": "p. 147, fig. 1",
+        "url": null
+      },
+      {
+        "citation": "Robinson, James, Lloyd De Beer, and Anna Harnden.<em> Matter of Faith: An Interdisciplinary Study of Relics and Relic Veneration in the Medieval Period</em>. 2014.",
+        "page_number": "pp. 137-142",
+        "url": ""
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and reproduced: P. 264-265",
+        "url": ""
+      },
+      {
+        "citation": "Fliegel, Stephen. “A Walking Tour: The entire new museum, wing by wing, with curators calling our a few favorite works in the collection.” <em>Cleveland Art: Cleveland Museum of Art Members Magazine </em>54, no. 1 (January/February 2014): 8-33.",
+        "page_number": "Reproduced and Mentioned: p. 13",
+        "url": "https://archive.org/details/CMAMM2014-01"
+      },
+      {
+        "citation": "Gearhart, Heidi C. Theophilus and the Theory and Practice of Medieval Art. University Park, PA: The Pennsylvania State University Press, 2017.",
+        "page_number": "Reproduced: color plate 10; p. 109, fig, 24; p. 110, fig. 25: Mentioned: p. 111-113",
+        "url": null
+      },
+      {
+        "citation": "Mikolic, Amanda. <em>Worshiping in Place Through Art: The Hidden Gems of the Portable Altar of Countess Gertrude. </em>The Cleveland Museum of Art, CMA Thinker on Medium, 2020.",
+        "page_number": null,
+        "url": "https://medium.com/cma-thinker/worshiping-in-place-through-art-the-hidden-gems-of-the-portable-altar-of-countess-gertrude-48f9457d9cc5"
+      },
+      {
+        "citation": "García de Castro Valdés, César, and Gerardo Boto Varela. El Arca Santa de Oviedo: contexto de producción, iconografía y significado. 2020, 124.",
+        "page_number": "Mentioned: p. 124 and 298.",
+        "url": ""
+      },
+      {
+        "citation": "Fehlmann, Marc, Michael Matzke and Sabine Söll-Tauchert. <em>Gold &amp; Ruhm: Kunst und Macht unter Kaiser Heinrich II</em>. Basel; München: Historisches Museum Basel; Hirmer, 2019.",
+        "page_number": "Mentioned & reproduced:  pp. 265-265, cat.89",
+        "url": null
+      },
+      {
+        "citation": "Beichler, Katharina. <em>Die Gertrudisgruppe aus dem Welfenschatz: ein sakrales Selbstzeugnis der Brunonenwitwe Gertrud d. Ä. ([gestorben] 1077). </em>Dissertation, Schnell &amp; Steiner, 2024.",
+        "page_number": "Mentioned and reproduced: p. 170-171, abb. 188-189",
+        "url": ""
+      },
+      {
+        "citation": "McLaughlin, Rosanna, Thomas Golsenne, Paul Dilley, and Peter Marino Art Foundation. <em>Divine Presence: Depictions of Marble in Late Gothic and Early Renaissance Painting</em>. Edited by Karl Kolbitz. [Berlin]: Hatje Cantz Verlag, 2026.",
+        "page_number": "Mentioned: p. 138; Reproduced: p. 141.",
+        "url": ""
+      },
+      {
+        "citation": "Zchomelidse, Nino. “Written in Stone and Wrapped in Silk: Aesthetics of Illusion and Authenticity in Ottonian Legal Documents.” <em>Speculum</em> 101, n. 2 (April 2026): 466-510.",
+        "page_number": "Mentioned: p. 476; Reproduced: p. 478, fig. 8",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1931.462",
+    "images": {
+      "annotation": "2024 Photography, Remastered 2026",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_web.jpg",
+        "width": "900",
+        "height": "458",
+        "filesize": "156150",
+        "filename": "1931.462_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_print.jpg",
+        "width": "3400",
+        "height": "1731",
+        "filesize": "1560048",
+        "filename": "1931.462_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_full.tif",
+        "width": "12888",
+        "height": "6563",
+        "filesize": "253779832",
+        "filename": "1931.462_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt0_web.jpg",
+          "width": "900",
+          "height": "535",
+          "filesize": "158897"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt0_print.jpg",
+          "width": "3400",
+          "height": "2022",
+          "filesize": "1650618"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt0_full.tif",
+          "width": "12888",
+          "height": "7666",
+          "filesize": "296426148"
+        },
+        "date_created": "2024-08-20T08:03:48",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt1_web.jpg",
+          "width": "900",
+          "height": "533",
+          "filesize": "153216"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt1_print.jpg",
+          "width": "3400",
+          "height": "2015",
+          "filesize": "1618337"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt1_full.tif",
+          "width": "12888",
+          "height": "7637",
+          "filesize": "295304876"
+        },
+        "date_created": "2024-08-20T08:07:57",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt2_web.jpg",
+          "width": "900",
+          "height": "531",
+          "filesize": "143424"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt2_print.jpg",
+          "width": "3400",
+          "height": "2006",
+          "filesize": "1488269"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt2_full.tif",
+          "width": "12888",
+          "height": "7604",
+          "filesize": "294028700"
+        },
+        "date_created": "2024-08-20T08:18:45",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt3_web.jpg",
+          "width": "900",
+          "height": "505",
+          "filesize": "160578"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt3_print.jpg",
+          "width": "3400",
+          "height": "1907",
+          "filesize": "1649274"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt3_full.tif",
+          "width": "11784",
+          "height": "6611",
+          "filesize": "233740336"
+        },
+        "date_created": "2024-08-20T08:18:45",
+        "annotation": "2024 Photography, Remastered 2026"
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt4_web.jpg",
+          "width": "900",
+          "height": "528",
+          "filesize": "134382"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt4_print.jpg",
+          "width": "3400",
+          "height": "1995",
+          "filesize": "1403900"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt4_full.tif",
+          "width": "12888",
+          "height": "7561",
+          "filesize": "292366060"
+        },
+        "date_created": "2024-08-20T08:14:58",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt5_web.jpg",
+          "width": "900",
+          "height": "531",
+          "filesize": "132701"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt5_print.jpg",
+          "width": "3400",
+          "height": "2007",
+          "filesize": "1367017"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt5_full.tif",
+          "width": "12888",
+          "height": "7608",
+          "filesize": "294183008"
+        },
+        "date_created": "2024-08-20T08:24:53",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt6_web.jpg",
+          "width": "900",
+          "height": "534",
+          "filesize": "135755"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt6_print.jpg",
+          "width": "3400",
+          "height": "2017",
+          "filesize": "1416815"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt6_full.tif",
+          "width": "12673",
+          "height": "7518",
+          "filesize": "285854308"
+        },
+        "date_created": "2024-08-20T08:28:43",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt7_web.jpg",
+          "width": "900",
+          "height": "533",
+          "filesize": "153068"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt7_print.jpg",
+          "width": "3400",
+          "height": "2013",
+          "filesize": "1601121"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt7_full.tif",
+          "width": "12888",
+          "height": "7632",
+          "filesize": "295111648"
+        },
+        "date_created": "2024-08-20T08:33:47",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt8_web.jpg",
+          "width": "900",
+          "height": "530",
+          "filesize": "153537"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt8_print.jpg",
+          "width": "3400",
+          "height": "2003",
+          "filesize": "1603607"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt8_full.tif",
+          "width": "12888",
+          "height": "7592",
+          "filesize": "293565084"
+        },
+        "date_created": "2024-08-20T08:39:00",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt9_web.jpg",
+          "width": "900",
+          "height": "532",
+          "filesize": "162278"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt9_print.jpg",
+          "width": "3400",
+          "height": "2009",
+          "filesize": "1692460"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt9_full.tif",
+          "width": "12888",
+          "height": "7614",
+          "filesize": "294415728"
+        },
+        "date_created": "2024-08-20T08:43:51",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt10_web.jpg",
+          "width": "900",
+          "height": "533",
+          "filesize": "159280"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt10_print.jpg",
+          "width": "3400",
+          "height": "2015",
+          "filesize": "1673502"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt10_full.tif",
+          "width": "12888",
+          "height": "7639",
+          "filesize": "295382312"
+        },
+        "date_created": "2024-08-20T09:05:31",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt11_web.jpg",
+          "width": "900",
+          "height": "696",
+          "filesize": "339992"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt11_print.jpg",
+          "width": "3400",
+          "height": "2631",
+          "filesize": "3679093"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt11_full.tif",
+          "width": "11757",
+          "height": "9098",
+          "filesize": "320927476"
+        },
+        "date_created": "2024-08-20T14:16:14",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt12_web.jpg",
+          "width": "900",
+          "height": "688",
+          "filesize": "236535"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt12_print.jpg",
+          "width": "3400",
+          "height": "2598",
+          "filesize": "3032204"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt12_full.tif",
+          "width": "12082",
+          "height": "9232",
+          "filesize": "334652840"
+        },
+        "date_created": "2024-08-20T14:55:24",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt13_web.jpg",
+          "width": "1263",
+          "height": "819",
+          "filesize": "747365"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt13_print.jpg",
+          "width": "3400",
+          "height": "2206",
+          "filesize": "5087841"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt13_full.tif",
+          "width": "5619",
+          "height": "3645",
+          "filesize": "61477616"
+        },
+        "date_created": "2009-11-19T19:55:49",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt14_web.jpg",
+          "width": "909",
+          "height": "893",
+          "filesize": "569370"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt14_print.jpg",
+          "width": "3400",
+          "height": "3341",
+          "filesize": "7759746"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt14_full.tif",
+          "width": "4785",
+          "height": "4702",
+          "filesize": "67533812"
+        },
+        "date_created": "2009-11-19T19:33:05",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt15_web.jpg",
+          "width": "850",
+          "height": "893",
+          "filesize": "504444"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt15_print.jpg",
+          "width": "3236",
+          "height": "3400",
+          "filesize": "7138762"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt15_full.tif",
+          "width": "4826",
+          "height": "5070",
+          "filesize": "73439332"
+        },
+        "date_created": "2009-11-19T19:46:31",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt16_web.jpg",
+          "width": "785",
+          "height": "893",
+          "filesize": "467216"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt16_print.jpg",
+          "width": "2987",
+          "height": "3400",
+          "filesize": "7457920"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt16_full.tif",
+          "width": "4757",
+          "height": "5415",
+          "filesize": "77316500"
+        },
+        "date_created": "2009-11-19T19:22:01",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt17_web.jpg",
+          "width": "1263",
+          "height": "875",
+          "filesize": "682970"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt17_print.jpg",
+          "width": "3400",
+          "height": "2356",
+          "filesize": "4292745"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt17_full.tif",
+          "width": "5454",
+          "height": "3779",
+          "filesize": "61863148"
+        },
+        "date_created": "2005-11-29T14:58:44",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt18_web.jpg",
+          "width": "1263",
+          "height": "834",
+          "filesize": "667069"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt18_print.jpg",
+          "width": "3400",
+          "height": "2246",
+          "filesize": "4628897"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt18_full.tif",
+          "width": "6018",
+          "height": "3976",
+          "filesize": "71805388"
+        },
+        "date_created": "2005-11-29T14:53:47",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt19_web.jpg",
+          "width": "1263",
+          "height": "864",
+          "filesize": "646928"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt19_print.jpg",
+          "width": "3400",
+          "height": "2326",
+          "filesize": "4104465"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt19_full.tif",
+          "width": "5586",
+          "height": "3821",
+          "filesize": "64063044"
+        },
+        "date_created": "2005-11-29T15:09:43",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt20_web.jpg",
+          "width": "1263",
+          "height": "864",
+          "filesize": "646928"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt20_print.jpg",
+          "width": "3400",
+          "height": "2326",
+          "filesize": "4104465"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt20_full.tif",
+          "width": "5586",
+          "height": "3821",
+          "filesize": "64063044"
+        },
+        "date_created": "2005-11-29T15:09:43",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt21_web.jpg",
+          "width": "1263",
+          "height": "864",
+          "filesize": "646928"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt21_print.jpg",
+          "width": "3400",
+          "height": "2326",
+          "filesize": "4104465"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt21_full.tif",
+          "width": "5586",
+          "height": "3821",
+          "filesize": "64063044"
+        },
+        "date_created": "2005-11-29T15:09:43",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt22_web.jpg",
+          "width": "1263",
+          "height": "839",
+          "filesize": "653873"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt22_print.jpg",
+          "width": "3400",
+          "height": "2259",
+          "filesize": "4558426"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt22_full.tif",
+          "width": "6018",
+          "height": "4000",
+          "filesize": "72238684"
+        },
+        "date_created": "2005-11-29T15:03:21",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt23_web.jpg",
+          "width": "1263",
+          "height": "883",
+          "filesize": "775687"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt23_print.jpg",
+          "width": "3400",
+          "height": "2377",
+          "filesize": "4746979"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt23_full.tif",
+          "width": "5466",
+          "height": "3822",
+          "filesize": "62704988"
+        },
+        "date_created": "2005-11-29T15:26:04",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt24_web.jpg",
+          "width": "1263",
+          "height": "883",
+          "filesize": "775687"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt24_print.jpg",
+          "width": "3400",
+          "height": "2377",
+          "filesize": "4746979"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt24_full.tif",
+          "width": "5466",
+          "height": "3822",
+          "filesize": "62704988"
+        },
+        "date_created": "2005-11-29T15:26:04",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt25_web.jpg",
+          "width": "1263",
+          "height": "883",
+          "filesize": "775687"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt25_print.jpg",
+          "width": "3400",
+          "height": "2377",
+          "filesize": "4746979"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt25_full.tif",
+          "width": "5466",
+          "height": "3822",
+          "filesize": "62704988"
+        },
+        "date_created": "2005-11-29T15:26:04",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt26_web.jpg",
+          "width": "1263",
+          "height": "858",
+          "filesize": "767040"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt26_print.jpg",
+          "width": "3400",
+          "height": "2310",
+          "filesize": "5102688"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt26_full.tif",
+          "width": "5940",
+          "height": "4036",
+          "filesize": "71944296"
+        },
+        "date_created": "2005-11-29T15:22:49",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt27_web.jpg",
+          "width": "1259",
+          "height": "893",
+          "filesize": "777052"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt27_print.jpg",
+          "width": "3400",
+          "height": "2411",
+          "filesize": "4748605"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt27_full.tif",
+          "width": "5406",
+          "height": "3834",
+          "filesize": "62211936"
+        },
+        "date_created": "2005-11-29T15:33:28",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt28_web.jpg",
+          "width": "1259",
+          "height": "893",
+          "filesize": "777052"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt28_print.jpg",
+          "width": "3400",
+          "height": "2411",
+          "filesize": "4748605"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt28_full.tif",
+          "width": "5406",
+          "height": "3834",
+          "filesize": "62211936"
+        },
+        "date_created": "2005-11-29T15:33:28",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt29_web.jpg",
+          "width": "1259",
+          "height": "893",
+          "filesize": "777052"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt29_print.jpg",
+          "width": "3400",
+          "height": "2411",
+          "filesize": "4748605"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt29_full.tif",
+          "width": "5406",
+          "height": "3834",
+          "filesize": "62211936"
+        },
+        "date_created": "2005-11-29T15:33:28",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt30_web.jpg",
+          "width": "1263",
+          "height": "851",
+          "filesize": "761879"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt30_print.jpg",
+          "width": "3400",
+          "height": "2291",
+          "filesize": "5034523"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt30_full.tif",
+          "width": "5916",
+          "height": "3988",
+          "filesize": "70801708"
+        },
+        "date_created": "2005-11-29T15:30:31",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt31_web.jpg",
+          "width": "1142",
+          "height": "893",
+          "filesize": "921981"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt31_print.jpg",
+          "width": "3400",
+          "height": "2658",
+          "filesize": "6323818"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt31_full.tif",
+          "width": "5058",
+          "height": "3954",
+          "filesize": "60032768"
+        },
+        "date_created": "2005-11-29T17:31:05",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt32_web.jpg",
+          "width": "1142",
+          "height": "893",
+          "filesize": "921981"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt32_print.jpg",
+          "width": "3400",
+          "height": "2658",
+          "filesize": "6323818"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt32_full.tif",
+          "width": "5058",
+          "height": "3954",
+          "filesize": "60032768"
+        },
+        "date_created": "2005-11-29T17:31:05",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt33_web.jpg",
+          "width": "1142",
+          "height": "893",
+          "filesize": "921981"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt33_print.jpg",
+          "width": "3400",
+          "height": "2658",
+          "filesize": "6323818"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt33_full.tif",
+          "width": "5058",
+          "height": "3954",
+          "filesize": "60032768"
+        },
+        "date_created": "2005-11-29T17:31:05",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt34_web.jpg",
+          "width": "1171",
+          "height": "893",
+          "filesize": "997002"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt34_print.jpg",
+          "width": "3400",
+          "height": "2593",
+          "filesize": "7048030"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt34_full.tif",
+          "width": "5370",
+          "height": "4096",
+          "filesize": "66018536"
+        },
+        "date_created": "2005-11-29T17:24:16",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt35_web.jpg",
+          "width": "1263",
+          "height": "806",
+          "filesize": "731147"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt35_print.jpg",
+          "width": "3400",
+          "height": "2169",
+          "filesize": "4391868"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1931.462/1931.462_alt35_full.tif",
+          "width": "5000",
+          "height": "3189",
+          "filesize": "47854316"
+        },
+        "date_created": "2005-08-11T14:59:40",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Gift of the John Huntington Art and Polytechnic Trust",
+    "image_credit": null,
+    "sketchfab_id": "84c7d3dc1dcb493081ee8e177dcc9107",
+    "sketchfab_url": "https://sketchfab.com/models/84c7d3dc1dcb493081ee8e177dcc9107",
+    "models": {
+      "mobile": {
+        "url": "https://3d.clevelandart.org/1931.462/mobile/1931.462.glb",
+        "sha256": "33bf626048b8ddeec8bada58b7eef2a35a57cd76b6c53056f9ae51bd06ea0f4b",
+        "updated_at": "2026-11-18T21:41:33"
+      }
+    },
+    "gallery_donor_text": null,
+    "athena_id": 112876,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1931-01-15T00:00:00",
+    "sortable_date": 1040,
+    "date_added_to_oa": null,
+    "date_text": "c. 1045",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "cover",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Gertrudis Portable Altar"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-12-11 22:31:31.304000"
+  }
+}

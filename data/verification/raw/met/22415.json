@@ -1,0 +1,83 @@
+{
+  "objectID": 22415,
+  "isHighlight": false,
+  "accessionNumber": "14.99.28",
+  "accessionYear": "1914",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/aa/original/DP147153.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/aa/web-large/DP147153.jpg",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/aa/original/DP147152.jpg"
+  ],
+  "constituents": null,
+  "department": "Arms and Armor",
+  "objectName": "Mail shirt",
+  "title": "Mail Shirt",
+  "culture": "Syrian or Turkish",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "probably early 16th century",
+  "objectBeginDate": 1475,
+  "objectEndDate": 1575,
+  "medium": "Steel, copper alloy",
+  "dimensions": "L. 33 1/8 in. (84.0 cm); W. 52 in. (132.0 cm); Wt. 21 lb. 12 oz. (9869 g)",
+  "measurements": [
+    {
+      "elementName": "Other",
+      "elementDescription": "Width",
+      "elementMeasurements": {
+        "Width": 124.46
+      }
+    },
+    {
+      "elementName": "Other",
+      "elementDescription": "Length",
+      "elementMeasurements": {
+        "Length": 91.44
+      }
+    },
+    {
+      "elementName": "Other",
+      "elementDescription": "Weight",
+      "elementMeasurements": {
+        "Weight": 9.752
+      }
+    }
+  ],
+  "creditLine": "Bequest of Frederick Townsend Martin, 1914",
+  "geographyType": "Country of Origin",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "Turkey",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Mail",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-03-06T04:54:30Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/22415",
+  "tags": null,
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116325818",
+  "isTimelineWork": false,
+  "GalleryNumber": "379"
+}

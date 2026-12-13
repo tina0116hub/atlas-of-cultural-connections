@@ -1,0 +1,4 @@
+﻿source_id,museum_zh,museum_en,api_or_dataset,metadata_license,image_license,records_selected,status
+met,大都会艺术博物馆,The Metropolitan Museum of Art,https://collectionapi.metmuseum.org/public/collection/v1/objects/{id},CC0 for Open Access public-domain records,CC0 when isPublicDomain=true; per-record check required,250,A: metadata and Public Domain thumbnail available; formal source
+cleveland,克利夫兰艺术博物馆,Cleveland Museum of Art,https://openaccess-api.clevelandart.org/api/artworks/{id},CC0 for Open Access records,CC0; per-record share_license_status check,442,A: metadata and CC0 image available; formal source
+aic,芝加哥艺术博物馆,Art Institute of Chicago,https://api.artic.edu/api/v1/artworks/{id},AIC API terms; public-domain metadata,AIC public-domain status per object; IIIF image,308,A: metadata and public-domain image available; formal source

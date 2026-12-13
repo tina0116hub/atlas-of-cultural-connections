@@ -1,0 +1,366 @@
+{
+  "data": {
+    "id": 149105,
+    "accession_number": "1977.37.1",
+    "share_license_status": "CC0",
+    "tombstone": "Scenes of Witchcraft: Morning, c. 1645–49. Salvator Rosa (Italian, 1615–1673). Oil on canvas; framed: 76.2 x 9.6 cm (30 x 3 3/4 in.); unframed: 54.5 cm (21 7/16 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1977.37.1",
+    "current_location": "217 Italian Baroque",
+    "title": "Scenes of Witchcraft: Morning",
+    "creation_date": "c. 1645–49",
+    "creation_date_earliest": 1640,
+    "creation_date_latest": 1654,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "Italy"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "European Painting and Sculpture",
+    "collection": "P - Italian 16th & 17th Century",
+    "type": "Painting",
+    "measurements": "Framed: 76.2 x 9.6 cm (30 x 3 3/4 in.); Unframed: 54.5 cm (21 7/16 in.)",
+    "dimensions": {
+      "framed": {
+        "width": 0.762,
+        "width_inch": 30,
+        "width_inch_fraction": 0.0,
+        "depth": 0.096,
+        "depth_inch": 3,
+        "depth_inch_fraction": 0.75
+      },
+      "unframed": {
+        "width": 0.545,
+        "width_inch": 21,
+        "width_inch_fraction": 0.4375
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "Signed: \"SR [monogram]\"",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 212949,
+          "title": "Hot Dry Men, Cold Wet Women:  The Theory of Humor and Depictions of Men and Women in Western European Art of the 1600s",
+          "description": "<i>Hot Dry Men, Cold Wet Women:  The Theory of Humor and Depictions of Men and Women in Western European Art of the 1600s</i>. Joslyn Art Museum, Omaha, NE (September 13-November 2, 1997); Arkansas Museum of Fine Arts, Little Rock, AR (November 20, 1997-February 6, 1998); John and Mable Ringling Museum of Art, Sarasota, FL (February 27-April 24, 1998).",
+          "opening_date": "1997-09-13T00:00:00"
+        },
+        {
+          "id": 213572,
+          "title": "Salvator Rosa (1615-1673): Bandits, Wilderness, and Magic",
+          "description": "<i>Salvator Rosa (1615-1673): Bandits, Wilderness, and Magic</i>. Kimbell Art Museum, Fort Worth, TX (organizer) (December 12, 2010-March 27, 2011).",
+          "opening_date": "2010-12-12T00:00:00"
+        },
+        {
+          "id": 205152,
+          "title": "The Novel and the Bizarre: Salvator Rosa’s Scenes of Witchcraft",
+          "description": "<i>The Novel and the Bizarre: Salvator Rosa’s Scenes of Witchcraft</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 15-June 14, 2015).",
+          "opening_date": "2015-02-15T00:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "CMA, January 1978: Year in Review, cat. no. 42. Omaha, NE: Joslyn Art Museum 9/13 - 11/2/97.  Little Rock, AR: Arkansas Art Center 11/20/97 - 2/6/98.  Sarasota, FL: John and Mable Ringling Museum of Art 2/27 - 4/26/98. \"Hot Dry Men, Cold Wet Women: The Theory of Humor and Depictions of Men and Women in Western European Art of the 1600s.\"pp. 180-181, no. 62.",
+          "opening_date": "1997-11-02T00:00:00"
+        },
+        {
+          "description": "Kimbell Art Museum (12/12/2010 - 3/27/2011):  \"Salvator Rosa (1615-1673): Bandits, Wilderness, and Magic\", ex. cat. no. 21a, p. 170-173.",
+          "opening_date": "2010-12-12T00:00:00"
+        },
+        {
+          "description": "The Cleveland Museum of Art (2/15/2015 - 6/14/2015); \"The Novel and the Bizarre: Salvator Rosa's Scenes of Witchcraft\"",
+          "opening_date": "2015-02-15T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Niccolini Family (Florence, Italy) by 1657",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": null
+      },
+      {
+        "description": "Private collection (Florence, Italy)",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": null
+      },
+      {
+        "description": "Heim Gallery (London, England), sold to the Cleveland Museum of Art, 1977.",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": null
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [
+      "1977.39"
+    ],
+    "did_you_know": "The artist chose the painting's shape to reference the foundational role of the circle in practicing magic.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Rosa's first scene depicts a young witch who plunges her knife into a writhing amphibian at dawn. The dark clouds of daybreak and anthropomorphic crags provide a gloomy atmosphere, while malevolent birds with piercing beaks hover around the central stabbing, focusing the viewer's attention on the witch's vicious act. The only beautiful enchantress Rosa ever painted, her elegance and ability to transform men into animals evokes the goddess Circe. But Rosa wasn't interested in classical imagery; he inverted expectations by transforming Circe into an explicitly violent sorceress. Her calm expression makes the terrifying gesture of upraised human hands among the birds even more disturbing.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60473369"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1977.37.1-scenes-of-witchcraft"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Langdon, Helen. Salvator Rosa Paint and Performance. London: Reaktion Books, Limited, 2022. .",
+        "page_number": "Chapter 2",
+        "url": ""
+      },
+      {
+        "citation": "Fabbri, Sara. “<em>Quattro Tondi con Incantesimi </em>di Salvator Rosa nella collezione del marchese Filippo Niccolini.” <em>Notizie da Palazzo Albani</em> XXXVIII (2009): 81-104.",
+        "page_number": "",
+        "url": ""
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>Catalogue of Paintings. Pt. 3. European Paintings of the 16th, 17th, and 18th Centuries. </em>Cleveland: Cleveland Museum of Art, 1974.",
+        "page_number": "Reproduced: cat. 176A, p. 398 - 403",
+        "url": ""
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 138",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n158"
+      },
+      {
+        "citation": "Salerno, Luigi, and Ira Kohn. \"Four Witchcraft Scenes by Salvator Rosa.\" <em>The Bulletin of the Cleveland Museum of Art</em> 65, no. 7 (September 1978): 225-31.<br>Published as: <em>Witches' Scene</em>",
+        "page_number": "Mentioned: P. 224-231: Reproduced: P. 224, 228",
+        "url": "http://www.jstor.org/stable/25159591"
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>Images of the Mind.</em> Cleveland, Ohio: Cleveland Museum of Art, 1987.",
+        "page_number": "Reproduced: [p. 12 - 13]",
+        "url": ""
+      },
+      {
+        "citation": "\"Education.” <em>Cleveland Art: Cleveland Museum of Art Members Magazine</em> 55, no. 2 (March/April 2015): 30-31.",
+        "page_number": "Reproduced and Mentioned: p. 31",
+        "url": "https://archive.org/details/CMAMM2015-02"
+      }
+    ],
+    "url": "https://clevelandart.org/art/1977.37.1",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1977.37.1/1977.37.1_web.jpg",
+        "width": "900",
+        "height": "889",
+        "filesize": "200793",
+        "filename": "1977.37.1_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1977.37.1/1977.37.1_print.jpg",
+        "width": "3400",
+        "height": "3358",
+        "filesize": "2400014",
+        "filename": "1977.37.1_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1977.37.1/1977.37.1_full.tif",
+        "width": "11409",
+        "height": "11268",
+        "filesize": "385701884",
+        "filename": "1977.37.1_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1977.37.1/1977.37.1_alt0_web.jpg",
+          "width": "900",
+          "height": "675",
+          "filesize": "205810"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1977.37.1/1977.37.1_alt0_print.jpg",
+          "width": "3400",
+          "height": "2550",
+          "filesize": "2491718"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1977.37.1/1977.37.1_alt0_full.tif",
+          "width": "16000",
+          "height": "12000",
+          "filesize": "576031820"
+        },
+        "date_created": "2014-11-17T15:47:56",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1977.37.1/1977.37.1_alt1_web.jpg",
+          "width": "911",
+          "height": "893",
+          "filesize": "544838"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1977.37.1/1977.37.1_alt1_print.jpg",
+          "width": "3400",
+          "height": "3334",
+          "filesize": "8271320"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1977.37.1/1977.37.1_alt1_full.tif",
+          "width": "4656",
+          "height": "4566",
+          "filesize": "63809424"
+        },
+        "date_created": "2010-05-28T15:32:49",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1977.37.1/1977.37.1_alt2_web.jpg",
+          "width": "914",
+          "height": "893",
+          "filesize": "522034"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1977.37.1/1977.37.1_alt2_print.jpg",
+          "width": "3400",
+          "height": "3323",
+          "filesize": "8607931"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1977.37.1/1977.37.1_alt2_full.tif",
+          "width": "4712",
+          "height": "4606",
+          "filesize": "130251444"
+        },
+        "date_created": "2010-05-28T15:34:50",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1977.37.1/1977.37.1_alt3_web.jpg",
+          "width": "885",
+          "height": "893",
+          "filesize": "423274"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1977.37.1/1977.37.1_alt3_print.jpg",
+          "width": "3368",
+          "height": "3400",
+          "filesize": "6788942"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1977.37.1/1977.37.1_alt3_full.tif",
+          "width": "4777",
+          "height": "4821",
+          "filesize": "69125928"
+        },
+        "date_created": "2010-05-25T14:54:29",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1977.37.1/1977.37.1_alt4_web.jpg",
+          "width": "894",
+          "height": "893",
+          "filesize": "584887"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1977.37.1/1977.37.1_alt4_print.jpg",
+          "width": "3400",
+          "height": "3397",
+          "filesize": "9082810"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1977.37.1/1977.37.1_alt4_full.tif",
+          "width": "4918",
+          "height": "4915",
+          "filesize": "72553056"
+        },
+        "date_created": "2010-02-22T15:46:46",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1977.37.1/1977.37.1_alt5_web.jpg",
+          "width": "887",
+          "height": "893",
+          "filesize": "530637"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1977.37.1/1977.37.1_alt5_print.jpg",
+          "width": "3376",
+          "height": "3400",
+          "filesize": "7503890"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1977.37.1/1977.37.1_alt5_full.tif",
+          "width": "",
+          "height": "",
+          "filesize": ""
+        },
+        "date_created": "2007-01-30T18:36:25",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Purchase from the J. H. Wade Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "Donna and James Reid Gallery",
+    "athena_id": 149105,
+    "creators": [
+      {
+        "id": 2285,
+        "description": "Salvator Rosa (Italian, 1615–1673)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1615",
+        "death_year": "1673",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1977-05-10T00:00:00",
+    "sortable_date": 1640,
+    "date_added_to_oa": null,
+    "date_text": "c. 1645–49",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "component",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": "1977.37",
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Scene with Witches: Morning",
+      "Witches Scenes"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-10-01 12:58:32.829000"
+  }
+}

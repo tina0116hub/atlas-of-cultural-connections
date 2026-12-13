@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 8369,
+    "title": "Plate",
+    "main_reference_number": "1923.313",
+    "date_start": 1780,
+    "date_end": 1820,
+    "date_display": "1780–1820",
+    "artist_display": "Artist unknown (American, 18th–19th century)\nPennsylvania German",
+    "place_of_origin": "Pennsylvania",
+    "description": "<p>Unlike the Art Institute's plate by Rudolph Drach (see 1907.122) on which the maker inscribed his name, many objects in the Pennsylvania German tradition are unmarked, obscuring authorship for subsequent generations. Creamy white slip (which appears yellow due to the lead glaze on top of it) was applied to the surface of this plate, onto which sgraffito decoration was incised. The addition of lightly applied copper oxide created green accents across the plate. Pennsylvania German vessels are further characterized by bold designs of tulips, stars, and hearts. This octagonal plate incorporates another tradition motif—the stylized pomegranate.</p>\n",
+    "medium_display": "Earthenware",
+    "credit_line": "Atlan Ceramic Club Fund",
+    "is_public_domain": true,
+    "department_title": "Arts of the Americas",
+    "classification_title": "plate (general, dish)",
+    "image_id": "30094675-1d8b-c590-896b-d87d59408e25"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

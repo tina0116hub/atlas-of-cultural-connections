@@ -1,0 +1,87 @@
+{
+  "objectID": 24292,
+  "isHighlight": false,
+  "accessionNumber": "36.25.592",
+  "accessionYear": "1936",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/aa/original/DP153433.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/aa/web-large/DP153433.jpg",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/aa/original/DP153430.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/DP153431.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/DP153432.jpg"
+  ],
+  "constituents": null,
+  "department": "Arms and Armor",
+  "objectName": "Shield (Dhàl)",
+  "title": "Shield (Dhàl)",
+  "culture": "Indian, probably Rajastan",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "ca. 1800",
+  "objectBeginDate": 1775,
+  "objectEndDate": 1825,
+  "medium": "Leather, lacquer, gold leaf, silver",
+  "dimensions": "Diam. 20 1/2 in. (52.1 cm)",
+  "measurements": [
+    {
+      "elementName": "Other",
+      "elementDescription": "Diameter",
+      "elementMeasurements": {
+        "Diameter": 52.07
+      }
+    }
+  ],
+  "creditLine": "Bequest of George C. Stone, 1935",
+  "geographyType": "Country of Origin",
+  "city": "",
+  "state": "probably Rajastan",
+  "county": "",
+  "country": "India",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Shields",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-12-20T04:50:39.43Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/24292",
+  "tags": [
+    {
+      "term": "Animals",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300249525",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q729"
+    },
+    {
+      "term": "Elephants",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300250160",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q7378"
+    },
+    {
+      "term": "Flowers",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+    }
+  ],
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116321687",
+  "isTimelineWork": false,
+  "GalleryNumber": "379"
+}

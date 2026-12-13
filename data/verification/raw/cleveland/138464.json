@@ -1,0 +1,601 @@
+{
+  "data": {
+    "id": 138464,
+    "accession_number": "1962.37",
+    "share_license_status": "CC0",
+    "tombstone": "Cupid and Psyche, 1817. Jacques-Louis David (French, 1748–1825). Oil on canvas; framed: 221 x 282 x 10 cm (87 x 111 x 3 15/16 in.); unframed: 184.2 x 241.6 cm (72 1/2 x 95 1/8 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1962.37",
+    "current_location": "201 Neoclassical Painting & Sculpture",
+    "title": "Cupid and Psyche",
+    "creation_date": "1817",
+    "creation_date_earliest": 1817,
+    "creation_date_latest": 1817,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "France"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "Modern European Painting and Sculpture",
+    "collection": "Mod Euro - Painting 1800-1960",
+    "type": "Painting",
+    "measurements": "Framed: 221 x 282 x 10 cm (87 x 111 x 3 15/16 in.); Unframed: 184.2 x 241.6 cm (72 1/2 x 95 1/8 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 2.21,
+        "height_inch": 87,
+        "height_inch_fraction": 0.0,
+        "width": 2.82,
+        "width_inch": 111,
+        "width_inch_fraction": 0.0,
+        "depth": 0.1,
+        "depth_inch": 3,
+        "depth_inch_fraction": 0.9375
+      },
+      "unframed": {
+        "height": 1.842,
+        "height_inch": 72,
+        "height_inch_fraction": 0.5,
+        "width": 2.416,
+        "width_inch": 95,
+        "width_inch_fraction": 0.125
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "Signed in yellow in arm of the couch: L. David 1817 Bruxelles\r\n",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 302276,
+          "title": "Year in Review - 1962",
+          "description": "<i>Year in Review - 1962</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 24-November 25, 1962).",
+          "opening_date": "1962-10-24T04:00:00"
+        },
+        {
+          "id": 304705,
+          "title": "Neo-classicism: Style and Motif",
+          "description": "<i>Neo-classicism: Style and Motif</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 23-October 31, 1964).",
+          "opening_date": "1964-09-23T04:00:00"
+        },
+        {
+          "id": 515708,
+          "title": "Fifteenth Anniversary Exhibition",
+          "description": "<i>Fifteenth Anniversary Exhibition</i>. Minneapolis Institute of Art, Minneapolis, MN (organizer) (November 4, 1965-January 2, 1966).",
+          "opening_date": "1965-11-04T05:00:00"
+        },
+        {
+          "id": 455290,
+          "title": "The Age of Neoclassicism",
+          "description": "<i>The Age of Neoclassicism</i>. Arts Council of Great Britain (organizer) (September 7-November 19, 1972).",
+          "opening_date": "1972-09-07T04:00:00"
+        },
+        {
+          "id": 223677,
+          "title": "Jacques-Louis David: Empire to Exile",
+          "description": "<i>Jacques-Louis David: Empire to Exile</i>. J. Paul Getty Museum, Los Angeles, CA (February 1-April 24, 2005); Sterling and Francine Clark Art Institute, Williamstown, MA (organizer) (June 5-September 5, 2005).",
+          "opening_date": "2005-02-01T00:00:00"
+        },
+        {
+          "id": 180662,
+          "title": "CMA @ Oberlin (first rotation)",
+          "description": "<i>CMA @ Oberlin (first rotation)</i>. Allen Memorial Art Museum, Oberlin, OH (January 31-April 3, 2006).",
+          "opening_date": "2006-01-31T00:00:00"
+        },
+        {
+          "id": 222394,
+          "title": "Masterpieces of European Painting from The Cleveland Museum of Art",
+          "description": "<i>Masterpieces of European Painting from The Cleveland Museum of Art</i>. Frick Collection, New York, NY (organizer) (November 8, 2006-January 28, 2007).",
+          "opening_date": "2006-11-08T00:00:00"
+        },
+        {
+          "id": 179662,
+          "title": "Masterpieces of European Painting from the Cleveland Museum of Art",
+          "description": "<i>Masterpieces of European Painting from the Cleveland Museum of Art</i>. Maltz Museum of Jewish Heritage, Beachwood, OH (March 29-July 8, 2007).",
+          "opening_date": "2007-03-29T00:00:00"
+        },
+        {
+          "id": 673962,
+          "title": "Jacques-Louis David",
+          "description": "<i>Jacques-Louis David</i>. Musée du Louvre, Paris, France (organizer) (October 15, 2025-January 26, 2026) https://www.louvre.fr/en/exhibitions-and-events/exhibitions/jacques-louis-david.",
+          "opening_date": "2025-10-15T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "City Hall, Ghent, Belgium (1817). (According to Dowd 1956).",
+          "opening_date": "1956-01-01T00:00:00"
+        },
+        {
+          "description": "<em>Au profit des hospices de Sainte-Gudule et des Ursuline</em>s. Musée Royal de Bruxelles, Bruxelles, Belgium (1817). (See Wildenstein and Wildenstein 1973).",
+          "opening_date": "1973-01-01T00:00:00"
+        },
+        {
+          "description": "<em>Au profit des Grecs</em>. Galerie Lebrun, Paris, France (1826). (According to David, exh. cat., Orangerie des Tuileries, Paris, France (1948).",
+          "opening_date": "1948-01-01T00:00:00"
+        },
+        {
+          "description": "<em>Gros, ses amis, ses élèves</em>. Petit Palais, Paris, France (1936).",
+          "opening_date": "1936-01-01T00:00:00"
+        },
+        {
+          "description": "<em>David: Exposition en l'honneur du deuxième centenaire de sa naissance</em>. Orangerie des Tuileries, Paris, France (June-September, 1948).",
+          "opening_date": "1948-06-01T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Giovanni Battista Comte de Sommariva [1760-1826], his sale February 18-23, 1839, sold to Dubois.",
+        "citations": [],
+        "footnotes": [],
+        "date": "1839",
+        "sortorder": 1
+      },
+      {
+        "description": "(Dubois, Paris, France, February 18-23, 1839, lot 1)",
+        "citations": [],
+        "footnotes": null,
+        "date": "1839",
+        "sortorder": 2
+      },
+      {
+        "description": "James Alexandre Comte de Pourtalès [1776-1855], Paris. France.",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 3
+      },
+      {
+        "description": "Pourtalès-Gorgier sale, Paris, France, March 27, 1865 (lot 242), ff 1,450 sold to Madame de Furtado, 1880.",
+        "citations": [],
+        "footnotes": [],
+        "date": "1880",
+        "sortorder": 4
+      },
+      {
+        "description": "Madame de Furtado [1821-1896], Paris, France",
+        "citations": [],
+        "footnotes": [],
+        "date": "1880-?",
+        "sortorder": 5
+      },
+      {
+        "description": "M. Eisenschitz ? (See distinguishing marks label)",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": 6
+      },
+      {
+        "description": "Prince Murat by 1913. Princesse Murat. Murat sale, Palais Galliéra, Paris, France, March 2, 1961 (lot 140), ff 245,000.",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": 7
+      },
+      {
+        "description": "(Rosenberg & Stiebel, New York, NY sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": null,
+        "date": "1962",
+        "sortorder": 8
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "1962",
+        "sortorder": 9
+      }
+    ],
+    "find_spot": null,
+    "related_works": [
+      {
+        "id": 162396,
+        "description": "Cupid and Psyche, 1813. Jacques-Louis David (French, 1748–1825). Gray wash and pen and black ink with white paint and traces of black chalk ; sheet: 16.7 x 22.4 cm (6 9/16 x 8 13/16 in.). The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund, 2002.91",
+        "relationship": "based on"
+      }
+    ],
+    "former_accession_numbers": [],
+    "did_you_know": "Jacques-Louis David included two butterflies in this painting: one above the slumbering Psyche and the other on the base of the couple's bed frame.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "David used the story of Cupid and Psyche to explore the conflict between idealized love and physical reality. Cupid, lover of the beautiful mortal Psyche, visited her nightly on the condition that she not know his identity. Cupid was usually depicted as an ideal adolescent, but here David presents him as an ungainly teenager smirking at his sexual conquest. David took inspiration from a number of ancient texts, including an obscure, recently published Greek poem by Moschus that describes Cupid as a mean-spirited brat with flashing eyes and curly hair.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q3201883"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1962.37-cupid-and-psyche"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "",
+        "page_number": "",
+        "url": ""
+      },
+      {
+        "citation": "Dibdin, Thomas Frognall, William Bulmer, William Nicol, R. H. Evans, Robert Triphook, and John Major. <em>A Bibliographical, Antiquarian and Picturesque Tour in France and Germany</em>. 1821.",
+        "page_number": "Mentioned: vol. 2, p. 309-310",
+        "url": null
+      },
+      {
+        "citation": "Blanc, Charles and Adolphe Narcisse Thibaudeau. <em>Le trésor de la curiosité, tiré des catalogues de vente de tableaux, dessins, estampes, livres, marbres, bronzes, ivoires, terres cuites, vitraux, médailles, armes, precelaines, meubles, émaux, laques et autres objets d'art</em>. Paris: Ve J. Renouard, 1857.",
+        "page_number": "Mentioned: vol. 2, p. 437",
+        "url": null
+      },
+      {
+        "citation": "Rosenthal, Léon. Louis David. Paris: Librairie de l'art ancien et moderne, 1904.",
+        "page_number": "Mentioned: p. 139-140",
+        "url": null
+      },
+      {
+        "citation": "Musée du Petit Palais. <em>Exposition David et ses élèves, 7 avril-9 juin, 1913, Palais des beaux-arts de la ville de Paris</em>. Paris: Impr. G. Petit, 1913.",
+        "page_number": "Reproduced: no. 60",
+        "url": null
+      },
+      {
+        "citation": "Gallatin, James. <em>A Great Peace Maker; The Diary of James Gallatin, Secretary to Albert Gallatin, 1813-1827</em>. New York, NY: C. Scribner's Sons, 1930.",
+        "page_number": "Mentioned: p. 64; Reproduced: p. 67",
+        "url": null
+      },
+      {
+        "citation": "Cantinelli, R. <em>Jacques-Louis David, 1748-1825</em>. Paris: Editions G. van Oest, 1930.",
+        "page_number": "Reproduced: no. 143",
+        "url": null
+      },
+      {
+        "citation": "Escholier, Raymond and Germaine Barnaud. <em>Gros, ses amis et ses élèves</em>. Paris: Petit Palais, 1936.",
+        "page_number": "Reproduced: p. 218",
+        "url": null
+      },
+      {
+        "citation": "Kolma, Klaus. <em>David, son evolution et son style</em>. Paris: P. Lejay, 1940.",
+        "page_number": "Mentioned: p. 94-95; Reproduced: p. 129, no. 149",
+        "url": null
+      },
+      {
+        "citation": "Maret, Jacques. <em>David</em>. Monaco: Documents d'Art, 1943",
+        "page_number": "Mentioned: p. 16; Reproduced: p. 94",
+        "url": null
+      },
+      {
+        "citation": "Maurois, André and Françoise Gaston-Chérau. <em>J.-L. David</em>. Paris: Éditions du Dimanche, 1948.",
+        "page_number": "Reproduced: no. 36",
+        "url": null
+      },
+      {
+        "citation": "Florisoone, Michel. <em>David: exposition en l'honneur du deuxième centenaire de sa naissance</em>. Paris: Éditions des Musées Nationaux, 1948.",
+        "page_number": "Reproduced: no. 72",
+        "url": null
+      },
+      {
+        "citation": "Galerie Charpentier. <em>Figures nues d'écloe française; depuis les maîtres de Fontainebleau</em>: Paris: 1953.",
+        "page_number": "Reproduced: p. 45",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art, “Recent Acquisition Press Release,” June 13, 1962, Cleveland Museum of Art Archives.",
+        "page_number": null,
+        "url": "https://archive.org/details/cmapr0964"
+      },
+      {
+        "citation": "Francis, Henry S. \"Jacques Louis David 'Cupid and Psyche'.\" <em>Bulletin of the Cleveland Museum of Art, </em>vol. L (1963): 29-34.",
+        "page_number": "Reproduced: p. 34",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland: Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 164",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n188"
+      },
+      {
+        "citation": "<em>Fiftieth Anniversary Exhibition, 1915-1965. November 4, 1965-January 2, 1966. </em>Minneapolis: Minneapolis Institute of Arts, 1966.",
+        "page_number": "Reproduced: no. 20",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland: Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 164",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n188"
+      },
+      {
+        "citation": "Council of Europe, Royal Academy of Arts, Victoria and Albert Museum, and Arts Council of Great Britain. <em>The Age of Neo-Classicism </em>(catalogue of exhibition at the Royal Academy of Arts and the V&amp;A Museum). London: Arts Council of Great Britain, 1972.",
+        "page_number": "Reproduced: no. 71",
+        "url": null
+      },
+      {
+        "citation": "Verbraeken, René. <em>Jacques-Louis David jugé par ses contemporains et par la postérité. Suivi de la liste des tableaux dont l'authenticité est garantie par les écrits de l'artiste, des documents de son époque, ou par leur appartenance à ses descendants</em>. Paris: L. Laget, 1973.",
+        "page_number": "Mentioned: p. 29,105-106,184; Reproduced: p. 186, pl. 65",
+        "url": null
+      },
+      {
+        "citation": "Praz, Mario. <em>Gusto neoclassico</em>. Milan: Rizzoli, 1974.",
+        "page_number": "Mentioned: p. 18, 123; Reproduced: p. 255, pl. 27",
+        "url": null
+      },
+      {
+        "citation": "Heim Gallery. <em>Exhibition of French Drawings: Neo-Classicism</em>. London: Heim Gallery, 1975.",
+        "page_number": "Reproduced: no. 26",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland: Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 202",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n222"
+      },
+      {
+        "citation": "Borowitz, Helen O. \"The Man Who Wrote to David.\" <em>The Bulletin of the Cleveland Museum of Art</em> 67, no. 8 (1980): 256-74.",
+        "page_number": "Mentioned and reproduced: P. 263-264",
+        "url": "http://www.jstor.org/stable/25159691"
+      },
+      {
+        "citation": "Lawrence, Mary. <em>Lovers: 100 Works of Art Celebrating Romantic Love, with Commentaries by the Distinguished and the Great</em>. New York, NY: A &amp; W Publishers, 1982.",
+        "page_number": "Mentioned: p. 144-145; Reproduced: p. 145",
+        "url": null
+      },
+      {
+        "citation": "Louise d'Argencourt, Roger Diederen, Alisa Luxenberg, Patrick Noon, William H. Robinson, Ann Tzeutschler Lurie. <em>Catalogue of Paintings</em>. <em>Pt. 4. European Paintings of the 19th Century</em>. Cleveland: Cleveland Museum of Art, 1974.",
+        "page_number": "Mentioned and reproduced: P:194-202, Vol. I, no. 72",
+        "url": null
+      },
+      {
+        "citation": "Laveissière, Sylvain and Philippe Bordes. <em>Pierre-Paul Prud'hon: actes du colloque organisé au Musée du Louvre par le Service culturel, le 17 novembre 1997</em>. Paris: Documentation française, 2001.",
+        "page_number": "Reproduced: fig. 19",
+        "url": null
+      },
+      {
+        "citation": "May, Sally Ruth. <em>Knockouts: a pocket guide.</em> Cleveland: Cleveland Museum of Art, 2001.",
+        "page_number": "Reproduced: no. 44, p. 46 - 47",
+        "url": ""
+      },
+      {
+        "citation": "Cavicchioli, Sonia. <em>The Tale of Cupid and Psyche: An Illustrated History</em>. New York, NY: George Braziller, 2002.",
+        "page_number": "Reproduced: p. 209, fig.148",
+        "url": null
+      },
+      {
+        "citation": "Baur, Eva Gesine. <em>Meisterwerke der erotischen Kunst</em>. Cologne: Dumont, 2002.",
+        "page_number": "Reproduced: p. 73, fig.4",
+        "url": null
+      },
+      {
+        "citation": "Greer, Germainer. <em>The Beautiful Boy</em>. New York, NY: Rizzoli, 2003.",
+        "page_number": "Reproduced: p. 84",
+        "url": null
+      },
+      {
+        "citation": "Delaporte, François. <em>Anatomie des passions</em>. Paris: Presses Universitaires de France, 2003.",
+        "page_number": "Reproduced: pl. 9",
+        "url": null
+      },
+      {
+        "citation": "Pinelli, Antonio. <em>David</em>. Milan: 5 Continents, 2004.",
+        "page_number": "Reproduced: pl. 46",
+        "url": null
+      },
+      {
+        "citation": "Bordes, Philippe. <em>Jacques-Louis David: Empire to Exile</em>. New Haven: Yale University Press, 2005.",
+        "page_number": "Mentioned: p. 231-232; Reproduced: no. 32",
+        "url": null
+      },
+      {
+        "citation": "Musée du Louvre. <em>Rūvuru Bijutsukan ten: 19-seiki Furansu kaiga : shin koten shugi kara roman shugi e </em>(Louvre: chefs-d'œuvre de la peinture française du XIXème siècle dans les collections du Louvre). Tokyo: Nihon Terebi Hōsōmō, 2005.",
+        "page_number": "Reproduced: p. 42",
+        "url": null
+      },
+      {
+        "citation": "Iacono, Margaret. <em>Masterpieces of European Painting from the Cleveland Museum of Art</em>. New York, NY: Frick Collection, 2006.",
+        "page_number": "Mentioned: p. 64-69; no. 13",
+        "url": null
+      },
+      {
+        "citation": "Holm, Christiane. <em>Amor und Psyche: die Erfindung eines Mythos in Kunst, Wissenschaft und Alltagskultur (1765-1840)</em>. Munich: Deutscher Kunstverlag, 2006.",
+        "page_number": "Mentioned: p. 20-21,115-116,192-194,251,159",
+        "url": null
+      },
+      {
+        "citation": "Carrier, David. <em>Museum Skepticism: A History of the Display of Art in Public Galleries</em>. Durham, North Carolina: Duke University Press, 2006.",
+        "page_number": "Reproduced: p. 72, fig.11",
+        "url": null
+      },
+      {
+        "citation": "Johnson, Dorothy. <em>Jacques-Louis David: New Perspectives</em>. Newark: University of Delaware Press, 2006.",
+        "page_number": "Reproduced: p. 30, pl. 14",
+        "url": null
+      },
+      {
+        "citation": "Lampe, Issa. <em>Painting History Ex Patria: Empire, Exile and Memory in the Late Narrative Paintings of Jacques-Louis David (1817-1824)</em>. Ph.D. diss., Harvard University, 2006.",
+        "page_number": "Reproduced: p. 265, fig. 4",
+        "url": null
+      },
+      {
+        "citation": "Channing, Laurence, \"Personal and Professional\", Cleveland Museum of Art. <em>Cleveland Art: The Cleveland Museum of Art Members Magazine</em>. Vol. 46 no. 10, December 2006",
+        "page_number": "Mentioned & reproduced: p. 4",
+        "url": "https://archive.org/details/CMAMM2006-10/page/4"
+      },
+      {
+        "citation": "Ledbury, Mark. <em>David After David: Essays on the Later Work</em>. Williamstown, MA: Sterling and Francine Clark Art Institute, 2007.",
+        "page_number": "Reproduced: fig. 4",
+        "url": null
+      },
+      {
+        "citation": "Allard, Sébastien and Marie-Claude Chaudonneret. <em>Le suicide de Gros: les peintres de l'Empire et la génération romantique</em>. Paris: Gourcuff Gradenigo, 2010.",
+        "page_number": "Reproduced: p. 65",
+        "url": null
+      },
+      {
+        "citation": "Johnson, Dorothy. <em>David to Delacroix: The Rise of Romantic Mythology</em>. Chapel Hill: University of North Carolina Press, 2011.",
+        "page_number": "Reproduced: p. 14, fig. 5",
+        "url": null
+      },
+      {
+        "citation": "Allard, Sébastien, Nadeije Laneyrie-Dagen, and Emmanuel Pernoud. <em>L'enfant dans la peinture</em>. Paris: Citadelles &amp; Mazenod, 2011.",
+        "page_number": "Mentioned: p. 248-249; Reproduced: p. 249",
+        "url": null
+      },
+      {
+        "citation": "Leniaud, Jean-Michel. <em>Napoléon et les arts</em>. Paris: Citadelles &amp; Mazenod, 2012.",
+        "page_number": "Reproduced: p. 402",
+        "url": null
+      },
+      {
+        "citation": "<em>Treasures of the Cleveland Museum of Art</em>. Cleveland:Cleveland Museum of Art in association with Scala Publishers, 2012.",
+        "page_number": "Reproduced: p. 226-227",
+        "url": null
+      },
+      {
+        "citation": "Pomarède, Vincent, Valeria Merlini, and Daniela Storti. <em>Cupid and Psyche</em>. Soveria Mannelli, Italy: Rubbettino Editore, 2012.",
+        "page_number": "Reproduced: p. 39, fig. 14",
+        "url": null
+      },
+      {
+        "citation": "Cogeval, Guy. <em>Masculin masculin: l'homme nu dans l'art de 1800 à nos jours</em>. Paris: Musée d'Orsay, 2013.",
+        "page_number": "Reproduced: p. 15, fig. 5",
+        "url": null
+      },
+      {
+        "citation": "Fried, Michael. <em>Another Light: Jacques-Louis David to Thomas Demand. </em>New Haven: Yale University Press, 2014.",
+        "page_number": "Reproduced: p. 27",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and reproduced: P. 287",
+        "url": ""
+      },
+      {
+        "citation": "Langer, Laurent. \"James de Pourtales. Collectionneur de tableaux contemporains.\" In <em>Kunst &amp; Karriere: ein Kaleidoskop des Kunstbetriebs.</em> Ed. by Bätschmann, Oskar, and Regula Krähenbühl, 139-154. Zürich: Schweizerisches Institut für Kunstwissenschaft, 2015.",
+        "page_number": "Reproduced: p. 142, fig. 2",
+        "url": null
+      },
+      {
+        "citation": "LeValley, Paul. Art Follows Nature: A Worldwide History of the Nude. <br>[Kissimmee, FL] : [Paul LeValley]; 2016.",
+        "page_number": "Mentioned and reproduced: p. 157",
+        "url": ""
+      },
+      {
+        "citation": "Guichard, Charlotte. <em>La griffe du peintre: la valeur de l'art (1730-1820).</em> Paris: Éditions du Seuil, 2018.",
+        "page_number": "Reproduced and mentioned: p. 250-251, fig.75",
+        "url": null
+      },
+      {
+        "citation": "Rosenberg, Pierre. \"David e Caravaggio.\" In <em>David E Caravaggio: La Crudeltà Della Natura, Il Profumo Dell’ideale. </em>Fernando Mazzocca, ed., 13-40. Milano: Edizioni Gallerie d’Italia: Skira, 2019.",
+        "page_number": "Mentioned and reproduced: p. 36-37, figs. 29-30",
+        "url": ""
+      },
+      {
+        "citation": "Arendsee, M. and M. Steinman-Arendsee. \"Take the CAN disability aesthetics tour, at the Cleveland Museum of art.\" CAN Journal (Winter 2019/20): 76-87.",
+        "page_number": "Mentioned: p. 77",
+        "url": null
+      },
+      {
+        "citation": "David, Jacques Louis, and Perrin Stein. <em>Jacques Louis David: Radical Draftsman.</em> 2022, 245.",
+        "page_number": "Mentioned and reproduced, p. 245, fig. 140.",
+        "url": ""
+      },
+      {
+        "citation": "Décimo, Marc. <em>Étant Donné Marcel Duchamp: Palimpseste d'Une Oeuvre</em>. Dijon: Les Presses du réel, 2022.",
+        "page_number": "Reproduced: P. 207, fig. 46",
+        "url": ""
+      },
+      {
+        "citation": "Joseph, Wassil. <em>François Rude (1784-1855): Le Souffle Romantique.</em> Paris: Arthena, 2024.",
+        "page_number": "Mentioned and reproduced: p. 470, fig. 313",
+        "url": ""
+      },
+      {
+        "citation": "Allard, Sebastien, ed. <em>Jacques-Louis David.</em> Paris: Musée du Louvre, 2025.",
+        "page_number": "Mentioned: p. 267; Reproduced: p. 270-271, fig. 160, p. 200, fig. 111",
+        "url": ""
+      },
+      {
+        "citation": "Gobet, Aude.“L'Exil à Bruxelles.” <em>Dossiers de l'Art</em> n. 332 (October 2025): 66-71.",
+        "page_number": "Mentioned: p. 68, 70, 71 ; Reproduced: p. 69",
+        "url": ""
+      },
+      {
+        "citation": "Gobet, Aude. “Jacques-Louis David: du chevalet à l'arène politique.\" <em>L’Estampille, L’objet d’Art</em>, n. 628 (December 2025): 52.",
+        "page_number": "Mentioned and reproduced: p. 52",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1962.37",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1962.37/1962.37_web.jpg",
+        "width": "1180",
+        "height": "893",
+        "filesize": "695293",
+        "filename": "1962.37_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1962.37/1962.37_print.jpg",
+        "width": "3400",
+        "height": "2574",
+        "filesize": "5203435",
+        "filename": "1962.37_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1962.37/1962.37_full.tif",
+        "width": "5000",
+        "height": "3785",
+        "filesize": "56804216",
+        "filename": "1962.37_full.tif"
+      }
+    },
+    "alternate_images": [],
+    "creditline": "Leonard C. Hanna Jr. Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "Sarah S. and Alexander M. Cutler Gallery",
+    "athena_id": 138464,
+    "creators": [
+      {
+        "id": 1643,
+        "description": "Jacques-Louis David (French, 1748–1825)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": "The founder and leading painter of the neoclassical movement in France, Jacques-Louis David was born in Paris to a prosperous family of artists and archi-tects. In 1766 he entered the Académie Royale as the pupil of Joseph-Marie Vien (1716-1809). After several failed attempts, David won the Prix de Rome in 1774. The following year he left for Italy, where he studied antique art and envisioned replacing the frivolity of the rococo with an art of grandeur, simplicity, and moral virtue. After returning to Paris in 1780, he established his reputa-tion with three spectacular successes at the Salon: The Oath of the Horatii (1785, Musée du Louvre, Paris), The Death of Socrates (1787, Metropolitan Museum of Art, New York), and The Lictors Bring-ing Brutus the Bodies of His Sons (1789, Musée du Louvre, Paris). Widely interpreted as moral parables for contemporary political events, these archetypes of neoclassical aesthetics set the standard for academic painting of the next century. In the 1790s David joined the radical Jacobin Club and played an active role in the French Revolution. He allied himself with Robespierre, served a short term as president of the Convention, and voted for the execution of Louis XVI. He also placed his artistic talents at the service of the Revolution by creating paintings that glorified its martyrs and by organizing public festivals that celebrated the new political order. As the most prominent artist in the revolutionary ranks, he led the attack against the Académie Royale that culminated in its abolish-ment in 1793. When the excesses of the Reign of Terror precipitated the fall of Robespierre in 1794, David was imprison-ed but spared execution. Authorities released him the following year due to ill health. Around 1798 David developed a new alliance with the brilliant young general of the Directory, Napoléon Bonaparte. David's painting The Intervention of the Sabine Women (1799, Musée du Louvre, Paris) coalesced perfectly with Napoleonic propaganda urging national reconciliation. After the coup d'état of 1799, Napoléon was named first consul and began supplying David with important commissions. Upon Napoléon's coronation in 1804, David was appointed first painter to the emperor. David's monumental painting The Coronation of Napoléon, or Le Sacre (1805-7, Musée du Louvre, Paris), introduced a less spartan, more colorful and emotive style. However, as seen in his life-size portrait Napoléon in His Study (1812, National Gallery of Art, Washington, D.C.), David increasingly searched to balance this new heroic-romanticism with an exacting realism. In 1816, following Napoléon's defeat at Waterloo and the restoration of the monarchy, David went into exile in Belgium. He spent the last nine years of his life in Brussels, painting mostly mythological subjects and portraits. David died of a stroke in 1825 and was denied burial in France.",
+        "name_in_original_language": null,
+        "birth_year": "1748",
+        "death_year": "1825",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1962-02-17T00:00:00",
+    "sortable_date": 1817,
+    "date_added_to_oa": null,
+    "date_text": "1817",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": true,
+    "updated_at": "2026-11-07 15:30:02.936000"
+  }
+}

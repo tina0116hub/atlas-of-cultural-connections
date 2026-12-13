@@ -1,0 +1,218 @@
+{
+  "data": {
+    "id": 137023,
+    "accession_number": "1961.46",
+    "share_license_status": "CC0",
+    "tombstone": "Vishnu Riding on Garuda, 300s CE. Eastern India, Bihar. Schist; overall: 81.3 x 47 cm (32 x 18 1/2 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1961.46",
+    "current_location": "243 Indian and Southeast Asian",
+    "title": "Vishnu Riding on Garuda",
+    "creation_date": "300s CE",
+    "creation_date_earliest": 300,
+    "creation_date_latest": 425,
+    "artists_tags": [],
+    "culture": [
+      "Eastern India, Bihar"
+    ],
+    "technique": "schist",
+    "support_materials": [],
+    "department": "Indian and Southeast Asian Art",
+    "collection": "Indian Art",
+    "type": "Sculpture",
+    "measurements": "Overall: 81.3 x 47 cm (32 x 18 1/2 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.813,
+        "height_inch": 32,
+        "height_inch_fraction": 0.0,
+        "width": 0.47,
+        "width_inch": 18,
+        "width_inch_fraction": 0.5
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 302039,
+          "title": "Year in Review (1961)",
+          "description": "<i>Year in Review (1961)</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 1-26, 1961).",
+          "opening_date": "1961-11-01T05:00:00"
+        },
+        {
+          "id": 443756,
+          "title": "The Ideal Image: The Gupta Sculptural Tradition and Its Influence",
+          "description": "<i>The Ideal Image: The Gupta Sculptural Tradition and Its Influence</i>. Asia House Galleries, New York City, NY (organizer) (October 5-December 3, 1978); Kimbell Art Museum, Fort Worth, TX (January 1-February 25, 1979); The Art Institute of Chicago, Chicago, IL (March 24-May 6, 1979).",
+          "opening_date": "1978-10-05T04:00:00"
+        }
+      ],
+      "legacy": []
+    },
+    "provenance": [
+      {
+        "description": "(Heeramaneck Galleries, New York, NY, sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": [],
+        "date": "?-1961",
+        "sortorder": 1
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": "1961-",
+        "sortorder": 2
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Vishnu’s crown here features an open-mouthed lion: the Face of Glory (kirtimukha).",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "In a rare and powerful work from this period, Vishnu straddles his vehicle, the man-eagle called Garuda, here shown with a human head, wings outstretched, and tail feathers expanding like rays of light behind the head of the god. Garuda is the enemy of serpents, and a subjugated serpent is tied around his neck. His determined expression lends confidence that he will do anything in his power to support Vishnu in his accomplishments. Tiny worshippers kneel in veneration before the imposing figures. <br><br>Each of Vishnu's hands holds an implement: discus, mace, conch, and citron fruit. On his chest is an auspicious symbol called the <em>shrivatsa</em>, or \"child\" (<em>vatsa</em>) of Shri, the goddess of good fortune and a wife of Vishnu.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60760488"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1961.46-vishnu-riding-on-gar"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Lee, Sherman E. “Year in Review 1961.” <em>The Bulletin of the Cleveland Museum of Art</em>, vol. 48, no. 9, 1961, pp. 219–251.",
+        "page_number": "Mentioned: no. 52, listed p. 249; Reproduced: no. 52, p. 236",
+        "url": "www.jstor.org/stable/25142473"
+      },
+      {
+        "citation": "\"Annual Report for 1961.” <em>The Bulletin of the Cleveland Museum of Art</em>, vol. 49, no. 6, 1962, pp. 115–145.",
+        "page_number": "Mentioned: p. 129",
+        "url": "www.jstor.org/stable/25151899"
+      },
+      {
+        "citation": "Marcus, Margaret F. “Sculptures from Bihar and Bengal.” <em>The Bulletin of the Cleveland Museum of Art</em>, vol. 54, no. 8, 1967, pp. 240–262.",
+        "page_number": "Mentioned and Reproduced: p. 241, fig. 1",
+        "url": "www.jstor.org/stable/25152173"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 294",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n314"
+      },
+      {
+        "citation": "Sugimura, Tō 杉村棟. <em>Isurāmu </em>イスラーム. Tōkyō: Shōgakukan, 1999.",
+        "page_number": "no. 206, p. 323",
+        "url": ""
+      },
+      {
+        "citation": "Parimoo, Ratan. <em>Essays in New Art History: Studies in Indian Sculpture: Regional Genres and Interpretations</em>. New Delhi: Books &amp; Books, 2000.",
+        "page_number": "no. 98",
+        "url": ""
+      },
+      {
+        "citation": "Bidwell, Frederick E. and Leslie Cade. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art ; New York, NY: Scala Arts Publishers, 2014.",
+        "page_number": "Mentioned and Reproduced: p. 204",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1961.46",
+    "images": {
+      "annotation": "2012 Photography, Remastered 2026",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1961.46/1961.46_web.jpg",
+        "width": "662",
+        "height": "900",
+        "filesize": "197139",
+        "filename": "1961.46_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1961.46/1961.46_print.jpg",
+        "width": "2500",
+        "height": "3400",
+        "filesize": "2216935",
+        "filename": "1961.46_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1961.46/1961.46_full.tif",
+        "width": "4992",
+        "height": "6789",
+        "filesize": "101699748",
+        "filename": "1961.46_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.46/1961.46_alt0_web.jpg",
+          "width": "644",
+          "height": "893",
+          "filesize": "100320"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.46/1961.46_alt0_print.jpg",
+          "width": "2452",
+          "height": "3400",
+          "filesize": "1390450"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.46/1961.46_alt0_full.tif",
+          "width": "4571",
+          "height": "6337",
+          "filesize": "86922608"
+        },
+        "date_created": "2012-07-09T15:40:12",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.46/1961.46_alt1_web.jpg",
+          "width": "634",
+          "height": "893",
+          "filesize": "97038"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.46/1961.46_alt1_print.jpg",
+          "width": "2414",
+          "height": "3400",
+          "filesize": "1302794"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.46/1961.46_alt1_full.tif",
+          "width": "4452",
+          "height": "6269",
+          "filesize": "83752160"
+        },
+        "date_created": "2012-07-09T15:44:07",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Purchase from the J. H. Wade Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 137023,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1961-02-20T00:00:00",
+    "sortable_date": 300,
+    "date_added_to_oa": null,
+    "date_text": "300s CE",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-12-01 13:15:23.341000"
+  }
+}

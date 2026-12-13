@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 18410,
+    "title": "Arita Ware Kakiemon Floral-shaped Bowl",
+    "main_reference_number": "1934.98",
+    "date_start": 1675,
+    "date_end": 1725,
+    "date_display": "late 17th/early 18th century",
+    "artist_display": "Japan",
+    "place_of_origin": "Japan",
+    "description": null,
+    "medium_display": "Porcelain with enamel decoration",
+    "credit_line": "Gift of The Orientals",
+    "is_public_domain": true,
+    "department_title": "Arts of Asia",
+    "classification_title": "bowl",
+    "image_id": "7e971b35-e00d-bf90-cf77-e9912e933752"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

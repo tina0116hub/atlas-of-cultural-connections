@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 158981,
+    "title": "Wall Fountain and Basin",
+    "main_reference_number": "2002.12a-b",
+    "date_start": 1750,
+    "date_end": 1760,
+    "date_display": "c. 1755",
+    "artist_display": "Sceaux Faience Manufactory (1748–1810)\nSceaux, France",
+    "place_of_origin": "Sceaux",
+    "description": "<p>This fountain, sculpted in high relief and painted in bright enamel colors, exemplifies both the ambitions of the pottery established at Sceaux, south of Paris, and the exuberance of the Rococo style of mid-18th-century France. A triton (a mythological sea deity resembling a merman), a nymph, and a scampering child pose on a rocky, shell-encrusted outcrop that projects over a dolphin-like sea creature from whose open mouth water flowed. Underneath, a large shell-shaped basin enriched with reeds and bulrushes, supported by rockwork and another sea monster, receives the water that streamed from above. The shell and reed decoration, characteristic of the Rococo, here also reinforces the aquatic theme of the piece.</p>\n<p>A pottery had existed at Sceaux from around 1739, but it only truly prospered after the arrival of Jacques Chapelle as director in 1749. Chapelle seems to have had ambitions to produce porcelain at Sceaux but was prohibited by the state from embarking on this project, so as not to compete with the newly established porcelain manufactory at Vincennes. Forced to work in faience (the French term for tin-glazed earthenware) instead, he encouraged his workers to experiment with forms and color in order to create works that could rival porcelain.</p>\n",
+    "medium_display": "Tin-glazed earthenware and polychrome enamels",
+    "credit_line": "Kay and Frederick Krehbiel, Harry and Maribel G. Blum, Michael A. Bradshaw and Kenneth S. Harris, Annette M. Chapin, Richard T. Crane Jr. Memorial, and European Decorative Arts endowment funds; through prior acquisition of Mrs. Harold T. Martin",
+    "is_public_domain": true,
+    "department_title": "Applied Arts of Europe",
+    "classification_title": "earthenware",
+    "image_id": "11ecc797-62e8-085d-fff4-9cdb913f35a0"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

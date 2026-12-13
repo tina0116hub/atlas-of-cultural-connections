@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 170,
+    "title": "Calyx Krater (Mixing Bowl)",
+    "main_reference_number": "1889.18",
+    "date_start": -400,
+    "date_end": -380,
+    "date_display": "about 400-380 BCE",
+    "artist_display": "Attributed to The Perugia Painter, now combined with the Arnò Painter\nEtruscan",
+    "place_of_origin": "Basilicata",
+    "description": "<p>This vase was painted by a Greek artist who immigrated to Etruria, where Greek vases were a popular commodity. The seventh of Herakles’s Twelve Labors is shown here. Charged with capturing a monstrous bull that was terrorizing the people of Crete, the hero wields his club against the ungainly creature, watched over by King Minos on the left, the gods Apollo and Athena above, and Hermes on the right.</p>\n",
+    "medium_display": "terracotta, red-figure",
+    "credit_line": "Gift of Philip D. Armour and Charles L. Hutchinson",
+    "is_public_domain": true,
+    "department_title": "Arts of Greece, Rome, and Byzantium",
+    "classification_title": "vessel",
+    "image_id": "d915de0e-6a47-3119-4261-710ab0135862"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

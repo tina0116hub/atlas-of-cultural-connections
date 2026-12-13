@@ -1,0 +1,465 @@
+{
+  "data": {
+    "id": 140427,
+    "accession_number": "1964.360",
+    "share_license_status": "CC0",
+    "tombstone": "Kneeling Prophet from the Reliquary Chasse of Saint-Germain-des-Prés, 1409. Jean de Clichy (French), Gauthier du Four (French), and Guillaume Boey (French). Gilt bronze; overall: 13.8 x 9.3 x 8.7 cm (5 7/16 x 3 11/16 x 3 7/16 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1964.360",
+    "current_location": "109 Gothic Painting and Sculpture",
+    "title": "Kneeling Prophet from the Reliquary Chasse of Saint-Germain-des-Prés",
+    "creation_date": "1409",
+    "creation_date_earliest": 1409,
+    "creation_date_latest": 1409,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "France, Paris"
+    ],
+    "technique": "gilt bronze",
+    "support_materials": [],
+    "department": "Medieval Art",
+    "collection": "MED - Gothic",
+    "type": "Sculpture",
+    "measurements": "Overall: 13.8 x 9.3 x 8.7 cm (5 7/16 x 3 11/16 x 3 7/16 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.138,
+        "height_inch": 5,
+        "height_inch_fraction": 0.4375,
+        "width": 0.093,
+        "width_inch": 3,
+        "width_inch_fraction": 0.6875,
+        "depth": 0.087,
+        "depth_inch": 3,
+        "depth_inch_fraction": 0.4375
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 300917,
+          "title": "Golden Anniversary of Acquisitions",
+          "description": "<i>Golden Anniversary of Acquisitions</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 10-October 16, 1966).",
+          "opening_date": "1966-09-10T04:00:00"
+        },
+        {
+          "id": 300926,
+          "title": "Treasures of Medieval France",
+          "description": "<i>Treasures of Medieval France</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 16, 1966-January 29, 1967).",
+          "opening_date": "1966-11-16T05:00:00"
+        },
+        {
+          "id": 302145,
+          "title": "Traditions and Revisions: Themes from the History of Sculpture",
+          "description": "<i>Traditions and Revisions: Themes from the History of Sculpture</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 24-November 16, 1975).",
+          "opening_date": "1975-09-24T04:00:00"
+        },
+        {
+          "id": 442290,
+          "title": "Le Siecle de Charles V (The Century of Charles V)",
+          "description": "<i>Le Siecle de Charles V (The Century of Charles V)</i>. Réunion des musées nationaux - Grand Palais, Paris cedex 12, France (October 10, 1981-February 1, 1982).",
+          "opening_date": "1981-10-10T04:00:00"
+        },
+        {
+          "id": 311444,
+          "title": "Object Lessons: Cleveland Creates an Art Museum",
+          "description": "<i>Object Lessons: Cleveland Creates an Art Museum</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 7-September 8, 1991).",
+          "opening_date": "1991-06-07T04:00:00"
+        },
+        {
+          "id": 217179,
+          "title": "Paris 1400. les arts sous Charles VI",
+          "description": "<i>Paris 1400. les arts sous Charles VI</i>. Musée du Louvre, Paris, France (organizer) (March 22-July 19, 2004).",
+          "opening_date": "2004-03-22T00:00:00"
+        },
+        {
+          "id": 186370,
+          "title": "Dukes and Angels: Art from the Court of Burgundy (1364-1419)",
+          "description": "<i>Dukes and Angels: Art from the Court of Burgundy (1364-1419)</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 24, 2004-January 9, 2005).",
+          "opening_date": "2004-05-27T00:00:00"
+        },
+        {
+          "id": 180667,
+          "title": "Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art",
+          "description": "<i>Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art</i>. National Museum of Bavaria, Munich, Germany (May 10-September 16, 2007); J. Paul Getty Museum, Los Angeles, CA (October 30, 2007-January 20, 2008); Frist Art Museum, Nashville, TN (February 13-June 7, 2009).",
+          "opening_date": "2007-05-10T00:00:00"
+        },
+        {
+          "id": 207370,
+          "title": "The Art of Illumination: The Belles Heures of Jean de France, Duc de Berry",
+          "description": "<i>The Art of Illumination: The Belles Heures of Jean de France, Duc de Berry</i>. The Metropolitan Museum of Art, New York, NY (organizer) (March 1-June 13, 2010).",
+          "opening_date": "2010-03-01T00:00:00"
+        },
+        {
+          "id": 196195,
+          "title": "Treasures of Heaven: Saints, Relics, and Devotion in Medieval Europe",
+          "description": "<i>Treasures of Heaven: Saints, Relics, and Devotion in Medieval Europe</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 17, 2010-January 17, 2011); The Walters Art Museum, Baltimore, MD (February 13-May 15, 2011); The British Museum, London, United Kingdom of Great Britain and Northern Ireland (June 23-October 9, 2011).",
+          "opening_date": "2010-10-17T00:00:00"
+        },
+        {
+          "id": 296969,
+          "title": "Johan Maelwael from Guelders",
+          "description": "<i>Johan Maelwael from Guelders</i>. Rijksmuseum, Amsterdam, Netherlands (organizer) (October 6, 2017-January 7, 2018).",
+          "opening_date": "2017-10-06T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "CMA, \"Golden Anniversary Acquisitions,\" September 1966,no. 31.",
+          "opening_date": "1966-09-01T00:00:00"
+        },
+        {
+          "description": "CMA, \"Treasures from Medieval France\" 1967, no. VI-20, pp. 254, 255, 376.",
+          "opening_date": "1967-01-01T00:00:00"
+        },
+        {
+          "description": "Lawrence Kansan, University of Kansas Art Museum, \"The Waning of the Middle Ages,\" 1969, no. 97, pp. 80, 81, pl. 15.",
+          "opening_date": "1969-01-01T00:00:00"
+        },
+        {
+          "description": "CMA , \"Renaissance Bronzes from Ohio Collections, 1975, no. 3, pp. 7, 8, 9.",
+          "opening_date": "1975-01-01T00:00:00"
+        },
+        {
+          "description": "CMA, \"Traditions and Revisions,\" 1975, cat. no. 34.",
+          "opening_date": "1975-01-01T00:00:00"
+        },
+        {
+          "description": "Tokyo, Museum of Western Art, \"Masterpieces, East and West, from American Collections, 1976.",
+          "opening_date": "1976-01-01T00:00:00"
+        },
+        {
+          "description": "Kyoto, National Museum, \"Masterpieces, East and West, from American Collections, 1976.",
+          "opening_date": "1976-01-01T00:00:00"
+        },
+        {
+          "description": "Paris, Reunion des Musées Nationaux, Grand Palais, Louvre, \"Le Siecle de Charles V at Grand Palais, Paris, Pctober 5, 1981-January 1982, pp. 236-238, no. 191, repr p. 237.",
+          "opening_date": "1982-01-01T00:00:00"
+        },
+        {
+          "description": "CMA, \"The Age of Bronze\" July 13, 1982-October 17, 1982.",
+          "opening_date": "1982-07-13T00:00:00"
+        },
+        {
+          "description": "CMA, \"Object Lessons: Cleveland Creates an At Museum,\" July 7-September 8, 1991.",
+          "opening_date": "1991-07-07T00:00:00"
+        },
+        {
+          "description": "Dijon, Musée des Beaux-Arts of Dijon (May 28-September 15, 2004); The Cleveland Museum of Art (October 24, 2004-January 9, 2005) \"Dukes and Angels: Art from the Court of Burgundy (1364-1419).\"exh.cat.no. 71, p.202, repr.p.200.",
+          "opening_date": "2004-05-28T00:00:00"
+        },
+        {
+          "description": "Bavarian Nationalmuseum, Munich (5/10/2007 - 9/16/2007), the J. Paul Getty Musuem, Los Angeles (10/30/2007 - 1/20/2008) and Frist Center for the Visual Arts, Nashville, TN (2/13/2009 - 6/7/2009): \"Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art\"",
+          "opening_date": "2007-05-10T00:00:00"
+        },
+        {
+          "description": "Metropolitan Museum of Art (3/1/2010 - 6/13/2010):  \"The Art of Illumination: The Belle Heures of Jean de France, Duke de Berry\"",
+          "opening_date": "2010-03-01T00:00:00"
+        },
+        {
+          "description": "CMA, October 17, 2010 - January 17, 2011, Walters Art Museum February 13 - May 15, 2011: \"Treasures of Heaven: Saints, Relics and Devotion in Medieval Europe,\"  cat. no. 134.",
+          "opening_date": "2011-02-13T00:00:00"
+        },
+        {
+          "description": "Rijksmuseum, Amsterdam, The Netherlands (10/6/2017 - 1/7/2018):  \"Johan Maelwael from Guelders\"",
+          "opening_date": "2017-10-06T00:00:00"
+        }
+      ]
+    },
+    "provenance": [],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": null,
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "This figure is one of only two known surviving fragments of the Reliquary Châsse of Saint-Germain. Fashioned from silver, gold, and precious stones, it was designed to hold the body of the saint. A contract from 1409 gives the names of the commissioned goldsmiths: Jean de Clichy, Gautier du Four, and Guillaume Boey.The reliquary was housed in the ancient Benedictine Abbey of Saint-Germain-des-Prés in Paris and formed the monastery’s great treasure until it was destroyed in the French revolution. The exquisite modeling of the prophet, originally a supporting foot of the reliquary, reveals the sophistication of Paris around 1400.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60781264"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1964.360-kneeling-prophet-fro"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 62",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n86"
+      },
+      {
+        "citation": "Cleveland Museum of Art, “Golden Anniversary Acquisition,” 1966, Cleveland Museum of Art Archives.",
+        "page_number": null,
+        "url": "https://archive.org/details/cmapr1428"
+      },
+      {
+        "citation": "Stechow, Wolfgang. \"Cleveland's Golden Anniversary Acquisitions.\" <em>Artnews</em> 65, no. 5 (September 1966): 30-64.",
+        "page_number": "Reproduced & mentioned: p. 34",
+        "url": null
+      },
+      {
+        "citation": "Lee, Sherman E. “Golden Anniversary Acquisitions: September 10 through October 16.” <em>The Bulletin of the Cleveland Museum of Art</em> 53, no. 7 (September 1966): 181–284.",
+        "page_number": "Reproduced: p. 200; Mentioned: p. 278, no. 31",
+        "url": "http://www.jstor.org/stable/25152110"
+      },
+      {
+        "citation": "Wixom, William D. “Three Gothic Sculptures.” <em>The Bulletin of the Cleveland Museum of Art</em> 53, no. 9 (November 1966): 348–255.",
+        "page_number": "Mentioned and reproduced: p. 350-352, Cover, figs. 8-10",
+        "url": "http://www.jstor.org/stable/25152121"
+      },
+      {
+        "citation": "Wixom, William D. <em>Treasures from Medieval France.</em> [Cleveland]: Cleveland Museum of Art, 1967.",
+        "page_number": "Mentioned and reproduced: p. 254-255; cat. no. VI-20",
+        "url": "https://archive.org/details/TreasuresMedievalFrance/page/n281"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 62",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n86"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 71",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n91"
+      },
+      {
+        "citation": "Fliegel, Stephen N., Sophie Jugie, and Virginie Barthélémy. <em>Art from the Court of Burgundy: The Patronage of Philip the Bold and John the Fearless 1364-1419 : Musée Des Beaux-Arts De Dijon, May 28-September 15, 2004, the Cleveland Museum of Art, October 24, 2004-January 9, 200</em>5. [Dijon]: Musée des beaux-arts, 2004.",
+        "page_number": "Mentioned and reproduced: P. 49-50, no. 15",
+        "url": ""
+      },
+      {
+        "citation": "Cleveland Museum of Art, and Holger A. Klein<em>. Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art.</em> Cleveland, Ohio: Cleveland Museum of Art, 2007.",
+        "page_number": "Mentioned and reproduced: P. 212-213, no. 77",
+        "url": ""
+      },
+      {
+        "citation": "Bagnoli, Martina. <em>Treasures of heaven: saints, relics, and devotion in medieval Europe</em>. Cleveland, OH: The Cleveland Museum of Art, 2010.",
+        "page_number": "Reproduced: cat. no. 134, p. 230 - 231",
+        "url": ""
+      },
+      {
+        "citation": "Inglis, Erik. \"Expertise, Artifacts, and TIme in the 1534 Inventory of the St-Denis Treasury.\" <em>The Art Bulletin</em> 98, no.1 (March 2016): [14]-42.",
+        "page_number": "Reproduced: p. 26, fig. 13",
+        "url": null
+      },
+      {
+        "citation": "Williamson, Paul. <em>The Wyvern Collection: Medieval and Renaissance Sculpture and Metalwork</em>. London: Thames &amp; Hudson, 2018.",
+        "page_number": "CMA Mention: p.185",
+        "url": null
+      },
+      {
+        "citation": "\"Reliquary Holder.\" Site Officiel du Musee du Louvre. (Accessed 1/22/2020).",
+        "page_number": null,
+        "url": "https://www.louvre.fr/en/oeuvre-notices/reliquary-holder"
+      },
+      {
+        "citation": "Ameri, Gianluca. \"Salti di Scala? Riflessioni sui Rapporti fra Scultura e Smalto sur Ronde-Bosse verso il 1400.\" <em>Arte Medievale</em> 4, a. 14 (2024): 265-286.",
+        "page_number": "Mentioned: p. 272; Reproduced: p. 271, fig. 7",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1964.360",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1964.360/1964.360_web.jpg",
+        "width": "673",
+        "height": "893",
+        "filesize": "392921",
+        "filename": "1964.360_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1964.360/1964.360_print.jpg",
+        "width": "2563",
+        "height": "3400",
+        "filesize": "5344980",
+        "filename": "1964.360_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1964.360/1964.360_full.tif",
+        "width": "3517",
+        "height": "4665",
+        "filesize": "49246932",
+        "filename": "1964.360_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.360/1964.360_alt0_web.jpg",
+          "width": "747",
+          "height": "893",
+          "filesize": "383196"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.360/1964.360_alt0_print.jpg",
+          "width": "2737",
+          "height": "3271",
+          "filesize": "5043402"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.360/1964.360_alt0_full.tif",
+          "width": "2737",
+          "height": "3271",
+          "filesize": "26889604"
+        },
+        "date_created": "2006-12-04T19:08:11",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.360/1964.360_alt1_web.jpg",
+          "width": "716",
+          "height": "893",
+          "filesize": "370124"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.360/1964.360_alt1_print.jpg",
+          "width": "2727",
+          "height": "3400",
+          "filesize": "5361415"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.360/1964.360_alt1_full.tif",
+          "width": "3828",
+          "height": "4772",
+          "filesize": "54826600"
+        },
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.360/1964.360_alt2_web.jpg",
+          "width": "674",
+          "height": "893",
+          "filesize": "358618"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.360/1964.360_alt2_print.jpg",
+          "width": "2566",
+          "height": "3400",
+          "filesize": "5094557"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.360/1964.360_alt2_full.tif",
+          "width": "3687",
+          "height": "4886",
+          "filesize": "54069088"
+        },
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.360/1964.360_alt3_web.jpg",
+          "width": "684",
+          "height": "893",
+          "filesize": "396153"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.360/1964.360_alt3_print.jpg",
+          "width": "2605",
+          "height": "3400",
+          "filesize": "5639678"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.360/1964.360_alt3_full.tif",
+          "width": "3533",
+          "height": "4611",
+          "filesize": "48897564"
+        },
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.360/1964.360_alt4_web.jpg",
+          "width": "694",
+          "height": "893",
+          "filesize": "399241"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.360/1964.360_alt4_print.jpg",
+          "width": "2644",
+          "height": "3400",
+          "filesize": "4719968"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.360/1964.360_alt4_full.tif",
+          "width": "3888",
+          "height": "5000",
+          "filesize": "58348140"
+        },
+        "annotation": ""
+      }
+    ],
+    "creditline": "Leonard C. Hanna Jr. Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 140427,
+    "creators": [
+      {
+        "id": 10118,
+        "description": "Jean de Clichy (French)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      },
+      {
+        "id": 10121,
+        "description": "Gauthier du Four (French)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 2
+      },
+      {
+        "id": 10124,
+        "description": "Guillaume Boey (French)",
+        "extent": null,
+        "qualifier": "and",
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 3
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1964-10-31T00:00:00",
+    "sortable_date": 1409,
+    "date_added_to_oa": null,
+    "date_text": "1409",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Kneeling Prophet (Supporting Figure from the Reliquary of Saint Germain)",
+      "Kneeling Figure"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-07-18 11:14:35.383000"
+  }
+}

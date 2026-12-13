@@ -1,0 +1,269 @@
+{
+  "data": {
+    "id": 81391,
+    "accession_number": "2020.109",
+    "share_license_status": "CC0",
+    "tombstone": "Drying the Linen, or Moonrise at the Priory, 1894. Maurice Denis (French, 1870–1943). Oil on canvas glued to cardboard; unframed: 34.9 x 31.4 x 0.6 cm (13 3/4 x 12 3/8 x 1/4 in.). The Cleveland Museum of Art, Nancy F. and Joseph P. Keithley Collection Gift, 2020.109",
+    "current_location": "222 Impressionism & Post-Impressionism",
+    "title": "Drying the Linen, or Moonrise at the Priory",
+    "creation_date": "1894",
+    "creation_date_earliest": 1894,
+    "creation_date_latest": 1894,
+    "artists_tags": [
+      "male",
+      "Nabis"
+    ],
+    "culture": [
+      "France"
+    ],
+    "technique": "oil on canvas glued to cardboard",
+    "support_materials": [],
+    "department": "Modern European Painting and Sculpture",
+    "collection": "Mod Euro - Painting 1800-1960",
+    "type": "Painting",
+    "measurements": "Unframed: 34.9 x 31.4 x 0.6 cm (13 3/4 x 12 3/8 x 1/4 in.)",
+    "dimensions": {
+      "unframed": {
+        "height": 0.349,
+        "height_inch": 13,
+        "height_inch_fraction": 0.75,
+        "width": 0.314,
+        "width_inch": 12,
+        "width_inch_fraction": 0.375,
+        "depth": 0.006,
+        "depth_inch": 0,
+        "depth_inch_fraction": 0.25
+      },
+      "framed": {
+        "height": 0.484,
+        "height_inch": 19,
+        "height_inch_fraction": 0.0625,
+        "width": 0.448,
+        "width_inch": 17,
+        "width_inch_fraction": 0.625,
+        "depth": 0.041,
+        "depth_inch": 1,
+        "depth_inch_fraction": 0.625
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "Signed and dated lower left: MAVD 94, Signed lower right: MAVD",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 329533,
+          "title": "Private Lives: Home and Family in the Art of the Nabis, Paris, 1889–1900",
+          "description": "<i>Private Lives: Home and Family in the Art of the Nabis, Paris, 1889–1900</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (co-organizer) (July 1-September 19, 2021); Portland Art Museum, Portland, OR (co-organizer) (October 23, 2021-January 23, 2022).",
+          "opening_date": "2021-07-01T04:00:00"
+        },
+        {
+          "id": 396695,
+          "title": "Impressionism to Modernism: The Keithley Collection",
+          "description": "<i>Impressionism to Modernism: The Keithley Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 11, 2022-January 8, 2023).",
+          "opening_date": "2022-09-11T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>9è expositi</em>on.Le Barc de Boutteville, Paris, France (1895).",
+          "opening_date": null
+        },
+        {
+          "description": "<em>La Libre Esthétique</em>. Brussels,Belgium (1896).",
+          "opening_date": null
+        },
+        {
+          "description": "<em>Rétrospective Maurice Denis Union Centrale des Arts décoratifs 1888-1924</em>. Pavillon de Marsan, Paris, France (1924).",
+          "opening_date": "1924-01-01T00:00:00"
+        },
+        {
+          "description": "Galerie Louis Carré, Paris, France (1941).",
+          "opening_date": "1941-01-01T00:00:00"
+        },
+        {
+          "description": "<em>Maurice Denis.</em> Musée d' Art Moderne, Paris, France (1945).",
+          "opening_date": "1945-01-01T00:00:00"
+        },
+        {
+          "description": "<em>Maurice Denis</em>. Musée des Beaux-Arts, Lyon, France (September 29-December 18, 1994); Wallraf-Richartz Museum, Cologne, Germany (January 10-March 25, 1995); Walker Art Gallery, Liverpool, United Kingdom (April 21-June 18, 1995); Van Gogh Museum, Amsterdam, Netherlands",
+          "opening_date": "1994-09-29T00:00:00"
+        },
+        {
+          "description": "(June 22-September 17, 1995).",
+          "opening_date": "1995-06-22T00:00:00"
+        },
+        {
+          "description": "<em>Maurice Denis</em>. Musée d'Orsay, Paris, France (October 31, 2006-January 21, 2007); Musée des Beaux-Arts de Montréal, Montreal, Quebec (February 22-May 20, 2007).",
+          "opening_date": "2007-02-22T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Pierre Guéguen [1889-1965] Paris, France, by gift from the artist",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->[1] According to <em>Maurice Denis, 1870-1943</em> (Paris: Réunion des Musées Nationaux, 1994), p. 182, cat. no. 56, Guéguen received this painting as a gift from the artist while it was exhibited at the Galerie Carré – CDV no. 1640. It remained in Guéguen’s collection until at least 1945.</div>"
+        ],
+        "date": "1941–at least 1945",
+        "sortorder": 1
+      },
+      {
+        "description": "Claude R. Cueto, Paris, France",
+        "citations": [],
+        "footnotes": [],
+        "date": "after 1945–1987",
+        "sortorder": 2
+      },
+      {
+        "description": "Claude R. Cueto, December 22, 1987, sold to the Sam Josefowitz Family",
+        "citations": [],
+        "footnotes": null,
+        "date": "1987",
+        "sortorder": 3
+      },
+      {
+        "description": "The Sam Josefowitz Family, New York, NY, April 2010, sold to Nancy F. and Joseph P. Keithley",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->[2] According to documents in the curatorial file.</div>"
+        ],
+        "date": "1987–2010",
+        "sortorder": 4
+      },
+      {
+        "description": "Nancy F. and Joseph P. Keithley, Cleveland, OH, given to the Cleveland Museum of Art",
+        "citations": [],
+        "footnotes": null,
+        "date": "2010–2020",
+        "sortorder": 5
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "2020–",
+        "sortorder": 6
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Denis began creating religious art in 1894, the year this painting was completed. A priory, as described in the title, is a religious building where monks and nuns live under the leadership of a prior.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "This painting depicts the enclosed backyard garden of a former priory—a religious building where monks and nuns live under the leadership of a prior—that Maurice Denis purchased in 1914. He transformed the building into a home for his large family and lived there for the last 30 years of his life. A woman dressed in black hangs linens to dry, so that—according to custom—they will be bleached by moonlight. The full moon casts a golden glow over the entire nighttime scene.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q87480839"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-2020.109-drying-the-linen-or"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "<em>Maurice Denis, 1870-1943: Lyon, Musée Des Beaux-Arts, 29 September-18 December 1994 : Cologne, Wallraf-Richarts Museum, 22 January-2 April 1995 : Liverpool, Walker Art Gallery, 21 April-18 June 1995 : Amsterdam, Van Gogh Museum, 7 July-17 September 1995.</em> Ghent: Snoeck-Ducaju &amp; Zoon, 1994.",
+        "page_number": "Mentioned and reproduced: p. 182, no.56",
+        "url": null
+      },
+      {
+        "citation": "Heilbrun, Françoise, Saskia Ooms, and Nathalie Bondil. <em>Maurice Denis.</em> Paris: Musée d'Orsay, 2006.",
+        "page_number": "Mentioned and Reproduced: P. 125-126, no. 11",
+        "url": null
+      },
+      {
+        "citation": "Sanchez, Pierre, and Dominique Lobstein. <em>Les Expositions de la Galerie Le Barc de Boutteville (1891-1899) et du Salon des Cent (1894-1903): Répertoire des Artistes et de Leurs Oeuvres.</em> 2012.",
+        "page_number": "Mentioned: P. 235, no. 37",
+        "url": ""
+      },
+      {
+        "citation": "Brown, Heather Lemonedes. “In the Garden.” In <em>Private Lives: Home and Family in the Art of the Nabis, Paris, 1889-1900</em>. Mary Weaver Chapin and Heather Lemonedes Brown, 194-217. Cleveland: Cleveland Museum of Art, 2021.",
+        "page_number": "Mentioned: P. 201; Reproduced: P. 214, no. 143",
+        "url": ""
+      },
+      {
+        "citation": "Stahl, Fabienne. \"Maurice Denis.\" In <em>The Keithley Collection at the Cleveland Museum of Art, </em>edited by Heather Lemonedes Brown, 68-73. Cleveland, OH: The Cleveland Museum of Art, 2022.",
+        "page_number": "Mentioned and reproduced: p. 68-73; Mentioned: p. 261-263",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/2020.109",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/2020.109/2020.109_web.jpg",
+        "width": "790",
+        "height": "900",
+        "filesize": "395175",
+        "filename": "2020.109_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/2020.109/2020.109_print.jpg",
+        "width": "2983",
+        "height": "3400",
+        "filesize": "4686902",
+        "filename": "2020.109_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/2020.109/2020.109_full.tif",
+        "width": "6749",
+        "height": "7693",
+        "filesize": "155787692",
+        "filename": "2020.109_full.tif"
+      }
+    },
+    "alternate_images": [],
+    "creditline": "Nancy F. and Joseph P. Keithley Collection Gift",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "Nancy F. and Joseph P. Keithley Gallery",
+    "athena_id": 81391,
+    "creators": [
+      {
+        "id": 22965,
+        "description": "Maurice Denis (French, 1870–1943)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1870",
+        "death_year": "1943",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "2020-03-02T00:00:00-05:00",
+    "sortable_date": 1894,
+    "date_added_to_oa": null,
+    "date_text": "1894",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Lever de lune au Prieur"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-11-07 15:29:05.803000"
+  }
+}

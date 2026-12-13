@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 3631,
+    "title": "Handle Spout Vessel in the Form of a Seated Man Carrying a Jar",
+    "main_reference_number": "1956.792",
+    "date_start": 700,
+    "date_end": 1000,
+    "date_display": "700–1000",
+    "artist_display": "Lambayeque\nNorth coast, Peru",
+    "place_of_origin": "Peruvian North Coast",
+    "description": null,
+    "medium_display": "Ceramic and pigment",
+    "credit_line": "Gift of David and Julia Loebel",
+    "is_public_domain": true,
+    "department_title": "Arts of the Americas",
+    "classification_title": "earthenware",
+    "image_id": "894c234a-4b5e-4c74-af59-2f1e863f39fc"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

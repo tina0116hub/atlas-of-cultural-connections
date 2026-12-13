@@ -1,0 +1,108 @@
+{
+  "objectID": 22938,
+  "isHighlight": false,
+  "accessionNumber": "26.145.338a, b",
+  "accessionYear": "1926",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/aa/original/LC-26_145_338a_b-002.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/aa/web-large/LC-26_145_338a_b-002.jpg",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/aa/original/LC-26_145_338a_b-012.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/LC-26_145_338a_b-010.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/LC-26_145_338a_b-006.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/LC-26_145_338a_b-004.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/LC-26_145_338a_b-003.jpg"
+  ],
+  "constituents": null,
+  "department": "Arms and Armor",
+  "objectName": "Smallsword with scabbard",
+  "title": "Smallsword with Scabbard",
+  "culture": "Northern Indian, for the Western market",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "ca. 1775",
+  "objectBeginDate": 1750,
+  "objectEndDate": 1800,
+  "medium": "Steel, gold, wood, leather, textile",
+  "dimensions": "L. with scabbard 41 1/2 in. (105.4 cm); L. without scabbard 40 3/8 in. (102.5 cm); L. of blade 33 1/2 in. (85.1 cm); W. 4 1/4 in. (10.8 cm); D. 3 1/2 in. (8.9 cm); Wt. 1 lb. 6 oz. (624 g); Wt. of scabbard 4 oz. (113.4 g)",
+  "measurements": [
+    {
+      "elementName": "Other",
+      "elementDescription": "Weight with scabbard",
+      "elementMeasurements": {
+        "Weight": 0.737
+      }
+    },
+    {
+      "elementName": "Other",
+      "elementDescription": "Weight",
+      "elementMeasurements": {
+        "Weight": 0.624
+      }
+    },
+    {
+      "elementName": "Other",
+      "elementDescription": "Gr. thickness of blade",
+      "elementMeasurements": {
+        "Thickness": 0.79
+      }
+    },
+    {
+      "elementName": "Other",
+      "elementDescription": "Gr. width of blade",
+      "elementMeasurements": {
+        "Width": 2.84
+      }
+    },
+    {
+      "elementName": "Other",
+      "elementDescription": "Length of blade",
+      "elementMeasurements": {
+        "Length": 85.09
+      }
+    },
+    {
+      "elementName": "Other",
+      "elementDescription": "Length overall",
+      "elementMeasurements": {
+        "Length": 102.54
+      }
+    }
+  ],
+  "creditLine": "Gift of Jean Jacques Reubell, in memory of his mother, Julia C. Coster, and of his wife, Adeline E. Post, both of New York City, 1926",
+  "geographyType": "Country of Origin",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "Northern India",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Swords",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2026-06-18T10:26:51.55Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/22938",
+  "tags": null,
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116394216",
+  "isTimelineWork": false,
+  "GalleryNumber": "376"
+}

@@ -1,0 +1,653 @@
+{
+  "data": {
+    "id": 142277,
+    "accession_number": "1966.114",
+    "share_license_status": "CC0",
+    "tombstone": "White-Ground Lekythos (Oil Vessel): Atalanta and Erotes, c. 500–490 BCE. Attributed to Douris (Greek, Attic, active c. 500–470 BCE). Ceramic; overall: 31.8 cm (12 1/2 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1966.114",
+    "current_location": "102B Greek",
+    "title": "White-Ground Lekythos (Oil Vessel): Atalanta and Erotes",
+    "creation_date": "c. 500–490 BCE",
+    "creation_date_earliest": -500,
+    "creation_date_latest": -490,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "Greek, Attic"
+    ],
+    "technique": "ceramic",
+    "support_materials": [],
+    "department": "Greek and Roman Art",
+    "collection": "GR - Greek",
+    "type": "Ceramic",
+    "measurements": "Overall: 31.8 cm (12 1/2 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.318,
+        "height_inch": 12,
+        "height_inch_fraction": 0.5
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 309564,
+          "title": "The World of Ceramics: Masterpieces from the Cleveland Museum of Art",
+          "description": "<i>The World of Ceramics: Masterpieces from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 20-August 22, 1982).",
+          "opening_date": "1982-06-20T04:00:00"
+        }
+      ],
+      "legacy": []
+    },
+    "provenance": [
+      {
+        "description": "Dr. Leo Mildenberg, Zurich, Switzerland, sold to the Cleveland Museum of Art",
+        "citations": [],
+        "footnotes": [],
+        "date": "?–1966",
+        "sortorder": 1
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "1966–",
+        "sortorder": 2
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Eros, god of love, appears three times on this vase.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Known as \"white-ground\" because of the white clay slip applied as a surface for figural decoration, vases of this type give some idea of the appearance of lost ancient large-scale wall paintings. Both remarkably well preserved and masterfully composed, the images cover the entire circumference of the vase. At the center, Atalanta, the virgin huntress renowned for both her speed and her opposition to marriage, races to the right while looking back at Eros, the winged god of love; both figures are named. This Eros, bounding forward, tries to crown her, while two additional Erotes (also named) further hem her in. Love will win.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60757832"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1966.114-white-ground-lekytho"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Beazley Archive. n.d. <em>Beazley Archive Pottery Database</em>. Oxford: Beazley Archive.",
+        "page_number": "BAPD 275976",
+        "url": "http://www.beazley.ox.ac.uk/record/9654108D-7528-4E08-B721-1910261E00C2"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 20",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n44"
+      },
+      {
+        "citation": "Cooney, John D. \"Atalanta in Cleveland.\" <em>The Bulletin of the Cleveland Museum of Art </em>53, no. 8 (October 1966): 318 - 325<em>. </em>",
+        "page_number": "Mentioned & reproduced: pp. 318-325",
+        "url": "https://www.jstor.org/stable/25152115"
+      },
+      {
+        "citation": "Stechow, Wolfgang. \"Cleveland's Golden Anniversary Acquisitions.\" <em>Artnews</em> 65, no. 5 (September 1966): 30-64.",
+        "page_number": "Mentioned & reproduced: p. 32-33",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 20",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n42"
+      },
+      {
+        "citation": "Simon, Erika. <em>Meleager Und Atalante: ein Spätantiker Wandbehang.</em> Bern: Abegg-Stiftung, 1970.",
+        "page_number": "Mentioned p. 17-18; Reproduced p. 18 fig. 4.",
+        "url": ""
+      },
+      {
+        "citation": "Beazley, J. D.<em> Paralipomena: Additions to Attic Black-Figure Vase-Painters and to Attic Red-Figure Vase-Painters </em>(Second Edition). Oxford: Clarendon Press, 1971.",
+        "page_number": "p. 376, No. 266BIS",
+        "url": null
+      },
+      {
+        "citation": "Boulter, C. G., Jenifer Neils, and Gisela Walberg.<em> Corpus Vasorum Antiquorum.</em> Princeton, N.J.: Princeton University Press, 1971.",
+        "page_number": "p. 21, plates 32-34, 35, I",
+        "url": "http://www.beazley.ox.ac.uk/XDB/ASP/browseCVARecord.asp?id={9654108D-7528-4E08-B721-1910261E00C2}&startRef="
+      },
+      {
+        "citation": "Boulter, Cedric G. \"The Douris Lekythos in Cleveland.\" <em>American Journal of Archaeology</em> 79, no. 3 (1975): 282-83.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Kurtz, Donna. <em>Athenian White Lekythoi: Patterns and Painters.</em> Oxford: Clarendon Press, 1975.",
+        "page_number": "Mentioned p. 27-32, 128, 200. Reproduced p. 29, 78, Plates 10.2, 11.",
+        "url": ""
+      },
+      {
+        "citation": "Adams, Celeste, Jay Gates, and Gabriel P. Weisberg. “The Art Museum and the High School: The Advanced Placement Approach to the History of Art.” <em>Art Journal</em> 35, no. 1 (1975): 33–36.",
+        "page_number": "Reproduced p. 35, fig. 2.",
+        "url": "https://doi.org/10.2307/775840"
+      },
+      {
+        "citation": "Boardman, John. <em>Athenian Red Figure Vases, the Archaic Period : A Handbook.</em> London: Thames and Hudson, 1975.",
+        "page_number": "P. 139, fig. 294.",
+        "url": ""
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 23",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n43"
+      },
+      {
+        "citation": "Moon, Warren G. and Louise Berge. <em>Greek Vase-Painting in Midwestern Collections</em>. Chicago: The Art Institute of Chicago, 1979.",
+        "page_number": "Mentioned & reproduced: pp. 184-185, cat. 104",
+        "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0045%3Aentry%3D104"
+      },
+      {
+        "citation": "Schefold, Karl, and Franz Jung. <em>Die Göttersage in Der Klassischen Und Hellenistischen Kunst</em>. München: Hirmer, 1981.",
+        "page_number": "Mentioned and reproduced p. 194",
+        "url": ""
+      },
+      {
+        "citation": "Cleveland Museum of Art, and Jenifer Neils. T<em>he World of Ceramics: Masterpieces from the Cleveland Museum of Art.</em> Cleveland: The Museum in cooperation with Indiana University Press, 1982.",
+        "page_number": "Mentioned and reproduced: p. 14, fig. 16",
+        "url": null
+      },
+      {
+        "citation": "Boardman, John. “Atalanta.” <em>Art Institute of Chicago Museum Studies</em> 10 (1983): 3–19. https://doi.org/10.2307/4104327.",
+        "page_number": "",
+        "url": ""
+      },
+      {
+        "citation": "Sourvinou-Inwood, Christiane. “A Series of Erotic Pursuits: Images and Meanings.” <em>The Journal of Hellenic Studies</em> 107 (1987): 131–53.",
+        "page_number": "Mentioned p.153 note 144.",
+        "url": "https://www.jstor.org/stable/630075"
+      },
+      {
+        "citation": "Carpenter, Thomas H., J. D. Beazley, Thomas Mannack, Melanie Mendonça, and Lucilla Burn.<em> Beazley Addenda: Additional References to ABV, ARV² &amp; Paralipomena</em>. Oxford: Published for the British Academy by Oxford University Press, 1989.",
+        "page_number": "p. 241",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art</em>. Cleveland, OH: The Cleveland Museum of Art, 1991.",
+        "page_number": "Reproduced: p. 8",
+        "url": "https://archive.org/details/CMAHandbook1991/page/n23"
+      },
+      {
+        "citation": "Carpenter, Thomas H. <em>Art and Myth in Ancient Greece: A Handbook. </em>London: Thames and Hudson, 1991.",
+        "page_number": "fig. 93",
+        "url": null
+      },
+      {
+        "citation": "Galinsky, Karl. “Venus, Polysemy, and the Ara Pacis Augustae.” <em>American Journal of Archaeology</em> 96, no. 3 (1992): 457–75.",
+        "page_number": "",
+        "url": "https://doi.org/10.2307/506068"
+      },
+      {
+        "citation": "Scheibler, Ingeborg. <em>Griechische Malerei Der Antike</em>. München: C.H. Beck, 1994.",
+        "page_number": "Mentioned p. 114, #48",
+        "url": ""
+      },
+      {
+        "citation": "Tortora, Phyllis G., and Keith Eubank. <em>A Survey of Historic Costume : A History of Western Dress</em>. 2nd ed. New York: Fairchild Publications, 1994.",
+        "page_number": "Mentioned p. 38, reproduced p. 47 Fig. 3.5",
+        "url": ""
+      },
+      {
+        "citation": "Reeder, Ellen D.<em> Pandora: Women in Classical Greece</em>. Baltimore, Md: Trustees of the Walters Art Gallery in association with Princeton University Press, Princeton, N.J., 1995.",
+        "page_number": "p. 71, fig. 19",
+        "url": null
+      },
+      {
+        "citation": "Buitron-Oliver, Diana. \"Stories from the Trojan Cycle in the Work of Douris.\" In Jane B. Carter, and Sarah P. Morris, eds. <em>The Ages of Homer: A Tribute to Emily Townsend Vermeule.</em> 1st ed. Austin: University of Texas Press, 1995. 437-447.",
+        "page_number": "Mentioned p. 448-430, reproduced figs. 27.5-27.7",
+        "url": ""
+      },
+      {
+        "citation": "Buitron-Oliver, Diana<em>. Douris: A Master-Painter of Athenian Red-Figure Vases.</em> Mainz am Rhein: Philipp von Zabern, 1995.",
+        "page_number": "PL.31, NO.47",
+        "url": null
+      },
+      {
+        "citation": "Barringer, Judith M. \"Atalanta as Model: The Hunter and the Hunted.\" <em>Classical Antiquity</em> 15, no. 1 (1996)",
+        "page_number": "Mentioned p. 73, reproduced fig. 29",
+        "url": "https://www.jstor.org/stable/25011031"
+      },
+      {
+        "citation": "March, Jennifer R. <em>Cassell Dictionary of Classical Mythology.</em> London: Cassell, 1998.",
+        "page_number": "p. 153, fig. 54",
+        "url": null
+      },
+      {
+        "citation": "Immerwahr, Henry R.<em> A Corpus of Attic Vase Inscriptions (CAVI).</em> [Place of publication not identified]: [publisher not identified], 1998.",
+        "page_number": "p. 792,  no. 3204",
+        "url": null
+      },
+      {
+        "citation": "May, Sally Ruth, Jane Takac, and Barbara J. Bradley. <em>Knockouts: A Pocket Guide. </em>Cleveland: Cleveland Museum of Art, 2001.",
+        "page_number": "p. 116, no. 11",
+        "url": null
+      },
+      {
+        "citation": "Scanlon, Thomas Francis. <em>Eros and Greek Athletics</em>. New York: Oxford University Press, 2002.",
+        "page_number": "Mentioned p.182, reproduced fig. 7-1.",
+        "url": ""
+      },
+      {
+        "citation": "Barringer, Judith M. <em>The Hunt in Ancient Greece. </em>Baltimore: Johns Hopkins University Press, 2003.",
+        "page_number": "Figs. 92-93, pp. 168-169",
+        "url": null
+      },
+      {
+        "citation": "Oakley, John Howard.<em> Picturing Death in Classical Athens: The Evidence of the White Lekythoi.</em> New York: Cambridge University Press, 2004.",
+        "page_number": "plate 4a",
+        "url": null
+      },
+      {
+        "citation": "Dipla, Anthi, \"Eros the mediator: Persuasion and seduction in pursuit, courting and wedding scenes.\"<em> Mediterranean Archaeology and Archaeometry </em>6, no. 2 (2006): 19-35.",
+        "page_number": "Mentioned p. 21, footnote 9.",
+        "url": ""
+      },
+      {
+        "citation": "Franklin, David. <em>Director's Choice:The Cleveland Museum of Art.</em> London: Scala Arts &amp; Heritage Publishers Ltd, 2012.",
+        "page_number": "Mentioned & reproduced: pp. 12-13",
+        "url": null
+      },
+      {
+        "citation": "Franklin, David C. Griffith Mann. <em>Treasures from the Cleveland Museum of Art.</em> Cleveland, OH: Cleveland Museum of Art, 2012.",
+        "page_number": "Mentioned & reproduced: pp. 34-35",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art, and David Franklin. <em>The Cleveland Museum of Art</em>. London: Scala Arts &amp; Heritage Publishers Ltd, 2012.",
+        "page_number": "pp. 12-13",
+        "url": null
+      },
+      {
+        "citation": "Dipla, Anthi and Dimitris Paleothodoros, \"Selected for the Dead: Erotic Themes on Grave Vases from Attic Cemeteries,\" in Danielsson, Ing-Marie Back, Fredrik Fahlander, and Ylva Sjöstrand, eds. <em>Encountering Imagery: Materialities, Perceptions, Relations.</em> Stockholm: Department of Archaeology and Classical Studies, Stockholm University, 2012. p. 209-233",
+        "page_number": "Mentioned p. 225",
+        "url": ""
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and reproduced: P. 81",
+        "url": ""
+      },
+      {
+        "citation": "Vergara Cerqueira, Fábio. \"Abordagens mitológicas na iconografia funerária da cerâmica ática (510-450 A.C.): repensando a periodização.\" <em>Classica: Revista Brasileira de Estudos Clássicos </em>27, no 1. (2014): 83-128",
+        "page_number": "Mentioned p. 114 note 40.",
+        "url": ""
+      },
+      {
+        "citation": "Williams, Dyfri. \"Beyond the Berlin Painter: Toward a Workshop View.\" In <em>The Berlin Painter and His World: Athenian Vase-Painting in the Early Fifth Century B.C. </em>J. Michael Padgett,J ed., 144-187. Princeton, New Jersey: Princeton University Art Museum; New Haven, Connecticut: Distributed by Yale University Press, 2017.",
+        "page_number": "Reproduced: p. 171, fig. 17",
+        "url": null
+      },
+      {
+        "citation": "Hopper, Robin. <em>Functional Pottery: Form and Aesthetic in Pots of Purpose. </em>2017.",
+        "page_number": "p. 51",
+        "url": null
+      },
+      {
+        "citation": "Rodríguez López, María Isabel. “Atalante and Hippomenes: Iconographic Recreation of a Myth”. <em>Eikón / Imago</em> 7 (June 11, 2018): 167–196",
+        "page_number": "Mentioned p. 170-171; reproduced Fig. 1",
+        "url": "https://doi.org/10.5209/eiko.73574"
+      },
+      {
+        "citation": "Zachari, Vasiliki, Elise Lehoux and Noémie Hosoi. <em>La Cité des Regards: autour de François Lissarrague</em>. Rennes: Presses universitaires de Rennes, 2019.",
+        "page_number": "Reproduced: p. 210, fig. 3",
+        "url": null
+      },
+      {
+        "citation": "Esteban Santos, Alicia. \"Iconography of Themes in Greek Lyric: The Example of Anacreon's Poetry,\" In Alejandro Cantarero de Salaza, Alicia Esteban Santos, and Leonardo de Arrizabalaga y Prado eds.,<em> Greek Lyric Poetry and Its Influence: Texts, Iconography, Music and Cinema.</em> Newcastle-upon-Tyne: Cambridge Scholars Publisher, 2020. p. 213-259",
+        "page_number": "Mentioned p. 220-221, reproduced p. 220",
+        "url": ""
+      },
+      {
+        "citation": "Reid, Heather. “Heroic <em>Parthenoi</em> and the Virtues of Independence: A Feminine Philosophical Perspective on the Origins of Women’s Sport.” <em>Sport, Ethics and Philosophy</em> 14, no.4 (2020): 511–24.",
+        "page_number": "Mentioned p. 516",
+        "url": ""
+      },
+      {
+        "citation": "Carpenter, Thomas H. <em>Art and Myth in Ancient Greece</em>. New edition. London: Thames and Hudson, 2021.",
+        "page_number": "Mentioned and reproduced; pp. 87-88, fig. 79.",
+        "url": ""
+      },
+      {
+        "citation": "Kéi, Nikolina. L’<em>Esthétique Des Fleurs: Kosmos, Poikilia et Kharis Dans La Céramique Attique Du VIe et Du Ve Siècle Av. N. Ère.</em> Dissertation, De Gruyter, 2022.",
+        "page_number": "Reproduced: pl. XXXIIIa-b; Mentioned: p. 232",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1966.114",
+    "images": {
+      "annotation": "2009 Photography, Remastered 2026",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_web.jpg",
+        "width": "577",
+        "height": "900",
+        "filesize": "107310",
+        "filename": "1966.114_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_print.jpg",
+        "width": "2180",
+        "height": "3400",
+        "filesize": "958940",
+        "filename": "1966.114_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_full.tif",
+        "width": "3940",
+        "height": "6144",
+        "filesize": "72647092",
+        "filename": "1966.114_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt0_web.jpg",
+          "width": "653",
+          "height": "900",
+          "filesize": "110403"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt0_print.jpg",
+          "width": "2466",
+          "height": "3400",
+          "filesize": "1095288"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt0_full.tif",
+          "width": "9050",
+          "height": "12478",
+          "filesize": "338804500"
+        },
+        "date_created": "2026-08-03T18:40:24",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt1_web.jpg",
+          "width": "653",
+          "height": "900",
+          "filesize": "108968"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt1_print.jpg",
+          "width": "2465",
+          "height": "3400",
+          "filesize": "1072232"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt1_full.tif",
+          "width": "9050",
+          "height": "12484",
+          "filesize": "338967468"
+        },
+        "date_created": "2026-08-03T18:46:51",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt2_web.jpg",
+          "width": "653",
+          "height": "900",
+          "filesize": "105233"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt2_print.jpg",
+          "width": "2465",
+          "height": "3400",
+          "filesize": "1038071"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt2_full.tif",
+          "width": "9050",
+          "height": "12483",
+          "filesize": "338940172"
+        },
+        "date_created": "2026-08-03T18:50:36",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt3_web.jpg",
+          "width": "653",
+          "height": "900",
+          "filesize": "109090"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt3_print.jpg",
+          "width": "2465",
+          "height": "3400",
+          "filesize": "1054038"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt3_full.tif",
+          "width": "9050",
+          "height": "12484",
+          "filesize": "338967428"
+        },
+        "date_created": "2026-08-03T18:54:23",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt4_web.jpg",
+          "width": "887",
+          "height": "900",
+          "filesize": "162654"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt4_print.jpg",
+          "width": "3350",
+          "height": "3400",
+          "filesize": "1999892"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt4_full.tif",
+          "width": "8655",
+          "height": "8783",
+          "filesize": "228079092"
+        },
+        "date_created": "2026-08-03T19:05:43",
+        "annotation": "Top"
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt5_web.jpg",
+          "width": "754",
+          "height": "900",
+          "filesize": "154769"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt5_print.jpg",
+          "width": "2848",
+          "height": "3400",
+          "filesize": "1968296"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt5_full.tif",
+          "width": "9050",
+          "height": "10804",
+          "filesize": "293356308"
+        },
+        "date_created": "2026-08-03T19:13:37",
+        "annotation": "Bottom"
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt6_web.jpg",
+          "width": "555",
+          "height": "893",
+          "filesize": "241775"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt6_print.jpg",
+          "width": "2114",
+          "height": "3400",
+          "filesize": "3615801"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt6_full.tif",
+          "width": "3790",
+          "height": "6096",
+          "filesize": "69332480"
+        },
+        "date_created": "2009-11-12T18:46:20",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt7_web.jpg",
+          "width": "566",
+          "height": "893",
+          "filesize": "244215"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt7_print.jpg",
+          "width": "2154",
+          "height": "3400",
+          "filesize": "3666300"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt7_full.tif",
+          "width": "3862",
+          "height": "6096",
+          "filesize": "70649228"
+        },
+        "date_created": "2009-11-12T18:46:24",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt8_web.jpg",
+          "width": "565",
+          "height": "893",
+          "filesize": "242742"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt8_print.jpg",
+          "width": "2150",
+          "height": "3400",
+          "filesize": "3636768"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt8_full.tif",
+          "width": "3854",
+          "height": "6096",
+          "filesize": "70502924"
+        },
+        "date_created": "2009-11-12T18:46:29",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt9_web.jpg",
+          "width": "558",
+          "height": "893",
+          "filesize": "239209"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt9_print.jpg",
+          "width": "2123",
+          "height": "3400",
+          "filesize": "3577231"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt9_full.tif",
+          "width": "3806",
+          "height": "6096",
+          "filesize": "69625100"
+        },
+        "date_created": "2009-11-12T18:46:33",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt10_web.jpg",
+          "width": "1263",
+          "height": "850",
+          "filesize": "787573"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt10_print.jpg",
+          "width": "3400",
+          "height": "2289",
+          "filesize": "4935032"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt10_full.tif",
+          "width": "6084",
+          "height": "4096",
+          "filesize": "74781164"
+        },
+        "date_created": "2009-11-12T18:46:38",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt11_web.jpg",
+          "width": "577",
+          "height": "900",
+          "filesize": "110682"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt11_print.jpg",
+          "width": "2180",
+          "height": "3400",
+          "filesize": "1012015"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.114/1966.114_alt11_full.tif",
+          "width": "3940",
+          "height": "6144",
+          "filesize": "72646968"
+        },
+        "annotation": "2009 Photography, Remastered 2026"
+      }
+    ],
+    "creditline": "Leonard C. Hanna Jr. Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 142277,
+    "creators": [
+      {
+        "id": 10899,
+        "description": "Douris (Greek, Attic, active c. 500–470 BCE)",
+        "extent": null,
+        "qualifier": "attributed to",
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1966-05-25T00:00:00",
+    "sortable_date": -500,
+    "date_added_to_oa": null,
+    "date_text": "c. 500–490 BCE",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": true,
+    "updated_at": "2026-11-05 13:17:24.983000"
+  }
+}

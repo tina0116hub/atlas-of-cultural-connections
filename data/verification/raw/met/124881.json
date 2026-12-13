@@ -1,0 +1,88 @@
+{
+  "objectID": 124881,
+  "isHighlight": false,
+  "accessionNumber": "2005.357a–e",
+  "accessionYear": "2005",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/TR.364.3a-e.2005.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/TR.364.3a-e.2005.jpg",
+  "additionalImages": [],
+  "constituents": null,
+  "department": "Asian Art",
+  "objectName": "Jewelry Set",
+  "title": "Jewelry set",
+  "culture": "China (Miao-Gejia)",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "ca. 1900",
+  "objectBeginDate": 1890,
+  "objectEndDate": 1910,
+  "medium": "silver",
+  "dimensions": "Diameter (a): 9 1/2 in. (24.1 cm)\r\nDiameter (b): 9 1/2 in. (24.1 cm)\r\nDiameter (c): 10 1/2 in. (26.7 cm)\r\nWidth (d, e): 3 in. (7.6 cm)",
+  "measurements": [
+    {
+      "elementName": "Width",
+      "elementDescription": "d, e",
+      "elementMeasurements": {
+        "Width": 7.62
+      }
+    },
+    {
+      "elementName": "Diameter",
+      "elementDescription": "c",
+      "elementMeasurements": {
+        "Diameter": 26.6701
+      }
+    },
+    {
+      "elementName": "Diameter",
+      "elementDescription": "b",
+      "elementMeasurements": {
+        "Diameter": 24.13
+      }
+    },
+    {
+      "elementName": "Diameter",
+      "elementDescription": "a",
+      "elementMeasurements": {
+        "Diameter": 24.13
+      }
+    }
+  ],
+  "creditLine": "Purchase, Gould Family Foundation Gift, in memory of Jo Copeland, 2005",
+  "geographyType": "",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Accessory-Jewelry",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2021-06-04T04:43:13.757Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/124881",
+  "tags": null,
+  "objectWikidata_URL": "",
+  "isTimelineWork": false,
+  "GalleryNumber": ""
+}

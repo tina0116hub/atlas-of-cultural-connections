@@ -1,0 +1,647 @@
+{
+  "data": {
+    "id": 124135,
+    "accession_number": "1945.13",
+    "share_license_status": "CC0",
+    "tombstone": "Sleep and Death Cista Handle, 400–375 BCE. Etruscan. Bronze; with base: 18.5 x 18.3 cm (7 5/16 x 7 3/16 in.); without base: 14 x 17.4 cm (5 1/2 x 6 7/8 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1945.13",
+    "current_location": null,
+    "title": "Sleep and Death Cista Handle",
+    "creation_date": "400–375 BCE",
+    "creation_date_earliest": -400,
+    "creation_date_latest": -375,
+    "artists_tags": [],
+    "culture": [
+      "Etruscan"
+    ],
+    "technique": "bronze",
+    "support_materials": [],
+    "department": "Greek and Roman Art",
+    "collection": "GR - Etruscan",
+    "type": "Sculpture",
+    "measurements": "with base: 18.5 x 18.3 cm (7 5/16 x 7 3/16 in.); without base: 14 x 17.4 cm (5 1/2 x 6 7/8 in.)",
+    "dimensions": {
+      "with base": {
+        "height": 0.185,
+        "height_inch": 7,
+        "height_inch_fraction": 0.3125,
+        "width": 0.183,
+        "width_inch": 7,
+        "width_inch_fraction": 0.1875
+      },
+      "without base": {
+        "height": 0.14,
+        "height_inch": 5,
+        "height_inch_fraction": 0.5,
+        "width": 0.174,
+        "width_inch": 6,
+        "width_inch_fraction": 0.875
+      },
+      "No Extent Specified": {}
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 515721,
+          "title": "Man and His World",
+          "description": "<i>Man and His World</i>. Expo 67, Montreal, Canada (organizer) (April 27-October 28, 1967).",
+          "opening_date": "1967-04-27T05:00:00"
+        },
+        {
+          "id": 311444,
+          "title": "Object Lessons: Cleveland Creates an Art Museum",
+          "description": "<i>Object Lessons: Cleveland Creates an Art Museum</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 7-September 8, 1991).",
+          "opening_date": "1991-06-07T04:00:00"
+        },
+        {
+          "id": 692307,
+          "title": "The Etruscans: From the Heart of Ancient Italy",
+          "description": "<i>The Etruscans: From the Heart of Ancient Italy</i>. Fine Arts Museum of San Francisco, Legion of Honor, San Francisco, CA (organizer) (May 2-September 20, 2026) https://www.famsf.org/exhibitions/etruscans-heart-ancient-italy.",
+          "opening_date": "2026-05-02T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>An Exhibition of Small Bronzes of the Ancience World. </em>The Detroit Institute of Arts (March 23-May 23, 1947)",
+          "opening_date": "1947-03-23T00:00:00"
+        },
+        {
+          "description": "<em>Survey of Italian Art. </em>Seattle Art Museum (November 8 - December 8, 1957).",
+          "opening_date": "1957-11-08T00:00:00"
+        },
+        {
+          "description": "<em>Man and His World.</em> International Fine Arts Exhibition, Expo '67, Montreal, Quebec, Canada (April 28 - October 27, 1967).",
+          "opening_date": "1967-04-28T00:00:00"
+        },
+        {
+          "description": "<em>The Gods Delight: The Human Figure in Classical Bronze</em>. The Cleveland Museum of Art (Nov. 16, 1988-Jan. 8, 1989); The Los Angeles County Museum of Art (Feb. 9 - April 9, 1989); Museum of Fine Arts, Boston (May 9-July 9, 1989).",
+          "opening_date": "1989-02-09T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Cortlandt F. Bishop (1870-1935)",
+        "citations": [],
+        "footnotes": null,
+        "date": "?-1935",
+        "sortorder": 1
+      },
+      {
+        "description": "[American Art Association, Cortlandt F. Bishop Sale 11/22/1935]",
+        "citations": [],
+        "footnotes": null,
+        "date": "1935-1935",
+        "sortorder": 2
+      },
+      {
+        "description": "Brummer Gallery, New York, NY, sold to the Cleveland Museum of Art",
+        "citations": [],
+        "footnotes": null,
+        "date": "1935-1945",
+        "sortorder": 3
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "1945-",
+        "sortorder": 4
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "These three figures were cast in eight separate pieces, then welded together and attached to the rectangular base.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Designed for attachment to the lid of a large bronze <em>cista</em>, a cylindrical lidded box, these three figures probably represent Sleep (Hypnos) and Death (Thanatos) holding the body of Sarpedon. A son of Zeus who helped to defend Troy from invading Greek forces, \"godlike Sarpedon of the brazen helmet\" fell at the hands of Patroclus, as told by Homer in Book XVI of the <em>Iliad</em>. Apollo then intervened to protect the body, removing it from danger and entrusting it to the two winged deities, as depicted here and in a number of other ancient artworks, Greek and Etruscan alike. If not Sarpedon, the fallen warrior could be Memnon, the son of Eos and Tithonos slain by Achilles.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60761816"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1945.13-sleep-and-death-cist"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Castellani, Alessandro, and Paul Leroi. <em>Catalogue des Objets d'Art Antiques du Moyen-âge et de la Renaissance Dépendant de la Succession Alessandro Castellani.</em> [By Paul Leroi]. Paris, 1884.",
+        "page_number": "Mentioned and reproduced: p. 47, No. 282, pl. VIII.",
+        "url": "https://babel.hathitrust.org/cgi/pt?id=uc1.$c14317&seq=9"
+      },
+      {
+        "citation": "British Museum, and H. B. Walters. C<em>atalogue of the Bronzes, Greek, Roman, and Etruscan, in the Department of Greek and Roman Antiquities, British Museum.</em> London: Printed by order of the Trustees, 1899.",
+        "page_number": "Mentioned: nos. 555, 642, 643, 645, 748",
+        "url": null
+      },
+      {
+        "citation": "Furtwängler, Adolf. <em>Die Antiken Gemmen; Geschichte der Steinschneidekunst im Klassischen Altertum</em>. Leipzig: Gesecke &amp; Devrient, 1900.",
+        "page_number": "Mentioned: Vol. II, p. 77, pl. XVI, no. 22; p. 83, pl. XVII, 23",
+        "url": null
+      },
+      {
+        "citation": "Lowy, Emanuel. \"Fur Aithiopis,\"<em> Neue Jahrbucher fiir das klassische Altertum Geschichte und Deutsche Literatur und fur Paedagogik</em> 33 (1914): 81-94.",
+        "page_number": "Mentioned: p. 82",
+        "url": "https://archive.org/details/neuejahrbcherf33leipuoft/page/80/mode/2up"
+      },
+      {
+        "citation": "Lamb, Winifred. <em>Greek and Roman Bronzes.</em> London: Methuen, 1929.",
+        "page_number": "Mentioned: p. 188-194",
+        "url": null
+      },
+      {
+        "citation": "Lukomskiĭ, G. K. <em>Art Étrusque, Étude Illustrée Sur La Peinture Murale de Corneto-Tarquinia Suive, à Titre Comparatif, d’Un Choix d’Œuvres Caractéristiques Des Principaux Musées d’Europe</em>. Paris: Éditions Ducharte, 1930.",
+        "page_number": "Reproduced: pls. 75, 76",
+        "url": null
+      },
+      {
+        "citation": "Levi, Doro. \"L'Arte Etrusca e Il Ritratto.\" <em>Dedalo </em>Vol. 13 (April 1933): 193-228.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "The Brummer Gallery Records. Cloisters (Museum), n.d.",
+        "page_number": "N3599",
+        "url": "https://libmma.contentdm.oclc.org/digital/collection/p16028coll9/id/11859"
+      },
+      {
+        "citation": "Wunderlich, Silvia A. “A Bronze Cista Handle.” <em>The Bulletin of the Cleveland Museum of Art</em> 32, no. 4 (April 1945): 39–46.",
+        "page_number": "Mentioned and reproduced: p. 39-46",
+        "url": "http://www.jstor.org/stable/25141195"
+      },
+      {
+        "citation": "Detroit Institute of Arts. <em>An Exhibition of Small Bronzes of the Ancient World.</em> [DETROIT, MICHIGAN]: [DETROIT Institute OF ARTS], 1947.",
+        "page_number": "Mentioned: p. 9, no. 48; reproduced: p. 26",
+        "url": null
+      },
+      {
+        "citation": "“Art and Archaeology at the Cleveland Museum of Art.” <em>Archaeology</em> 6, no. 4 (December 1953): 195–202.",
+        "page_number": "Mentioned and reproduced: p. 197",
+        "url": "http://www.jstor.org/stable/41663172"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+        "page_number": "Mentioned and Reproduced: cat. no. 18",
+        "url": "https://archive.org/details/CMAHandbook1958/page/n19"
+      },
+      {
+        "citation": "Carter, Martha L. <em>Classical Art. </em>Cleveland: Cleveland Museum of Art, 1961.",
+        "page_number": "Mentioned and Reproduced: no. 16",
+        "url": "https://archive.org/details/ClassicalArt/page/n13"
+      },
+      {
+        "citation": "Lee, Sherman E. \"The Art Museum and Antiquity.\" <em>Apollo </em>vol. LXXVIII no. 22 (December 1963): 435-446.",
+        "page_number": "Mentioned and reproduced: p. 440-441, fig. 6",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 22",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n46"
+      },
+      {
+        "citation": "Schefold, Karl, and Ludwig Berger. <em>Die Griechen Und Ihre Nachbarn.</em> Berlin: Propyläen Verlag, 1967.",
+        "page_number": "Mentioned: p. 325, no. 417; Reproduced: pl. 417",
+        "url": null
+      },
+      {
+        "citation": "National Gallery of Canada, and Expo (International Exhibitions Bureau). <em>Terre Des Hommes: Exposition Internationale Des Beaux-Arts</em>, 28 Avril-27 Octobre 1967 = <em>Man and His World, International Fine Arts Exhibition,</em> Expo 67, Montreal, Canada, 28 April-27 October 1967. [Montréal]: [Expo 67], 1967.",
+        "page_number": "Mentioned and reproduced: p. 304-305, no. 144",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>Selected Works: Cleveland Museum of Art.</em> [Cleveland],1967.",
+        "page_number": "Mentioned and reproduced: no. 11",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 22",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n44"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 26",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n46"
+      },
+      {
+        "citation": "Holloway, Ross R. \"Figure corazzate ed alate nell'Italia preromana.\" In <em>Miscellanea di studi classici in onore di Eugenio Manni, </em>1939-1944. <em> </em>Rome: Giorgio Bretschneider, 1979.",
+        "page_number": "pp. 1939-1944, pl. IV, Fig. 4-5.",
+        "url": null
+      },
+      {
+        "citation": "Bothmer, D. von. \"The Death of Sarpedon.\" In <em>The Greek Vase: Papers Based on Lectures Presented to a Symposium Held at Hudson Valley Community College at Troy, New York in April of 1979. </em>Stephen L. Hyatt, Ed., 63-80. Latham, N.Y.: The Association, 1981.",
+        "page_number": "Menytioned: p. 78; Reproduced: fig. 84",
+        "url": null
+      },
+      {
+        "citation": "Kozloff, Arielle P., David Gordon Mitten, and Suzannah Fabing.<em> The Gods Delight: The Human Figure in Classical Bronze</em>. Cleveland, Ohio: Published by the Cleveland Museum of Art in cooperation with Indiana University Press, 1988.",
+        "page_number": "Mentioned and reproduced: p. 244-249, no. 45",
+        "url": null
+      },
+      {
+        "citation": "Kozloff, Arielle P. \"Bronzenstatuetten der Antke.\" <em>Kunst und Antiquitaten </em>(January 1989): 30-33.",
+        "page_number": "Mentioned and reproduced: p. 32, fig. 5",
+        "url": null
+      },
+      {
+        "citation": "Kozloff, Arielle P. <em>Classical Art: A Brief Guide to the Collection, the Cleveland Museum of Art.</em> [Cleveland]: The Museum, 1989.",
+        "page_number": "Mentioned and reproduced: p. 10, fig. 19",
+        "url": null
+      },
+      {
+        "citation": "“Calendar.” <em>The Burlington Magazine</em> 131, no. 1032 (March 1989): 248–252.",
+        "page_number": "Reproduced: p. 251, no. 84",
+        "url": "http://www.jstor.org/stable/883696"
+      },
+      {
+        "citation": "Young, Mahonri Sharp. “Letter from the U.S.A.: By the Tyrrhenian Sea.” <em>Apollo: The International Magazine for Collectors</em> 129 (January 1989):57-59.",
+        "page_number": "Mentioned and reproduced: p. 58, fig. 4",
+        "url": null
+      },
+      {
+        "citation": "Tassel, Janet. \"Mighty Midgets.\" <em>Harvard Magazine </em>91, no. 5 (May-June 1989): 28-35.",
+        "page_number": "Reproduced: p. 33",
+        "url": null
+      },
+      {
+        "citation": "Kozloff, Arielle P. \"La Figure Humaine dans les Bronzes Antiques.\" <em>Archeologia </em>248 (July-August 1989): 54-61.",
+        "page_number": "Reproduced: p. 60",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art</em>. Cleveland, OH: The Cleveland Museum of Art, 1991.",
+        "page_number": "Reproduced: p. 8",
+        "url": "https://archive.org/details/CMAHandbook1991/page/n23"
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>Interpretations: Sixty-Five Works from the Cleveland Museum of Art. </em>1991.",
+        "page_number": "Mentioned and reproduced: No. 4",
+        "url": null
+      },
+      {
+        "citation": "<em>Cleveland Museum of Art. Masterpieces from East and West. </em>New York, NY: Rizzoli International, 1992.",
+        "page_number": "p. 20",
+        "url": null
+      },
+      {
+        "citation": "Bothmer, Dietrich von. \"Sarpedon,\" in <em>Lexicon Iconographicum Mythologiae Classicae (LIMC),</em> vol. VII, pt. 1. Zürich: Artemis, 1994.",
+        "page_number": "Mentioned: p. 696-700, no. 15.",
+        "url": null
+      },
+      {
+        "citation": "Fliegel, Stephen N. <em>Arms and Armor: The Cleveland Museum of Art. </em>[Cleveland, Ohio]: The Museum, 1998.",
+        "page_number": "Mentioned and reproduced: p. 23",
+        "url": null
+      },
+      {
+        "citation": "Murphy, Darlene W. <em>The Praenestine Cistae Handles</em>. Dettelbach: Röll, 2001.",
+        "page_number": "Mentioned and Reproduced: p. 5, 131-132, no. 5001, p. 205, pl. 35",
+        "url": null
+      },
+      {
+        "citation": "May, Sally Ruth, Jane Takac, and Barbara J. Bradley. <em>Knockouts: A Pocket Guide.</em> Cleveland: Cleveland Museum of Art, 2001.",
+        "page_number": "Mentioned and Reproduced: p. 17, no. 13",
+        "url": null
+      },
+      {
+        "citation": "Fliegel, Stephen N. <em>Arms &amp; Armor: The Cleveland Museum of Art. </em>[Cleveland, Ohio]: Cleveland Museum of Art, 2007.",
+        "page_number": "Mentioned and Reproduced: p. 33",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art, David Franklin, and C. Griffith Mann. <em>Treasures from the Cleveland Museum of Art. </em>Cleveland, OH: Cleveland Museum of Art, 2012.",
+        "page_number": "Mentioned and reproduced: p. 36-37",
+        "url": null
+      },
+      {
+        "citation": "Waterfield, Robin, and Kathryn Waterfield. <em>The Greek Myths: Stories of the Greek Gods and Heroes Vividly Retold</em>. London: Quercus, 2013.",
+        "page_number": "Mentioned: p. 226",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and reproduced: P. 84-85",
+        "url": ""
+      },
+      {
+        "citation": "Tortora, Phyllis G., and Sara B. Marcketti. <em>Survey of Historic Costume</em>. 2016. .",
+        "page_number": "Reproduced: p. 44, fig. 4.3",
+        "url": null
+      },
+      {
+        "citation": "Spivey, Nigel Jonathan. <em>The Sarpedon Krater: The Life and Afterlife of a Greek Vase</em>. Chicago: The University of Chicago Press, 2019.",
+        "page_number": "Reproduced and mentioned: p. 173-174, fig. 51",
+        "url": ""
+      },
+      {
+        "citation": "Pevnick, Seth. “Four Curators, Four Favorites.” <em>Cleveland Art: Cleveland Museum of Art Members Magazine </em>62, no. 2 (2022): 28.",
+        "page_number": "Reproduced and Mentioned: P. 28.",
+        "url": "https://archive.org/details/CMAMM2022-02/mode/2up"
+      },
+      {
+        "citation": "Dreyfus, Renée, Louise Chu, Richard Daniel De Puma, Lisa Pieraccini, and Legion of Honor (San Francisco, Calif). <em>The Etruscans : From the Heart of Ancient Italy</em>. San Francisco, CA: Fine Arts Museums, 2026.",
+        "page_number": "Reproduced: p. 217, fig. 117",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1945.13",
+    "images": {
+      "annotation": "2025 Photography, Remastered 2026",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_web.jpg",
+        "width": "900",
+        "height": "706",
+        "filesize": "112250",
+        "filename": "1945.13_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_print.jpg",
+        "width": "3400",
+        "height": "2666",
+        "filesize": "1179351",
+        "filename": "1945.13_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_full.tif",
+        "width": "13580",
+        "height": "10650",
+        "filesize": "433908884",
+        "filename": "1945.13_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt0_web.jpg",
+          "width": "900",
+          "height": "716",
+          "filesize": "114276"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt0_print.jpg",
+          "width": "3400",
+          "height": "2703",
+          "filesize": "1234461"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt0_full.tif",
+          "width": "13398",
+          "height": "10650",
+          "filesize": "428093952"
+        },
+        "date_created": "2025-11-19T16:58:03",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt1_web.jpg",
+          "width": "900",
+          "height": "714",
+          "filesize": "108484"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt1_print.jpg",
+          "width": "3400",
+          "height": "2696",
+          "filesize": "1154736"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt1_full.tif",
+          "width": "13431",
+          "height": "10650",
+          "filesize": "429148240"
+        },
+        "date_created": "2025-11-19T17:24:21",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt2_web.jpg",
+          "width": "900",
+          "height": "751",
+          "filesize": "113876"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt2_print.jpg",
+          "width": "3400",
+          "height": "2836",
+          "filesize": "1237133"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt2_full.tif",
+          "width": "12767",
+          "height": "10650",
+          "filesize": "407933660"
+        },
+        "date_created": "2025-11-19T17:28:59",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt3_web.jpg",
+          "width": "900",
+          "height": "824",
+          "filesize": "92281"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt3_print.jpg",
+          "width": "3400",
+          "height": "3112",
+          "filesize": "1053549"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt3_full.tif",
+          "width": "11635",
+          "height": "10650",
+          "filesize": "371765024"
+        },
+        "date_created": "2025-11-19T17:37:52",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt4_web.jpg",
+          "width": "900",
+          "height": "834",
+          "filesize": "92846"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt4_print.jpg",
+          "width": "3400",
+          "height": "3149",
+          "filesize": "1065512"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt4_full.tif",
+          "width": "11498",
+          "height": "10650",
+          "filesize": "367387840"
+        },
+        "date_created": "2025-11-19T17:42:37",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt5_web.jpg",
+          "width": "900",
+          "height": "712",
+          "filesize": "116581"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt5_print.jpg",
+          "width": "3400",
+          "height": "2689",
+          "filesize": "1268756"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt5_full.tif",
+          "width": "13465",
+          "height": "10650",
+          "filesize": "430234560"
+        },
+        "date_created": "2025-11-19T17:18:33",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt6_web.jpg",
+          "width": "900",
+          "height": "471",
+          "filesize": "91973"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt6_print.jpg",
+          "width": "3400",
+          "height": "1779",
+          "filesize": "1006412"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt6_full.tif",
+          "width": "12660",
+          "height": "6625",
+          "filesize": "251644208"
+        },
+        "date_created": "2025-11-19T17:56:53",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt7_web.jpg",
+          "width": "1044",
+          "height": "893",
+          "filesize": "501878"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt7_print.jpg",
+          "width": "3400",
+          "height": "2908",
+          "filesize": "5675656"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt7_full.tif",
+          "width": "4367",
+          "height": "3735",
+          "filesize": "48968064"
+        },
+        "date_created": "2008-04-23T14:32:09",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt8_web.jpg",
+          "width": "620",
+          "height": "893",
+          "filesize": "274660"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt8_print.jpg",
+          "width": "2361",
+          "height": "3400",
+          "filesize": "4311703"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt8_full.tif",
+          "width": "2586",
+          "height": "3724",
+          "filesize": "28925108"
+        },
+        "date_created": "2008-04-23T14:58:12",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt9_web.jpg",
+          "width": "588",
+          "height": "893",
+          "filesize": "261159"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt9_print.jpg",
+          "width": "2238",
+          "height": "3400",
+          "filesize": "4050567"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt9_full.tif",
+          "width": "2447",
+          "height": "3718",
+          "filesize": "27328020"
+        },
+        "date_created": "2008-04-23T15:05:36",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt10_web.jpg",
+          "width": "994",
+          "height": "893",
+          "filesize": "476645"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt10_print.jpg",
+          "width": "3400",
+          "height": "3054",
+          "filesize": "5985618"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1945.13/1945.13_alt10_full.tif",
+          "width": "4301",
+          "height": "3863",
+          "filesize": "49880164"
+        },
+        "date_created": "2008-04-23T14:47:18",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Purchase from the J. H. Wade Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 124135,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1945-01-23T00:00:00",
+    "sortable_date": -400,
+    "date_added_to_oa": null,
+    "date_text": "400–375 BCE",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": true,
+    "updated_at": "2026-11-05 13:17:24.225000"
+  }
+}

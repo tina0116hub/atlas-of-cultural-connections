@@ -1,0 +1,194 @@
+{
+  "data": {
+    "id": 168417,
+    "accession_number": "2010.2",
+    "share_license_status": "CC0",
+    "tombstone": "Pair of Candelabra, c. 1790–95. Russia, Tula. Cut and polished steel with gold and silvered decoration; overall: 40.7 x 24.8 cm (16 x 9 3/4 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 2010.2",
+    "current_location": "202 French Neoclassical Decorative Arts",
+    "title": "Pair of Candelabra",
+    "creation_date": "c. 1790–95",
+    "creation_date_earliest": 1785,
+    "creation_date_latest": 1880,
+    "artists_tags": [],
+    "culture": [
+      "Russia, Tula"
+    ],
+    "technique": "cut and polished steel with gold and silvered decoration",
+    "support_materials": [],
+    "department": "Decorative Art and Design",
+    "collection": "Decorative Arts",
+    "type": "Metalwork",
+    "measurements": "Overall: 40.7 x 24.8 cm (16 x 9 3/4 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.407,
+        "height_inch": 16,
+        "height_inch_fraction": 0.0,
+        "width": 0.248,
+        "width_inch": 9,
+        "width_inch_fraction": 0.75
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [],
+      "legacy": [
+        {
+          "description": "No existing exhibition history.",
+          "opening_date": null
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Private Collection (Hotel Druot, Paris, Piasa, 18 June 1999).",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": 1
+      },
+      {
+        "description": "Kraemer Family Collection (Kraemer & Cie, Paris).",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": 2
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Decorative works in steel like this pair of candelabra were made by gun makers in the town of Tula, Russia, to impress the empress, Catherine the Great.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Founded in 1705 by Peter the Great, the armory at Tula developed steadily over the 18th century to become the center of Russian metalworking, especially in arms manufacturing. In the 1770s and 1780s, Catherine the Great took <br>a keen interest in the work produced there, sending several of the most proficient craftsmen to England to study the decorative application of steel in armories in Sheffield and London. Subsequently, the Tula artisans surpassed the metalworkers in Britain and elsewhere in Europe, producing decorative wares that were as precious and precise as their brilliantly embellished firearms. Empress Catherine was so pleased that she commissioned diplomatic and royal gifts of Tula ware as well as several noted examples of furniture in the distinctive Tula style of cut steel, gilt-bronze, silver, and gold.<br><br>The most recognizable characteristic of Tula ware was the use of beads of steel that replicated faceted diamonds and crystals. No other region was able to achieve the vividness of this technique in cut steel. Most works in Tula steel were small and precious such as inkstands, bobbin holders, buttons, footstools, single candlesticks, etc. These candelabra typify the Neoclassical taste in Russia during the late 1700s, a significant moment in Russian design because of the mature level of craftsmanship and style.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60756979"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-2010.2-pair-of-candelabra"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Cleveland Museum of Art, \"Cleveland Museum of Art Announces Newest Acquisitions,\" September 7, 2010, Cleveland Museum of Art Archives.",
+        "page_number": "",
+        "url": "https://archive.org/details/cmapr4979"
+      },
+      {
+        "citation": "Negrotti, Rosanna. \"Acquisition of the Year.\" <em>Apollo: The International Magazine for Collectors</em>. V. CLXXII, no. 582 (December 2010).",
+        "page_number": "Mentioned & reproduced: p. 42, fig. 9",
+        "url": null
+      },
+      {
+        "citation": "Harrison, Stephen. \"Museum Accessions: Cleveland Museum of Art.\" <em>Antiques</em> (Jan/Feb 2011).",
+        "page_number": "Mentioned: p. 82",
+        "url": null
+      },
+      {
+        "citation": "Mann, C. Griffith. \"Acquisitions 2010.\" <em>Cleveland Art: Cleveland Museum of Art Members Magazine</em> 51, no. 2 (March/April 2011): 10-27.",
+        "page_number": "Mentioned and reproduced: p. 11",
+        "url": "https://archive.org/details/CMAMM2011-02/page/10/mode/2up"
+      },
+      {
+        "citation": "Franklin, David, and C. Griffith Mann. <em>Treasures from the Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art in association with, New York, NY: Scala Publishers, 2012.",
+        "page_number": "Mentioned & reproduced: pp. 222-223",
+        "url": "http://library.clevelandart.org/opac/?func=find-b&find_code=OCL&submit=Search&request=857403600"
+      },
+      {
+        "citation": "\"Recent acquisitions (2005-11) at the Cleveland Museum of Art.\" <em>The Burlington Magazine</em> 1312, no.154 (July 2012): 525-32.",
+        "page_number": "Mentioned & reproduced: p. 530, fig. XIII",
+        "url": null
+      },
+      {
+        "citation": "Bidwell, Frederick E., and Leslie Cade.<em> The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art in association with New York, NY: Scala Arts Publishers, 2014.",
+        "page_number": "Mentioned & reproduced: p. 138",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/2010.2",
+    "images": {
+      "annotation": "2010 Photography, Remastered 2026",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/2010.2/2010.2_web.jpg",
+        "width": "900",
+        "height": "696",
+        "filesize": "145793",
+        "filename": "2010.2_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/2010.2/2010.2_print.jpg",
+        "width": "3400",
+        "height": "2631",
+        "filesize": "1326620",
+        "filename": "2010.2_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/2010.2/2010.2_full.tif",
+        "width": "6452",
+        "height": "4992",
+        "filesize": "96651756",
+        "filename": "2010.2_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2010.2/2010.2_alt0_web.jpg",
+          "width": "900",
+          "height": "648",
+          "filesize": "140926"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2010.2/2010.2_alt0_print.jpg",
+          "width": "3400",
+          "height": "2449",
+          "filesize": "1234629"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2010.2/2010.2_alt0_full.tif",
+          "width": "5958",
+          "height": "4291",
+          "filesize": "76723056"
+        },
+        "date_created": "2010-02-22T18:59:23",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Leonard C. Hanna Jr. Fund",
+    "image_credit": null,
+    "sketchfab_id": "0bc8645f4e6c4289a666d258f39f816a",
+    "sketchfab_url": "https://sketchfab.com/models/0bc8645f4e6c4289a666d258f39f816a",
+    "models": {
+      "mobile": {
+        "url": "https://3d.clevelandart.org/2010.2/mobile/2010.2.glb",
+        "sha256": "266e771caeb5d36828c12d9e57a7c9ef5a177a1436c9989543bcb1abbf9a2f71",
+        "updated_at": "2026-11-18T21:40:40"
+      }
+    },
+    "gallery_donor_text": "M. Roger and Anne Clapp Gallery",
+    "athena_id": 168417,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "2010-03-01T00:00:00",
+    "sortable_date": 1785,
+    "date_added_to_oa": null,
+    "date_text": "c. 1790–95",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "cover",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": true,
+    "updated_at": "2026-12-11 22:33:10.034000"
+  }
+}

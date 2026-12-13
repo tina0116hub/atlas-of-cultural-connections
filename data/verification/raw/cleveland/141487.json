@@ -1,0 +1,340 @@
+{
+  "data": {
+    "id": 141487,
+    "accession_number": "1964.96",
+    "share_license_status": "CC0",
+    "tombstone": "Woman and Water Buffalo Rhyton, 500–700. Sasanian, Iran, 600s or Turk Shahi dynasty, Kabul, Afghanistan, 500s. Silver, with mercury gilding and glass inlays; overall: 19.1 cm (7 1/2 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1964.96",
+    "current_location": "102A Ancient Near East",
+    "title": "Woman and Water Buffalo Rhyton",
+    "creation_date": "500–700",
+    "creation_date_earliest": 500,
+    "creation_date_latest": 700,
+    "artists_tags": [],
+    "culture": [
+      "Sasanian, Iran, 600s or Turk Shahi dynasty, Kabul, Afghanistan, 500s"
+    ],
+    "technique": "silver, with mercury gilding and glass inlays",
+    "support_materials": [],
+    "department": "Egyptian and Ancient Near Eastern Art",
+    "collection": "Near Eastern Art",
+    "type": "Metalwork",
+    "measurements": "Overall: 19.1 cm (7 1/2 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.191,
+        "height_inch": 7,
+        "height_inch_fraction": 0.5
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "??\n50\nZWZN 3",
+        "inscription_translation": "50 Tetradrachms + 3 Donhams",
+        "inscription_remark": "Engraved in Sasanian-Pahlavi, giving the weight of the object, 50 Tetradrachms  + 3 Donhams = 203 d.",
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 300917,
+          "title": "Golden Anniversary of Acquisitions",
+          "description": "<i>Golden Anniversary of Acquisitions</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 10-October 16, 1966).",
+          "opening_date": "1966-09-10T04:00:00"
+        },
+        {
+          "id": 445786,
+          "title": "Masterpieces of 50 Centuries",
+          "description": "<i>Masterpieces of 50 Centuries</i>. The Metropolitan Museum of Art, New York, NY (organizer) (November 10, 1970-February 15, 1971).",
+          "opening_date": "1970-11-10T05:00:00"
+        },
+        {
+          "id": 303499,
+          "title": "The Royal Hunter: Art of the Sasanian Empire",
+          "description": "<i>The Royal Hunter: Art of the Sasanian Empire</i>. Asia House Galleries (organizer) (January 12-March 11, 1978); The Dallas Museum of Art, Dallas, TX (April 10-May 21, 1978); The Cleveland Museum of Art, Cleveland, OH (July 7-August 13, 1978).",
+          "opening_date": "1978-01-12T05:00:00"
+        },
+        {
+          "id": 309664,
+          "title": "Consuming Passions: The Art of Food and Drink",
+          "description": "<i>Consuming Passions: The Art of Food and Drink</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 26-October 9, 1983).",
+          "opening_date": "1983-07-26T04:00:00"
+        },
+        {
+          "id": 311637,
+          "title": "All That Glitters: Great Silver Vessels in Cleveland's Collection",
+          "description": "<i>All That Glitters: Great Silver Vessels in Cleveland's Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 23, 1994-January 8, 1995).",
+          "opening_date": "1994-11-23T05:00:00"
+        }
+      ],
+      "legacy": []
+    },
+    "provenance": [
+      {
+        "description": "Dr. Elie Borowski, Toronto, Ontario, sold to the Cleveland Museum of Art",
+        "citations": [],
+        "footnotes": [],
+        "date": "?-1964",
+        "sortorder": 1
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": "1964-",
+        "sortorder": 2
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Inlays once filled the buffalo eye sockets, perhaps of colored glass like that still present within some petals of the disc-shaped earrings.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Recalling both Greek and Iranian traditions of head vases and <em>rhyta </em>(drinking horns), this unusual silver vessel combines the heads of a woman and a water buffalo. A filling hole on top and a pouring or drinking spout in front make clear its function. An inscription in Middle Persian on its back records its weight: probably 50 <em>staters</em> and three <em>drachmae</em> (close to its current weight of just over 700 grams, or about 1-1/2 pounds). The woman’s flat brow, straight nose, and widely set, heavy-lidded eyes—along with the sectarian mark in gold on her forehead—relate to art of the Indus River Valley and Hindu Kush regions of today’s Pakistan and Afghanistan. While we do not know for sure, numerous scholars have suggested that she may depict the Indian warrior goddess Durga, slayer of the buffalo demon.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60757213"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1964.96-woman-and-water-buff"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 14",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n38"
+      },
+      {
+        "citation": "Cleveland Museum of Art, and Frank Chalton Francis. <em>Fiftieth Anniversary Banquet: The Cleveland Museum of Art, the Sheraton-Cleveland Hotel, June 13, 1966.</em> [Cleveland]: [The Museum], 1966.",
+        "page_number": "Mentioned and reproduced: p. 8-9",
+        "url": "https://archive.org/details/50thAnniversary/page/n17"
+      },
+      {
+        "citation": "Cleveland Museum of Art, “Golden Anniversary Acquisition,” 1966, Cleveland Museum of Art Archives.",
+        "page_number": null,
+        "url": "https://archive.org/details/cmapr1432"
+      },
+      {
+        "citation": "Stechow, Wolfgang. \"Cleveland's Golden Anniversary Acquisitions.\" <em>Artnews</em> 65, no. 5 (September 1966): 30-64.<br>Published as: <em>The Goddess Dravspa<br></em>",
+        "page_number": "Reproduced: p. 35; Mentioned p. 63",
+        "url": null
+      },
+      {
+        "citation": "Shepherd, Dorothy G., and Joseph Ternbach. “Two Silver Rhyta.” <em>The Bulletin of the Cleveland Museum of Art</em>, vol. 53, no. 8, 1966, pp. 289–317.",
+        "page_number": "Cover, inside cover. Fig.3",
+        "url": "http://www.jstor.org/stable/25152114"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 14",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n36"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 6",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n26"
+      },
+      {
+        "citation": "Harper, Prudence Oliver. <em>The Royal Hunter: Art of the Sasanian Empire</em>. New York: Asia Society, 1978.",
+        "page_number": "Reproduced: p. 68; mentioned: pl. 23, pp. 69-71",
+        "url": null
+      },
+      {
+        "citation": "Harper, Prudence Oliver. <em>The Royal Hunter: Art of the Sasanian Empire</em>. New York: Asia Society, 1978.",
+        "page_number": "pp. 69-71, no. 23.",
+        "url": ""
+      },
+      {
+        "citation": "Brentjes, Burchard, and Karin Rührdanz.<em> Mittelasien, Kunst des Islam.</em> Leipzig: Seemann, VEB, 1979.",
+        "page_number": "Pl. 115.",
+        "url": ""
+      },
+      {
+        "citation": "Carter, Martha L. “An Indo-Iranian Silver Rhyton in the Cleveland Museum.” <em>Artibus Asiae</em>, vol. 41, no. 4, 1979, pp. 309–25.",
+        "page_number": "",
+        "url": "https://doi.org/10.2307/3249540"
+      },
+      {
+        "citation": "Neils, Jenifer. “The Twain Shall Meet.” <em>The Bulletin of the Cleveland Museum of Art</em>, vol. 72, no. 6, 1985, pp. 326–359.",
+        "page_number": "Reproduced: p. 340, fig. 27",
+        "url": "https://www.jstor.org/stable/25159914"
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>Masterpieces from East and West</em>. New York, NY: Rizzoli International, 1992.",
+        "page_number": "Discussed and reproduced p. 16.",
+        "url": ""
+      },
+      {
+        "citation": "Châtelet, Albert, and Bernard Philippe Groslier. <em>Histoire de l'art: peinture, sculpture, architecture, arts décoratifs</em>. [Paris]: Larousse, 1998.",
+        "page_number": "p. 611",
+        "url": null
+      },
+      {
+        "citation": "Sugimura, Tō. <em>Sekai bijutsu daizenshū = New history of world art. </em>tōyō(17), tōyō(17). 1999.",
+        "page_number": "p. 155, fig. 171",
+        "url": null
+      },
+      {
+        "citation": "Louis, François. “The Hejiacun Rhyton and the Chinese Wine Horn (Gong): Intoxicating Rarities and Their Antiquarian History.” <em>Artibus Asiae</em>, vol. 67, no. 2, 2007, pp. 201–42.",
+        "page_number": "Discussed p. 207. Fig. 9.",
+        "url": "http://www.jstor.org/stable/25261880"
+      },
+      {
+        "citation": "Cleveland Museum of Art, David Franklin, and C. Griffith Mann. <em>Treasures from the Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art, 2012.",
+        "page_number": "pp. 60-1",
+        "url": null
+      },
+      {
+        "citation": "Minardi, Michele. 2015. \"A Silver Rhyton from Afghanistan Held in the Cleveland Museum of Art and Its Historical Context,\" <em>Journal asiatique</em> 303.1: 59-86.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Kosmin, Paul. \"Banqueting on the Move.\" In <em>Animal-Shaped Vessels from the Ancient World: Feasting with Gods, Heroes, and Kings</em>.Susanne Ebbinghaus,ed., 310-341. Cambridge, MA: Harvard Art Museums, 2018.",
+        "page_number": "Mentioned & reproduced:  p. 333, fig. 7.25",
+        "url": null
+      },
+      {
+        "citation": "\"Education.\" <em>Cleveland Art: Cleveland Museum of Art Members Magazine </em>vol. 59, no. 6 (November/December 2019): 24.",
+        "page_number": "Reproduced and Mentioned: P. 24.",
+        "url": ""
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and reproduced: P. 54",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1964.96",
+    "images": {
+      "annotation": "2008 Photography, Remastered 2026",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1964.96/1964.96_web.jpg",
+        "width": "698",
+        "height": "900",
+        "filesize": "119331",
+        "filename": "1964.96_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1964.96/1964.96_print.jpg",
+        "width": "2636",
+        "height": "3400",
+        "filesize": "1151654",
+        "filename": "1964.96_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1964.96/1964.96_full.tif",
+        "width": "4992",
+        "height": "6440",
+        "filesize": "96471028",
+        "filename": "1964.96_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.96/1964.96_alt0_web.jpg",
+          "width": "690",
+          "height": "893",
+          "filesize": "294279"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.96/1964.96_alt0_print.jpg",
+          "width": "2627",
+          "height": "3400",
+          "filesize": "4541167"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.96/1964.96_alt0_full.tif",
+          "width": "4507",
+          "height": "5833",
+          "filesize": "78899992"
+        },
+        "date_created": "2008-04-08T18:30:22",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.96/1964.96_alt1_web.jpg",
+          "width": "690",
+          "height": "893",
+          "filesize": "306037"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.96/1964.96_alt1_print.jpg",
+          "width": "2627",
+          "height": "3400",
+          "filesize": "4310777"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.96/1964.96_alt1_full.tif",
+          "width": "4362",
+          "height": "5645",
+          "filesize": "73902448"
+        },
+        "date_created": "2008-04-08T18:52:19",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.96/1964.96_alt2_web.jpg",
+          "width": "668",
+          "height": "893",
+          "filesize": "257599"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.96/1964.96_alt2_print.jpg",
+          "width": "2545",
+          "height": "3400",
+          "filesize": "3603900"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1964.96/1964.96_alt2_full.tif",
+          "width": "3743",
+          "height": "5000",
+          "filesize": "56176516"
+        },
+        "date_created": "2008-04-08T19:20:14",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Leonard C. Hanna Jr. Fund",
+    "image_credit": null,
+    "sketchfab_id": "f3553efbaea545eaba7dcb37d692022e",
+    "sketchfab_url": "https://sketchfab.com/models/f3553efbaea545eaba7dcb37d692022e",
+    "models": {
+      "mobile": {
+        "url": "https://3d.clevelandart.org/1964.96/mobile/1964.96.glb",
+        "sha256": "d552c35a326e769f0a05dc2e67a8c76a90b34f2dff15520b31fddabab6457484",
+        "updated_at": "2026-11-18T21:40:47"
+      }
+    },
+    "gallery_donor_text": null,
+    "athena_id": 141487,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1964-05-06T00:00:00",
+    "sortable_date": 500,
+    "date_added_to_oa": null,
+    "date_text": "500–700",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Rhyton: The Angel Drvaspa"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-12-11 22:34:18.428000"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 189715,
+    "title": "King Vulture",
+    "main_reference_number": "2007.105",
+    "date_start": 1734,
+    "date_end": 1734,
+    "date_display": "1734",
+    "artist_display": "Meissen Porcelain Manufactory (1710–present)\nModeled by Johann Joachim Kändler (born Saxony [now Germany], 1706–1775)\nMeissen, Electorate of Saxony (now Germany)",
+    "place_of_origin": "Germany",
+    "description": "<p>As elector of Saxony and king of Poland, Augustus II (r. 1694/97–1733) presided over the ambitious transformation of his capital, Dresden, through advances in architecture, the arts, science, and technology. Produced beginning in 1710 through royal sponsorship and funding, Meissen porcelain was an exclusive luxury good of its time. Around 1728 Augustus conceived of replicating the animal kingdom in porcelain for display in a Baroque palace that he was transforming into a showcase for his collections of Asian and Meissen ceramics. This porcelain zoo was intended for the long gallery on the main floor of the palace. By 1733, the year the king died, more than thirty different models of birds and almost forty animals had been made, many by the sculptor Johann Joachim Kändler, who worked at Meissen from 1731 to 1775. Kändler drew this vulture from life, which allowed him to animate his work with the creature’s quintessential spirit. Such porcelain animals remain the most vivid expression of Augustus’s wish, as elector and king, to possess and rule over the natural world.</p>\n",
+    "medium_display": "Hard-paste porcelain and polychrome enamels",
+    "credit_line": "Harry and Maribel G. Blum and Kate S. Buckingham endowment funds; purchased with funds provided by the Antiquarian Society; Applied Arts of Europe Sales Proceeds, Charles H. and Mary F.S. Worcester and Major Acquisitions Centennial funds; Robert Allerton Trust; Mary and Leigh Block Endowment Fund; Ada Turnbull Hertle Fund; purchased with funds provided by Harry A. Root; Wirt D. Walker Endowment Fund; Gladys N. Anderson Fund; Pauline Seipp Armstrong, Edward E. Ayer in memory of Charles L. Hutchinson, and Kay and Frederick Krehbiel endowment funds; purchased with funds provided by Doris and Stanford Marks; Helen A. Regenstein Endowment Fund; Samuel A. Marx Fund; Laura T. Magnuson, Marian and Samuel Klasstorner, and Maurice D. Galleher endowment funds; Robert Allerton Purchase Fund; Bessie Bennett and Applied Arts of Europe General endowment funds; Edward Johnson and Elizabeth R. Vaughan funds; Annette M. Chapin and Wentworth Greene Field Memorial endowment funds; Campaign for Chicago's Masterpiece Director's Fund; purchased with funds provided by Maureen and Edward Byron Smith Jr.; Samuel P. Avery Endowment Fund; Hugh Leander Adams and Mary Trumbull Adams Fund; purchased with funds provided by G-Bar Charitable Foundation; Betty Bell Spooner Fund; purchased with funds provided by Elizabeth Souder Louis; Irving and Jane Seaman, Charles U. Harris, and S. DeWitt Clough endowment funds; purchased with funds provided by the Woman's Board of the Alliance Française of Chicago; Grant J. Pick Purchase Fund; purchased with funds provided by Ghenete Zelleke",
+    "is_public_domain": true,
+    "department_title": "Applied Arts of Europe",
+    "classification_title": "ceramics",
+    "image_id": "4216354e-9c12-4129-a43f-a5c114fb95f1"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

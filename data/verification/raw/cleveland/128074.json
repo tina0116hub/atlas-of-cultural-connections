@@ -1,0 +1,337 @@
+{
+  "data": {
+    "id": 128074,
+    "accession_number": "1950.90",
+    "share_license_status": "CC0",
+    "tombstone": "Café Wepler, c. 1908–10, reworked in 1912. Édouard Vuillard (French, 1868–1940). Oil on fabric; framed: 91.8 x 132.7 x 13 cm (36 1/8 x 52 1/4 x 5 1/8 in.); unframed: 62.2 x 103.2 cm (24 1/2 x 40 5/8 in.). The Cleveland Museum of Art, Gift of the Hanna Fund, 1950.90",
+    "current_location": null,
+    "title": "Café Wepler",
+    "creation_date": "c. 1908–10, reworked in 1912",
+    "creation_date_earliest": 1908,
+    "creation_date_latest": 1912,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "France, late 19th-early 20th Century"
+    ],
+    "technique": "oil on fabric",
+    "support_materials": [],
+    "department": "Modern European Painting and Sculpture",
+    "collection": "Mod Euro - Painting 1800-1960",
+    "type": "Painting",
+    "measurements": "Framed: 91.8 x 132.7 x 13 cm (36 1/8 x 52 1/4 x 5 1/8 in.); Unframed: 62.2 x 103.2 cm (24 1/2 x 40 5/8 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 0.918,
+        "height_inch": 36,
+        "height_inch_fraction": 0.125,
+        "width": 1.327,
+        "width_inch": 52,
+        "width_inch_fraction": 0.25,
+        "depth": 0.13,
+        "depth_inch": 5,
+        "depth_inch_fraction": 0.125
+      },
+      "unframed": {
+        "height": 0.622,
+        "height_inch": 24,
+        "height_inch_fraction": 0.5,
+        "width": 1.032,
+        "width_inch": 40,
+        "width_inch_fraction": 0.625
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "Signed bottom right in red (stamp?): E. Vuillard",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 338316,
+          "title": "French Impressionists",
+          "description": "<i>French Impressionists</i>. Vancouver Art Gallery, Vancouver, Canada (organizer) (May 23-April 19, 1953).",
+          "opening_date": "1953-03-23T05:00:00"
+        },
+        {
+          "id": 300318,
+          "title": "Work of Edouard Vuillard",
+          "description": "<i>Work of Edouard Vuillard</i>. The Cleveland Museum of Art, Cleveland, OH (January 27-March 14, 1954).",
+          "opening_date": "1954-01-27T05:00:00"
+        },
+        {
+          "id": 301477,
+          "title": "In Memoriam: Leonard C. Hanna, Jr.",
+          "description": "<i>In Memoriam: Leonard C. Hanna, Jr.</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 4-April 7, 1958).",
+          "opening_date": "1958-03-04T05:00:00"
+        },
+        {
+          "id": 520802,
+          "title": "Vuillard",
+          "description": "<i>Vuillard</i>. Wildenstein & Co., New York, NY (organizer) (October 14-November 15, 1964).",
+          "opening_date": "1964-10-14T04:00:00"
+        },
+        {
+          "id": 445672,
+          "title": "Retrospective Exhibition: Work of Edouard Vuillard",
+          "description": "<i>Retrospective Exhibition: Work of Edouard Vuillard</i>. Art Gallery of Ontario, Ontario M5T 1G4, Canada (organizer) (September 10-October 24, 1971).",
+          "opening_date": "1971-09-10T04:00:00"
+        },
+        {
+          "id": 444640,
+          "title": "Celebration",
+          "description": "<i>Celebration</i>. Carnegie Museum of Art, Pittsburgh, PA (organizer) (October 25, 1974-January 5, 1975).",
+          "opening_date": "1974-10-25T04:00:00"
+        },
+        {
+          "id": 184132,
+          "title": "Masterworks from The Phillips Collection",
+          "description": "<i>Masterworks from The Phillips Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 20-May 29, 2005).",
+          "opening_date": "2005-02-20T00:00:00"
+        },
+        {
+          "id": 182153,
+          "title": "Monet to Dalí: Modern Masters from the Cleveland Museum of Art",
+          "description": "<i>Monet to Dalí: Modern Masters from the Cleveland Museum of Art</i>. Beijing World Art Museum (May 26-August 27, 2006); Mori Art Center (September 16-November 26, 2006); Seoul Art Center, South Korea (December 22, 2006-March 28, 2007); Seoul Olympic Museum of Art, South Korea (April 7-May 20, 2007); Vancouver Art Gallery, Vancouver, Canada (June 9-September 16, 2007); The Cleveland Museum of Art, Cleveland, OH (organizer) (October 21, 2007-January 13, 2008); Frist Art Museum, Nashville, TN (February 15-June 1, 2008); Utah Museum of Fine Arts, Salt Lake City, UT (June 22-September 21, 2008); The Detroit Institute of Arts, Detroit, MI (October 12, 2008-January 18, 2009).",
+          "opening_date": "2006-05-27T00:00:00"
+        },
+        {
+          "id": 396695,
+          "title": "Impressionism to Modernism: The Keithley Collection",
+          "description": "<i>Impressionism to Modernism: The Keithley Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 11, 2022-January 8, 2023).",
+          "opening_date": "2022-09-11T04:00:00"
+        },
+        {
+          "id": 687893,
+          "title": "Café Society: Art and Sociability in Paris, 1855 - 1914",
+          "description": "<i>Café Society: Art and Sociability in Paris, 1855 - 1914</i>. Ordrupgaard, Charlottenlund, Copenhagen, Denmark (February 5-May 31, 2026); The Dixon Gallery and Gardens, Memphis, TN (organizer) (June 18-September 6, 2026); Joslyn Art Museum, Omaha, NE (September 26, 2026-January 17, 2027).",
+          "opening_date": "2026-02-06T05:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>Édouard Vuillard</em>. Bernheim-Jeune, Paris, France (1912), no. 23 (according to Salomon).",
+          "opening_date": "1912-01-01T05:00:00Z"
+        },
+        {
+          "description": "<em>Vuillard.</em> Stockholm, Galerie d'Art Latin, Stockholm, Sweden (Autumn 1948), no. 12, Le Restaurant Wepler, 1922.",
+          "opening_date": "1948-09-01T04:00:00Z"
+        },
+        {
+          "description": "<em>Édouard Vuillard 1860-1940. </em>Kunsthalle, Basel, Switzerland (1949), no. 204, Restaurant Wepler, privatbesitz, Paris.",
+          "opening_date": "1949-01-01T05:00:00Z"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Artist’s studio, by inheritance to Jacques Roussel",
+        "citations": [],
+        "footnotes": [],
+        "date": "c. 1908-1940",
+        "sortorder": 1
+      },
+      {
+        "description": "Jacques Roussel [b. 1901], Paris",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->Roussel, Vuillard’s nephew, inherited a number of the works that were in the artist’s studio at the time of his death. Roussel was the lender of <em>Café Wepler </em>(“Restaurant Wepler”) to an exhibition at the Basel Kunsthalle in 1949.&nbsp; While he is not identified in the catalogue by name, the Basel Kunsthalle confirmed that he was the lender, and indeed, he is named as the lender of several other Vuillards in the exhibition.&nbsp; Roussel may have sold the painting directly to César de Hauke: de Hauke sold the painting to CMA just one year after this exhibition, and he and Roussel had a personal connection, as de Hauke sold a number of works by Roussel’s father, Ker-Xavier Roussel.&nbsp; However, without confirmation of a sale between Roussel and de Hauke, any transaction that may have occurred is speculative at this point.</div>"
+        ],
+        "date": "Probably 1940-1949/1950",
+        "sortorder": 2
+      },
+      {
+        "description": "(César de Hauke, New York, sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": [],
+        "date": "Until 1950",
+        "sortorder": 3
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": "1950-",
+        "sortorder": 4
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Established in 1881, the Cafe Wepler is still in business. In the late 19th and early 20th centuries, it was frequented by artists and writers.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "The Wepler, a large brasserie restaurant on Place Clichy in the Montmartre district of Paris, is composed of several rooms on different levels. Once frequented by bohemian artists like Pablo Picasso and Amedeo Modigliani, the Wepler is still in business today.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60515795"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1950.90-cafe-wepler"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Salomon, Antoine, Guy Cogeval, and Mathias Chivot. <em>Vuillard, the Inexhaustible Glance: Critical Catalogue of Paintings and Pastels</em>. Milan: Skira, 2003.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Sören Schmeling, email to Victoria Sears Goldman, Nov. 25, 2015, in CMA curatorial file.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Vuillard, Édouard, and Charles Hug. <em>Edouard Vuillard (1868-1940), Charles Hug: 26. März-1. Mai 1949, Kunsthalle Basel</em>. Basel. Kunsthalle. Catalogues. 1949-1950. [Basel]: [Die Kunsthalle], 1949.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Salomon, Antoine, Guy Cogeval, and Mathias Chivot. <em>Vuillard, the Inexhaustible Glance: Critical Catalogue of Paintings and Pastels</em>. Milan: Skira, 2003.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Offin, Charles Z. <em>Pictures on Exhibit</em>. New York, NY, Pictures Pub. Co. (January, 1951):46-47.",
+        "page_number": "Mentioned and reproduced: p. 46-47",
+        "url": null
+      },
+      {
+        "citation": "Francis, Henry. \"Edouard Vuillard.\" <em>The Bulletin of the Cleveland Museum of Art </em>41, no. 1 (January 1954): 6-7.",
+        "page_number": "Mentioned: p. 6",
+        "url": "https://www.jstor.org/stable/25141927"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 182",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n206"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 182",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n206"
+      },
+      {
+        "citation": "D'Argencourt, Louise and Roger Diederen. <em>The Cleveland Museum of Art: Catalogue of Paintings, Part Four; European Paintings of the 19th Century</em>. Cleveland, OH: The Cleveland Museum of Art, 1999.",
+        "page_number": "Reproduced: p. 221",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 225",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n245"
+      },
+      {
+        "citation": "Salomon, Antoine, Guy Cogeval, and Mathias Chivot. <em>Vuillard, the Inexhaustible Glance: Critical Catalogue of Paintings and Pastels</em>. Milan, Italy: Skira, 2003.",
+        "page_number": "Reproduced: p. 542, fig. VII; Mentioned: p. 817",
+        "url": null
+      },
+      {
+        "citation": "<em>Paintings in the Cleveland Museum of Art: Picture Book No. 4 .</em> [Cleveland]: The Cleveland Museum of Art, 1952.",
+        "page_number": "",
+        "url": "https://archive.org/details/CMAPaintings1952"
+      },
+      {
+        "citation": "Becker, Jack F., Gertrud Oelsner, Kevin Sharp, Taylor J. Acosta, Dixon Gallery and Gardens, Ordrupgaardsamlingen, and Joslyn Art Museum. <em>Café Society : Art and Sociability in Belle Époque Paris</em>. Edited by Julie Novarese Pierotti. Memphis, Lewes, UK: Dixon Gallery and Gardens, In association with D Giles Limited, 2026.",
+        "page_number": "Reproduced: flyleaf and p. 34, cat. 59",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1950.90",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1950.90/1950.90_web.jpg",
+        "width": "1263",
+        "height": "762",
+        "filesize": "268333",
+        "filename": "1950.90_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1950.90/1950.90_print.jpg",
+        "width": "3400",
+        "height": "2052",
+        "filesize": "2064584",
+        "filename": "1950.90_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1950.90/1950.90_full.tif",
+        "width": "7832",
+        "height": "4728",
+        "filesize": "111112860",
+        "filename": "1950.90_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1950.90/1950.90_alt0_web.jpg",
+          "width": "1263",
+          "height": "759",
+          "filesize": "964931"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1950.90/1950.90_alt0_print.jpg",
+          "width": "2048",
+          "height": "1231",
+          "filesize": "2552286"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1950.90/1950.90_alt0_full.tif",
+          "width": "2048",
+          "height": "1231",
+          "filesize": "7565908"
+        },
+        "annotation": ""
+      }
+    ],
+    "creditline": "Gift of the Hanna Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 128074,
+    "creators": [
+      {
+        "id": 1833,
+        "description": "Édouard Vuillard (French, 1868–1940)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": "After attending the Lycée Condorcet, Édouard Vuillard entered the studio of history painter Diogène Maillart (1840-1926). In 1886 he enrolled at the Académie Julian, where he was taught by Tony Robert-Fleury (1837-1911) and Bouguereau (q.v.). The following year he was accepted into the École des Beaux-Arts and was briefly in the atelier of Gérôme (q.v.). At this time he also studied seventeenth-century Dutch painting and the works of Chardin (1699-1779). By 1889 Vuillard was persuaded by his friend painter and theorist Maurice Denis (1870-1943) to join the newly formed group of artists known as the Nabis. The Nabis based many of their ideas on synthetism, first developed by Gauguin (q.v.) and Émile Bernard (1868-1941), in which the artist was to work not from nature but from memory. Vuillard's initial synthetist works reveal a preoccupation with pattern and bright colors, denying the three-dimensionality of the object. By 1892, however, his colors were more subdued, reflecting his desire to mimic the unusual lighting effects that he had seen in symbolist theater. Vuillard's first major commissions date from this time, including nine panels for the dining room of Alexandre Natanson and four decorative panels for the library of Dr. Henri Vaquez. In 1898 Vuillard visited Venice and Florence, and the following year he and Bonnard (q.v.), a fellow member of the Nabis, made an excursion to London. Later they went to Milan and Venice and eventually to Spain. Vuillard also made trips to Brittany and Normandy. His first public commission came in 1912, when he was asked to paint panels for the foyer of the Comédie des Champs-Elysées in Paris. During that period he moved beyond the synthetism of the Nabis and returned to a more traditional perspective. At the same time he was accepting commissions for portraits. In 1936 he was chosen to paint a mural at the Palais des Nations in Geneva and was subsequently elected to the Institut de France.",
+        "name_in_original_language": null,
+        "birth_year": "1868",
+        "death_year": "1940",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1950-03-16T00:00:00",
+    "sortable_date": 1908,
+    "date_added_to_oa": null,
+    "date_text": "c. 1908–10, reworked in 1912",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": true,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-10-23 11:30:00.848000"
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "data": {
+    "id": 157331,
+    "accession_number": "1994.195",
+    "share_license_status": "CC0",
+    "tombstone": "Standing Officer Holding a Boar's Spear, 1586. Hendrick Goltzius (Dutch, 1558–1617). Pen and brown ink, brush and brown wash, red chalk with traces of white opaque watercolor over black chalk, on paper; traces of transfer; sheet: 20.6 x 15.6 cm (8 1/8 x 6 1/8 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1994.195",
+    "current_location": null,
+    "title": "Standing Officer Holding a Boar's Spear",
+    "creation_date": "1586",
+    "creation_date_earliest": 1586,
+    "creation_date_latest": 1586,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "Netherlands, Haarlem, 16th century"
+    ],
+    "technique": "Pen and brown ink, brush and brown wash, red chalk with traces of white opaque watercolor over black chalk, on paper; traces of transfer",
+    "support_materials": [
+      {
+        "description": "beige(1) laid paper, perimeter mounted to cream(3) laid paper",
+        "watermarks": []
+      }
+    ],
+    "department": "Drawings",
+    "collection": "DR - Dutch",
+    "type": "Drawing",
+    "measurements": "Sheet: 20.6 x 15.6 cm (8 1/8 x 6 1/8 in.)",
+    "dimensions": {
+      "sheet": {
+        "height": 0.206,
+        "height_inch": 8,
+        "height_inch_fraction": 0.125,
+        "width": 0.156,
+        "width_inch": 6,
+        "width_inch_fraction": 0.125
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "signed, lower center, in brown ink: [artist's monogram, retouched: HG]; verso of secondary support, upper right in graphite(?): £65; upper left, in graphite: 207420; upper left, in graphite: 35[circled]; center, in graphite: Exh. / Boymans Mus. Rotterdam / Hendrick Goltzius als Tekenaar cat 81; lower right, in graphite: [illegible] / 10; lower left, in graphite: 3\r\n",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 189312,
+          "title": "Mannerism: Italian, French, and Netherlandish Prints, 1520-1620",
+          "description": "<i>Mannerism: Italian, French, and Netherlandish Prints, 1520-1620</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 3-October 26, 1997).",
+          "opening_date": "1997-08-03T00:00:00"
+        },
+        {
+          "id": 192019,
+          "title": "Master Drawings from the Cleveland Museum of Art",
+          "description": "<i>Master Drawings from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 27-October 17, 2000); The Morgan Library & Museum, New York, NY (May 23-August 19, 2001); Museum of Fine Arts, Houston, Houston, TX (October 14, 2001-January 6, 2002).",
+          "opening_date": "2000-08-27T00:00:00"
+        },
+        {
+          "id": 440585,
+          "title": "Tales of the City: Drawing in the Netherlands from Bosch to Bruegel",
+          "description": "<i>Tales of the City: Drawing in the Netherlands from Bosch to Bruegel</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (co-organizer) (October 9, 2022-January 8, 2023).",
+          "opening_date": "2022-10-09T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>Hendrick Goltzius als Tekenaar. </em>Museum Boijmans Van Beuningen, Rotterdam (May 23 - July 13 1958); Teylers Museum, Haarlem (July 19 - August 31 1958).",
+          "opening_date": "1958-07-13T00:00:00"
+        },
+        {
+          "description": "<em>Loan Exhibition of Drawings by Old Masters from the Collection of Dr. and Mrs. Francis Springell. </em>Colnaghi, London (October 15 - November 11 1959).",
+          "opening_date": "1959-11-11T00:00:00"
+        },
+        {
+          "description": "<em>Between Renaissance and Baroque. </em>City Art Gallery, Manchester (March 10 - April 6 1965).",
+          "opening_date": "1965-04-06T00:00:00"
+        },
+        {
+          "description": "<em>Old Master Drawings from the Collections of Dr. and Mrs. Francis Springell. </em>National Gallery of Scotland, Edinburgh (July to September 1965).",
+          "opening_date": "1965-07-01T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "G. Braamkamp, Amsterdam;",
+        "citations": [],
+        "footnotes": [],
+        "date": "?-1768",
+        "sortorder": null
+      },
+      {
+        "description": "his sale, P. Yver, Amsterdam, 29 February 1768, no. 265.",
+        "citations": [],
+        "footnotes": [],
+        "date": "1768",
+        "sortorder": 2
+      },
+      {
+        "description": "Van Der Hoog, Amsterdam.",
+        "citations": [],
+        "footnotes": [],
+        "date": "ca. 1768-ca. 1780",
+        "sortorder": 4
+      },
+      {
+        "description": "his sale, Amsterdam,10 April 1780, no. 128",
+        "citations": [],
+        "footnotes": [],
+        "date": "1780",
+        "sortorder": 5
+      },
+      {
+        "description": "Sold, P. Yver, Amsterdam, 30 October 1780, no. 3.",
+        "citations": [],
+        "footnotes": [],
+        "date": "1780",
+        "sortorder": 7
+      },
+      {
+        "description": "Juda van Benjamin Senior, Amsterdam",
+        "citations": [],
+        "footnotes": [],
+        "date": "?-1782",
+        "sortorder": 8
+      },
+      {
+        "description": "his sale, Jan Willem Smit, Amsterdam, 4 November 1782, no. 27",
+        "citations": [],
+        "footnotes": [],
+        "date": "1782",
+        "sortorder": 9
+      },
+      {
+        "description": "John 2nd Lord Northwick (1770-1859), London",
+        "citations": [],
+        "footnotes": [],
+        "date": "?-1859",
+        "sortorder": 10
+      },
+      {
+        "description": "his sale, \"remaining portion of\" his collection, Sotheby, Wilkinson & Hodge, London, 5 July 1921, no. 79",
+        "citations": [],
+        "footnotes": [],
+        "date": "1921",
+        "sortorder": 11
+      },
+      {
+        "description": "Sir Robert Witt (1872-1952), London (Lugt 2228b)",
+        "citations": [],
+        "footnotes": [],
+        "date": "ca. 1920s-ca. 1952",
+        "sortorder": 12
+      },
+      {
+        "description": "Dr. and Mrs. Frances Springell (1898-1974), Portinscale, Cumberland (Lugt 1049a)",
+        "citations": [],
+        "footnotes": [],
+        "date": "by 1959-1974",
+        "sortorder": 13
+      },
+      {
+        "description": "sold Sotheby Mak van Waay B.V., Amsterdam, 3 May 1976, lot 93",
+        "citations": [],
+        "footnotes": [],
+        "date": "1976",
+        "sortorder": 14
+      },
+      {
+        "description": "with Hazlitt, Gooden & Fox Ltd., London",
+        "citations": [],
+        "footnotes": [],
+        "date": "1994",
+        "sortorder": 15
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": "1994",
+        "sortorder": 16
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "This military officer brandishes a type of spear used for boar hunting, in which the two lugs on the blade were meant to keep the animal from pushing its way up the spear to attack the hunter.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "This sheet is the only known preparatory drawing for an important group of engravings depicting military figures designed by Hendrick Goltzius between 1582 and 1600. Here Goltzius depicted a military officer with a confident stance and direct gaze as he staunchly holds a spear in his right hand and carries his sword on his hip. Details such as the fluttering scarf and the feather-trimmed hat enliven the image. The background portrays the deeds of the protagonist, including a scene with troops on the right, and two other officers, perhaps shown training with spears, on the left. Such imagery usually promoted militaristic values such as bravery in the period, as the Netherlands underwent continuous warfare with Spain. Goltzius's technique includes fine pen strokes and delicate brown washes combined with red chalk additions on the face and hands, which add a degree of naturalism and finish to the drawing.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q79973448"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1994.195-standing-officer-hol"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Museum Boymans-Van Beuningen. <em>H. Goltzius als tekenaar.</em> Teylers Museum: Haarlem, 1958.",
+        "page_number": "Mentioned and Reproduced: p. 38 , cat. no. 81",
+        "url": null
+      },
+      {
+        "citation": "Museum Boymans-Van Beuningen. H. Goltzius als tekenaar. [Tentoonstelling] van 23 mei tot 13 juli, Museum Boymans, Rotterdam, van 19 juli tot 31 augustus. Teylers Museum: Haarlem, 1958.",
+        "page_number": "cat. 81, p. 27, 38",
+        "url": null
+      },
+      {
+        "citation": "P. &amp; D. Colnaghi &amp; Co. L<em>oan Exhibition of Drawings by Old Masters from the Collection of Dr. &amp; Mrs. Francis Springell. </em>London: Colnaghi, 1959.",
+        "page_number": "Mentioned and Reproduced: no. 35",
+        "url": null
+      },
+      {
+        "citation": "Reznicek, Emil Karel Josef. Die Zeichnungen von Hendrick Goltzius. Utrecht: Haentjens Dekker &amp; Gumbert, 1961.",
+        "page_number": "no. K337, p. 392, fig. no. 68",
+        "url": null
+      },
+      {
+        "citation": "Manchester City Art Gallery. <em>Between Renaissance and Baroque; European Art, 1520-1600.</em> 1965.",
+        "page_number": "Mentioned and Reproduced: no. 35",
+        "url": null
+      },
+      {
+        "citation": "Andrews, Keith.<em> Old Master Drawings from the Collection of Dr and Mrs Francis Springell.</em> Edinburgh. National Gallery of Scotland. Edinburgh: National Gallery of Scotland, 1965.",
+        "page_number": "Mentioned and Reproduced: p. 12, no. 22",
+        "url": null
+      },
+      {
+        "citation": "Goltzius, Hendrik, and Walter L. Strauss. Hendrik Goltzius, 1558-1617: The Complete Engravings and Woodcuts. New York: Abaris Books, 1977.",
+        "page_number": "under no. 252",
+        "url": null
+      },
+      {
+        "citation": "Goltzius, Hendrick, and Walter L. Strauss. Hendrik Goltzius, 1558-1617: The Complete Engravings and Woodcuts. New York, NY: Abaris Books, 1977.",
+        "page_number": "under no. 252, p. 434",
+        "url": null
+      },
+      {
+        "citation": "Royalton-Kisch, Martin, \"Dirck Barendsz. and Hendrick Goltzius,\" <em>Bulletin van het Rijksmuseum</em>, 1989, V 37, n 1 (1989): 14-26. References on p. 21; and fig 11, p. 24.",
+        "page_number": "",
+        "url": ""
+      },
+      {
+        "citation": "Filedt Kok, Jan Piet, \"Proefdrukken uit Goltzius' atelier omstreeks 1587,\" Bulletin van he Rijksmuseum 39/4 (1991): pp. 363-74.",
+        "page_number": "p. 368",
+        "url": null
+      },
+      {
+        "citation": "Reznicek, Emil Karel Josef, \"Drawings by Hendrick Goltzius, Thirty Years Later: Supplement to the 1961 <em>catalogue raisonné</em>,\" Master Drawings XXXI/3 (Autumn 1993): pp. 215-278.<em><br></em>",
+        "page_number": "part III, no. A68, p. 276",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art, “New Acquisitions Enter the Cleveland Museum of Art’s Permanent Collection,” February 14, 1995, Cleveland Museum of Art Archives.",
+        "page_number": null,
+        "url": "https://archive.org/details/cmapr3939/page/n1"
+      },
+      {
+        "citation": "Dunbar, Burton L., and Edward J. Olszewski. Drawings in Midwestern Collections: A Corpus. Columbia: University of Missouri Press, 1996.",
+        "page_number": "cat. 23, pp. 39-40",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art, Diane DeGrazia, and Carter E. Foster.<em> Master Drawings from the Cleveland Museum of Art.</em> Cleveland, OH: Cleveland Museum of Art in association with Rizzoli International Publications, New York, 2000.",
+        "page_number": "Mentioned: cat. no. 69, p. 11, pp.170-171; p.293; Reproduced: p. 171",
+        "url": null
+      },
+      {
+        "citation": "Peters, Emily J., Laura Ritter, William Griswold, Klaus Albrecht Schröder, and Koenraad Jonckheere. Tales of the City: Drawing in the Netherlands from Bosch to Bruegel. Cleveland, OH : Cleveland Museum of Art, 2022.",
+        "page_number": "Mentioned and reproduced: pp. 194-195, no. 54",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1994.195",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1994.195/1994.195_web.jpg",
+        "width": "672",
+        "height": "893",
+        "filesize": "472482",
+        "filename": "1994.195_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1994.195/1994.195_print.jpg",
+        "width": "2560",
+        "height": "3400",
+        "filesize": "8356371",
+        "filename": "1994.195_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1994.195/1994.195_full.tif",
+        "width": "4437",
+        "height": "5891",
+        "filesize": "78444172",
+        "filename": "1994.195_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1994.195/1994.195_alt0_web.jpg",
+          "width": "672",
+          "height": "893",
+          "filesize": "519154"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1994.195/1994.195_alt0_print.jpg",
+          "width": "1536",
+          "height": "2042",
+          "filesize": "2727882"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1994.195/1994.195_alt0_full.tif",
+          "width": "1536",
+          "height": "2042",
+          "filesize": "9412988"
+        },
+        "annotation": ""
+      }
+    ],
+    "creditline": "Leonard C. Hanna Jr. Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 157331,
+    "creators": [
+      {
+        "id": 68231,
+        "description": "Hendrick Goltzius (Dutch, 1558–1617)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1558",
+        "death_year": "1617",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1994-12-06T00:00:00",
+    "sortable_date": 1586,
+    "date_added_to_oa": null,
+    "date_text": "1586",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": true,
+    "impression": null,
+    "alternate_titles": [
+      "Standing Officer",
+      "Standing Officer Holding a Halberd"
+    ],
+    "is_highlight": true,
+    "updated_at": "2026-10-09 11:23:45.820000"
+  }
+}

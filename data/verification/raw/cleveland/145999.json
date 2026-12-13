@@ -1,0 +1,457 @@
+{
+  "data": {
+    "id": 145999,
+    "accession_number": "1971.2",
+    "share_license_status": "CC0",
+    "tombstone": "Portrait of George Pitt, First Baron Rivers, 1769. Thomas Gainsborough (British, 1727–1788). Oil on canvas; framed: 261 x 181 x 9 cm (102 3/4 x 71 1/4 x 3 9/16 in.); unframed: 234.3 x 154.3 cm (92 1/4 x 60 3/4 in.). The Cleveland Museum of Art, Gift of the John Huntington Art and Polytechnic Trust, 1971.2",
+    "current_location": "203A British Painting and Decorative Arts",
+    "title": "Portrait of George Pitt, First Baron Rivers",
+    "creation_date": "1769",
+    "creation_date_earliest": 1769,
+    "creation_date_latest": 1769,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "England, 18th century"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "European Painting and Sculpture",
+    "collection": "P - British before 1800",
+    "type": "Painting",
+    "measurements": "Framed: 261 x 181 x 9 cm (102 3/4 x 71 1/4 x 3 9/16 in.); Unframed: 234.3 x 154.3 cm (92 1/4 x 60 3/4 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 2.61,
+        "height_inch": 102,
+        "height_inch_fraction": 0.75,
+        "width": 1.81,
+        "width_inch": 71,
+        "width_inch_fraction": 0.25,
+        "depth": 0.09,
+        "depth_inch": 3,
+        "depth_inch_fraction": 0.5625
+      },
+      "unframed": {
+        "height": 2.343,
+        "height_inch": 92,
+        "height_inch_fraction": 0.25,
+        "width": 1.543,
+        "width_inch": 60,
+        "width_inch_fraction": 0.75
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 301427,
+          "title": "Year in Review: 1971",
+          "description": "<i>Year in Review: 1971</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 28, 1971-February 6, 1972).",
+          "opening_date": "1971-12-28T05:00:00"
+        },
+        {
+          "id": 228295,
+          "title": "Vittorio Alfieri: Aristocratico Ribelle (1749-1803)",
+          "description": "<i>Vittorio Alfieri: Aristocratico Ribelle (1749-1803)</i>. Turin State Archives, Torino, Italy (October 8, 2003-January 12, 2004).",
+          "opening_date": "2003-10-08T00:00:00"
+        },
+        {
+          "id": 181714,
+          "title": "CMA @ Oberlin (second rotation)",
+          "description": "<i>CMA @ Oberlin (second rotation)</i>. Allen Memorial Art Museum, Oberlin, OH (April 3-June 5, 2006).",
+          "opening_date": "2006-04-03T00:00:00"
+        },
+        {
+          "id": 306699,
+          "title": "British Gallery Reinstallation  (June 2020)",
+          "description": "<i>British Gallery Reinstallation  (June 2020)</i>. The Cleveland Museum of Art (organizer).",
+          "opening_date": "2020-06-30T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "Royal Academy, London, United Kingdom (1769).",
+          "opening_date": null
+        },
+        {
+          "description": "<em>Works by Old Masters (Winter Exhibition)</em>.Royal Academy, London, United Kingdom (1881).",
+          "opening_date": null
+        },
+        {
+          "description": "<em>The First Hundred Years of the Royal Academy (Winter Exhibition) </em>Royal Academy, London, United Kingdom (1951-1952).",
+          "opening_date": "1951-01-01T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "George Pitt, First Lord Rivers [1721-1803], Stratfield Saye House, Hampshire, by descent to his grandson, William Horace Pitt-Rivers, 3rd Lord Rivers",
+        "citations": [],
+        "footnotes": [],
+        "date": "1769-1803",
+        "sortorder": 1
+      },
+      {
+        "description": "William Horace Pitt-Rivers, 3rd Lord Rivers [1777-1831], Rushmore, Dorset, by descent to Horace, 6th Lord Rivers",
+        "citations": [],
+        "footnotes": [],
+        "date": "1803-1831",
+        "sortorder": 2
+      },
+      {
+        "description": "Horace, 6th Lord Rivers [1814-1880], by descent to his cousin, Augustus Henry Lane Fox Pitt",
+        "citations": [],
+        "footnotes": [],
+        "date": "1831-1880",
+        "sortorder": 3
+      },
+      {
+        "description": "Augustus Henry Lane Fox Pitt [1827-1900], by descent to his grandson George Henry Lane-Fox-Pitt-Rivers",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->Augustus Henry Lane Fox Pitt was the second son of Marcia Lucy [died 1822], the youngest sister of George, 2nd Lord Rivers.</div>"
+        ],
+        "date": "1880-1900",
+        "sortorder": 4
+      },
+      {
+        "description": "George Henry Lane-Fox-Pitt-Rivers [1890-1966], Hinton St. Mary, Dorset, passed to his common-law wife Stella",
+        "citations": [],
+        "footnotes": [],
+        "date": "1900-1966",
+        "sortorder": 6
+      },
+      {
+        "description": "Stella Pitt-Rivers, sold to E.V. Thaw",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->Stella was the common-law wife of George Henry Lane-Fox-Pitt-Rivers, and later married M. Robert Maumen</div>"
+        ],
+        "date": "1966-1970",
+        "sortorder": 7
+      },
+      {
+        "description": "(E. V. Thaw, New York, sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": [],
+        "date": "1970-1971",
+        "sortorder": 8
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "1971-",
+        "sortorder": 9
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Gainsborough was famous for his portraits, but he especially loved painting landscapes.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Although George Pitt reputedly led a life of debauchery and was a cruel husband, Thomas Gainsborough’s portrait endows him with an aura of dignity and refinement. This work was painted between Pitt’s appointments as ambassador to Turin, Italy, and Madrid, Spain, but he is very much the English gentleman at home on his country estate. Gainsborough balances the deep scarlet and green facing of Pitt’s military uniform with the cool, woodland landscape painted with wide, liquid brushstrokes of mauves, grays, and silvers.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60471879"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1971.2-portrait-of-george-p"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Belsey, Hugh. <em>Thomas Gainsborough: The Portraits, Fancy Pictures and Copies After Old Masters. </em>New Haven, CT. Yale University Press, 2019. p. 712-714.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Brock-Arnold, George M. <em>Gainsborough</em>. London, United Kingdom: S. Low, Marston, Searle, &amp; Rivington, 1889.",
+        "page_number": "p. 31",
+        "url": null
+      },
+      {
+        "citation": "Monkhouse, Cosmo. \"Thomas Gainsborough.\" In <em>Dictionary of National Biography</em>. Leslie Stephen, ed., 361-367. New York: Macmillan, 1885.",
+        "page_number": "Mentioned: Vol. XX, P. 363",
+        "url": null
+      },
+      {
+        "citation": "Armstrong, Walter. <em>Gainsborough and His Place in English Art</em>. New York, NY: C. Scribner's Sons, 1898.",
+        "page_number": "Reproduced: p. 110-111, vol. I; Mentioned: p. 117, 201, vol. II",
+        "url": null
+      },
+      {
+        "citation": "Gower, Ronald Sutherland, Lord. <em>Thomas Gainsborough. [with Illustrations.]</em>. London: George Bell &amp; Sons, 1903.",
+        "page_number": "Mentioned: P. 53",
+        "url": "https://hdl.handle.net/2027/coo1.ark:/13960/t2k651k8g"
+      },
+      {
+        "citation": "Armstrong, Walter. <em>Gainsborough and His Place in English Art: With 48 Plates.</em> London: Heinemann, 1904.",
+        "page_number": "Mentioned: P. 116, 147, 155, 277",
+        "url": "https://hdl.handle.net/2027/gri.ark:/13960/t0xq0fr90"
+      },
+      {
+        "citation": "Graves, Algernon. <em>The Royal Academy of Arts; A Complete Dictionary of Contributors and Their Work from Its Foundation in 1769 to 1904</em>. London, United Kingdom: H. Graves and Co, 1905.",
+        "page_number": "Reproduced: p. 191, vol III",
+        "url": null
+      },
+      {
+        "citation": "Boulton, William Biggs. <em>Thomas Gainsborough: His Life, Work, Friends, and Sitters ... With Forty Illustrations</em>. Methuen &amp; Co: London, 1905.",
+        "page_number": "Mentioned: P. 165",
+        "url": "https://hdl.handle.net/2027/gri.ark:/13960/t98666g77"
+      },
+      {
+        "citation": "Menpes, Mortimer, and James Greig. <em>Gainsborough</em>. London, United Kingdom: A. and C. Black, 1909.",
+        "page_number": "Reproduced: p. 79-80",
+        "url": null
+      },
+      {
+        "citation": "Graves, Algernon. <em>Century of Loan Exhibitions 1813-1912</em>. London, United Kingdom: Graves, 1913.",
+        "page_number": "Reproduced: p. 384, vol. I",
+        "url": null
+      },
+      {
+        "citation": "Whitley, William T. <em>Artists and Their Friends in England, 1700-1799</em>. London, United Kingdom &amp; Boston, MA: Medici Society, 1928.",
+        "page_number": "Reproduced: p. 378",
+        "url": null
+      },
+      {
+        "citation": "Waterhouse, Ellis K. \"Preliminary Check List of Portraits by Thomas Gainsborough.\" <em>The Walpole Society</em>, XXXIII (1948-50).",
+        "page_number": "Reproduced: P. 91",
+        "url": null
+      },
+      {
+        "citation": "Waterhouse, E. K. \"The Exhibition 'The First Hundred Years of The Royal Academy'.\" <em>The Burlington Magazine</em> 94, no. 587 (1952): 48-54.",
+        "page_number": "Mentioned and reproduced: P. 51, fig. 17",
+        "url": "http://www.jstor.org/stable/870794"
+      },
+      {
+        "citation": "Waterhouse, Ellis Kirkham. <em>Gainsborough</em>. London], United Kingdom: E. Hulton, 1958.",
+        "page_number": "Reproduced: p. 21, no. 577, pl. 110",
+        "url": null
+      },
+      {
+        "citation": "Talbot, William S. \"Thomas Gainsborough, George Pitt, First Lord Rivers.\"<br>The Bulletin of The Cleveland Museum of Art LVIII no. 11 (November, 1971): 258-268.",
+        "page_number": "Reproduced: cover, p. 257, and details; fig. 1,7,8",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art, “Recent Acquisition Press Release,” May 12, 1971, Cleveland Museum of Art Archives.",
+        "page_number": null,
+        "url": "https://archive.org/details/cmapr1895"
+      },
+      {
+        "citation": "Waterhouse, Ellis. “Bath and Gainsborough.” <em>Apollo: The International Magazine of Art &amp; Antiques</em> 98 (November 1973): 360–65.",
+        "page_number": "Mentioned: P. 365; reproduced: P. 363, fig. II",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 193",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n213"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Catalogue of Paintings, Part 3: European Paintings of the 16th, 17th, and 18th Centuries</em>. Cleveland, OH: The Cleveland Museum of Art, 1982.",
+        "page_number": "Mentioned: p. 189-191; Reproduced: p. 190",
+        "url": null
+      },
+      {
+        "citation": "Fliegel, Stephen N. <em>Arms and Armor: The Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art, 1998.",
+        "page_number": "Reproduced: p. 124",
+        "url": null
+      },
+      {
+        "citation": "Sloman, Susan. <em>Gainsborough in Bath</em>. New Haven, CT: Yale University Press, 2002.",
+        "page_number": "Reproduced: p. 49, fig. 58",
+        "url": null
+      },
+      {
+        "citation": "Maggio Serra, Rosanna. <em>Vittorio Alfieri: aristocratico ribelle (1749-1803) : [Torino, Archivio di Stato, 5 ottobre 2003-11 gennaio 2004]</em>. Milano, Italy: Electa, 2003.",
+        "page_number": "Reproduced: p. 134",
+        "url": null
+      },
+      {
+        "citation": "Wiles, Stephanie, \"British Invasion\", Cleveland Museum of Art. <em>Cleveland Art: The Cleveland Museum of Art Members Magazine</em>. Vol. 46 no. 04, April 2006",
+        "page_number": "Mentioned & reproduced: p. 8-9",
+        "url": "https://archive.org/details/CMAMM2006-04/page/8"
+      },
+      {
+        "citation": "Fliegel, Stephen N. <em>Arms &amp; Armor: The Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art, 2007.",
+        "page_number": "Reproduced: p. 142",
+        "url": null
+      },
+      {
+        "citation": "Hamilton, James. <em>Gainsborough: A Portrait.</em> London: Weidenfeld &amp; Nicolson, 2017.",
+        "page_number": "Mentioned: p. 245",
+        "url": null
+      },
+      {
+        "citation": "Belsey, Hugh. <em>Thomas Gainsborough: The Portraits, Fancy Pictures and Copies After Old Masters.</em> New Haven : Published for the Paul mellon Centre for Studies in British Art by Yale University Press, 2019.",
+        "page_number": "Reproduced and mentioned: pp. 1, 4, 12, 278, 548, 712-714, cat. 770",
+        "url": null
+      }
+    ],
+    "url": "https://clevelandart.org/art/1971.2",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1971.2/1971.2_web.jpg",
+        "width": "591",
+        "height": "900",
+        "filesize": "232942",
+        "filename": "1971.2_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1971.2/1971.2_print.jpg",
+        "width": "2234",
+        "height": "3400",
+        "filesize": "2065976",
+        "filename": "1971.2_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1971.2/1971.2_full.tif",
+        "width": "9068",
+        "height": "13800",
+        "filesize": "375441880",
+        "filename": "1971.2_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.2/1971.2_alt0_web.jpg",
+          "width": "599",
+          "height": "900",
+          "filesize": "227265"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.2/1971.2_alt0_print.jpg",
+          "width": "2264",
+          "height": "3400",
+          "filesize": "2706928"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.2/1971.2_alt0_full.tif",
+          "width": "9376",
+          "height": "14083",
+          "filesize": "396152500"
+        },
+        "date_created": "2020-02-27T10:06:00",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.2/1971.2_alt1_web.jpg",
+          "width": "589",
+          "height": "893",
+          "filesize": "343929"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.2/1971.2_alt1_print.jpg",
+          "width": "2244",
+          "height": "3400",
+          "filesize": "5174254"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.2/1971.2_alt1_full.tif",
+          "width": "3642",
+          "height": "5519",
+          "filesize": "60334536"
+        },
+        "date_created": "2009-05-18T19:32:37",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.2/1971.2_alt2_web.jpg",
+          "width": "638",
+          "height": "893",
+          "filesize": "420527"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.2/1971.2_alt2_print.jpg",
+          "width": "2430",
+          "height": "3400",
+          "filesize": "6022305"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.2/1971.2_alt2_full.tif",
+          "width": "4614",
+          "height": "6456",
+          "filesize": "89398052"
+        },
+        "date_created": "2009-05-18T19:31:42",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.2/1971.2_alt3_web.jpg",
+          "width": "584",
+          "height": "893",
+          "filesize": "349972"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.2/1971.2_alt3_print.jpg",
+          "width": "2224",
+          "height": "3400",
+          "filesize": "4811393"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.2/1971.2_alt3_full.tif",
+          "width": "3271",
+          "height": "5000",
+          "filesize": "49088688"
+        },
+        "annotation": ""
+      }
+    ],
+    "creditline": "Gift of the John Huntington Art and Polytechnic Trust",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "Paul J. and Edith Ingalls Vignos Gallery",
+    "athena_id": 145999,
+    "creators": [
+      {
+        "id": 1313,
+        "description": "Thomas Gainsborough (British, 1727–1788)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1727",
+        "death_year": "1788",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1971-02-23T00:00:00",
+    "sortable_date": 1769,
+    "date_added_to_oa": null,
+    "date_text": "1769",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "George Pitt, First Lord Rivers"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-08-03 14:18:23.805000"
+  }
+}

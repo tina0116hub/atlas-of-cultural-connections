@@ -1,0 +1,738 @@
+{
+  "data": {
+    "id": 165154,
+    "accession_number": "2007.155",
+    "share_license_status": "CC0",
+    "tombstone": "Brahma-Shiva, 900s. South India, Tamil Nadu, Chola dynasty, late 10th - early 11th century. Granite; overall: 162.6 x 48 cm (64 x 18 7/8 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, this work was accepted in honor of Stanislaw Czuma in recognition of his long service to the CMA, 2007.155",
+    "current_location": "244 Indian and Southeast Asian",
+    "title": "Brahma-Shiva",
+    "creation_date": "900s",
+    "creation_date_earliest": 850,
+    "creation_date_latest": 1000,
+    "artists_tags": [],
+    "culture": [
+      "South India, Tamil Nadu, Chola dynasty, late 10th - early 11th century"
+    ],
+    "technique": "granite",
+    "support_materials": [],
+    "department": "Indian and Southeast Asian Art",
+    "collection": "Indian Art - Chola",
+    "type": "Sculpture",
+    "measurements": "Overall: 162.6 x 48 cm (64 x 18 7/8 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 1.626,
+        "height_inch": 64,
+        "height_inch_fraction": 0.0,
+        "depth": 0.48,
+        "depth_inch": 18,
+        "depth_inch_fraction": 0.875,
+        "length": 0.8,
+        "length_inch": 31,
+        "length_inch_fraction": 0.5
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 676976,
+          "title": "Reinstallation of “Krishna Lifting Mount Govardhan”",
+          "description": "<i>Reinstallation of “Krishna Lifting Mount Govardhan”</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 12, 2024-November 2, 2025).",
+          "opening_date": "2024-10-12T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>Exhibition of Hindu, Khmer, Chinese Sculptures and Early Chinese Bronzes</em>. Wildenstein Galleries, New York, NY (1927).",
+          "opening_date": "1927-01-01T05:00:00Z"
+        },
+        {
+          "description": "<em>Manifestations of Shiva</em>. Philadelphia Museum of Art, Philadelphia, PA; Kimbell Art Museum, Fort Worth, TX; Seattle Art Museum, Seattle, WA; Los Angeles County Museum of Art, Los Angeles, CA (1981–1982).",
+          "opening_date": "1981-01-01T05:00:00Z"
+        },
+        {
+          "description": "<em>Shiva and His Many Incarnations. </em>The Cleveland Museum of Art, Cleveland, OH (June 24, 2007-March 5, 2008).",
+          "opening_date": "2007-06-24T04:00:00Z"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "(C. T. Loo & Co., New York, NY, sold to Mrs. George A. [Lucie Matter] Forman [c. 1883–1952] for gift to the Albright Knox Art Gallery)",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->Lucie Matter (c. 1883–1952) married George Alfred Forman (1875–1923). Mr. Forman was the founder, president, and principal stockholder of \"Southwestern Petroleum Company.\" Later after his death, she married Harry Blanchard Spaulding (1881–1955).</div>"
+        ],
+        "date": "?–1927",
+        "sortorder": 1
+      },
+      {
+        "description": "Albright Knox Art Gallery, Buffalo, NY, deaccessioned and consigned to Sotheby's, New York for sale",
+        "citations": [],
+        "footnotes": null,
+        "date": "1927–2007",
+        "sortorder": 2
+      },
+      {
+        "description": "(Sotheby's, New York, NY, March 23, 2007 sale, Lot 27, sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": null,
+        "date": "March 23, 2007",
+        "sortorder": 3
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": "2007–",
+        "sortorder": 4
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "The back of the sculpture retains the original textured surface from a pointed chisel, suggesting it was in a niche or near a wall, protected from worshippers’ touches.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "In the Hindu pantheon Brahma is in charge of carrying out the work of creation. In this tour-de-force of South Indian temple sculpture, he is in a special regal aspect, with the only elements of his typical priestly appearance being the prayer beads and the matted dreadlocks piled on his head. <br><br>Four arms connote superhuman power, and four heads convey the idea that his creative activities spread in all four directions. His upper right hand enjoins freedom from fear, and the lower holds a lotus bud associated with birth and the process of creation. His lowered left hand is held in the gift-giving gesture, suggestive of the gift of creation he will bestow upon the world.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60757898"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-2007.155-brahma",
+        "https://archive.org/details/clevelandart-2007.155-brahma-shiva"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "O. C. Gangoly, “Some Images of Brahma of the Chola Period,” <em>Rupam</em>, Nos. 35-36, July-October 1928, pp. 29-30.",
+        "page_number": "Reproduced: fig. A",
+        "url": null
+      },
+      {
+        "citation": "Eastman, Alvan C. “A Brahma Image of the X-XI Century.” <em>Bulletin of the Detroit Institute of Arts of the City of Detroit</em>, vol. 10, no. 3, 1928, pp. 34–36",
+        "page_number": "Reproduced: cover; Mentioned: pp. 34–36",
+        "url": "https://www.jstor.org/stable/41501157"
+      },
+      {
+        "citation": "<em>Buffalo Fine Arts Academy Notes</em>. vol. 21, no. 1 (May 1930).",
+        "page_number": "Reproduced: p. 4",
+        "url": ""
+      },
+      {
+        "citation": "<em>Buffalo Fine Arts Academy Notes</em>. vol. 22, no. 1 (September 1930).",
+        "page_number": "Reproduced: p. 40",
+        "url": ""
+      },
+      {
+        "citation": "Ritchie, Andrew Carnduff ed. <em>Catalogue of the Paintings and Sculpture in the Permanent Collection</em>. [Buffalo]: Buffalo Fine Arts Academy, Albright Art Gallery, 1949.",
+        "page_number": "p. 154, no. 70",
+        "url": null
+      },
+      {
+        "citation": "Lippe, Aschwin. “Divine Images in Stone and Bronze,” <em>Metropolitan Museum Journal</em>, Vol. 4, 1971, pp. 29-79.",
+        "page_number": "Reproduced: figs. 10-11, p. 38",
+        "url": "https://www.jstor.org/stable/1512615"
+      },
+      {
+        "citation": "Nash, Steven A., Katy Kline, Charlotta Kotik, and Emese Wood. <em>Painting and Sculpture from Antiquity to 1942</em>. New York: Rizzoli International Publications in association with the Albright-Knox Art Gallery, Buffalo, New York,1979.",
+        "page_number": "pp. 90-91",
+        "url": null
+      },
+      {
+        "citation": "Kramrisch, Stella. <em>Manifestations of Shiva</em>. Philadelphia: Philadelphia Museum of Art, 1981.",
+        "page_number": "Mentioned and Reproduced: cat. no. 45, p. 54",
+        "url": null
+      },
+      {
+        "citation": "Sotheby's New York. <em>Indian &amp; Southeast Asian Art: Including Property of the Albright-Knox Art Gallery, Buffalo, New York</em>. March 23, 2007.",
+        "page_number": "Reproduced: Lot 27",
+        "url": null
+      },
+      {
+        "citation": "Failing, Patricia. \"The Hard Sell?,\" <em>ARTnews</em>, vol. 106 no. 6 (June 2007).",
+        "page_number": "p. 55",
+        "url": null
+      },
+      {
+        "citation": "<em>Cleveland Museum of Art Members Magazine</em> 47 (September 2007): 3-4.",
+        "page_number": "Reproduced: cover and pp. 3-4",
+        "url": "https://archive.org/details/CMAMM2007-07/page/2"
+      },
+      {
+        "citation": "Andrews, Isabel, John Mallet, and Samson Spanier. \"To Sell-Or Not to Sell\" <em>Apollo: The International Magazine for Collectors</em>, September 2007, Vol. 166, pp. 34-39.",
+        "page_number": "p. 38",
+        "url": null
+      },
+      {
+        "citation": "<em>Cleveland Museum of Art Members Magazine</em> 47 (October 2007): back cover.",
+        "page_number": "Reproduced: back cover",
+        "url": null
+      },
+      {
+        "citation": "“Art of Asia Acquired by North American Museums, 2006-2008.” <em>Archives of Asian Art</em>, vol. 58, 2008, pp. 137–185.",
+        "page_number": "Reproduced: p. 152, fig.9.",
+        "url": "www.jstor.org/stable/20542572"
+      },
+      {
+        "citation": "Franklin, David. “Recent Acquisitions (2005—11) at the Cleveland Museum of Art.” <em>The Burlington Magazine</em>, vol. 154, no. 1312, 2012, pp. 525–532.",
+        "page_number": "Reproduced: p. 527, fig. VI",
+        "url": "https://www.jstor.org/stable/23232806"
+      },
+      {
+        "citation": "Bidwell, Frederick E. and Leslie Cade. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. [Cleveland]: Cleveland Museum of Art; New York, NY: Scala Arts Publishers, 2014.",
+        "page_number": "Reproduced: pp. 206-207",
+        "url": null
+      },
+      {
+        "citation": "Olivier, Virginie. “Les « Brahmā-Śiva » de La Région de Tanjore: Un Syncrétisme Singulier Aux Origines Inexpliquées.” <em>Arts Asiatiques</em> 75 (2020): 5–26.",
+        "page_number": "Mentioned and Reproduced: p. 9, fig. 3",
+        "url": "https://www.jstor.org/stable/26996050"
+      }
+    ],
+    "url": "https://clevelandart.org/art/2007.155",
+    "images": {
+      "annotation": "2007 Photography, Remastered 2026",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_web.jpg",
+        "width": "701",
+        "height": "900",
+        "filesize": "193049",
+        "filename": "2007.155_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_print.jpg",
+        "width": "2647",
+        "height": "3400",
+        "filesize": "1512887",
+        "filename": "2007.155_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_full.tif",
+        "width": "7872",
+        "height": "10112",
+        "filesize": "238891668",
+        "filename": "2007.155_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt0_web.jpg",
+          "width": "669",
+          "height": "893",
+          "filesize": "174898"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt0_print.jpg",
+          "width": "2547",
+          "height": "3400",
+          "filesize": "2387214"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt0_full.tif",
+          "width": "3746",
+          "height": "5000",
+          "filesize": "56272340"
+        },
+        "date_created": "2007-05-30T18:29:52",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt1_web.jpg",
+          "width": "666",
+          "height": "893",
+          "filesize": "199808"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt1_print.jpg",
+          "width": "2536",
+          "height": "3400",
+          "filesize": "3022832"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt1_full.tif",
+          "width": "3729",
+          "height": "5000",
+          "filesize": "56150160"
+        },
+        "date_created": "2007-05-29T13:27:01",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt2_web.jpg",
+          "width": "666",
+          "height": "893",
+          "filesize": "201414"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt2_print.jpg",
+          "width": "2536",
+          "height": "3400",
+          "filesize": "2646228"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt2_full.tif",
+          "width": "3729",
+          "height": "5000",
+          "filesize": "55992280"
+        },
+        "date_created": "2007-05-29T13:28:08",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt3_web.jpg",
+          "width": "623",
+          "height": "893",
+          "filesize": "243967"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt3_print.jpg",
+          "width": "2373",
+          "height": "3400",
+          "filesize": "3315571"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt3_full.tif",
+          "width": "3490",
+          "height": "5000",
+          "filesize": "52405880"
+        },
+        "date_created": "2007-05-29T13:29:43",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt4_web.jpg",
+          "width": "670",
+          "height": "893",
+          "filesize": "364203"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt4_print.jpg",
+          "width": "2550",
+          "height": "3400",
+          "filesize": "5358644"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt4_full.tif",
+          "width": "4080",
+          "height": "5440",
+          "filesize": "66618992"
+        },
+        "date_created": "2007-05-21T15:48:23",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt5_web.jpg",
+          "width": "670",
+          "height": "893",
+          "filesize": "330652"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt5_print.jpg",
+          "width": "2550",
+          "height": "3400",
+          "filesize": "5167595"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt5_full.tif",
+          "width": "4080",
+          "height": "5440",
+          "filesize": "66618028"
+        },
+        "date_created": "2007-05-21T15:52:18",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt6_web.jpg",
+          "width": "670",
+          "height": "893",
+          "filesize": "332010"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt6_print.jpg",
+          "width": "2550",
+          "height": "3400",
+          "filesize": "4746731"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt6_full.tif",
+          "width": "3750",
+          "height": "5000",
+          "filesize": "56283032"
+        },
+        "date_created": "2007-05-21T15:57:37",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt7_web.jpg",
+          "width": "731",
+          "height": "893",
+          "filesize": "530496"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt7_print.jpg",
+          "width": "2785",
+          "height": "3400",
+          "filesize": "5901904"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt7_full.tif",
+          "width": "2936",
+          "height": "3584",
+          "filesize": "31603952"
+        },
+        "date_created": "2007-05-21T15:13:14",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt8_web.jpg",
+          "width": "1202",
+          "height": "893",
+          "filesize": "607058"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt8_print.jpg",
+          "width": "3400",
+          "height": "2527",
+          "filesize": "4259109"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt8_full.tif",
+          "width": "3770",
+          "height": "2802",
+          "filesize": "31723792"
+        },
+        "date_created": "2007-05-21T15:16:18",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt9_web.jpg",
+          "width": "464",
+          "height": "893",
+          "filesize": "306679"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt9_print.jpg",
+          "width": "1361",
+          "height": "2618",
+          "filesize": "2243809"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt9_full.tif",
+          "width": "1361",
+          "height": "2618",
+          "filesize": "10722248"
+        },
+        "date_created": "2007-05-21T15:19:36",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt10_web.jpg",
+          "width": "471",
+          "height": "893",
+          "filesize": "362336"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt10_print.jpg",
+          "width": "698",
+          "height": "1323",
+          "filesize": "807347"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt10_full.tif",
+          "width": "698",
+          "height": "1323",
+          "filesize": "2803792"
+        },
+        "date_created": "2007-05-21T15:20:20",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt11_web.jpg",
+          "width": "1081",
+          "height": "893",
+          "filesize": "679109"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt11_print.jpg",
+          "width": "1656",
+          "height": "1368",
+          "filesize": "1643001"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt11_full.tif",
+          "width": "1656",
+          "height": "1368",
+          "filesize": "6830584"
+        },
+        "date_created": "2007-05-21T15:22:13",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt12_web.jpg",
+          "width": "818",
+          "height": "893",
+          "filesize": "474464"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt12_print.jpg",
+          "width": "3113",
+          "height": "3400",
+          "filesize": "6730231"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt12_full.tif",
+          "width": "3682",
+          "height": "4022",
+          "filesize": "44461560"
+        },
+        "date_created": "2007-05-21T15:25:50",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt13_web.jpg",
+          "width": "1077",
+          "height": "893",
+          "filesize": "725324"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt13_print.jpg",
+          "width": "2320",
+          "height": "1924",
+          "filesize": "3432920"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt13_full.tif",
+          "width": "2320",
+          "height": "1924",
+          "filesize": "13425916"
+        },
+        "date_created": "2007-05-21T15:27:50",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt14_web.jpg",
+          "width": "802",
+          "height": "893",
+          "filesize": "557849"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt14_print.jpg",
+          "width": "2662",
+          "height": "2965",
+          "filesize": "5688920"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt14_full.tif",
+          "width": "2662",
+          "height": "2965",
+          "filesize": "23713768"
+        },
+        "date_created": "2007-05-21T15:30:41",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt15_web.jpg",
+          "width": "742",
+          "height": "893",
+          "filesize": "440322"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt15_print.jpg",
+          "width": "2292",
+          "height": "2758",
+          "filesize": "3542894"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt15_full.tif",
+          "width": "2292",
+          "height": "2758",
+          "filesize": "18998020"
+        },
+        "date_created": "2007-05-21T15:32:44",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt16_web.jpg",
+          "width": "1263",
+          "height": "818",
+          "filesize": "693941"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt16_print.jpg",
+          "width": "3400",
+          "height": "2201",
+          "filesize": "4169480"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt16_full.tif",
+          "width": "3667",
+          "height": "2374",
+          "filesize": "26150020"
+        },
+        "date_created": "2007-05-21T15:36:49",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt17_web.jpg",
+          "width": "1136",
+          "height": "893",
+          "filesize": "823645"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt17_print.jpg",
+          "width": "3105",
+          "height": "2440",
+          "filesize": "5860452"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt17_full.tif",
+          "width": "3105",
+          "height": "2440",
+          "filesize": "22763828"
+        },
+        "date_created": "2007-05-21T15:38:10",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt18_web.jpg",
+          "width": "1263",
+          "height": "851",
+          "filesize": "851737"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt18_print.jpg",
+          "width": "1442",
+          "height": "972",
+          "filesize": "1183696"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt18_full.tif",
+          "width": "1442",
+          "height": "972",
+          "filesize": "4239152"
+        },
+        "date_created": "2007-05-21T15:39:42",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt19_web.jpg",
+          "width": "1263",
+          "height": "688",
+          "filesize": "729565"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt19_print.jpg",
+          "width": "2658",
+          "height": "1447",
+          "filesize": "3271211"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt19_full.tif",
+          "width": "2658",
+          "height": "1447",
+          "filesize": "11572000"
+        },
+        "date_created": "2007-05-21T15:40:52",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt20_web.jpg",
+          "width": "585",
+          "height": "893",
+          "filesize": "481669"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt20_print.jpg",
+          "width": "2229",
+          "height": "3400",
+          "filesize": "6117485"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt20_full.tif",
+          "width": "2758",
+          "height": "4207",
+          "filesize": "34843820"
+        },
+        "date_created": "2007-05-21T15:43:00",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt21_web.jpg",
+          "width": "670",
+          "height": "893",
+          "filesize": "343619"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt21_print.jpg",
+          "width": "2550",
+          "height": "3400",
+          "filesize": "4634390"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.155/2007.155_alt21_full.tif",
+          "width": "3750",
+          "height": "5000",
+          "filesize": "56283276"
+        },
+        "date_created": "2007-05-21T15:50:52",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Leonard C. Hanna Jr. Fund, this work was accepted in honor of Stanislaw Czuma in recognition of his long service to the CMA",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "Nancy F. & Joseph P. Keithley Gallery",
+    "athena_id": 165154,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "2007-06-04T00:00:00",
+    "sortable_date": 850,
+    "date_added_to_oa": null,
+    "date_text": "900s",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Shiva as Brahma",
+      "Brahma"
+    ],
+    "is_highlight": true,
+    "updated_at": "2026-11-05 13:17:26.157000"
+  }
+}

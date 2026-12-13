@@ -1,0 +1,786 @@
+{
+  "data": {
+    "id": 135428,
+    "accession_number": "1958.425",
+    "share_license_status": "CC0",
+    "tombstone": "Hunting near Hartenfels Castle, 1540. Lucas Cranach the Elder (German, 1472–1553). Oil, originally on wood, transferred to masonite; framed: 133 x 185.5 x 7.3 cm (52 3/8 x 73 1/16 x 2 7/8 in.); unframed: 116.8 x 170.2 cm (46 x 67 in.). The Cleveland Museum of Art, John L. Severance Fund, 1958.425",
+    "current_location": "114 Late Northern Renaissance",
+    "title": "Hunting near Hartenfels Castle",
+    "creation_date": "1540",
+    "creation_date_earliest": 1540,
+    "creation_date_latest": 1540,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "Germany"
+    ],
+    "technique": "oil, originally on wood, transferred to masonite",
+    "support_materials": [],
+    "department": "European Painting and Sculpture",
+    "collection": "P - German before 1800",
+    "type": "Painting",
+    "measurements": "Framed: 133 x 185.5 x 7.3 cm (52 3/8 x 73 1/16 x 2 7/8 in.); Unframed: 116.8 x 170.2 cm (46 x 67 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 1.33,
+        "height_inch": 52,
+        "height_inch_fraction": 0.375,
+        "width": 1.855,
+        "width_inch": 73,
+        "width_inch_fraction": 0.0625,
+        "depth": 0.073,
+        "depth_inch": 2,
+        "depth_inch_fraction": 0.875
+      },
+      "unframed": {
+        "height": 1.168,
+        "height_inch": 46,
+        "height_inch_fraction": 0.0,
+        "width": 1.702,
+        "width_inch": 67,
+        "width_inch_fraction": 0.0
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "Signed lower right on boat with a winged serpent, and dated: 1540 [inventory number, lower right: 1577]",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 300779,
+          "title": "Juxtapositions",
+          "description": "<i>Juxtapositions</i>. The Cleveland Museum of Art, Cleveland, OH (September 11-October 10, 1965).",
+          "opening_date": "1965-09-11T04:00:00"
+        },
+        {
+          "id": 304550,
+          "title": "A Cleveland Bestiary",
+          "description": "<i>A Cleveland Bestiary</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 15-December 16, 1981).",
+          "opening_date": "1981-10-15T04:00:00"
+        },
+        {
+          "id": 304561,
+          "title": "Visions of Landscape: East and West",
+          "description": "<i>Visions of Landscape: East and West</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 17-March 21, 1982).",
+          "opening_date": "1982-02-17T05:00:00"
+        },
+        {
+          "id": 399430,
+          "title": "Lucas Cranach: Ein Maler-Unternehmer aus Franken",
+          "description": "<i>Lucas Cranach: Ein Maler-Unternehmer aus Franken</i>. Museum of Fine Arts, Leipzig (May 17-July 1, 1994); Fortress of Rosenberg Kronach (September 7-November 6, 1994).",
+          "opening_date": "1994-05-17T04:00:00"
+        },
+        {
+          "id": 218734,
+          "title": "Faith and Power:  Saxony in the Europe of the Reformation Era",
+          "description": "<i>Faith and Power:  Saxony in the Europe of the Reformation Era</i>. Hartenfels Castle, Torgau, Dresden, Germany (May 24-October 10, 2004).",
+          "opening_date": "2004-05-24T00:00:00"
+        },
+        {
+          "id": 180667,
+          "title": "Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art",
+          "description": "<i>Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art</i>. National Museum of Bavaria, Munich, Germany (May 10-September 16, 2007); J. Paul Getty Museum, Los Angeles, CA (October 30, 2007-January 20, 2008); Frist Art Museum, Nashville, TN (February 13-June 7, 2009).",
+          "opening_date": "2007-05-10T00:00:00"
+        },
+        {
+          "id": 193954,
+          "title": "Arms and Armor from Imperial Austria",
+          "description": "<i>Arms and Armor from Imperial Austria</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 24-June 1, 2008).",
+          "opening_date": "2008-02-24T00:00:00"
+        },
+        {
+          "id": 231753,
+          "title": "Lucas Cranach. L'altro rinascimento",
+          "description": "<i>Lucas Cranach. L'altro rinascimento</i>. Galleria Borghese, Rome, Italy (organizer) (October 13, 2010-March 3, 2011).",
+          "opening_date": "2010-10-13T00:00:00"
+        },
+        {
+          "id": 218729,
+          "title": "Luther and the Princes",
+          "description": "<i>Luther and the Princes</i>. Schloss Hartenfels, Torgau, Germany (May 15-November 1, 2015).",
+          "opening_date": "2015-05-15T00:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>Lucas Cranach d. A und Lucas Cranach d. J</em>. Staatliche Museen (duetsches Museum) Berlin, Germany (1937).",
+          "opening_date": "1937-01-01T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Royal Collection of Saxony, Schloss Hartenfels and Schloss Moritzburg, consigned to M.H. Drey",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->On October 4, 1543, Cranach was paid 123 florins, 10 groschen, and 8 pfennig for various works (Staatsarchiv, Weimar Reg. Bb. 4551, Bl. 24b (Schuchardt [1851] 162ff.), including a hunting picture presented to Duke Maurice of Saxony [1521-1553], presumably the Cleveland painting.&nbsp; Cranach had been appointed court painter to the Electors of Saxony in 1505 by Frederick the Wise. &nbsp; A House of Saxony inventory number (1577) is inscribed in the lower right corner of the painting.&nbsp; The painting remained at Schloss Hartenfels, Torgau for generations, and with the Dukes of Saxony at Schloss Moritzburg until the 1950s. &nbsp;</div>"
+        ],
+        "date": "1540-1950s",
+        "sortorder": 1
+      },
+      {
+        "description": "(M.H. Drey, London, sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": [],
+        "date": "Until 1958",
+        "sortorder": 2
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, Ohio",
+        "citations": [],
+        "footnotes": [],
+        "date": "1958-",
+        "sortorder": 3
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Humans, dogs, and deer make up most of the creatures in this busy scene—but not all of them! Look closely at the background to spot a bear and three boars.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "The Protestant rulers of Saxony commissioned this animated hunt scene, set near their residence seen in the background, Hartenfels Castle (in eastern Germany). John Frederick the Magnanimous, in the bottom left corner, wears dark green hunting attire; he spans his crossbow and waits for his courtiers and dogs to chase a stag across the river. His wife, the Electress Sibylle, stands at right, poised to take the first ceremonial shot. The prince electors of Saxony were passionate practitioners of hunting with dogs—elaborate, highly rehearsed occasions, coordinated by the use of signals from hunting horns. Cranach dated this work and his signature is the winged snake at lower right. 1577 in the right corner is an inventory number.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60465134"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1958.425-hunting-near-hartenf"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Margaret H. Drey, letter to Henry Sayles Francis, April 9, 1959, in CMA curatorial file.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Margaret H. Drey, letter to Henry Sayles Francis, March 18, 1959, in CMA curatorial file.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Margaret H. Drey, letter to Henry Sayles Francis, March 18, 1959, in CMA curatorial file.<br><br><ul><li><br></li></ul>",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Margaret H. Drey, letter to Henry Sayles Francis, April 9, 1959, in CMA curatorial file.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "<em>Cranach-Ausstellung: Lucas Cranach d. Ä., und Lucas Cranach d. J., Gemälde, Zeichnungen, Graphik, april-juni 1937 im Deutschen Museum Berlin</em>. Berlin: Staatliche Museen, 1937.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Schade, Werner, Lucas Cranach, Lucas Cranach, and Hans Cranach. <em>Cranach, a Family of Master Painters</em>. New York: Putnam, 1980.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Schuchardt, Christian. <em>Lucas Cranach des Aeltern leben und werke</em>. Leipzig: F.A. Brockhaus, 1851.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Flechsig, Eduard. <em>Cranachstudien</em>. Leipzig, Germany: K.W. Hiersemann, 1900.",
+        "page_number": "Reproduced: p. 275; Mentioned: p. 288",
+        "url": null
+      },
+      {
+        "citation": "Friedländer, Max J., and Jakob Rosenberg. <em>Die Gemälde von Lucas Cranach</em>. Berlin, Germany: Deutscher Verein für Kunstwissenschaft, 1932.",
+        "page_number": "Reproduced: no. 331a, p. 91",
+        "url": null
+      },
+      {
+        "citation": "Lilienfein, Heinrich. <em>Lukas Cranach und seine Zeit</em>. Bielefeld, Germany: Velhagen &amp; Klasing, 1944.",
+        "page_number": "Reproduced: p. 86",
+        "url": null
+      },
+      {
+        "citation": "Kunsthistorisches Museum Wien, Vinzenz Oberhammer, Friderike Klauner, and Günther Heinz. <em>Katalog der Gemäldegalerie</em>. Wien, Austria: Kunsthistorisches Museum, 1958.",
+        "page_number": "Reproduced: p. 39, no. 117",
+        "url": null
+      },
+      {
+        "citation": "Francis, Henry. \"The Stag Hunt.\" <em>The Bulletin of the Cleveland Museum of Art </em>46, no. 9 (November 1959): 198-205.",
+        "page_number": "Mentioned: p. 200; Reproduced: p. 198-9, 202-3",
+        "url": "https://www.jstor.org/stable/25142361"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 108",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n132"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 108",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n132"
+      },
+      {
+        "citation": "Schütz, Karl. <em>Lucas Cranach der Ältere und seine Werkstatt. Jubiläumsausstellung museumseigener Werke, 1472-1972</em>. Wien, Austria: Kunsthist. Museum, 1972.",
+        "page_number": "Reproduced: p. 32",
+        "url": null
+      },
+      {
+        "citation": "Museo del Prado. <em>Museo del Prado: catálogo de las pinturas</em>. Madrid, Spain: El Museo, 1972.",
+        "page_number": "Reproduced: 0. 165, no. 2175",
+        "url": null
+      },
+      {
+        "citation": "Lurie, Ann T. <em>The Cleveland Museum of Art Catalogue of Paintings</em>. Cleveland, OH: The Museum, 1982.",
+        "page_number": "Mentioned: p. 162-165; Reproduced: p. 163",
+        "url": null
+      },
+      {
+        "citation": "Schade, Werner. <em>Die Malerfamilie Cranach</em>. Dresden, Germany: Verlag der Kunst, 1974.",
+        "page_number": "Reproduced: p. 210 and 211",
+        "url": null
+      },
+      {
+        "citation": "Findeisen, Peter, and Heinrich Magirius. <em>Die Denkmale der Stadt Torgau</em>. Leipzig, Germany: Seemann, VEB, 1976.",
+        "page_number": "Reproduced: p. 108-109, plates 64, 65",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 128",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n148"
+      },
+      {
+        "citation": "Morse, John D. <em>Old Master Paintings in North America: Over 3000 Masterpieces by 50 Great Artists</em>. New York, NY: Abbeville Press, 1979.",
+        "page_number": "Reproduced: p. 77",
+        "url": null
+      },
+      {
+        "citation": "Kathman, Barbara A. <em>A Cleveland Bestiary</em>. Cleveland, OH; Cleveland Museum of Art, 1981.",
+        "page_number": "Reproduced: p. 9; Mentioned: p. 7-11, p. 60",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Catalogue of Paintings, Part 3: European Paintings of the 16th, 17th, and 18th Centuries. </em>Cleveland, OH: The Cleveland Museum of Art, 1982.",
+        "page_number": "Mentioned: p. 162-164; Reproduced: p. 163",
+        "url": null
+      },
+      {
+        "citation": "Weber, Erwin. <em>Cranach and Luther: With Selected Works of the \"Painting Evangelist\" in the United States</em>. St. Louis, MO: Concordia Pub. House, 1983.",
+        "page_number": "Reproduced: p. 60, plate 42",
+        "url": null
+      },
+      {
+        "citation": "Grimm, Claus, Johannes Erichsen, and Evamaria Brockhoff. <em>Lucas Cranach: ein Maler-Unternehmer aus Franken</em>. Augsburg, Germany: Haus der Bayerischen Geschichte, 1994.",
+        "page_number": "Reproduced: no. 131; Mentioned: p. 311-313",
+        "url": null
+      },
+      {
+        "citation": "Fliegel, Stephen N. <em>Arms and Armor: The Cleveland Museum of Art</em>. Cleveland, OH: The Museum, 1998.",
+        "page_number": "Reproduced: p. 135",
+        "url": null
+      },
+      {
+        "citation": "Kolb, Karin, and Harald Marx. <em>Cranach: [anlässlich der Ausstellung Cranach vom 13. November 2005 bis 12. März 2006 in den Kunstsammlungen Chemnitz ; eine Ausstellung in Kooperation mit der Gemäldegalerie Alte Meister der Staatlichen Kunstsammlungen Dresden]</em>. Köln, Germany: Wienand, 2005.",
+        "page_number": "Reproduced: p. 160, fig. 72",
+        "url": null
+      },
+      {
+        "citation": "Ferino Pagden, Sylvia, and Andreas Beyer. <em>Tizian versus Seisenegger: die Portraits Karls V. mit Hund : ein Holbeinstreit</em>. Turnhout, Belgium: Brepols, 2005.",
+        "page_number": "Mentioned: p. 169; Reproduced: p. 171, fig. 4a",
+        "url": null
+      },
+      {
+        "citation": "Klein, Holger A. <em>Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art, 2007.",
+        "page_number": "Reproduced: cat. 112, Mentioned: p. 294, 295",
+        "url": null
+      },
+      {
+        "citation": "Fliegel, Stephen N. <em>Arms &amp; Armor: The Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art, 2007.",
+        "page_number": "Reproduced: p. 155",
+        "url": null
+      },
+      {
+        "citation": "<em>Treasures of the Cleveland Museum of Art</em>. London: United Kingdom: Scala Books, 2012.",
+        "page_number": "Reproduced: p. 168-169",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and reproduced: P. 179",
+        "url": ""
+      },
+      {
+        "citation": "Greub, Suzanne. <em>Von Meisterhand: die Cranach-Sammlung des Musée des beaux-arts de Reims</em>. Munich, Germany: Hirmer, 2015.",
+        "page_number": "Mentioned and reproduced: P. 54-55, Abb. 6",
+        "url": null
+      },
+      {
+        "citation": "Gengler, Matthew. \"You Ask, We Answer.\" <em>Cleveland Art: Cleveland Museum of Art Members Magazine </em>58, no. 5 (September/October 2018): 22.",
+        "page_number": "Reproduced and Mentioned: P. 22",
+        "url": "https://archive.org/details/CMAMM2018-05/page/n11/mode/2up"
+      },
+      {
+        "citation": "Cranach, Lucas, Lucas Cranach, and Michael Hofbauer. Corpus Cranach: Lucas Cranach I und Lucas Cranach II : Verzeichnis der Gemälde unter Berücksichtigung von Werkstattumfeld und Epigonen. Heidelberg, 2022.",
+        "page_number": "Reproduced: p. 481, CC-SJM-100-006",
+        "url": ""
+      },
+      {
+        "citation": "Nelson, Jennifer. <em>Lucas Cranach: From German Myth to Reformation</em>. London: Reaktion Books, 2024.",
+        "page_number": "Mentioned and reproduced: p. 67-69, fig. 23",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1958.425",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_web.jpg",
+        "width": "1263",
+        "height": "866",
+        "filesize": "1094651",
+        "filename": "1958.425_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_print.jpg",
+        "width": "3400",
+        "height": "2332",
+        "filesize": "7869098",
+        "filename": "1958.425_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_full.tif",
+        "width": "5000",
+        "height": "3430",
+        "filesize": "51477396",
+        "filename": "1958.425_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt0_web.jpg",
+          "width": "1234",
+          "height": "893",
+          "filesize": "702107"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt0_print.jpg",
+          "width": "3400",
+          "height": "2460",
+          "filesize": "5920462"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt0_full.tif",
+          "width": "6353",
+          "height": "4598",
+          "filesize": "87662292"
+        },
+        "date_created": "2010-08-30T19:14:50",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt1_web.jpg",
+          "width": "1221",
+          "height": "893",
+          "filesize": "892907"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt1_print.jpg",
+          "width": "3400",
+          "height": "2487",
+          "filesize": "7545552"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt1_full.tif",
+          "width": "6147",
+          "height": "4498",
+          "filesize": "82979256"
+        },
+        "date_created": "2010-08-30T15:58:47",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt2_web.jpg",
+          "width": "1157",
+          "height": "893",
+          "filesize": "785153"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt2_print.jpg",
+          "width": "1230",
+          "height": "949",
+          "filesize": "1016741"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt2_full.tif",
+          "width": "1230",
+          "height": "949",
+          "filesize": "3526536"
+        },
+        "date_created": "2008-05-21T16:17:00",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt3_web.jpg",
+          "width": "1263",
+          "height": "807",
+          "filesize": "807473"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt3_print.jpg",
+          "width": "1558",
+          "height": "996",
+          "filesize": "1366967"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt3_full.tif",
+          "width": "1558",
+          "height": "996",
+          "filesize": "4678532"
+        },
+        "date_created": "2008-05-21T16:49:56",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt4_web.jpg",
+          "width": "893",
+          "height": "893",
+          "filesize": "551037"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt4_print.jpg",
+          "width": "933",
+          "height": "933",
+          "filesize": "681893"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt4_full.tif",
+          "width": "933",
+          "height": "933",
+          "filesize": "2639744"
+        },
+        "date_created": "2008-05-20T23:07:57",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt5_web.jpg",
+          "width": "836",
+          "height": "893",
+          "filesize": "549173"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt5_print.jpg",
+          "width": "1023",
+          "height": "1093",
+          "filesize": "874639"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt5_full.tif",
+          "width": "1023",
+          "height": "1093",
+          "filesize": "3381824"
+        },
+        "date_created": "2008-05-20T23:16:53",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt6_web.jpg",
+          "width": "893",
+          "height": "893",
+          "filesize": "579804"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt6_print.jpg",
+          "width": "1064",
+          "height": "1064",
+          "filesize": "891872"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt6_full.tif",
+          "width": "1064",
+          "height": "1064",
+          "filesize": "3423580"
+        },
+        "date_created": "2008-05-20T23:28:50",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt7_web.jpg",
+          "width": "1255",
+          "height": "893",
+          "filesize": "973648"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt7_print.jpg",
+          "width": "3400",
+          "height": "2419",
+          "filesize": "6883903"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt7_full.tif",
+          "width": "6000",
+          "height": "4269",
+          "filesize": "76876040"
+        },
+        "date_created": "2008-02-08T19:33:55",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt8_web.jpg",
+          "width": "1263",
+          "height": "701",
+          "filesize": "808847"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt8_print.jpg",
+          "width": "3400",
+          "height": "1888",
+          "filesize": "5725462"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt8_full.tif",
+          "width": "6504",
+          "height": "3611",
+          "filesize": "70490932"
+        },
+        "date_created": "2008-02-08T19:47:27",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt9_web.jpg",
+          "width": "1193",
+          "height": "893",
+          "filesize": "991838"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt9_print.jpg",
+          "width": "3400",
+          "height": "2545",
+          "filesize": "7947762"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt9_full.tif",
+          "width": "6668",
+          "height": "4992",
+          "filesize": "99895176"
+        },
+        "date_created": "2008-02-08T19:54:19",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt10_web.jpg",
+          "width": "1201",
+          "height": "893",
+          "filesize": "960237"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt10_print.jpg",
+          "width": "3400",
+          "height": "2529",
+          "filesize": "7436153"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt10_full.tif",
+          "width": "6000",
+          "height": "4463",
+          "filesize": "80368388"
+        },
+        "date_created": "2008-02-08T20:21:22",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt11_web.jpg",
+          "width": "633",
+          "height": "893",
+          "filesize": "516858"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt11_print.jpg",
+          "width": "2409",
+          "height": "3400",
+          "filesize": "7328620"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt11_full.tif",
+          "width": "4588",
+          "height": "6475",
+          "filesize": "89156916"
+        },
+        "date_created": "2008-02-08T20:37:09",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt12_web.jpg",
+          "width": "1216",
+          "height": "893",
+          "filesize": "971695"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt12_print.jpg",
+          "width": "3400",
+          "height": "2496",
+          "filesize": "7177443"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt12_full.tif",
+          "width": "6668",
+          "height": "4895",
+          "filesize": "97954920"
+        },
+        "date_created": "2008-02-08T20:44:27",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt13_web.jpg",
+          "width": "1202",
+          "height": "893",
+          "filesize": "998708"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt13_print.jpg",
+          "width": "3400",
+          "height": "2527",
+          "filesize": "7676725"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt13_full.tif",
+          "width": "6576",
+          "height": "4888",
+          "filesize": "96466004"
+        },
+        "date_created": "2008-02-08T20:54:24",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt14_web.jpg",
+          "width": "701",
+          "height": "893",
+          "filesize": "554109"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt14_print.jpg",
+          "width": "2669",
+          "height": "3400",
+          "filesize": "7260024"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt14_full.tif",
+          "width": "4614",
+          "height": "5877",
+          "filesize": "81384340"
+        },
+        "date_created": "2008-02-08T18:48:08",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt15_web.jpg",
+          "width": "721",
+          "height": "893",
+          "filesize": "587844"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt15_print.jpg",
+          "width": "2744",
+          "height": "3400",
+          "filesize": "7720880"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt15_full.tif",
+          "width": "4772",
+          "height": "5913",
+          "filesize": "84686540"
+        },
+        "date_created": "2008-02-08T18:51:35",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt16_web.jpg",
+          "width": "1082",
+          "height": "893",
+          "filesize": "921764"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt16_print.jpg",
+          "width": "3400",
+          "height": "2805",
+          "filesize": "7381816"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_alt16_full.tif",
+          "width": "5000",
+          "height": "4125",
+          "filesize": "61903064"
+        },
+        "date_created": "2007-04-30T14:57:15",
+        "annotation": ""
+      }
+    ],
+    "creditline": "John L. Severance Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 135428,
+    "creators": [
+      {
+        "id": 2647,
+        "description": "Lucas Cranach the Elder (German, 1472–1553)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1472",
+        "death_year": "1553",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1958-11-29T00:00:00",
+    "sortable_date": 1540,
+    "date_added_to_oa": null,
+    "date_text": "1540",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": true,
+    "impression": null,
+    "alternate_titles": [
+      "The Stag Hunt"
+    ],
+    "is_highlight": true,
+    "updated_at": "2026-11-05 22:02:40.793000"
+  }
+}

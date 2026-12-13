@@ -1,0 +1,600 @@
+{
+  "data": {
+    "id": 95272,
+    "accession_number": "1916.1044",
+    "share_license_status": "CC0",
+    "tombstone": "Gardener's House at Antibes, 1888. Claude Monet (French, 1840–1926). Oil on canvas; framed: 91.1 x 118.4 x 13.7 cm (35 7/8 x 46 5/8 x 5 3/8 in.); unframed: 66.3 x 93 cm (26 1/8 x 36 5/8 in.). The Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade, 1916.1044",
+    "current_location": null,
+    "title": "Gardener's House at Antibes",
+    "creation_date": "1888",
+    "creation_date_earliest": 1888,
+    "creation_date_latest": 1888,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "France"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "Modern European Painting and Sculpture",
+    "collection": "Mod Euro - Painting 1800-1960",
+    "type": "Painting",
+    "measurements": "Framed: 91.1 x 118.4 x 13.7 cm (35 7/8 x 46 5/8 x 5 3/8 in.); Unframed: 66.3 x 93 cm (26 1/8 x 36 5/8 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 0.911,
+        "height_inch": 35,
+        "height_inch_fraction": 0.875,
+        "width": 1.184,
+        "width_inch": 46,
+        "width_inch_fraction": 0.625,
+        "depth": 0.137,
+        "depth_inch": 5,
+        "depth_inch_fraction": 0.375
+      },
+      "unframed": {
+        "height": 0.663,
+        "height_inch": 26,
+        "height_inch_fraction": 0.125,
+        "width": 0.93,
+        "width_inch": 36,
+        "width_inch_fraction": 0.625
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "Signed lower right: Claude Monet\r\n\r\n",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 616624,
+          "title": "Fifty Years of French Art",
+          "description": "<i>Fifty Years of French Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 29-November 29, 1926).",
+          "opening_date": "1926-10-29T05:00:00"
+        },
+        {
+          "id": 338065,
+          "title": "French Art Since Eighteen Hundred",
+          "description": "<i>French Art Since Eighteen Hundred</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 8-December 8, 1929).",
+          "opening_date": "1929-11-08T05:00:00"
+        },
+        {
+          "id": 312517,
+          "title": "The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition",
+          "description": "<i>The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 26-October 4, 1936).",
+          "opening_date": "1936-06-26T04:00:00"
+        },
+        {
+          "id": 312341,
+          "title": "The Silver Jubilee Exhibition",
+          "description": "<i>The Silver Jubilee Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-September 28, 1941).",
+          "opening_date": "1941-06-23T04:00:00"
+        },
+        {
+          "id": 312333,
+          "title": "French Drawings and Watercolors from French Public and Private Collections",
+          "description": "<i>French Drawings and Watercolors from French Public and Private Collections</i>. The Cleveland Museum of Art, Cleveland, OH (January 6-February 15, 1942).",
+          "opening_date": "1942-01-06T05:00:00"
+        },
+        {
+          "id": 312176,
+          "title": "19th and 20th Century French Art and Leonard C. Hanna, Jr. Loans",
+          "description": "<i>19th and 20th Century French Art and Leonard C. Hanna, Jr. Loans</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 22-September 1, 1943).",
+          "opening_date": "1943-06-22T04:00:00"
+        },
+        {
+          "id": 338192,
+          "title": "Exhibition of French Painting",
+          "description": "<i>Exhibition of French Painting</i>. Parkersburg Art Center (organizer) (October 1-30, 1946).",
+          "opening_date": "1946-10-01T05:00:00"
+        },
+        {
+          "id": 355548,
+          "title": "Exhibition of the Month: The Rise of the Landscape in Art",
+          "description": "<i>Exhibition of the Month: The Rise of the Landscape in Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 9-September 26, 1948).",
+          "opening_date": "1948-06-09T04:00:00"
+        },
+        {
+          "id": 311898,
+          "title": "35th Anniversary Exhibition",
+          "description": "<i>35th Anniversary Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 20-September 30, 1951).",
+          "opening_date": "1951-06-20T04:00:00"
+        },
+        {
+          "id": 338130,
+          "title": "Claude Monet: a loan exhibition",
+          "description": "<i>Claude Monet: a loan exhibition</i>. Saint Louis Art Museum (organizer) (September 25-October 22, 1957); Minneapolis Institute of Art (November 1-December 1, 1957).",
+          "opening_date": "1957-09-25T04:00:00"
+        },
+        {
+          "id": 300779,
+          "title": "Juxtapositions",
+          "description": "<i>Juxtapositions</i>. The Cleveland Museum of Art, Cleveland, OH (September 11-October 10, 1965).",
+          "opening_date": "1965-09-11T04:00:00"
+        },
+        {
+          "id": 304401,
+          "title": "The Monet Triptych: Water Lilies",
+          "description": "<i>The Monet Triptych: Water Lilies</i>. The Cleveland Museum of Art, Cleveland, OH (September 18, 1979-February 17, 1980).",
+          "opening_date": "1979-04-05T05:00:00"
+        },
+        {
+          "id": 310025,
+          "title": "Creativity in Art and Science, 1860-1960",
+          "description": "<i>Creativity in Art and Science, 1860-1960</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 16-November 8, 1987).",
+          "opening_date": "1987-09-16T04:00:00"
+        },
+        {
+          "id": 338127,
+          "title": "Discerning Tastes: Montreal Collectors, 1880-1920",
+          "description": "<i>Discerning Tastes: Montreal Collectors, 1880-1920</i>. Montréal Museum of Fine Arts (December 15, 1989-February 25, 1990).",
+          "opening_date": "1989-12-15T05:00:00"
+        },
+        {
+          "id": 213613,
+          "title": "Monet and the Mediterranean",
+          "description": "<i>Monet and the Mediterranean</i>. Kimbell Art Museum, Fort Worth, TX (organizer); The Brooklyn Museum, Brooklyn, NY (October 10, 1997-January 4, 1998).",
+          "opening_date": "1997-06-08T00:00:00"
+        },
+        {
+          "id": 226090,
+          "title": "Monet, Retrospective",
+          "description": "<i>Monet, Retrospective</i>. The Yamaguchi Prefectural Museum of Art, Yamaguchi, Japan (organizer) (July 5-September 30, 2001).",
+          "opening_date": "2001-07-05T00:00:00"
+        },
+        {
+          "id": 224416,
+          "title": "L'oro e l'azzurro, I colori del Sud da Cézanne a Bonnard",
+          "description": "<i>L'oro e l'azzurro, I colori del Sud da Cézanne a Bonnard</i>. Casa dei Carraresi, 31100 Treviso, Italy (October 10, 2003-March 7, 2004).",
+          "opening_date": "2003-10-10T00:00:00"
+        },
+        {
+          "id": 182153,
+          "title": "Monet to Dalí: Modern Masters from the Cleveland Museum of Art",
+          "description": "<i>Monet to Dalí: Modern Masters from the Cleveland Museum of Art</i>. Beijing World Art Museum (May 26-August 27, 2006); Mori Art Center (September 16-November 26, 2006); Seoul Art Center, South Korea (December 22, 2006-March 28, 2007); Seoul Olympic Museum of Art, South Korea (April 7-May 20, 2007); Vancouver Art Gallery, Vancouver, Canada (June 9-September 16, 2007); The Cleveland Museum of Art, Cleveland, OH (organizer) (October 21, 2007-January 13, 2008); Frist Art Museum, Nashville, TN (February 15-June 1, 2008); Utah Museum of Fine Arts, Salt Lake City, UT (June 22-September 21, 2008); The Detroit Institute of Arts, Detroit, MI (October 12, 2008-January 18, 2009).",
+          "opening_date": "2006-05-27T00:00:00"
+        },
+        {
+          "id": 202129,
+          "title": "Admired from Afar: Masterworks of Japanese Painting from the Cleveland Museum of Art",
+          "description": "<i>Admired from Afar: Masterworks of Japanese Painting from the Cleveland Museum of Art</i>. Tokyo National Museum, Tokyo, Japan (January 15-February 23, 2014); Kyushu National Museum, Fukuoka, Japan (July 8-August 31, 2014).",
+          "opening_date": "2014-01-15T00:00:00"
+        },
+        {
+          "id": 292174,
+          "title": "Monet and Architecture",
+          "description": "<i>Monet and Architecture</i>. National Gallery, London, London, United Kingdom of Great Britain and Northern Ireland (organizer) (April 9-July 29, 2018).",
+          "opening_date": "2018-04-09T04:00:00"
+        },
+        {
+          "id": 304929,
+          "title": "Claude Monet",
+          "description": "<i>Claude Monet</i>. Albertina, Wien, Austria (organizer) (September 21, 2018-January 6, 2019) https://www.albertina.at/en/exhibitions/monet/.",
+          "opening_date": "2018-09-21T04:00:00"
+        },
+        {
+          "id": 395292,
+          "title": "Monet in Full Light",
+          "description": "<i>Monet in Full Light</i>. Grimaldi Forum - Monaco, MC 98001 Monaco cedex (organizer) (July 8-September 3, 2023) https://www.grimaldiforum.com/en/events-schedule-monaco/exhibition-monet-full-light-grimaldi-forum-monaco.",
+          "opening_date": "2023-07-08T04:00:00"
+        },
+        {
+          "id": 662787,
+          "title": "Monet in Focus",
+          "description": "<i>Monet in Focus</i>. The Cleveland Museum of Art, Cleveland, OH (March 31-August 11, 2024).",
+          "opening_date": "2023-10-28T04:00:00"
+        },
+        {
+          "id": 672923,
+          "title": "Monet's Ecology",
+          "description": "<i>Monet's Ecology</i>. Museu de Arte de São Paulo Assis Chateaubriand - MASP, Sao Paolo, Brazil (organizer) (May 16-September 7, 2025).",
+          "opening_date": "2025-05-16T04:00:00"
+        },
+        {
+          "id": 540653,
+          "title": "Painting the French Riviera",
+          "description": "<i>Painting the French Riviera</i>. Royal Academy of Arts, London, United Kingdom of Great Britain and Northern Ireland (October 2, 2026-January 31, 2027); The Cleveland Museum of Art, Cleveland, OH (organizer) (March 14-July 11, 2027).",
+          "opening_date": "2026-10-02T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>Cleveland Art Loan Exposition under the Auspices of the Cleveland School of Art.</em> Kinney and Levan Building, Cleveland, OH (1913).",
+          "opening_date": "1913-01-01T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "(Durand-Ruel, Paris, France, 1891, purchased from the artist).",
+        "citations": [],
+        "footnotes": null,
+        "date": "July 20, 1891",
+        "sortorder": 1
+      },
+      {
+        "description": "(Durand-Ruel, Paris, France, sold to Duran-Ruel, New York, NY)",
+        "citations": [],
+        "footnotes": null,
+        "date": "1891",
+        "sortorder": 2
+      },
+      {
+        "description": "(Duran-Ruel, New York, NY, April 19, 1892 sold to W. C. van Horne, Montreal, Canada)",
+        "citations": [],
+        "footnotes": null,
+        "date": "1892",
+        "sortorder": 3
+      },
+      {
+        "description": "W. C. van Horne [1843-1915], Montreal, Canada, sold back to Durand-Ruel, New York, NY August 24,1892.",
+        "citations": [],
+        "footnotes": null,
+        "date": "1892",
+        "sortorder": 4
+      },
+      {
+        "description": "(Durand-Ruel, New York, NY, September 7, 1892, sold to J. Cook, St. Louis, MO)",
+        "citations": [],
+        "footnotes": null,
+        "date": "1892-1893",
+        "sortorder": 5
+      },
+      {
+        "description": "Bought back by Durand-Ruel, New York, together with Boussod et Valadon at the W. H. Johnson-J. Cook sale, 11 March 1893.",
+        "citations": [],
+        "footnotes": null,
+        "date": "1893",
+        "sortorder": 6
+      },
+      {
+        "description": "Sold by Durand-Ruel, New York, to Jeptha H. Wade on 11 March 1893.",
+        "citations": [],
+        "footnotes": null,
+        "date": "1893",
+        "sortorder": 7
+      },
+      {
+        "description": "Jeptha H.Wade, given to the CMA in 1916.",
+        "citations": [],
+        "footnotes": null,
+        "date": "1893-1916",
+        "sortorder": 8
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": "1916-",
+        "sortorder": 9
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Monet painted 35 canvases during his visit to Antibes from January to May 1888.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "In 1888, Claude Monet spent four months in Antibes, a city in southeastern France on the Mediterranean coast, to derive inspiration for painting. Although his visit was occasionally challenged by strong winds that threatened to knock over his easel, the artist was able to complete nearly 40 works. This especially vibrant canvas is a depiction of a gardener’s house set against the sea and the distant Alps. Monet portrays intense midday light through thickly applied paint in bright colors that evoke the region’s sun-drenched climate. Small daubs of green on the slender trees framing the house suggest the onset of spring.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q51579215"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1916.1044-gardener-s-house-at"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "",
+        "page_number": "",
+        "url": ""
+      },
+      {
+        "citation": "Warner, Langdon. “The Wade Collection.” <em>The Bulletin of The Cleveland Museum of Art</em> IV, no. 1 (January, 1917): 3-8.",
+        "page_number": "Mentioned: p. 3.",
+        "url": "http://www.jstor.org/stable/25136053"
+      },
+      {
+        "citation": "\"Recent Changes in the Painting Galleries.\" <em>The Bulletin of the Cleveland Museum of Art</em> 5, no. 2/3 (1918): 22-27.",
+        "page_number": "Mentioned: p. 22",
+        "url": "www.jstor.org/stable/25136174"
+      },
+      {
+        "citation": "W. M. M. \"French Art since Eighteen Hundred.\" <em>The Bulletin of the Cleveland Museum of Art</em> 16, no. 9 (1929): 155-57.",
+        "page_number": null,
+        "url": "http://www.jstor.org/stable/25137246."
+      },
+      {
+        "citation": "“Lists of Objects in the Exhibition.” <em>The Bulletin of the Cleveland Museum of Art</em> 16, no. 9 (1929): 159–75.",
+        "page_number": "Mentioned: p. 162",
+        "url": "http://www.jstor.org/stable/25137248."
+      },
+      {
+        "citation": "Venturi, Lionello. <em>Les archives de l'impressionnisme. Lettres de Renoir, Monet, Pissaro, Sisley et autres. Mémoires de Paul Durand-Ruel. Documents.</em> Paris, New York: Durand-Ruel, editeurs, 1939.",
+        "page_number": "Reproduced: v. 1, p. 340.",
+        "url": null
+      },
+      {
+        "citation": "Francis, Henry. \"Two Landscapes by Claude Monet.\" <em>The Bulletin of the Cleveland Museum of Art </em>35, no. 1 (January 1948): 4-7.",
+        "page_number": "Mentioned: p. 5",
+        "url": "https://www.jstor.org/stable/25141425"
+      },
+      {
+        "citation": "Coe, Nancy. <em>The History of the Collecting of European Paintings and Drawings in the City of Cleveland</em>. Thesis M.A. Oberlin College, 1955.",
+        "page_number": "Reproduction: v. 2, p. 252.",
+        "url": null
+      },
+      {
+        "citation": "City Art Museum of St. Louis. <em>Claude Monet, a Loan Exhibition</em>. 1957.",
+        "page_number": "Mentioned and Reproduced: cat. no. 68",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+        "page_number": "Reproduced: no. 503",
+        "url": "https://archive.org/details/CMAHandbook1958/page/n92"
+      },
+      {
+        "citation": "Henning, E. B. “Cleveland Museum of Art: from Turner to Guston.” <em>Apollo: The International Magazine for Collectors </em>78 (December 1963): 481-488.",
+        "page_number": "Reproduced: p. 485",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 176",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n200"
+      },
+      {
+        "citation": "<em>Selected Works: Cleveland Museum of Art.</em> [Cleveland]: The Museum,1967.",
+        "page_number": "Reproduced: no. 211.",
+        "url": null
+      },
+      {
+        "citation": "Moore, Janet Gaylord. <em>The Many Ways of Seeing: An Introduction to the Pleasures of Art.</em> Cleveland: World Pub. Co, 1968.",
+        "page_number": "Reproduced: p. 39.",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 176",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n200"
+      },
+      {
+        "citation": "Henning, Edward B. \"Pablo Picasso-Bouteille, Verre et Fourchette.\" <em>The</em> <em>Bulletin of the Cleveland Museum of Art </em>LIX, (September 1972): 198-199.<em><br></em>",
+        "page_number": "Reproduced: p. 198, fig. 11",
+        "url": null
+      },
+      {
+        "citation": "Wildenstein, Daniel. <em>Claude Monet: Biographie et Catalogue Raisonné.</em> Lausanne: La Bibliothèque des Arts, 1974.",
+        "page_number": "Reproduced: v. 3, no. 1165",
+        "url": null
+      },
+      {
+        "citation": "d'Argencourt, Louise, and Roger Diederen. <em>Catalogue of Paintings.</em> Part 4, Vol. II, European Paintings of the 19th Century. Cleveland: Cleveland Museum of Art, 1974.",
+        "page_number": "Reproduced: p. 456, no. 158",
+        "url": null
+      },
+      {
+        "citation": "Johnson, Mark M. \"An Introduction to Landscape Painting.\" <em>Arts and <br>Activities </em>82, no. 3 (1977):34-39.",
+        "page_number": "Reproduced: p. 38",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 216",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n236"
+      },
+      {
+        "citation": "Bortolatto, Luigina Rossi. <em>Tout l'œuvre peint de Monet, 1870-1889.</em> Paris: Flammarion, 1981.",
+        "page_number": "Reproduced: p. 109, fig. 321",
+        "url": null
+      },
+      {
+        "citation": "Borowitz, Helen O. \"The Rembrandt and Monet of Marcel Proust.\"<em> The Bulletin of the Cleveland Museum of Art </em>LXX, no.2 (February, 1983): 73-95.",
+        "page_number": "Reproduced: p. 89, fig. 15",
+        "url": null
+      },
+      {
+        "citation": "Henning, Edward B. <em>Creativity in Art and Science, 1860-1960.</em> [Cleveland, Ohio]: Published by the Cleveland Museum of Art in cooperation with Indiana University Press, 1987.",
+        "page_number": "Reproduced: P. 34, pl. 1; Mentioned and reproduced: P. 96",
+        "url": null
+      },
+      {
+        "citation": "Brooke, Janet M. <em>Discerning Tastes: Montreal Collectors, 1880-1920, the Montreal Museum of Fine Arts</em>. Montreal, Canada: Montreal Museum of Fine Arts, 1989.",
+        "page_number": "Mentioned: cat. no. 45, p. 134",
+        "url": null
+      },
+      {
+        "citation": "Küster, Bernd. <em>Monet: seine Reisen in den Süden.</em> Hamburg: Ellert &amp; Richter, 1992.",
+        "page_number": "Reproduced: no. 13",
+        "url": null
+      },
+      {
+        "citation": "Wildenstein, Daniel. <em>Monet.</em> Köln: Taschen, 1996.",
+        "page_number": "Reproduced: v. 3, no. 1165",
+        "url": null
+      },
+      {
+        "citation": "Isaacson, Joel. \"Claude Monet.\" In <em>The Dictionary of Art.</em> J. S. Turner, ed., 861-868. New York: Grove, 1996.",
+        "page_number": "Mentioned: p. 867",
+        "url": null
+      },
+      {
+        "citation": "Chong, Alan, “Cleveland Collectors a Century Ago”, <em>Cleveland Art: The Cleveland Museum of Art Members Magazine</em>. Vol. 36 no. 05, May 1996",
+        "page_number": "Mentioned & reproduced: p. 9",
+        "url": "https://archive.org/details/CMAMM1996-05/page/n7"
+      },
+      {
+        "citation": "Pissarro, Joachim<em>. Monet and the Mediterranean</em>. New York: Rizzoli in association with the Kimbell Art Museum; Fort Worth, Texas, 1997.",
+        "page_number": "Reproduced: no. 58, p. 130-131",
+        "url": null
+      },
+      {
+        "citation": "Shackleford, George. \"Fort Worth and New York: Monet and the Mediterranean.\" <em>Burlington Magazine </em>139 (October 1997): 716-719.",
+        "page_number": "Reproduced: p. 719",
+        "url": null
+      },
+      {
+        "citation": "Kirsh, Andrea, and Rustin S. Levenson. <em>Seeing Through Paintings: Physical Examination in Art Historical Studies</em>. New Haven: Yale University Press, 2000.",
+        "page_number": "Reproduced: verso no. 47, p. 42",
+        "url": null
+      },
+      {
+        "citation": "<em>Kurōdo Mone ten = Claude Monet</em>. Tōkyō: Asano Kenkyūjo, 2001.",
+        "page_number": "Reproduced: p. 95.",
+        "url": null
+      },
+      {
+        "citation": "Goldin, Marco. <em>L'oro e l'azzurro: i colori del sud da Cézanne a Bonnard. </em>Conegliano [Italy]: Linea d'ombra Libri, 2003.",
+        "page_number": "Reproduced: p. 100, fig. 14",
+        "url": null
+      },
+      {
+        "citation": "Eluère, Christiane. <em>Monet et la Riviera</em>. [Paris?]: Citadelles &amp; Mazenod, 2006.",
+        "page_number": "Reproduced: p. 170, fig. 129",
+        "url": null
+      },
+      {
+        "citation": "<em>Admired from afar: masterworks of Japanese painting from the Cleveland Museum of Art</em> [クリーブランド美術館展 : 名画でたどる日本の美 Kurīburando Bijutsukan ten: meiga de tadoru Nihon no bi ]. Tokyo: Tōkyō Kokuritsu Hakubutsukan, 2014.",
+        "page_number": "Reproduced: p. 133, fig. 7",
+        "url": null
+      },
+      {
+        "citation": "Thomson, Richard. <em>Monet &amp; Architecture</em>. London, England: National Gallery Company, 2018.",
+        "page_number": "Reproduced: p. 70-73, pl. 61",
+        "url": null
+      },
+      {
+        "citation": "Bauer, Gunhild. \"Monet's Journeys of the 1880s: \"Plunging Both Hands Into the Ocean.\" In <em>Claude Monet: A Floating World.</em> Heinz Widauer and Dieter Buchhart, eds., 55-79. Vienna: The Albertina Museum, 2018.",
+        "page_number": "Mentioned and reproduced: p. 126-129, cat. 47; reproduced: p. 241, fig. 7",
+        "url": null
+      },
+      {
+        "citation": "Rubin, James Henry. Monet. 2020, 120.",
+        "page_number": "Mentioned and reproduced; pp. 119-120, fig. 102.",
+        "url": ""
+      },
+      {
+        "citation": "Rubin, James Henry. Monet. 2020.",
+        "page_number": "Mentioned and reproduced; pp. 155-156, fig. 129",
+        "url": ""
+      },
+      {
+        "citation": "Labarrère, André Z. \"Antibes/Juan-les-Pins.\" In <em>Monet en Pleine Lumière, </em>edited by. Marianne Mathieu, 242-263. Exh. cat. Vanves: Hazan; Monaco: Grimaldi Forum Monaco, 2023.",
+        "page_number": "Mentioned: p. 255; Reproduced: p. 257, cat. 87",
+        "url": ""
+      },
+      {
+        "citation": "Lefebvre, Géraldine. \"Monet's Gardens: From Le Havre to Giverny.\" In <em>Monet’s Ecology, </em>edited by Adriano Pedrosa and Fernando Oliva, 190-231. São Paulo: Museu de Arte de São Paulo Assis Chateaubriand (MASP), 2025.",
+        "page_number": "Reproduced: p. 229, no. 141",
+        "url": ""
+      },
+      {
+        "citation": "Dumas, Ann, Colm Guo-lin Peare, Rebecca Salter, William Griswold, Kenneth E. Silver, Richard Thomson, Aymeric Jeudy, Belinda Thomson, Marilyn McCully, Heather Lemonedes Brown, Jean-Louis Andral, William H. Robinson. <em>Painting the French Riviera</em>. London: Royal Academy of Arts, 2026.",
+        "page_number": "Mentioned: p. 28; Reproduced: p. 98-99, cat. no. 24",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1916.1044",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1916.1044/1916.1044_web.jpg",
+        "width": "900",
+        "height": "640",
+        "filesize": "414344",
+        "filename": "1916.1044_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1916.1044/1916.1044_print.jpg",
+        "width": "3400",
+        "height": "2418",
+        "filesize": "5893352",
+        "filename": "1916.1044_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1916.1044/1916.1044_full.tif",
+        "width": "15628",
+        "height": "11116",
+        "filesize": "521195240",
+        "filename": "1916.1044_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1916.1044/1916.1044_alt0_web.jpg",
+          "width": "900",
+          "height": "675",
+          "filesize": "469288"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1916.1044/1916.1044_alt0_print.jpg",
+          "width": "3400",
+          "height": "2550",
+          "filesize": "6490285"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1916.1044/1916.1044_alt0_full.tif",
+          "width": "15995",
+          "height": "11996",
+          "filesize": "575661496"
+        },
+        "date_created": "2017-05-09T14:14:02",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Gift of Mr. and Mrs. J. H. Wade",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 95272,
+    "creators": [
+      {
+        "id": 1844,
+        "description": "Claude Monet (French, 1840–1926)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": "Claude Monet spent his youth in Le Havre in Normandy, where his father worked as a wholesale grocer. By the age of sixteen, he had exhibited some of his caricatures in an art supply store, leading to his acquaintance with Boudin (q.v.). It was Boudin who first encouraged him to paint out of doors. In 1859 Monet traveled to Paris, where he saw Boudin's salon debut and met Constant Troyon (1810-1865). A year later he joined the Académie Suisse, where he was introduced to Pissarro (q.v.), but his studies were interrupted in 1861 when he was drafted for a seven-year stint in the military. His family would pay for his release from military duties only if he gave up painting. Finding this unacceptable, Monet served for one year in Algeria before an early return to France to convalesce after a severe illness. In 1862 he met Jongkind (q.v.), another important influence on the young painter's development. Monet's father then allowed him to pursue his art career in Paris, where he entered the studio of the Swiss painter Charles Gleyre (1806-1874). He studied with Gleyre until 1864 and befriended Frédéric Bazille (1841-1870), Renoir (q.v.), and Sisley (q.v.), with whom he painted in the forest of Fontainebleau (Déjeuner sur l'herbe, 1865, two fragments in Musée d'Orsay, Paris). Monet first exhibited at the Salon of 1865 and would do so again in 1866, 1868, and 1880. In 1868 he shared a studio with Bazille and Renoir but was soon forced to leave Paris to escape his creditors. He took his mistress, Camille Doncieux, and their son, Jean, to Fécamp, then Étretat, and finally Saint-Michel. There Renoir provided hospitality, and the two also painted at the boating and bathing center of La Grenouillère on the Seine. In 1870 Monet married Camille and, to escape the Franco-Prussian War, left for London, where he remained for nine months and met Durand-Ruel, his first dealer. In the summer of 1871 he visited the Netherlands and then settled in Argenteuil, to the west of Paris. He converted a boat into a studio, as Daubigny (q.v.) had done before him, allowing him to explore different viewpoints for his landscapes. He assisted in the organization of the First Impressionist Exhibition in 1874, partly because Durand-Ruel's worsened business situation had prevented the dealer from buying his art. The following year he participated in the Hôtel Drouot sale with Morisot (q.v.), Renoir, and Sisley. In 1878 Monet and his wife moved to Vétheuil with the Hoschedés, who had previously commissioned some works. Camille died the following year, and, while Ernest Hoschedé spent most of his time in Paris trying to settle his precarious financial situation, Monet stayed behind with Ernest's wife, Alice. In 1881 he moved with her and her children to Poissy and within two years was living at Giverny, where he would remain for the rest of his life. He painted some of his famous scenes-the haystack and poplar series, for example- in 1890-91. Ernest Hoschedé died in 1891, and Monet married Alice the following year. At Giverny, Monet explored the themes of his garden and water lilies. He continued to travel, going to Norway in 1895, making three trips to London from 1899 through 1901, and taking Alice to Venice in 1908. The final years of his life were mainly spent working on his Great Decorations, large paintings of a water lily pond designed for two oval rooms at the Paris Orangerie. Monet is generally considered the most typical exponent of impressionism.",
+        "name_in_original_language": null,
+        "birth_year": "1840",
+        "death_year": "1926",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1916-10-02T00:00:00",
+    "sortable_date": 1888,
+    "date_added_to_oa": null,
+    "date_text": "1888",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Antibes"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-12-13 06:01:55.555000"
+  }
+}

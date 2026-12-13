@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 50217,
+    "title": "Allegorical Figure Representing Asia",
+    "main_reference_number": "1976.4d",
+    "date_start": 1746,
+    "date_end": 1746,
+    "date_display": "1746",
+    "artist_display": "Meissen Porcelain Factory\nGermany, founded 1710\nModeled by Johann Joachim Kändler\nGerman, 1706-1775",
+    "place_of_origin": "Meissen",
+    "description": null,
+    "medium_display": "Hard-paste porcelain, polychrome enamels, and gilding",
+    "credit_line": "Mary Waller Langhorne Fund",
+    "is_public_domain": true,
+    "department_title": "Applied Arts of Europe",
+    "classification_title": "sculpture",
+    "image_id": "0fb4699c-4cfa-b714-e914-ca506c9b98c9"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

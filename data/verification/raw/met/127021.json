@@ -1,0 +1,97 @@
+{
+  "objectID": 127021,
+  "isHighlight": false,
+  "accessionNumber": "C.I.50.16.8",
+  "accessionYear": "1950",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/is/original/CI50.16.8.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/is/web-large/CI50.16.8.jpg",
+  "additionalImages": [],
+  "constituents": null,
+  "department": "Islamic Art",
+  "objectName": "Waistcoat",
+  "title": "Child's Waistcoat",
+  "culture": "",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "19th century",
+  "objectBeginDate": 1800,
+  "objectEndDate": 1899,
+  "medium": "Silk, metal wrapped thread; brocaded",
+  "dimensions": "Overall: H. 14 1/4 in. (36.2 cm) \r\n               W. 12 3/4 in. (32.4 cm)",
+  "measurements": [
+    {
+      "elementName": "Width",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Width": 60.9601
+      }
+    },
+    {
+      "elementName": "Length at CF",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Length": 27.9401
+      }
+    },
+    {
+      "elementName": "Length at CB",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Length": 35.5601
+      }
+    },
+    {
+      "elementName": "Length",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Length": 37.4651,
+        "Width": 13
+      }
+    },
+    {
+      "elementName": "Overall",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 36.195072,
+        "Width": 32.385063
+      }
+    }
+  ],
+  "creditLine": "Gift of Ethel Frankau, 1950",
+  "geographyType": "Made in",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "India",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Main dress-Childrenswear",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-03-06T04:54:30Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/127021",
+  "tags": null,
+  "objectWikidata_URL": "",
+  "isTimelineWork": false,
+  "GalleryNumber": ""
+}

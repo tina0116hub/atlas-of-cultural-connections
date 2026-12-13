@@ -1,0 +1,84 @@
+{
+  "objectID": 126982,
+  "isHighlight": false,
+  "accessionNumber": "C.I.53.74.6",
+  "accessionYear": "1953",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/is/original/CI53.74.6_F.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/is/web-large/CI53.74.6_F.jpg",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/is/original/CI53.74.6_B.jpg",
+    "https://images.metmuseum.org/CRDImages/is/original/CI53.74.6_d.jpg"
+  ],
+  "constituents": null,
+  "department": "Islamic Art",
+  "objectName": "Robe",
+  "title": "Robe",
+  "culture": "",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "19th century",
+  "objectBeginDate": 1800,
+  "objectEndDate": 1899,
+  "medium": "Cotton, metal wrapped thread; embroidered",
+  "dimensions": "L. 46 in. (116.8 cm)",
+  "measurements": [
+    {
+      "elementName": "Width",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Width": 182.8804
+      }
+    },
+    {
+      "elementName": "Length at CF",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Length": 109.2202
+      }
+    },
+    {
+      "elementName": "Length",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Length": 116.8402
+      }
+    }
+  ],
+  "creditLine": "Gift of Chester Dale, 1953",
+  "geographyType": "Made in",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "India",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Main dress-Womenswear",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-03-06T04:54:30Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/126982",
+  "tags": null,
+  "objectWikidata_URL": "",
+  "isTimelineWork": false,
+  "GalleryNumber": ""
+}

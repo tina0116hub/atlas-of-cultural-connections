@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 91620,
+    "title": "Portrait Vessel",
+    "main_reference_number": "1955.2338",
+    "date_start": 600,
+    "date_end": 700,
+    "date_display": "600–700",
+    "artist_display": "Ceramist unknown (Moche)\nSouthern Moche region, north coast, Peru",
+    "place_of_origin": "Peruvian North Coast",
+    "description": "<p>Among the most distinctive art objects of the ancient Peruvians were ceramic vessels produced by the artists of the Moche culture, which flourished on the north coast between about 100 BC and AD 500. Remarkable for their sculptural naturalism, these stirrup-spout bottles were molded without the aid of a potter’s wheel and painted in earth tones. Moche potters represented everything about their world, from domestic scenes to architecture, ritual events and royal personages, and animals and plants. This portrait vessel portrays individual characteristics—the furrowed brow and full, slightly protruding upper lip—as well as general features recognizable among Peruvian Indians today. With his commanding expression and proud bearing, the depicted ruler conveys an indelible sense of the power of Moche leaders. His elite status is further indicated by his fine headdress, decorated with the geometric motifs of Moche textiles, and by his elongated ear ornaments and the traces of facial paint on his forehead and cheeks. Vessels such as this were placed in burials as funerary offerings, but before they accompanied an individual to the grave, they may also have been sent as emblems of royal authority from a center of power to neighboring districts along with gifts of textiles and other ceremonial presents.</p>\n",
+    "medium_display": "Earthenware and mineral slips",
+    "credit_line": "Kate S. Buckingham Endowment Fund",
+    "is_public_domain": true,
+    "department_title": "Arts of the Americas",
+    "classification_title": "ceramics",
+    "image_id": "239e0072-de08-cb26-1484-4776fc27b0fb"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

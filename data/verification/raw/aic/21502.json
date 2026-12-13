@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 21502,
+    "title": "Punch Pot",
+    "main_reference_number": "1935.179a-b",
+    "date_start": 1755,
+    "date_end": 1765,
+    "date_display": "1755–65",
+    "artist_display": "England, Staffordshire",
+    "place_of_origin": "Staffordshire",
+    "description": "<p>Considerably larger than a teapot, this vessel was probably used for punch, a hot drink made with red wine and spices that was a popular beverage in 18th-century England. The naturalism of the handle and spout, modeled in the form of crabapple branches, contrasts with the imaginative freedom of the colorful painted figures. The unknown artist took these vignettes from a series of prints engraved after the work of the French artist François Boucher (1703–1770).</p>\n",
+    "medium_display": "Salt-glazed stoneware, polychrome enamels",
+    "credit_line": "Gift of Mrs. Charles Netcher II",
+    "is_public_domain": true,
+    "department_title": "Applied Arts of Europe",
+    "classification_title": "salt-glazed stoneware",
+    "image_id": "912d1485-e941-d125-4141-92940e6c4f17"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

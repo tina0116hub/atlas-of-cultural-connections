@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 182,
+    "title": "Kantharos (Wine Cup)",
+    "main_reference_number": "1889.25",
+    "date_start": -300,
+    "date_end": -275,
+    "date_display": "300-275 BCE",
+    "artist_display": "Greek; Apulia, Italy",
+    "place_of_origin": "Apulia",
+    "description": "<p>This cup is an example of Gnathia ware, named after the ancient town (modern Egnazia) where the first examples were found. Gnathia ware is characterized by polychrome motifs and patterns created by applying purple-red, yellow, and white directly on top of black gloss before the vessels were fired.</p>\n",
+    "medium_display": "terracotta, Late Gnathia ware",
+    "credit_line": "Gift of Philip D. Armour and Charles L. Hutchinson",
+    "is_public_domain": true,
+    "department_title": "Arts of Greece, Rome, and Byzantium",
+    "classification_title": "drinking vessel",
+    "image_id": "90bc1535-b488-3c52-886f-d0cc703c7778"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

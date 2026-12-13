@@ -1,0 +1,84 @@
+{
+  "objectID": 241305,
+  "isHighlight": false,
+  "accessionNumber": "74.51.1750",
+  "accessionYear": "1874",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/gr/original/DP364756.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/gr/web-large/DP364756.jpg",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/gr/original/DP369474.jpg",
+    "https://images.metmuseum.org/CRDImages/gr/original/DP369475.jpg"
+  ],
+  "constituents": null,
+  "department": "Greek and Roman Art",
+  "objectName": "Model of a ship",
+  "title": "Terracotta model of a ship",
+  "culture": "Cypriot",
+  "period": "Cypro-Archaic II",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "6th century BCE",
+  "objectBeginDate": -599,
+  "objectEndDate": -500,
+  "medium": "Terracotta",
+  "dimensions": "H. 3 5/8 in. (9.19 cm)",
+  "measurements": [
+    {
+      "elementName": "Other",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Length": 25.6
+      }
+    },
+    {
+      "elementName": "Overall",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 9.19,
+        "Width": 25.6
+      }
+    }
+  ],
+  "creditLine": "The Cesnola Collection, Purchased by subscription, 1874–76",
+  "geographyType": "",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Terracottas",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-04-08T04:57:41.12Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/241305",
+  "tags": [
+    {
+      "term": "Ships",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300082981",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q11446"
+    }
+  ],
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116297741",
+  "isTimelineWork": false,
+  "GalleryNumber": ""
+}

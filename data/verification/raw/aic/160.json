@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 160,
+    "title": "Pyxis (Container for Personal Objects)",
+    "main_reference_number": "1889.13",
+    "date_start": -550,
+    "date_end": -500,
+    "date_display": "late 6th century BCE",
+    "artist_display": "Greek; Athens",
+    "place_of_origin": "Greece",
+    "description": "<p>There is a continuous frieze around the body of the vessel consisting of seated draped youths, standing draped females, naked youths with spears, runners and young riders.  The draped male figures, seated and standing, all seem to be youths (they wear long chitons and himatia) and hold staffs.  The standing women have lost their added white paint.  A single naked boy is introduced in the frieze behind one of the women.  There are mock inscriptions (dots) in the field.</p>\n",
+    "medium_display": "terracotta, black-figure",
+    "credit_line": "Gift of Philip D. Armour and Charles L. Hutchinson",
+    "is_public_domain": true,
+    "department_title": "Arts of Greece, Rome, and Byzantium",
+    "classification_title": "ceramics",
+    "image_id": "e0db998b-5586-aa1f-e2cd-913904656247"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

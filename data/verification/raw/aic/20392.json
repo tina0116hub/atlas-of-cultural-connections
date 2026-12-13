@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 20392,
+    "title": "Tea Bowl",
+    "main_reference_number": "1924.326",
+    "date_start": 1100,
+    "date_end": 1199,
+    "date_display": "Song dynasty (960–1279), 12th century",
+    "artist_display": "China, Fujian Province",
+    "place_of_origin": "China",
+    "description": "<p>Song dynasty potters achieved unprecedented refinement in iron-rich, chocolate brown stonewares with lustrous dark glazes. This bowl's &quot;hare's fur&quot; effect was formed naturally when an iron-rich slip was applied to the rim of the glazed surface. During firing, gravity pulled particles of this slip downward into the bowl, creating feathery streaks.</p>\n<p>The much-admired style of this piece originated at kilns in southeastern Fujian province, which specialized almost exclusively in conical tea bowls. These bowls fit perfectly in cupped hands and visually intensified the milky froth of white tea, brewed from young tea leaves that were steamed, baked, press-molded into cakes, reground to a fine powder, and then blended and whipped with boiling water. This type of blackware is popularly designated <em>temmoku</em>, the Japanese name of a mountain in south China and the site of a Buddhist monastery where Japanese monks treasured such bowls for tea-drinking rituals.</p>\n",
+    "medium_display": "Jian ware; dark-gray stoneware with dark-brown glaze and overglaze “hare’s fur” markings in iron oxide",
+    "credit_line": "Lucy Maud Buckingham Collection",
+    "is_public_domain": true,
+    "department_title": "Arts of Asia",
+    "classification_title": "drinking vessel",
+    "image_id": "61b66906-0e3d-cdbb-2012-1ea21731608c"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

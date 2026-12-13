@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 28503,
+    "title": "Aryballos (Container for Oil)",
+    "main_reference_number": "1967.715",
+    "date_start": -625,
+    "date_end": -600,
+    "date_display": "625-600 BCE",
+    "artist_display": "Etrusco-Corinthian; Etruria, Italy",
+    "place_of_origin": "Greece",
+    "description": "<p>Situated at the crossroads of Mediterranean trade routes, the Etruscans were avid importers of Greek vases with figural decoration. Many of these vessels survive today because they were buried with their Etruscan owners, and were discovered in tombs only during the last several centuries. This piece was made by a local artist who quickly adopted the decorative motifs and painted styles of imported wares and adapted them to local tastes in order to capture some of the market.</p>\n",
+    "medium_display": "terracotta",
+    "credit_line": "Gift of Mr. and Mrs. Allen Wardwell",
+    "is_public_domain": true,
+    "department_title": "Arts of Greece, Rome, and Byzantium",
+    "classification_title": "vessel",
+    "image_id": "68836f1f-5296-1013-bc65-174dfedcaa2b"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

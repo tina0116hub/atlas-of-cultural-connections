@@ -1,0 +1,781 @@
+{
+  "data": {
+    "id": 119132,
+    "accession_number": "1940.128",
+    "share_license_status": "CC0",
+    "tombstone": "Mourner from the Tomb of Philip the Bold, Duke of Burgundy (1364–1404), 1404–1410. Claus de Werve (Netherlandish, 1380–1439). Vizille alabaster; overall: 41.7 x 16.6 x 11.7 cm (16 7/16 x 6 9/16 x 4 5/8 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1940.128",
+    "current_location": "109 Gothic Painting and Sculpture",
+    "title": "Mourner from the Tomb of Philip the Bold, Duke of Burgundy (1364–1404)",
+    "creation_date": "1404–1410",
+    "creation_date_earliest": 1404,
+    "creation_date_latest": 1410,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "Netherlands, active Dijon, 15th century"
+    ],
+    "technique": "vizille alabaster",
+    "support_materials": [],
+    "department": "Medieval Art",
+    "collection": "MED - Gothic",
+    "type": "Sculpture",
+    "measurements": "Overall: 41.7 x 16.6 x 11.7 cm (16 7/16 x 6 9/16 x 4 5/8 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.417,
+        "height_inch": 16,
+        "height_inch_fraction": 0.4375,
+        "width": 0.166,
+        "width_inch": 6,
+        "width_inch_fraction": 0.5625,
+        "depth": 0.117,
+        "depth_inch": 4,
+        "depth_inch_fraction": 0.625
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 304213,
+          "title": "Gothic Art 1360-1440",
+          "description": "<i>Gothic Art 1360-1440</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 6-September 15, 1963).",
+          "opening_date": "1963-08-06T04:00:00"
+        },
+        {
+          "id": 300926,
+          "title": "Treasures of Medieval France",
+          "description": "<i>Treasures of Medieval France</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 16, 1966-January 29, 1967).",
+          "opening_date": "1966-11-16T05:00:00"
+        },
+        {
+          "id": 186370,
+          "title": "Dukes and Angels: Art from the Court of Burgundy (1364-1419)",
+          "description": "<i>Dukes and Angels: Art from the Court of Burgundy (1364-1419)</i>. Musée des Beaux-Arts, Dijon, Dijon, France (May 27-September 15, 2004); The Cleveland Museum of Art, Cleveland, OH (organizer) (October 24, 2004-January 9, 2005).",
+          "opening_date": "2004-05-27T00:00:00"
+        },
+        {
+          "id": 180667,
+          "title": "Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art",
+          "description": "<i>Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art</i>. National Museum of Bavaria, Munich, Germany (May 10-September 16, 2007); J. Paul Getty Museum, Los Angeles, CA (October 30, 2007-January 20, 2008); Frist Art Museum, Nashville, TN (February 13-June 7, 2009).",
+          "opening_date": "2007-05-10T00:00:00"
+        },
+        {
+          "id": 207394,
+          "title": "The Mourners: Medieval Tomb Sculptures from the Court of Burgundy",
+          "description": "<i>The Mourners: Medieval Tomb Sculptures from the Court of Burgundy</i>. The Metropolitan Museum of Art, New York, NY (organizer) (March 1-May 23, 2010).",
+          "opening_date": "2010-03-01T00:00:00"
+        },
+        {
+          "id": 220338,
+          "title": "The Road to Van Eyck",
+          "description": "<i>The Road to Van Eyck</i>. Museum Boijmans Van Beuningen, Rotterdam, Netherlands (organizer) (October 13, 2012-February 10, 2013).",
+          "opening_date": "2012-10-13T00:00:00"
+        },
+        {
+          "id": 296969,
+          "title": "Johan Maelwael from Guelders",
+          "description": "<i>Johan Maelwael from Guelders</i>. Rijksmuseum, Amsterdam, Netherlands (organizer) (October 6, 2017-January 7, 2018).",
+          "opening_date": "2017-10-06T04:00:00"
+        },
+        {
+          "id": 453138,
+          "title": "Riemenschneider and Late Medieval Alabaster",
+          "description": "<i>Riemenschneider and Late Medieval Alabaster</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 26-July 23, 2023).",
+          "opening_date": "2023-03-26T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>Deux Pleurants de Jaume Cascalle Provenant des Sepultures Royales de Poblet, </em>Musée du Louvre, Paris, France (May, 1949).",
+          "opening_date": "1949-05-01T00:00:00"
+        },
+        {
+          "description": "<em>Treasures in America</em>, Virginia Museum of Fine Arts, (January 13-March 5, 1961).",
+          "opening_date": "1961-01-13T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "M. M. Hocquart, Dijon, France",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 1
+      },
+      {
+        "description": "Vicomte Edouard de Broissia & son, Georges (d.  1875), Dijon, France",
+        "citations": [],
+        "footnotes": [],
+        "date": "1825-1875",
+        "sortorder": 2
+      },
+      {
+        "description": "(M. Legay, Nancy, sold to Charles Stein)",
+        "citations": [],
+        "footnotes": [],
+        "date": "1875-?",
+        "sortorder": 3
+      },
+      {
+        "description": "(Charles Stein, Paris, France)",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 4
+      },
+      {
+        "description": "Baron Arthur de Schickler, Paris, France",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 5
+      },
+      {
+        "description": "Count de Pourtales, Paris, France",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 6
+      },
+      {
+        "description": "(Duveen Bros., Paris, France)",
+        "citations": [],
+        "footnotes": [],
+        "date": "1919",
+        "sortorder": 7
+      },
+      {
+        "description": "(Clarence Mackay (d. 1939), New York, NY)",
+        "citations": [],
+        "footnotes": [],
+        "date": "By 1922-1939",
+        "sortorder": 8
+      },
+      {
+        "description": "(Jacques Seligmann, New York, sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": [],
+        "date": "?-1940",
+        "sortorder": 9
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": "1940-",
+        "sortorder": 10
+      }
+    ],
+    "find_spot": null,
+    "related_works": [
+      {
+        "id": 135539,
+        "description": "Mourner from the Tomb of Philip the Bold, Duke of Burgundy (1364–1404), 1404–10. Claus de Werve (Netherlandish, 1380–1439). Vizille alabaster; overall: 41.1 x 17.6 x 11 cm (16 3/16 x 6 15/16 x 4 5/16 in.). The Cleveland Museum of Art, Bequest of Leonard C. Hanna Jr., 1958.67",
+        "relationship": "related series"
+      },
+      {
+        "id": 135538,
+        "description": "Mourner from the Tomb of Philip the Bold, Duke of Burgundy (1364–1404), 1404–10. Claus de Werve (Netherlandish, 1380–1439). Vizille alabaster; overall: 41 x 12.7 x 15 cm (16 1/8 x 5 x 5 7/8 in.). The Cleveland Museum of Art, Bequest of Leonard C. Hanna Jr., 1958.66",
+        "relationship": "related series"
+      },
+      {
+        "id": 119143,
+        "description": "Mourner from the Tomb of John the Fearless and Margaret of Bavaria, 1443–45. Jean de la Huerta (Spanish, active Burgundy, 1431–62). Salins alabaster; overall: 41 x 20.3 x 12.4 cm (16 1/8 x 8 x 4 7/8 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1940.129",
+        "relationship": null
+      }
+    ],
+    "former_accession_numbers": [],
+    "did_you_know": "During his life, Duke Philip founded the monastery of Chartreuse de Champmol to serve as a final resting place for himself and his family.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "This figure comes from the tomb of Duke Philip the Bold from the church of Champmol near Dijon (Burgundy, France). Philip, who founded the monastery and designated it as his burial place, hired the best artists, many of whom came from the Netherlands. While the commission was given in 1381, the work was not completed until 1410, six years after the duke’s death.<br><br>This mourner is unusual for the time because it is not carved as a static low relief on the pedestal of the tomb but interacts with the viewers and their fellow procession members. The lifelike quality of the figure is due in large part to the alabaster. Its softness allowed artists to carve details into the material, and the transparent, milky white stone could also be polished to a high gloss.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60779983"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1940.128-mourner-from-the-tom"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Musée Des Beaux-Arts, Dijon France",
+        "page_number": null,
+        "url": "http://mba-collections.dijon.fr/ow4/mba/voir.xsp?id=00101-25101&qid=sdx_q8&n=1&e="
+      },
+      {
+        "citation": "Milliken, William M. \"Two Pleurants from the Tombs of the Dukes of Burgundy.\" <em>The Bulletin of the Cleveland Museum of Art</em> 27, no. 8 (1940).",
+        "page_number": "pp. 119-21",
+        "url": "https://www.jstor.org/stable/25140875"
+      },
+      {
+        "citation": "Beaulieu, Michèle. 1949. \"Deux pleurants de Jaume Cascalls provenant des sépultures royales de Poblet: Musée du Louvre\". Musées De France. 96-98.",
+        "page_number": "In no. Iv",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+        "page_number": "Mentioned and Reproduced: cat. no. 182",
+        "url": "https://archive.org/details/CMAHandbook1958/page/n43"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 64",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n88"
+      },
+      {
+        "citation": "Wixom, William D. Treasures from Medieval France. [Cleveland]: Cleveland Museum of Art, 1967.",
+        "page_number": "Mentioned and reproduced: p. 256-257; cat.no. VI-21",
+        "url": "https://archive.org/details/TreasuresMedievalFrance/page/n283"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 64",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n88"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 72",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n92"
+      },
+      {
+        "citation": "Pearman, Sara Jane. “A Netherlandish Saint Andrew from Cleves.” <em>The Bulletin of the Cleveland Museum of Art</em> 67, no. 10 (December 1980): 310–326.",
+        "page_number": "Mentioned and reproduced: p. 313, fig. 3",
+        "url": "http://www.jstor.org/stable/25159701"
+      },
+      {
+        "citation": "Alsop, Joseph. <em>The Rare Art Traditions: The History of Art Collecting and Its Linked Phenomena Wherever These Have Appeared.</em> New York: Harper &amp; Row, 1982.",
+        "page_number": "Reproduced: fig. 4",
+        "url": null
+      },
+      {
+        "citation": "De Winter, Patrick M. \"Art from the Duchy of Burgundy.\" <em>The Bulletin of the Cleveland Museum of Art</em> 74, no. 10 (1987).",
+        "page_number": "pp. 414-424",
+        "url": "https://www.jstor.org/stable/25160010"
+      },
+      {
+        "citation": "Fliegel, Stephen N., Sophie Jugie, and Virginie Barthélémy. <em>Art from the Court of Burgundy: The Patronage of Philip the Bold and John the Fearless 1364-1419. </em>Dijon, France: Musée des beaux-arts, 2004.",
+        "page_number": "Cat. No. 83; Reproduced p.233, no.18",
+        "url": null
+      },
+      {
+        "citation": "Domine, Heidi, \"Time Machine\", Cleveland Museum of Art. <em>Cleveland Art: The Cleveland Museum of Art Members Magazine</em>. Vol. 44 no. 01, January 2004",
+        "page_number": "Mentioned & reproduced: p. 8-9",
+        "url": "https://archive.org/details/CMAMM2004-01/page/n7"
+      },
+      {
+        "citation": "Klein, Holger A. <em>Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art.</em> Cleveland, OH: Cleveland Museum of Art, 2007.",
+        "page_number": "Mentioned and reproduced: P. 202-205, no. 73",
+        "url": null
+      },
+      {
+        "citation": "Kemperdick, Stephan, and Friso Lammertse. <em>The Road to Van Eyck</em>. 2012. Rotterdam: Museum Boijmans van Beuningen, 2012.",
+        "page_number": "Cat. No. 24A; pp. 164-165",
+        "url": null
+      },
+      {
+        "citation": "Fliegel, Stephen N. \"Medieval Masterpieces.\" <em>Cleveland Art: Cleveland Museum of Art Members Magazine</em> 52, no. 4 (July/August 2012): 13-15.",
+        "page_number": "Mentioned and reproduced: p. 13-14",
+        "url": "https://archive.org/details/CMAMM2012-04/page/12/mode/2up"
+      },
+      {
+        "citation": "Anna Simon, review of The Road to Van Eyck, by Stephan Kemperdick und Friso Lammertse, <em>Journal für Kunstgeschichte</em>, 17 (April 2013).",
+        "page_number": "Mentioned: p. 258-268; Reproduced: p. 259",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and reproduced: P. 272",
+        "url": ""
+      },
+      {
+        "citation": "Cuzin, Jean-Pierre, et. al. <em>Le Saint Joseph Charpentier de Georges de la Tour: Un Don au Louvre de Percy Moore Turner. </em>[Gent] : Snoeck, 2017.",
+        "page_number": "Mentioned: p. 118  & 459, n. 1256",
+        "url": null
+      },
+      {
+        "citation": "Mikolic, Amanda.<em> Fashionable Mourners: Bronze Statuettes from the Rijksmuseum.</em> Cleveland: OH: Cleveland Museum of Art, 2017.",
+        "page_number": "Reproduced: p. 1; fig. 1",
+        "url": null
+      },
+      {
+        "citation": "Freundeskreis des Bayerischen Nationalmuseums.<em> Hommage: Renate Eikelmann</em>. München: Sieveking Verlag, 2018.",
+        "page_number": "Reproduced: p. 60",
+        "url": null
+      },
+      {
+        "citation": "Truman, Samantha, and Angelica Verduci. “Mourners from the Tomb of Philip the Bold.“ In <em>Riemenschneider and Late Medieval Alabaster</em>, edited by Aumaine Rose Smith, 106-119. Cleveland, Lewes: The Cleveland Museum of Art; D Giles Limited, 2023.",
+        "page_number": "Mentioned: p. 106, 114-118; Reproduced: p. 107-113,119, no. 6",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1940.128",
+    "images": {
+      "annotation": "2008 Photography, Remastered 2026",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_web.jpg",
+        "width": "723",
+        "height": "900",
+        "filesize": "98559",
+        "filename": "1940.128_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_print.jpg",
+        "width": "2731",
+        "height": "3400",
+        "filesize": "895199",
+        "filename": "1940.128_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_full.tif",
+        "width": "10124",
+        "height": "12605",
+        "filesize": "382867060",
+        "filename": "1940.128_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt0_web.jpg",
+          "width": "900",
+          "height": "744",
+          "filesize": "171857"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt0_print.jpg",
+          "width": "3400",
+          "height": "2810",
+          "filesize": "1422517"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt0_full.tif",
+          "width": "5497",
+          "height": "4543",
+          "filesize": "74947020"
+        },
+        "date_created": "2022-07-14T15:21:48",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt1_web.jpg",
+          "width": "900",
+          "height": "743",
+          "filesize": "211030"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt1_print.jpg",
+          "width": "3400",
+          "height": "2807",
+          "filesize": "1854174"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt1_full.tif",
+          "width": "5497",
+          "height": "4538",
+          "filesize": "74865116"
+        },
+        "date_created": "2022-07-14T15:28:43",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt2_web.jpg",
+          "width": "900",
+          "height": "727",
+          "filesize": "196525"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt2_print.jpg",
+          "width": "3400",
+          "height": "2745",
+          "filesize": "1598354"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt2_full.tif",
+          "width": "8631",
+          "height": "6969",
+          "filesize": "180477956"
+        },
+        "date_created": "2022-07-14T19:46:02",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt3_web.jpg",
+          "width": "900",
+          "height": "543",
+          "filesize": "178863"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt3_print.jpg",
+          "width": "3400",
+          "height": "2050",
+          "filesize": "1162075"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt3_full.tif",
+          "width": "11564",
+          "height": "6972",
+          "filesize": "241901648"
+        },
+        "date_created": "2022-07-14T19:46:02",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt4_web.jpg",
+          "width": "687",
+          "height": "900",
+          "filesize": "151350"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt4_print.jpg",
+          "width": "2596",
+          "height": "3400",
+          "filesize": "881391"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt4_full.tif",
+          "width": "10652",
+          "height": "13949",
+          "filesize": "445781740"
+        },
+        "date_created": "2022-07-12T16:30:10",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt5_web.jpg",
+          "width": "689",
+          "height": "900",
+          "filesize": "147027"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt5_print.jpg",
+          "width": "2602",
+          "height": "3400",
+          "filesize": "820987"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt5_full.tif",
+          "width": "10652",
+          "height": "13917",
+          "filesize": "444759112"
+        },
+        "date_created": "2022-07-12T16:52:58",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt6_web.jpg",
+          "width": "687",
+          "height": "900",
+          "filesize": "148109"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt6_print.jpg",
+          "width": "2595",
+          "height": "3400",
+          "filesize": "844340"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt6_full.tif",
+          "width": "10652",
+          "height": "13954",
+          "filesize": "445941412"
+        },
+        "date_created": "2022-07-12T17:15:41",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt7_web.jpg",
+          "width": "686",
+          "height": "900",
+          "filesize": "139699"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt7_print.jpg",
+          "width": "2593",
+          "height": "3400",
+          "filesize": "756522"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt7_full.tif",
+          "width": "10652",
+          "height": "13968",
+          "filesize": "446388472"
+        },
+        "date_created": "2022-07-12T18:18:01",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt8_web.jpg",
+          "width": "689",
+          "height": "900",
+          "filesize": "140001"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt8_print.jpg",
+          "width": "2601",
+          "height": "3400",
+          "filesize": "761102"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt8_full.tif",
+          "width": "10652",
+          "height": "13924",
+          "filesize": "444982548"
+        },
+        "date_created": "2022-07-12T18:38:27",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt9_web.jpg",
+          "width": "689",
+          "height": "900",
+          "filesize": "144129"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt9_print.jpg",
+          "width": "2602",
+          "height": "3400",
+          "filesize": "827992"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt9_full.tif",
+          "width": "10652",
+          "height": "13919",
+          "filesize": "444822688"
+        },
+        "date_created": "2022-07-12T19:31:21",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt10_web.jpg",
+          "width": "1263",
+          "height": "851",
+          "filesize": "540818"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt10_print.jpg",
+          "width": "3400",
+          "height": "2292",
+          "filesize": "4103074"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt10_full.tif",
+          "width": "5000",
+          "height": "3372",
+          "filesize": "50601332"
+        },
+        "date_created": "2011-04-13T14:53:50",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt11_web.jpg",
+          "width": "532",
+          "height": "893",
+          "filesize": "231201"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt11_print.jpg",
+          "width": "2024",
+          "height": "3400",
+          "filesize": "3234470"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt11_full.tif",
+          "width": "2977",
+          "height": "5000",
+          "filesize": "44676956"
+        },
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt12_web.jpg",
+          "width": "531",
+          "height": "893",
+          "filesize": "216191"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt12_print.jpg",
+          "width": "2023",
+          "height": "3400",
+          "filesize": "3027261"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt12_full.tif",
+          "width": "2975",
+          "height": "5000",
+          "filesize": "44646136"
+        },
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt13_web.jpg",
+          "width": "505",
+          "height": "893",
+          "filesize": "203149"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt13_print.jpg",
+          "width": "1924",
+          "height": "3400",
+          "filesize": "2762734"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt13_full.tif",
+          "width": "2829",
+          "height": "5000",
+          "filesize": "42456376"
+        },
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt14_web.jpg",
+          "width": "492",
+          "height": "893",
+          "filesize": "186290"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt14_print.jpg",
+          "width": "1873",
+          "height": "3400",
+          "filesize": "2649484"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt14_full.tif",
+          "width": "2754",
+          "height": "5000",
+          "filesize": "41330180"
+        },
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt15_web.jpg",
+          "width": "552",
+          "height": "893",
+          "filesize": "220048"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt15_print.jpg",
+          "width": "2100",
+          "height": "3400",
+          "filesize": "3117083"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt15_full.tif",
+          "width": "3088",
+          "height": "5000",
+          "filesize": "46340564"
+        },
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt16_web.jpg",
+          "width": "809",
+          "height": "893",
+          "filesize": "302069"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt16_print.jpg",
+          "width": "3082",
+          "height": "3400",
+          "filesize": "4315811"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt16_full.tif",
+          "width": "4096",
+          "height": "4518",
+          "filesize": "55539840"
+        },
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt17_web.jpg",
+          "width": "554",
+          "height": "893",
+          "filesize": "308011"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt17_print.jpg",
+          "width": "2110",
+          "height": "3400",
+          "filesize": "3522702"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1940.128/1940.128_alt17_full.tif",
+          "width": "3103",
+          "height": "5000",
+          "filesize": "46569616"
+        },
+        "annotation": ""
+      }
+    ],
+    "creditline": "Purchase from the J. H. Wade Fund",
+    "image_credit": null,
+    "sketchfab_id": "b92f9560e7e44a87abb82401d1bb8578",
+    "sketchfab_url": "https://sketchfab.com/models/b92f9560e7e44a87abb82401d1bb8578",
+    "models": {
+      "mobile": {
+        "url": "https://3d.clevelandart.org/1940.128/mobile/1940.128.glb",
+        "sha256": "63c5f403f3a0435e07d587dedcb6b9622d4199741a893497f16ef90fe081312d",
+        "updated_at": "2026-11-18T21:42:36"
+      }
+    },
+    "gallery_donor_text": null,
+    "athena_id": 119132,
+    "creators": [
+      {
+        "id": 9759,
+        "description": "Claus de Werve (Netherlandish, 1380–1439)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": "active in Burgundy (mostly Dijon) from 1396 until his death.",
+        "name_in_original_language": null,
+        "birth_year": "1380",
+        "death_year": "1439",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1940-06-07T00:00:00",
+    "sortable_date": 1404,
+    "date_added_to_oa": null,
+    "date_text": "1404–1410",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-12-11 22:31:36.316000"
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "data": {
+    "id": 130392,
+    "accession_number": "1953.156",
+    "share_license_status": "CC0",
+    "tombstone": "The Return of the Holy Family to Nazareth, c. 1627. Nicolas Poussin (French, 1594–1665). Oil on canvas; framed: 159.5 x 124 x 14.5 cm (62 13/16 x 48 13/16 x 5 11/16 in.); unframed: 134 x 99 cm (52 3/4 x 39 in.). The Cleveland Museum of Art, Gift of the Hanna Fund, 1953.156",
+    "current_location": "212 Baroque Painting and Sculpture",
+    "title": "The Return of the Holy Family to Nazareth",
+    "creation_date": "c. 1627",
+    "creation_date_earliest": 1622,
+    "creation_date_latest": 1632,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "France"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "European Painting and Sculpture",
+    "collection": "P - French 17th Century",
+    "type": "Painting",
+    "measurements": "Framed: 159.5 x 124 x 14.5 cm (62 13/16 x 48 13/16 x 5 11/16 in.); Unframed: 134 x 99 cm (52 3/4 x 39 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 1.595,
+        "height_inch": 62,
+        "height_inch_fraction": 0.8125,
+        "width": 1.24,
+        "width_inch": 48,
+        "width_inch_fraction": 0.8125,
+        "depth": 0.145,
+        "depth_inch": 5,
+        "depth_inch_fraction": 0.6875
+      },
+      "unframed": {
+        "height": 1.34,
+        "height_inch": 52,
+        "height_inch_fraction": 0.75,
+        "width": 0.99,
+        "width_inch": 39,
+        "width_inch_fraction": 0.0
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 300859,
+          "title": "The Venetian Tradition",
+          "description": "<i>The Venetian Tradition</i>. The Cleveland Museum of Art, Cleveland, OH (November 8, 1956-January 1, 1957).",
+          "opening_date": "1956-11-08T05:00:00"
+        },
+        {
+          "id": 301477,
+          "title": "In Memoriam: Leonard C. Hanna, Jr.",
+          "description": "<i>In Memoriam: Leonard C. Hanna, Jr.</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 4-April 7, 1958).",
+          "opening_date": "1958-03-04T05:00:00"
+        },
+        {
+          "id": 519732,
+          "title": "The Arts of Man",
+          "description": "<i>The Arts of Man</i>. The Dallas Museum of Art, Dallas, TX (organizer) (October 4-November 15, 1962).",
+          "opening_date": "1962-10-04T04:00:00"
+        },
+        {
+          "id": 411181,
+          "title": "Poussin",
+          "description": "<i>Poussin</i>. Dulwich Picture Gallery (organizer) (February 16-April 30, 1995).",
+          "opening_date": "1995-02-16T05:00:00"
+        },
+        {
+          "id": 220985,
+          "title": "The First Roman Years of Nicolas Poussin",
+          "description": "<i>The First Roman Years of Nicolas Poussin</i>. Palazzo delle Esposizioni, Rome (November 26, 1998-March 1, 1999).",
+          "opening_date": "1998-11-26T00:00:00"
+        },
+        {
+          "id": 205959,
+          "title": "The Triumph of French Painting: Seventeenth Century Masterpieces from the Museums of FRAME [FRAME]",
+          "description": "<i>The Triumph of French Painting: Seventeenth Century Masterpieces from the Museums of FRAME [FRAME]</i>. Portland Art Museum, Portland, OR (organizer) (October 11, 2003-January 4, 2004); Birmingham Museum of Art, Birmingham, AL (January 25-April 11, 2004); Meadows Museum (April 30-July 25, 2004).",
+          "opening_date": "2003-10-11T00:00:00"
+        },
+        {
+          "id": 221921,
+          "title": "Object Lessons: France in the Golden Age",
+          "description": "<i>Object Lessons: France in the Golden Age</i>. Timken Museum of Art, San Diego, CA (organizer) (February 14-June 3, 2012).",
+          "opening_date": "2012-02-14T00:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "The Art Institute of Chicago, July 15-August 31, 1954: \"Masterpieces of Religious Painting in collaboration with the World Council of Churches,\" cat. no. 33, repr. p. 32.",
+          "opening_date": "1954-07-15T00:00:00"
+        },
+        {
+          "description": "CMA, 1956: \"The Venetian Tradition,\" cat. no. 30, repr. (Catalogue by Henry S Francis).",
+          "opening_date": "1956-01-01T00:00:00"
+        },
+        {
+          "description": "Toledo (Ohio) Museum of Art January 4-February 2, 1959: \"Paintings and Drawings by Nicolas Poussin in American Museums,\" cat. p. 26, repr. fig. 14 (color) Minneapolis Isnitute of Art, February 11-March 10, 1959.",
+          "opening_date": "1959-01-04T00:00:00"
+        },
+        {
+          "description": "Paris 1960, no. 52.",
+          "opening_date": "1960-01-01T00:00:00"
+        },
+        {
+          "description": "Dallas Museum of Fine Arts, October 4-November 15, 1962: \"The Arts of Man,\" cat. no. 58, repr. p. 49.",
+          "opening_date": "1962-10-04T00:00:00"
+        },
+        {
+          "description": "Fort Worth, Texas, Kimbell Art Museum, September 24-November 27, 1988: Poussin. The Early Years in Rome,\"",
+          "opening_date": "1988-09-24T00:00:00"
+        },
+        {
+          "description": "Rome, Italy; Comune di Roma-Palazzo delle Esposizioni, 11/26/98 - 3/1/99 \"The first Roman Years of Nicolas Poussin\" (I primi anni romani.) Exhibition catalog no. 15, p. 66.",
+          "opening_date": "1998-11-26T00:00:00"
+        },
+        {
+          "description": "Portland Art Museum, OR (10/11/2003 - 1/4/2004), Birmingham Museum of Art (1/25/2004 - 4/11/2004) and Meadows Museum, Southern Methodist University, Dallas (5/2/2004 - 7/25/2004): \"The Triumph of French Painting: 17th Century Masterpieces from the Museums of FRAME\", p. 94-95.",
+          "opening_date": "2003-10-11T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, Ohio",
+        "citations": [],
+        "footnotes": [],
+        "date": "1953-",
+        "sortorder": 1
+      },
+      {
+        "description": "(Rosenberg and Stiebel, New York, NY, sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": [],
+        "date": "1953",
+        "sortorder": 2
+      },
+      {
+        "description": "Frederick Mont and Newhouse Galleries, New York, NY, sold to Rosenberg and Stiebel)1",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->1Mont was chosen by the Prince of Liechtenstein as sole agent for the sale of works from his collection.&nbsp;</div>"
+        ],
+        "date": "1952-1953",
+        "sortorder": 3
+      },
+      {
+        "description": "Princes of Liechtenstein, Vienna, and later, Vaduz1",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->1The Liechtenstein seal in the lower right hand corner of the painting bears the date 1733 – the year the painting was first recorded in the Liechtenstein collection.&nbsp;</div><div><!--block--><br></div><div><!--block--><br></div>",
+          ""
+        ],
+        "date": "By 1733-1952",
+        "sortorder": 4
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Nicolas Poussin used wax figures and wetted paper or fabric to model the bodies in his paintings, helping him to capture the realistic folds, movement, and balance of light and shadow.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "When King Herod learned that he would lose his throne to a child born in Bethlehem, he ordered all male infants to be massacred. Mary and Joseph thus fled to Egypt to protect their son, Jesus. The age of the boy in this painting suggests that Poussin depicted the less-common subject of the Holy Family’s return from Egypt. Jesus reaches toward a vision of a cross borne by angels, a reference to both his eventual crucifixion and Herod’s cruel slaughter of innocent children.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60516301"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1953.156-the-return-of-the-ho"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Gerald Stiebel, email to Victoria Sears Goldman, Sept. 19, 2013, in CMA curatorial file.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Gerald Stiebel, email to Victoria Sears Goldman, June 26, 2013, in CMA curatorial file.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": null,
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": null,
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": null,
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Gerald Stiebel, email to Victoria Sears Goldman, Sept. 19, 2013, in CMA curatorial file.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Gerald Stiebel, email to Victoria Sears Goldman, June 26, 2013, in CMA curatorial file",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Gerald Stiebel, email to Victoria Sears Goldman, Sept. 19, 2013, in CMA curatorial file.<br><br><ul><li><br></li></ul>",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Gerald Stiebel, email to Victoria Sears Goldman, June 26, 2013, in CMA curatorial file.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "<br>Dr. Reinhold Baumstark, letter to Ann Tzeutschler Lurie, Nov. 28, 1977, in CMA curatorial file.<br><br><ul><li><br></li></ul>",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Thuillier, Jacques. <em>L'opera completa di Poussin</em>. Milano: Rizzoli, 1974.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Wright, Christopher. <em>Poussin, Paintings: A Catalogue Raisonné</em>. New York: Hippocrene Books, 1985.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Falke, J. <em>Katalog der Fürstlich Liechtensteinischen Bildergallerie im Gartenpalais der Rossau zu Wien</em>. Wien: Miethke &amp; Wawra, 1873.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "<em>Descrizzione completa di tutto cio che ritrovasi nella galleria di pittura e scultura di sua altezza Giuseppe Wenceslao ... principe regnante della casa di Lichtenstein</em>. 1767.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Francis, Henry Sayles. <em>Venetian Tradition: Catalogue of the Exhibition.</em> [Cleveland, Ohio]: The Cleveland Museum of Art, 1956. <br>Published as: <em>Flight Into Egypt</em>",
+        "page_number": "Mentioned: p. 27, no. 30; Reproduced: pl. XXII",
+        "url": ""
+      },
+      {
+        "citation": "Francis, Henry S. “The ‘Flight into Egypt’ by Nicolas Poussin.” <em>The Bulletin of the Cleveland Museum of Art</em> 40, no. 10 (December 1953): 211–213.",
+        "page_number": "Mentioned: p. 211-213; Reproduced: Cover",
+        "url": "http://www.jstor.org/stable/25141917"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+        "page_number": "Mentioned and Reproduced: cat. no. 478",
+        "url": "https://archive.org/details/CMAHandbook1958/page/n88"
+      },
+      {
+        "citation": "Saisselin, R. G. “Art Is an Imitation of Nature.” <em>The Bulletin of the Cleveland Museum of Art</em> 52, no. 2 (February 1965): 34–44.",
+        "page_number": "Mentioned and reproduced: p. 35, fig. 2",
+        "url": "http://www.jstor.org/stable/25152034"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 116",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n140"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Catalogue of Paintings, Part 3: European Paintings of the 16th, 17th, and 18th Centuries</em>. Cleveland, OH: The Cleveland Museum of Art, 1982.",
+        "page_number": "Mentioned: p. 121-124; Reproduced: p. 122",
+        "url": null
+      },
+      {
+        "citation": "Goldfarb, Hilliard T. “A Pastoral Scene with Classical Figures by Claude Lorrain.” <em>The Bulletin of the Cleveland Museum of Art</em> 70, no. 4 (April 1983): 164–171.",
+        "page_number": "Mentioned and reproduced: p. 170, fig. 14",
+        "url": "http://www.jstor.org/stable/25159813"
+      },
+      {
+        "citation": "Albl, Stefan, and Pietro Testa. Pietro Testa: Maler in Rom und Lucca (1612-1650). 2021.",
+        "page_number": "Mentioned: p. 253",
+        "url": ""
+      },
+      {
+        "citation": "Rosenberg, Pierre, and Christel Dupy. <em>Nicolas Poussin: Catalogue Raisonné de L’Oeuvre Peint.</em> [Paris]: Flammarion, 2026.",
+        "page_number": "Mentioned and reproduced: p. 332-335, no. 82, Vol. II",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1953.156",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1953.156/1953.156_web.jpg",
+        "width": "657",
+        "height": "893",
+        "filesize": "418306",
+        "filename": "1953.156_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1953.156/1953.156_print.jpg",
+        "width": "2500",
+        "height": "3400",
+        "filesize": "5803916",
+        "filename": "1953.156_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1953.156/1953.156_full.tif",
+        "width": "4411",
+        "height": "6000",
+        "filesize": "79430468",
+        "filename": "1953.156_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1953.156/1953.156_alt0_web.jpg",
+          "width": "713",
+          "height": "893",
+          "filesize": "552137"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1953.156/1953.156_alt0_print.jpg",
+          "width": "2714",
+          "height": "3400",
+          "filesize": "6930231"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1953.156/1953.156_alt0_full.tif",
+          "width": "3204",
+          "height": "4014",
+          "filesize": "38626844"
+        },
+        "date_created": "2008-06-23T18:49:13",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Gift of the Hanna Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "Reinberger Gallery",
+    "athena_id": 130392,
+    "creators": [
+      {
+        "id": 1946,
+        "description": "Nicolas Poussin (French, 1594–1665)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1594",
+        "death_year": "1665",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1953-04-17T00:00:00",
+    "sortable_date": 1622,
+    "date_added_to_oa": null,
+    "date_text": "c. 1627",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "The Return to Nazareth"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-07-25 11:42:18.856000"
+  }
+}

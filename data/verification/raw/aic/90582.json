@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 90582,
+    "title": "Inscribed Bowl with a Duck",
+    "main_reference_number": "1929.129",
+    "date_start": 1475,
+    "date_end": 1500,
+    "date_display": "Timurid dynasty (1370–1507), Late 15th century",
+    "artist_display": "Iran",
+    "place_of_origin": "Iran",
+    "description": "<p>The rule of the Timurids (1307-1507) brought increased economic and artistic interaction between Iran and China, and the ceramics produced during this time are strong examples of this exchange. Although the color scheme of this bowl reflects the 12th-century Iranian practice of decorating with black under a turquoise glaze, the imagery certainly owes much to Chinese models. The form of the central duck surrounded by stylized cloud formations borrows from contemporary Chinese ceramics and painting traditions. Timur, the founder of the Timurid dynasty, championed these types of exchanges, as he had originally assembled a diverse array of artisans from conquered lands to reside at his court and create stunning works of art in every medium.This bowl has been attributed to the latter part of the Timurid dynasty and has also been referred to as Kubachi ware. Kubachi ware refers to a group of ceramics found in the town of Kubachi, which is located in modern-day Russia. Despite their place of discovery, these ceramics were not necessarily produced in Kubachi. Rather, they were most likely crafted at other centers known for their artistic production during the medieval period.</p>\n",
+    "medium_display": "Fritware, painted in black under a transparent turquoise glaze",
+    "credit_line": "Gift of Mrs. Emily Crane Chadbourne",
+    "is_public_domain": true,
+    "department_title": "Arts of Asia",
+    "classification_title": "bowl",
+    "image_id": "de8fec3f-d0b3-3f82-90c1-db0f2a75c631"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

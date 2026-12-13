@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 1605,
+    "title": "Charger",
+    "main_reference_number": "1895.152",
+    "date_start": 1600,
+    "date_end": 1699,
+    "date_display": "17th century",
+    "artist_display": "Talavera de la Reina Potteries\nSpanish, founded mid-16th century",
+    "place_of_origin": "Spain",
+    "description": null,
+    "medium_display": "Tin-glazed earthenware",
+    "credit_line": "Gift of Mrs. F. H. Gardner through the Antiquarian Society",
+    "is_public_domain": true,
+    "department_title": "Applied Arts of Europe",
+    "classification_title": "dish (vessel)",
+    "image_id": "7ea98534-e690-7025-1808-352e8d05dfd2"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

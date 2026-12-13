@@ -1,0 +1,338 @@
+{
+  "data": {
+    "id": 165186,
+    "accession_number": "2007.180",
+    "share_license_status": "CC0",
+    "tombstone": "Frogs and Lily Pads (Grenouilles et Nénuphars) Vase, 1909–12. René Lalique (French, 1860–1945). Glass; overall: 21 x 29.8 cm (8 1/4 x 11 3/4 in.). The Cleveland Museum of Art, John L. Severance Fund, 2007.180",
+    "current_location": "221 19th Century Decorative Arts",
+    "title": "Frogs and Lily Pads (Grenouilles et Nénuphars) Vase",
+    "creation_date": "1909–12",
+    "creation_date_earliest": 1909,
+    "creation_date_latest": 1912,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "France, 20th century"
+    ],
+    "technique": "glass",
+    "support_materials": [],
+    "department": "Decorative Art and Design",
+    "collection": "Decorative Arts",
+    "type": "Glass",
+    "measurements": "Overall: 21 x 29.8 cm (8 1/4 x 11 3/4 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.21,
+        "height_inch": 8,
+        "height_inch_fraction": 0.25,
+        "width": 0.298,
+        "width_inch": 11,
+        "width_inch_fraction": 0.75
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "\"R. Lalique\"",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 194450,
+          "title": "Artistic Luxury: Fabergé Tiffany Lalique ",
+          "description": "<i>Artistic Luxury: Fabergé Tiffany Lalique </i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 19, 2008-January 18, 2009); Fine Arts Museums of San Francisco, San Francisco, CA (February 7-May 31, 2009).",
+          "opening_date": "2008-10-19T04:00:00"
+        }
+      ],
+      "legacy": []
+    },
+    "provenance": [
+      {
+        "description": "The Roger J. Mouré Collection, (Phillips, New York, March 12, 1979, Lot 147).",
+        "citations": [],
+        "footnotes": null,
+        "date": "before 1979",
+        "sortorder": 1
+      },
+      {
+        "description": "The Frey Collection (Christie's, New York, June 10, 1988, Lot 51).",
+        "citations": [],
+        "footnotes": null,
+        "date": "before 1988",
+        "sortorder": 2
+      },
+      {
+        "description": "Tsuyoshi Kajikawa, Japan",
+        "citations": [],
+        "footnotes": null,
+        "date": "1988-2006",
+        "sortorder": 3
+      },
+      {
+        "description": "Collection of Tsuyoshi Kajikawa (Christie's, New York, 10 February 2006, Lot 94).",
+        "citations": [],
+        "footnotes": null,
+        "date": "2006",
+        "sortorder": 4
+      },
+      {
+        "description": "A Private Collection of G. Argy Rousseau and Rene Lalique Masters of French Design (Christie's, New York, 18 December 2006, Lot 415)",
+        "citations": [],
+        "footnotes": [],
+        "date": "2006",
+        "sortorder": 5
+      },
+      {
+        "description": "Mark Waller, Gallery Moderne, Piermont, New York.",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": 6
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "René Lalique placed little sheets of metal foil behind the applied green frogs to reflect a dark green tint back to the viewer.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "This vase is an early example of French designer René Lalique's experimentation with producing artistic glass. Lalique combines applied, cast, and molded glass techniques to achieve an ethereal effect of a murky swamp, a typical Art Nouveau motif. Lily pads adorn the surface with green frogs perched on top.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60756278"
+      ],
+      "internet_archive": []
+    },
+    "citations": [
+      {
+        "citation": "Laurvik, J. Nilsen. <em>René Lalique</em>. New York: Haviland &amp; Co., 1912.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Dawes, Nicholas M. <em>Lalique Glass.</em> New York: Crown, 1986.",
+        "page_number": null,
+        "url": "http://library.clevelandart.org/opac/?func=find-b&find_code=OCL&submit=Search&request=12081181"
+      },
+      {
+        "citation": "René Lalique et cie, and Christie, Manson &amp; Woods International Inc.<em> Important Lalique Glass: The Frey</em> <em>Collection.</em> New York: Christie's, 1988.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Marcilhac, Félix. <em>René Lalique, 1860-1945, maître-verrier: analyse de l'œuvre et catalogue raisonné. </em>Paris: Editions de l'Amateur, 2004.",
+        "page_number": null,
+        "url": "http://library.clevelandart.org/opac/?func=find-b&find_code=OCL&submit=Search&request=54542455"
+      },
+      {
+        "citation": "Harrison, Stephen, Emmanuel Ducamp, and Jeannine J. Falino. <em>Artistic Luxury: Fabergé Tiffany Lalique</em>. Cleveland: Cleveland Museum of Art, 2008.",
+        "page_number": "Mentioned: p. 44, reproduced: cat. 151",
+        "url": "http://library.clevelandart.org/opac/?func=find-b&find_code=OCL&submit=Search&request=230187932"
+      },
+      {
+        "citation": "Franklin, David, and C. Griffith Mann. <em>Treasures from the Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art in association with, New York, NY: Scala Publishers, 2012.",
+        "page_number": "Reproduced & discussed: pp.  298-299",
+        "url": "http://library.clevelandart.org/opac/?func=find-b&find_code=OCL&submit=Search&request=813973055"
+      },
+      {
+        "citation": "Bidwell, Frederick E., and Leslie Cade. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art in association with New York, NY: Scala Arts Publishers, 2014.",
+        "page_number": "Reproduced & discussed: p. 145",
+        "url": "http://library.clevelandart.org/opac/?func=find-b&find_code=OCL&submit=Search&request=857403600"
+      },
+      {
+        "citation": "“A Walking Tour: The entire new museum wing by wing, with curators calling out a few favorite works in the collection.” <em>Cleveland Art: Cleveland Museum of Art Members Magazine</em> 54, no. 1 (January/February 2014): 8-33.",
+        "page_number": "Reproduced and Mentioned: p. 22",
+        "url": "https://archive.org/details/CMAMM2014-01/page/n21/mode/2up"
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>Museum Masters: 2016-17 Companion Guide.</em> [Cleveland, Ohio]: Cleveland Museum of Art, 2016.",
+        "page_number": "Mentioned and reproduced: P. 24",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/2007.180",
+    "images": {
+      "annotation": "2007 Photography, Remastered 2026",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/2007.180/2007.180_web.jpg",
+        "width": "900",
+        "height": "653",
+        "filesize": "118369",
+        "filename": "2007.180_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/2007.180/2007.180_print.jpg",
+        "width": "3400",
+        "height": "2465",
+        "filesize": "1051138",
+        "filename": "2007.180_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/2007.180/2007.180_full.tif",
+        "width": "5440",
+        "height": "3944",
+        "filesize": "64392268",
+        "filename": "2007.180_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.180/2007.180_alt0_web.jpg",
+          "width": "1191",
+          "height": "893",
+          "filesize": "460728"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.180/2007.180_alt0_print.jpg",
+          "width": "3400",
+          "height": "2550",
+          "filesize": "3621476"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.180/2007.180_alt0_full.tif",
+          "width": "5440",
+          "height": "4080",
+          "filesize": "66617332"
+        },
+        "date_created": "2007-09-13T13:05:01",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.180/2007.180_alt1_web.jpg",
+          "width": "1191",
+          "height": "893",
+          "filesize": "449548"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.180/2007.180_alt1_print.jpg",
+          "width": "3400",
+          "height": "2550",
+          "filesize": "3551213"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.180/2007.180_alt1_full.tif",
+          "width": "5440",
+          "height": "4080",
+          "filesize": "66617416"
+        },
+        "date_created": "2007-09-13T13:08:07",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.180/2007.180_alt2_web.jpg",
+          "width": "1191",
+          "height": "893",
+          "filesize": "405784"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.180/2007.180_alt2_print.jpg",
+          "width": "3400",
+          "height": "2550",
+          "filesize": "3061625"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.180/2007.180_alt2_full.tif",
+          "width": "5440",
+          "height": "4080",
+          "filesize": "133203252"
+        },
+        "date_created": "2007-09-13T13:09:01",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.180/2007.180_alt3_web.jpg",
+          "width": "1191",
+          "height": "893",
+          "filesize": "437383"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.180/2007.180_alt3_print.jpg",
+          "width": "3400",
+          "height": "2550",
+          "filesize": "3531020"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.180/2007.180_alt3_full.tif",
+          "width": "5440",
+          "height": "4080",
+          "filesize": "66617140"
+        },
+        "date_created": "2007-09-13T13:12:34",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.180/2007.180_alt4_web.jpg",
+          "width": "1191",
+          "height": "893",
+          "filesize": "460089"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.180/2007.180_alt4_print.jpg",
+          "width": "3400",
+          "height": "2550",
+          "filesize": "3621727"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2007.180/2007.180_alt4_full.tif",
+          "width": "5440",
+          "height": "4080",
+          "filesize": "66618720"
+        },
+        "date_created": "2007-09-13T13:06:21",
+        "annotation": ""
+      }
+    ],
+    "creditline": "John L. Severance Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 165186,
+    "creators": [
+      {
+        "id": 8607,
+        "description": "René Lalique (French, 1860–1945)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1860",
+        "death_year": "1945",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "2007-09-05T00:00:00",
+    "sortable_date": 1909,
+    "date_added_to_oa": null,
+    "date_text": "1909–12",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": true,
+    "updated_at": "2026-11-04 14:49:56.707000"
+  }
+}

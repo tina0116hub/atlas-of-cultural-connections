@@ -1,0 +1,78 @@
+{
+  "objectID": 22214,
+  "isHighlight": false,
+  "accessionNumber": "14.25.534",
+  "accessionYear": "1914",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/aa/original/DP151773.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/aa/web-large/DP151773.jpg",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/aa/original/DP151770.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/DP151771.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/DP151772.jpg"
+  ],
+  "constituents": null,
+  "department": "Arms and Armor",
+  "objectName": "Helmet",
+  "title": "Helmet",
+  "culture": "Turkish",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "ca. 1580",
+  "objectBeginDate": 1555,
+  "objectEndDate": 1605,
+  "medium": "Steel, copper alloy",
+  "dimensions": "H. 13 in. (33.02 cm); Diam. 8 1/4 in. (20.96 cm); Wt. 2 lb. 8 oz. (1257 g)",
+  "measurements": [
+    {
+      "elementName": "Other",
+      "elementDescription": "Diameter",
+      "elementMeasurements": {
+        "Diameter": 20.96
+      }
+    },
+    {
+      "elementName": "Other",
+      "elementDescription": "Length",
+      "elementMeasurements": {
+        "Length": 33.02
+      }
+    }
+  ],
+  "creditLine": "Gift of William H. Riggs, 1913",
+  "geographyType": "Country of Origin",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "Turkey",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Helmets",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-03-06T04:54:30Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/22214",
+  "tags": null,
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116394118",
+  "isTimelineWork": false,
+  "GalleryNumber": "459"
+}

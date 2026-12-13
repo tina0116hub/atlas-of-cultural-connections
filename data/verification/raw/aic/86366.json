@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 86366,
+    "title": "Horse",
+    "main_reference_number": "1957.248",
+    "date_start": 401,
+    "date_end": 500,
+    "date_display": "5th–6th century",
+    "artist_display": "Japan",
+    "place_of_origin": "Japan",
+    "description": "<p>This haniwa is a representation of a fully decorated horse, complete with saddle, stirrups, and bell ornaments on its front and back. The strap at the front has an incised chevron pattern, and the metal ring (suwari kanagu) used to gather up the leather straps at the back of a horse can be clearly seen. Excavated in Ibaragi prefecture, northeast of Tokyo, such a horse would have likely been at the front of a burial mound, in an area filled with a variety of figurines, as well as animal forms, perhaps meant to represent the possessions the deceased hoped to take with him after death. Horse breeds from the Asian continent proved to be effective militarily and quickly became symbols of wealth and power. Horses have also long been considered divine beings with special spiritual abilities.</p>\n",
+    "medium_display": "Earthenware",
+    "credit_line": "Gift of Robert Allerton",
+    "is_public_domain": true,
+    "department_title": "Arts of Asia",
+    "classification_title": "earthenware",
+    "image_id": "a6b66cf8-78c4-4b91-e3c0-84527fb09e59"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

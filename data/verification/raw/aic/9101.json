@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 9101,
+    "title": "Blackware Cup with Abstract Faces Carved in Panels",
+    "main_reference_number": "1958.677",
+    "date_start": 1000,
+    "date_end": 1476,
+    "date_display": "1000–1476",
+    "artist_display": "Lambayeque\nNorth coast, Peru",
+    "place_of_origin": "Peruvian North Coast",
+    "description": null,
+    "medium_display": "Ceramic and pigment",
+    "credit_line": "Gift of Nathan Cummings",
+    "is_public_domain": true,
+    "department_title": "Arts of the Americas",
+    "classification_title": "blackware (black basaltes)",
+    "image_id": "bccde721-33c9-fe02-6250-8aeedf8d4a0e"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

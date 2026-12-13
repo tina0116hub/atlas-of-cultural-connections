@@ -1,0 +1,525 @@
+{
+  "data": {
+    "id": 147084,
+    "accession_number": "1972.96",
+    "share_license_status": "CC0",
+    "tombstone": "Virupa, early 1400s. China, Ming dynasty (1368-1644), Yongle reign (1403-1424). Gilt bronze with silver, stones, and pigment; overall: 43.6 cm (17 3/16 in.). The Cleveland Museum of Art, Gift of Mary B. Lee, C. Bingham Blossom, Dudley S. Blossom III, Laurel B. Kovacik, and Elizabeth B. Blossom, in memory of Elizabeth B. Blossom, 1972.96",
+    "current_location": "237 Himalayan",
+    "title": "Virupa",
+    "creation_date": "early 1400s",
+    "creation_date_earliest": 1400,
+    "creation_date_latest": 1420,
+    "artists_tags": [],
+    "culture": [
+      "China, Ming dynasty (1368-1644), Yongle reign (1403-1424)"
+    ],
+    "technique": "Gilt bronze with silver, stones, and pigment",
+    "support_materials": [],
+    "department": "Chinese Art",
+    "collection": "China - Ming Dynasty",
+    "type": "Sculpture",
+    "measurements": "Overall: 43.6 cm (17 3/16 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.436,
+        "height_inch": 17,
+        "height_inch_fraction": 0.1875
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 301752,
+          "title": "Year in Review: 1972",
+          "description": "<i>Year in Review: 1972</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 27-March 18, 1973).",
+          "opening_date": "1973-02-27T05:00:00"
+        },
+        {
+          "id": 441896,
+          "title": "Wisdom and Compassion: The Sacred Art of Tibet",
+          "description": "<i>Wisdom and Compassion: The Sacred Art of Tibet</i>. Royal Academy of Arts, London, United Kingdom of Great Britain and Northern Ireland (September 18-December 13, 1992).",
+          "opening_date": "1992-09-18T04:00:00"
+        },
+        {
+          "id": 218855,
+          "title": "Wisdom and Compassion: The Sacred Art of Tibet",
+          "description": "<i>Wisdom and Compassion: The Sacred Art of Tibet</i>. Kunst- und Ausstellungshalle der Bundesrepublik Deutschland, Bonn, Germany (May 1-August 31, 1996); Fundació \"la Caixa\", Barcelona, Spain (October 1, 1996-January 12, 1997).",
+          "opening_date": "1996-05-01T00:00:00"
+        },
+        {
+          "id": 218846,
+          "title": "Wisdom and Compassion: The Sacred Art of Tibet",
+          "description": "<i>Wisdom and Compassion: The Sacred Art of Tibet</i>. Dr. Sun-Yat-Sen Memorial Hall, Taipei (January 16-May 1, 1998).",
+          "opening_date": "1998-01-16T00:00:00"
+        },
+        {
+          "id": 216467,
+          "title": "The Circle of Bliss: Buddhist Meditational Art",
+          "description": "<i>The Circle of Bliss: Buddhist Meditational Art</i>. Los Angeles County Museum of Art, Los Angeles, CA (organizer) (October 5, 2003-January 11, 2004); Columbus Museum of Art, Columbus, OH (February 8-May 9, 2004).",
+          "opening_date": "2003-10-05T00:00:00"
+        },
+        {
+          "id": 202079,
+          "title": "Focus: Tantra in Buddhist Art",
+          "description": "<i>Focus: Tantra in Buddhist Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (May 5-September 15, 2013).",
+          "opening_date": "2013-05-05T00:00:00"
+        }
+      ],
+      "legacy": []
+    },
+    "provenance": [
+      {
+        "description": "Purchased from an Indian dealer in Kathmandu, Nepal",
+        "citations": [],
+        "footnotes": null,
+        "date": "?–1965",
+        "sortorder": 1
+      },
+      {
+        "description": "(J. J. Klejman Gallery, New York, NY, sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": null,
+        "date": "1965–1972",
+        "sortorder": 2
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "1972–",
+        "sortorder": 3
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Virupa's clothing and jewelry are embellished with silver and stones, while pigments enhance his hair and eyes.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Virupa is one of the great teachers in the history of tantric Buddhism. His posture references his ability to stop the sun; as an enlightened being, he can control phenomena of nature. As a tantric practitioner, he overturns ordinary assumptions about proper behavior, so he overeats, drinks large quantities of liquor, and waits for the king to pay his bill at the tavern. <br><br>At the edge of the lotus pedestal is an inscription identifying the image as having been made in the imperial kilns of the third emperor of the Ming dynasty in China as a gift to a Tibetan monastic leader. While closely linked to Tibetan styles, the luxurious detailing, special gilding process, and the casting of the ornaments onto the body without use of inlay are specifically Chinese characteristics.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60753122"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1972.96-virupa"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Karmay, Heather. <em>Early Sino-Tibetan Art</em>. Warminster: Aris and Phillips, 1975.",
+        "page_number": "Reproduced: p. 91, fig. 63",
+        "url": ""
+      },
+      {
+        "citation": "Béguin, Gilles. <em>Dieux et démons de l’Himâlaya: Art du Bouddhisme Lamaïque : [Exposition], Grand-Palais, 25 Mars-27 Juin 1977</em>. Paris: Secrétariat d’État à la culture, Éditions des musées nationaux, 1977.",
+        "page_number": "Mentioned and Reproduced: no. 63, pp. 104 and 106",
+        "url": ""
+      },
+      {
+        "citation": "Schroeder, Ulrich von. <em>Indo-Tibetan Bronzes</em>. Hong Kong: Visual Dharma Publications, 1981.",
+        "page_number": "Mentioned and Reproduced: no. 146B, p. 520",
+        "url": ""
+      },
+      {
+        "citation": "Guo li gu gong bo wu yuan 國立故宮博物院. <em>Hai wai yi zhen. fo xiang</em> [海外遺珎. 佛像 = Chinese art in overseas collections. Buddhist sculpture]. Taibei Shi: Guo li gu gong bo wu yuan, 1990.",
+        "page_number": "Reproduced: p. 196",
+        "url": ""
+      },
+      {
+        "citation": "Guo li gu gong bo wu yuan 國立故宮博物院. <em>Hai wai yi zhen. fo xiang </em>[海外遺珎. 佛像= Chinese art in overseas collections. Buddhist sculpture]. Taibei Shi: Guo li gu gong bo wu yuan, 1990.",
+        "page_number": "Reproduced: p. 196",
+        "url": ""
+      },
+      {
+        "citation": "\"1992 Annual Report.\" <em>The Bulletin of the Cleveland Museum of Art</em> 80, no. 6 (July 1993): 215–295.",
+        "page_number": "Mentioned: p. 247",
+        "url": "https://www.jstor.org/stable/25161418"
+      },
+      {
+        "citation": "Lee, Sherman E., and Naomi Noble Richard. <em>A History of Far Eastern Art</em>. New York: Harry N. Abrams, 1994.",
+        "page_number": "Reproduced: p. 453, fig. 591",
+        "url": ""
+      },
+      {
+        "citation": "Rhie, Marylin M., Robert A. F. Thurman, and John Bigelow Taylor. <em>Wisdom and Compassion: The Sacred Art of Tibet</em>. New York: Tibet House New York in association with Harry N. Abrams, Inc, 1996.",
+        "page_number": "Abb. 197 (67b), p. 444",
+        "url": ""
+      },
+      {
+        "citation": "Fisher, Robert E. <em>Art of Tibet</em>. London; New York: Thames and Hudson, 1997.",
+        "page_number": "Mentioned and Reproduced: fig. 156, pp. 186–187",
+        "url": ""
+      },
+      {
+        "citation": "Davidson, Ronald M. <em>Tibetan Renaissance: Tantric Buddhism in the Rebirth of Tibetan Culture</em>. New York: Columbia University Press, 2005.",
+        "page_number": "Reproduced: p. 185, fig. 10",
+        "url": ""
+      },
+      {
+        "citation": "Stoddard, Heather.<em> Early Sino-Tibetan Art</em>. Bangkok: Orchid Press, 2008.",
+        "page_number": "Reproduced: p. 87, fig. 63",
+        "url": ""
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>Cleveland Art: The Cleveland Museum of Art Members Magazine</em>. Vol. 53 no. 03, May/June 2013.",
+        "page_number": "Mentioned and Reproduced:p. 4",
+        "url": "https://archive.org/details/CMAMM2013-03/page/4"
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and Reproduced: p. 221",
+        "url": ""
+      },
+      {
+        "citation": "Huntington, John C., Dina Bangdel, and Robert A. F. Thurman. <em>The Circle of Bliss: Buddhist Meditational Art</em>. Chicago: Serindia Publications, 2003.",
+        "page_number": "Mentioned and Reproduced: pp. 141–142, cat. no. 28",
+        "url": null
+      }
+    ],
+    "url": "https://clevelandart.org/art/1972.96",
+    "images": {
+      "annotation": "2017 Photography, Remastered 2026",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_web.jpg",
+        "width": "739",
+        "height": "900",
+        "filesize": "176693",
+        "filename": "1972.96_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_print.jpg",
+        "width": "2792",
+        "height": "3400",
+        "filesize": "1731694",
+        "filename": "1972.96_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_full.tif",
+        "width": "6000",
+        "height": "7307",
+        "filesize": "131557804",
+        "filename": "1972.96_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt0_web.jpg",
+          "width": "900",
+          "height": "673",
+          "filesize": "362013"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt0_print.jpg",
+          "width": "3400",
+          "height": "2543",
+          "filesize": "4215426"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt0_full.tif",
+          "width": "6708",
+          "height": "5018",
+          "filesize": "101013504"
+        },
+        "date_created": "2017-11-29T10:34:37",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt1_web.jpg",
+          "width": "900",
+          "height": "675",
+          "filesize": "188573"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt1_print.jpg",
+          "width": "3400",
+          "height": "2550",
+          "filesize": "2182906"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt1_full.tif",
+          "width": "8000",
+          "height": "6000",
+          "filesize": "144029244"
+        },
+        "date_created": "2017-11-29T10:49:26",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt2_web.jpg",
+          "width": "718",
+          "height": "900",
+          "filesize": "171763"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt2_print.jpg",
+          "width": "2712",
+          "height": "3400",
+          "filesize": "1762022"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt2_full.tif",
+          "width": "6000",
+          "height": "7523",
+          "filesize": "135443332"
+        },
+        "date_created": "2017-11-28T13:07:55",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt3_web.jpg",
+          "width": "710",
+          "height": "900",
+          "filesize": "160681"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt3_print.jpg",
+          "width": "2681",
+          "height": "3400",
+          "filesize": "1633645"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt3_full.tif",
+          "width": "6000",
+          "height": "7608",
+          "filesize": "136973108"
+        },
+        "date_created": "2017-11-28T13:58:39",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt4_web.jpg",
+          "width": "689",
+          "height": "900",
+          "filesize": "173048"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt4_print.jpg",
+          "width": "2604",
+          "height": "3400",
+          "filesize": "1755459"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt4_full.tif",
+          "width": "6000",
+          "height": "7833",
+          "filesize": "141023408"
+        },
+        "date_created": "2017-11-28T14:45:30",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt5_web.jpg",
+          "width": "691",
+          "height": "900",
+          "filesize": "149798"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt5_print.jpg",
+          "width": "2610",
+          "height": "3400",
+          "filesize": "1537222"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt5_full.tif",
+          "width": "6000",
+          "height": "7816",
+          "filesize": "140716692"
+        },
+        "date_created": "2017-11-28T00:00:00",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt6_web.jpg",
+          "width": "689",
+          "height": "900",
+          "filesize": "156111"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt6_print.jpg",
+          "width": "2603",
+          "height": "3400",
+          "filesize": "1636080"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt6_full.tif",
+          "width": "6000",
+          "height": "7838",
+          "filesize": "141112768"
+        },
+        "date_created": "2017-11-28T15:23:55",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt7_web.jpg",
+          "width": "692",
+          "height": "900",
+          "filesize": "169653"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt7_print.jpg",
+          "width": "2613",
+          "height": "3400",
+          "filesize": "1736109"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt7_full.tif",
+          "width": "6000",
+          "height": "7807",
+          "filesize": "140555136"
+        },
+        "date_created": "2017-11-28T15:34:26",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt8_web.jpg",
+          "width": "714",
+          "height": "893",
+          "filesize": "357145"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt8_print.jpg",
+          "width": "2720",
+          "height": "3400",
+          "filesize": "4607015"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt8_full.tif",
+          "width": "4007",
+          "height": "5009",
+          "filesize": "60234756"
+        },
+        "date_created": "2004-12-16T20:26:42",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt9_web.jpg",
+          "width": "714",
+          "height": "893",
+          "filesize": "367207"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt9_print.jpg",
+          "width": "2720",
+          "height": "3400",
+          "filesize": "4620372"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt9_full.tif",
+          "width": "3969",
+          "height": "4961",
+          "filesize": "59092332"
+        },
+        "date_created": "2004-12-16T20:43:47",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt10_web.jpg",
+          "width": "714",
+          "height": "893",
+          "filesize": "375355"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt10_print.jpg",
+          "width": "2720",
+          "height": "3400",
+          "filesize": "4790120"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt10_full.tif",
+          "width": "4012",
+          "height": "5015",
+          "filesize": "60382332"
+        },
+        "date_created": "2004-12-16T20:52:37",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt11_web.jpg",
+          "width": "714",
+          "height": "893",
+          "filesize": "373213"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt11_print.jpg",
+          "width": "2720",
+          "height": "3400",
+          "filesize": "4608917"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt11_full.tif",
+          "width": "4049",
+          "height": "5061",
+          "filesize": "61497888"
+        },
+        "date_created": "2004-12-16T20:59:40",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt12_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "356135"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt12_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "3917009"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.96/1972.96_alt12_full.tif",
+          "width": "3333",
+          "height": "5000",
+          "filesize": "50017600"
+        },
+        "date_created": "2004-12-16T21:17:45",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Gift of Mary B. Lee, C. Bingham Blossom, Dudley S. Blossom III, Laurel B. Kovacik, and Elizabeth B. Blossom, in memory of Elizabeth B. Blossom",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 147084,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1972-07-31T00:00:00",
+    "sortable_date": 1400,
+    "date_added_to_oa": null,
+    "date_text": "early 1400s",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Mahasiddha Virupa"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-11-05 13:17:25.133000"
+  }
+}

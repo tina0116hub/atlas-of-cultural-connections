@@ -268,10 +268,6 @@ const stylesheet = (): cytoscape.StylesheetJson => [
     style: { opacity: 0.34, width: 1.0 },
   },
   {
-    selector: 'edge[kind = "SAME_FUNCTION"]',
-    style: { opacity: 0.32 },
-  },
-  {
     selector: 'edge.is-focus',
     style: {
       width: 2.2,

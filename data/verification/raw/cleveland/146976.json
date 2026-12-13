@@ -1,0 +1,207 @@
+{
+  "data": {
+    "id": 146976,
+    "accession_number": "1972.366",
+    "share_license_status": "CC0",
+    "tombstone": "Section of a Coping Rail, c. 150 BCE. India, Madhya Pradesh, Bharhut, Shunga period. Sandstone; overall: 30.5 x 122 cm (12 x 48 1/16 in.). The Cleveland Museum of Art, Gift of Mr. and Mrs. Severance A. Millikin, 1972.366",
+    "current_location": "242A Ancient India",
+    "title": "Section of a Coping Rail",
+    "creation_date": "c. 150 BCE",
+    "creation_date_earliest": -187,
+    "creation_date_latest": -100,
+    "artists_tags": [],
+    "culture": [
+      "India, Madhya Pradesh, Bharhut, Shunga period"
+    ],
+    "technique": "sandstone",
+    "support_materials": [],
+    "department": "Indian and Southeast Asian Art",
+    "collection": "Indian Art - Sunga, Bharhut",
+    "type": "Sculpture",
+    "measurements": "Overall: 30.5 x 122 cm (12 x 48 1/16 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.305,
+        "height_inch": 12,
+        "height_inch_fraction": 0.0,
+        "width": 1.22,
+        "width_inch": 48,
+        "width_inch_fraction": 0.0625
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 301752,
+          "title": "Year in Review: 1972",
+          "description": "<i>Year in Review: 1972</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 27-March 18, 1973).",
+          "opening_date": "1973-02-27T05:00:00"
+        },
+        {
+          "id": 351505,
+          "title": "Tree and Serpent: The Evolution of Early Buddhist Art in India",
+          "description": "<i>Tree and Serpent: The Evolution of Early Buddhist Art in India</i>. The Metropolitan Museum of Art, New York, NY (organizer) (July 17-November 13, 2023).",
+          "opening_date": "2023-07-17T04:00:00"
+        }
+      ],
+      "legacy": []
+    },
+    "provenance": [
+      {
+        "description": "Severance A. [1895-1985] and Greta [Marguerite Steckerl] Millikin [1903-1989], Cleveland, OH, given to the Cleveland Museum of Art",
+        "citations": [],
+        "footnotes": null,
+        "date": "?–1972",
+        "sortorder": 1
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "1972–",
+        "sortorder": 2
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Known for having excellent vertical climbing abilities, the Indian monitor lizard (godha) is prized for its skin and meat.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "A coping rail is the top portion of a fence that connects the upright posts. Here, an undulating lotus rhizome blossoms with jewelry, and in the spaces between are scenes from two of the Buddha's past lives. At the left, a man catches and kills a lizard to eat it, and then lies about its running off (<em>Godha Jataka</em>); at the right an ascetic performs a Vedic fire sacrifice (possibly the <em>Rajovada Jataka</em>).",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60762399"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1972.366-section-of-a-coping"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Lee, Sherman E. \"The Year in Review for 1972.\" <em>The Bulletin of the Cleveland Museum of Art</em> 60, no. 3 (1973): 63-115.",
+        "page_number": "Mentioned: fig. 316, p. 115",
+        "url": "http://www.jstor.org/stable/25093732"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 286",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n306"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art</em>. Cleveland, OH: The Cleveland Museum of Art, 1991.",
+        "page_number": "Reproduced: p. 11",
+        "url": "https://archive.org/details/CMAHandbook1991/page/n26"
+      },
+      {
+        "citation": "Cunningham, Michael R., Stanislaw J. Czuma, Anne E. Wardwell, and J. Keith Wilson. <em>Masterworks of Asian Art</em>. Cleveland, OH: The Cleveland Museum of Art, 1998.",
+        "page_number": "Mentioned and Reproduced: pp. 108–109",
+        "url": ""
+      },
+      {
+        "citation": "Guy, John. <em>Tree &amp; Serpent: Early Buddhist Art in India. </em>Exh. cat. New York: The Metropolitan Museum of Art, 2023.",
+        "page_number": "Mentioned and reproduced: p. 41, cat. 11",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1972.366",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1972.366/1972.366_web.jpg",
+        "width": "900",
+        "height": "317",
+        "filesize": "201536",
+        "filename": "1972.366_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1972.366/1972.366_print.jpg",
+        "width": "3400",
+        "height": "1196",
+        "filesize": "1646206",
+        "filename": "1972.366_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1972.366/1972.366_full.tif",
+        "width": "14302",
+        "height": "5032",
+        "filesize": "215933800",
+        "filename": "1972.366_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.366/1972.366_alt0_web.jpg",
+          "width": "1263",
+          "height": "454",
+          "filesize": "120310"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.366/1972.366_alt0_print.jpg",
+          "width": "3400",
+          "height": "1222",
+          "filesize": "889649"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.366/1972.366_alt0_full.tif",
+          "width": "7962",
+          "height": "2863",
+          "filesize": "68430676"
+        },
+        "date_created": "2013-03-12T12:51:46",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.366/1972.366_alt1_web.jpg",
+          "width": "1263",
+          "height": "422",
+          "filesize": "500826"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.366/1972.366_alt1_print.jpg",
+          "width": "2048",
+          "height": "685",
+          "filesize": "1381689"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1972.366/1972.366_alt1_full.tif",
+          "width": "2048",
+          "height": "685",
+          "filesize": "4210196"
+        },
+        "annotation": ""
+      }
+    ],
+    "creditline": "Gift of Mr. and Mrs. Severance A. Millikin",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 146976,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1973-02-12T00:00:00",
+    "sortable_date": -187,
+    "date_added_to_oa": null,
+    "date_text": "c. 150 BCE",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-05-29 07:31:56.734000"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 25230,
+    "title": "Ewer",
+    "main_reference_number": "1966.133",
+    "date_start": 1605,
+    "date_end": 1615,
+    "date_display": "Porcelain: c. 1573–1610 (Ming dynasty [1368–1644], Wanli period [1573–1620]); mounts: c. 1610",
+    "artist_display": "Porcelain: Jingdezhen, China; mounts: probably London",
+    "place_of_origin": "China",
+    "description": "<p>This splendid ewer is an outstanding example of cross-cultural inspiration. Made of Chinese blue and white porcelain, it was originally a type of drinking vessel called a kendi. Such vessels took a variety a variety of forms throughout Asia: in this case, the rounded shapes indicate it was made for export to Indonesia, where kendis were associated with fertility. The Indonesian form is combined with Chinese decorative motifs like flowering plum branches and fruit clusters.</p>\n<p>This kendi was then shipped to the Near East, possibly to Persia (modern day Iran), where such vessels were often adapted for use as water pipes. By the early 1600s, it had made its way to England, most likely imported by one of the East India trading companies. Additions to the piece testify to the artistry of English silversmiths: an eagle-headed spout was added to the bulbous mouth of the porcelain jug and connected by a set of hinged straps to the waist and base of the vessel. A scroll handle links the waist to the lidded cover. These additions transformed the piece into a wine ewer, allowing a prosperous Englishman to add an exquisite exotic touch to his collection of gold and silver plate.</p>\n",
+    "medium_display": "Hard-paste porcelain and silver",
+    "credit_line": "Gift of Mr. and Mrs. Medard W. Welch",
+    "is_public_domain": true,
+    "department_title": "Applied Arts of Europe",
+    "classification_title": "ewer (vessel)",
+    "image_id": "f5224389-6f34-f076-cf98-af3125434ddc"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

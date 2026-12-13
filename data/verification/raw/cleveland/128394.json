@@ -1,0 +1,322 @@
+{
+  "data": {
+    "id": 128394,
+    "accession_number": "1951.358",
+    "share_license_status": "CC0",
+    "tombstone": "Portrait of a Woman, c. 1917–18. Amedeo Modigliani (Italian, 1884–1920). Oil on canvas; framed: 94.6 x 77.5 x 6 cm (37 1/4 x 30 1/2 x 2 3/8 in.); unframed: 65 x 48.3 cm (25 9/16 x 19 in.). The Cleveland Museum of Art, Gift of the Hanna Fund, 1951.358",
+    "current_location": "223 20th Century Avant-Garde",
+    "title": "Portrait of a Woman",
+    "creation_date": "c. 1917–18",
+    "creation_date_earliest": 1917,
+    "creation_date_latest": 1918,
+    "artists_tags": [
+      "Jewish artists",
+      "male"
+    ],
+    "culture": [
+      "Italy, 20th century"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "Modern European Painting and Sculpture",
+    "collection": "Mod Euro - Painting 1800-1960",
+    "type": "Painting",
+    "measurements": "Framed: 94.6 x 77.5 x 6 cm (37 1/4 x 30 1/2 x 2 3/8 in.); Unframed: 65 x 48.3 cm (25 9/16 x 19 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 0.946,
+        "height_inch": 37,
+        "height_inch_fraction": 0.25,
+        "width": 0.775,
+        "width_inch": 30,
+        "width_inch_fraction": 0.5,
+        "depth": 0.06,
+        "depth_inch": 2,
+        "depth_inch_fraction": 0.375
+      },
+      "unframed": {
+        "height": 0.65,
+        "height_inch": 25,
+        "height_inch_fraction": 0.5625,
+        "width": 0.483,
+        "width_inch": 19,
+        "width_inch_fraction": 0.0
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "Signed upper right: \"Modigliani\"",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 301477,
+          "title": "In Memoriam: Leonard C. Hanna, Jr.",
+          "description": "<i>In Memoriam: Leonard C. Hanna, Jr.</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 4-April 7, 1958).",
+          "opening_date": "1958-03-04T05:00:00"
+        },
+        {
+          "id": 300779,
+          "title": "Juxtapositions",
+          "description": "<i>Juxtapositions</i>. The Cleveland Museum of Art, Cleveland, OH (September 11-October 10, 1965).",
+          "opening_date": "1965-09-11T04:00:00"
+        },
+        {
+          "id": 442810,
+          "title": "Modigliani Exhibition: Love and Nostalgia for Montparnasse",
+          "description": "<i>Modigliani Exhibition: Love and Nostalgia for Montparnasse</i>. Daimaru Department Store Gallery, Tokyo, Tokyo, Japan (organizer) (September 13-October 16, 1979); Daimaru Department Store Gallery, Osaka, Osaka, Japan (October 25-November 6, 1979).",
+          "opening_date": "1979-09-13T04:00:00"
+        },
+        {
+          "id": 442345,
+          "title": "Modigliani",
+          "description": "<i>Modigliani</i>. Saint Georges Gallery, Liege, Liege, Belgium (organizer) (October 17-December 14, 1980).",
+          "opening_date": "1980-10-17T04:00:00"
+        },
+        {
+          "id": 223624,
+          "title": "Modigliani and the Artists of Montparnasse",
+          "description": "<i>Modigliani and the Artists of Montparnasse</i>. Buffalo AKG Art Museum, Buffalo, NY (organizer) (October 18, 2002-January 12, 2003); Kimbell Art Museum, Fort Worth, TX (February 8-May 25, 2003); Los Angeles County Museum of Art, Los Angeles, CA (June 28-September 28, 2003).",
+          "opening_date": "2002-10-18T00:00:00"
+        },
+        {
+          "id": 182153,
+          "title": "Monet to Dalí: Modern Masters from the Cleveland Museum of Art",
+          "description": "<i>Monet to Dalí: Modern Masters from the Cleveland Museum of Art</i>. Beijing World Art Museum (May 26-August 27, 2006); Mori Art Center (September 16-November 26, 2006); Seoul Art Center, South Korea (December 22, 2006-March 28, 2007); Seoul Olympic Museum of Art, South Korea (April 7-May 20, 2007); Vancouver Art Gallery, Vancouver, Canada (June 9-September 16, 2007); The Cleveland Museum of Art, Cleveland, OH (organizer) (October 21, 2007-January 13, 2008); Frist Art Museum, Nashville, TN (February 15-June 1, 2008); Utah Museum of Fine Arts, Salt Lake City, UT (June 22-September 21, 2008); The Detroit Institute of Arts, Detroit, MI (October 12, 2008-January 18, 2009).",
+          "opening_date": "2006-05-27T00:00:00"
+        },
+        {
+          "id": 524204,
+          "title": "Amedeo Modigliani. A painter and his dealer",
+          "description": "<i>Amedeo Modigliani. A painter and his dealer</i>. Musée de l'Orangerie, Paris, France (organizer) (September 19, 2023-January 15, 2024) https://www.musee-orangerie.fr/fr/agenda/expositions/amedeo-modigliani-un-peintre-et-son-marchand.",
+          "opening_date": "2023-09-19T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>Old Masters of Modern Art</em>. The Hackley Art Gallery, Muskegon, MI, (October 6-November 17, 1958).",
+          "opening_date": "1958-10-06T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "(Galerie Paul Guillaume, Paris, France)",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->The label for Galerie Paul Guillaume is present on the back of the painting.&nbsp;</div><div><!--block--><br></div><div><!--block--><br></div>"
+        ],
+        "date": "?",
+        "sortorder": 1
+      },
+      {
+        "description": "Georges Bénard, Paris",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->Georges Bénard was a banker and collector of Impressionist works.</div>"
+        ],
+        "date": "Until 1933",
+        "sortorder": 2
+      },
+      {
+        "description": "(Bénard sale, Hôtel Drouot, June 9, 1933 (no. 67), sold to G. Bernheim)",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->Vuillard's <em>Under the Trees</em> (CMA 1953.212) also appeared in the Bénard sale (no. 90).</div>"
+        ],
+        "date": "1933",
+        "sortorder": 3
+      },
+      {
+        "description": "Probably Georges Bernheim, Paris, France",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->Guy-Patrice Dauberville believes that “G. Bernheim,” the buyer at the 1933 sale, refers to Georges Bernheim, an art dealer who operated a gallery separate from that of his cousin, Josse and Gaston Bernheim-Jeune.&nbsp; Georges Bernheim’s gallery had closed by the early 1950s.&nbsp; A sale of Bernheim’s collection on June 7, 1935 does not include the Cleveland picture.&nbsp; It also does not appear among the list of works confiscated from Bernheim’s collection by the Einsatzstab Reichsleiter Rosenberg, although a list of works seized from his collection provided by Bernheim to French authorities in 1946 suggests a number of confiscated artworks were not recorded by the ERR.&nbsp; The Cleveland picture has also not been located in any other databases or lists of confiscated works.&nbsp; &nbsp;</div>"
+        ],
+        "date": "1933-",
+        "sortorder": 4
+      },
+      {
+        "description": "(César de Hauke, Paris, sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": [],
+        "date": "Until 1951",
+        "sortorder": 5
+      },
+      {
+        "description": "The Cleveland Museum of Art",
+        "citations": [],
+        "footnotes": [],
+        "date": "1951-",
+        "sortorder": 6
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Modigliani drew and painted from an early age; when he was 11 years old, his mother predicted that he would become an artist.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Born to a Sephardic Jewish family in Livorno, Italy, Amedeo Modigliani studied briefly in Florence and Venice before moving to Paris in 1906 where he became a key member of the avant-garde art world. His portraits, known for their subtle color and elegantly elongated forms, chronicle the lives of fellow artists and poets, although the woman in this painting remains unidentified.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60515878"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1951.358-portrait-of-a-woman"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Hôtel Drouot. T<em>ableaux modernes, aquarelles, gouaches, pastels</em>. June 9, 1933.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Hôtel Drouot. T<em>ableaux modernes, aquarelles, gouaches, pastels</em>. June 9, 1933.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Margaret Burgess, letter to Guy-Patrice Dauberville, Nov. 12, 2003, in CMA curatorial file.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "<br>Guy-Patrice Dauberville, letter to Margaret Burgess, Jan. 20, 2004, in CMA curatorial file.  <br><br><ul><li><br></li></ul>",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "<em>Paintings in the Cleveland Museum of Art: Picture Book No. 4 .</em> [Cleveland]: The Cleveland Museum of Art, 1952.",
+        "page_number": "Reproduced: p. 44",
+        "url": "https://archive.org/details/CMAPaintings1952"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+        "page_number": "Mentioned and Reproduced: cat. no. 520",
+        "url": "https://archive.org/details/CMAHandbook1958/page/n96"
+      },
+      {
+        "citation": "Moore, Janet Gaylord. <em>The Many Ways of Seeing: An Introduction to the Pleasures of Art</em>. Cleveland, OH: World Pub. Co, 1968.",
+        "page_number": "Reproduced: p. 9: Mentioned: p. 29",
+        "url": null
+      },
+      {
+        "citation": "Lanthemann, J. <em>Modigliani, 1884-1920, catalogue raisonné; sa vie, son oeuvre complet, son art</em>. Barcelona, Spain: Gráficas Condal, 1970.",
+        "page_number": "Mentioned: p. 121; Reproduced: p. 215, pl. 207",
+        "url": null
+      },
+      {
+        "citation": "Sakai, Tadayasu, and Toshio Yamanashi. <em>Modiriani Ten</em>. Tokyo, Japan: Mainichi Shinbunsha, 1979.",
+        "page_number": "Reproduced: p. 53; Mentioned: p. 107-108",
+        "url": null
+      },
+      {
+        "citation": "Wayne, Kenneth, and Amedeo Modigliani. <em>Modigliani &amp; the Artists of Montparnasse</em>. New York, NY: Harry N. Abrams in association with the Albright-Knox Art Gallery, Buffalo, NY, 2002.",
+        "page_number": "Reproduced: no. 23, p. 100",
+        "url": null
+      },
+      {
+        "citation": "<em>Picasso, Ingres: Paris, Musée Picasso, 16 mars-21 juin 2004 : Montauban, Muśee Ingres, 8 juillet-3 octobre 2004</em>. Paris, France: Réunion des musées nationaux, 2004.",
+        "page_number": "Mentioned: p. 83",
+        "url": null
+      },
+      {
+        "citation": "Calvo Serraller, Francisco. <em>Picasso : tradición y vanguardia : guía antológica de la exposición, Museo Nacional del Prado, Madrid, del 6 de junio al 3 de septiembre de 2006</em>. Madrid, Spain: Fundación Amigos del Museo del Prado, 2006.",
+        "page_number": "Mentioned and reproduced: p. 104-109",
+        "url": null
+      },
+      {
+        "citation": "Fraquelli, Simonetta, and Cécile Girardeau, eds. <em>Modigliani: Un Peintre et Son Marchand</em>. Paris: Flammarion: Musée de l’Orangerie, 2023.",
+        "page_number": "Mentioned and reproduced: p. 118-119, no. 78",
+        "url": ""
+      },
+      {
+        "citation": "<em>Modigliani: A Painter and His Art Dealer, </em>edited by Simonetta Fraquelli and Cécile Girardeau. Paris: Éditions Flammarion: Musée de l’Orangerie, 2023.",
+        "page_number": "Reproduced: p. 119, fig. 78",
+        "url": ""
+      },
+      {
+        "citation": "Restellini, Marc. <em>Amedeo Modigliani: Catalogue Raisonné of the Oil Paintings</em>. Sharjah, UAE: Institute Restellini LLC, 2026.",
+        "page_number": "Mentioned and reproduced: p. 290-291, cat. no. 215, Vol. 4",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1951.358",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1951.358/1951.358_web.jpg",
+        "width": "663",
+        "height": "893",
+        "filesize": "429858",
+        "filename": "1951.358_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1951.358/1951.358_print.jpg",
+        "width": "2523",
+        "height": "3400",
+        "filesize": "6941767",
+        "filename": "1951.358_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1951.358/1951.358_full.tif",
+        "width": "4165",
+        "height": "5612",
+        "filesize": "70152596",
+        "filename": "1951.358_full.tif"
+      }
+    },
+    "alternate_images": [],
+    "creditline": "Gift of the Hanna Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "Michael J. Horvitz Family Gallery",
+    "athena_id": 128394,
+    "creators": [
+      {
+        "id": 2145,
+        "description": "Amedeo Modigliani (Italian, 1884–1920)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1884",
+        "death_year": "1920",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1951-08-09T00:00:00",
+    "sortable_date": 1917,
+    "date_added_to_oa": null,
+    "date_text": "c. 1917–18",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": true,
+    "impression": null,
+    "alternate_titles": [
+      "Portrait of a Girl"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-10-29 11:16:31.555000"
+  }
+}

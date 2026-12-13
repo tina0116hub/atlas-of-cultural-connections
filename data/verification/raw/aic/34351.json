@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 34351,
+    "title": "Serving Bowl with Miniature Figures, Arabic Blessings, and Persian Poetry",
+    "main_reference_number": "1927.414",
+    "date_start": 1186,
+    "date_end": 1196,
+    "date_display": "Seljuq dynasty (1037–1194), March 1191 (Safar, 587 AH)",
+    "artist_display": "Iran\nRayy or Kashan",
+    "place_of_origin": "Iran",
+    "description": "<p>This fragmented bowl combines two different luster styles in a single object. The vessel is primarily decorated in the miniature technique, so-called for its similarities to miniature or manuscript painting. The horizontal bands of the design, the checkerboard trees, and the white background are all hallmarks of this type of decoration. However, some of the figures are painted in reserve, with their forms in white and the surrounding pattern filled in around them—a feature more typical of the monumental style of luster painting.This luster bowl also contains two different bands of inscriptions. An inscription derived from knotted Kufic with dense arabesques surrounds the interior rim and repeats a single word, wealth. The other inscription lines the exterior rim of the bowl and contains the date of creation, an illegible signature, and lines from Persian poetry, which do not relate directly to the imagery of the bowl’s decoration. Some of the poetry is indecipherable, but two couplets have been identified as part of an ode written by the known Persian poet, Sana’i Ghaznavi.</p>\n",
+    "medium_display": "Lusterware, fritware with luster-painted overglaze",
+    "credit_line": "Logan-Patten-Ryerson collection",
+    "is_public_domain": true,
+    "department_title": "Arts of Asia",
+    "classification_title": "bowl",
+    "image_id": "d16965d9-eb50-a0aa-c896-ac05f9479bcd"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

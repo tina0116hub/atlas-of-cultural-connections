@@ -1,0 +1,378 @@
+{
+  "data": {
+    "id": 172828,
+    "accession_number": "1933.2291",
+    "share_license_status": "CC0",
+    "tombstone": "Holiday on the Hudson, c. 1912. George Luks (American, 1866–1933). Oil on canvas; framed: 96.5 x 111.5 x 6 cm (38 x 43 7/8 x 2 3/8 in.); unframed: 76.2 x 91.7 cm (30 x 36 1/8 in.). The Cleveland Museum of Art, Hinman B. Hurlbut Collection, 1933.2291",
+    "current_location": "208 American Gilded Age and Realism",
+    "title": "Holiday on the Hudson",
+    "creation_date": "c. 1912",
+    "creation_date_earliest": 1907,
+    "creation_date_latest": 1917,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "United States"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "American Painting and Sculpture",
+    "collection": "American - Painting",
+    "type": "Painting",
+    "measurements": "Framed: 96.5 x 111.5 x 6 cm (38 x 43 7/8 x 2 3/8 in.); Unframed: 76.2 x 91.7 cm (30 x 36 1/8 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 0.965,
+        "height_inch": 38,
+        "height_inch_fraction": 0.0,
+        "width": 1.115,
+        "width_inch": 43,
+        "width_inch_fraction": 0.875,
+        "depth": 0.06,
+        "depth_inch": 2,
+        "depth_inch_fraction": 0.375
+      },
+      "unframed": {
+        "height": 0.762,
+        "height_inch": 30,
+        "height_inch_fraction": 0.0,
+        "width": 0.917,
+        "width_inch": 36,
+        "width_inch_fraction": 0.125
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "signed lower right:  George Luks",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 312517,
+          "title": "The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition",
+          "description": "<i>The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 26-October 4, 1936).",
+          "opening_date": "1936-06-26T04:00:00"
+        },
+        {
+          "id": 312462,
+          "title": "Exhibition of American Painting from 1860 Until Today",
+          "description": "<i>Exhibition of American Painting from 1860 Until Today</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-October 4, 1937).",
+          "opening_date": "1937-06-23T04:00:00"
+        },
+        {
+          "id": 312341,
+          "title": "The Silver Jubilee Exhibition",
+          "description": "<i>The Silver Jubilee Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-September 28, 1941).",
+          "opening_date": "1941-06-23T04:00:00"
+        },
+        {
+          "id": 312153,
+          "title": "The Eight",
+          "description": "<i>The Eight</i>. The Cleveland Museum of Art, Cleveland, OH (February 9-March 4, 1944).",
+          "opening_date": "1944-02-09T05:00:00"
+        },
+        {
+          "id": 304210,
+          "title": "What Was the Armory Show?",
+          "description": "<i>What Was the Armory Show?</i>. The Cleveland Museum of Art, Cleveland, OH (June 27-September 15, 1963).",
+          "opening_date": "1963-06-27T04:00:00"
+        },
+        {
+          "id": 445223,
+          "title": "George Luks 1866-1933: An Exhibition of Paintings and Drawings Dating from 1889 to 1931",
+          "description": "<i>George Luks 1866-1933: An Exhibition of Paintings and Drawings Dating from 1889 to 1931</i>. Munson Museum of Art, Utica, NY (organizer) (April 1-May 20, 1973).",
+          "opening_date": "1973-04-01T05:00:00"
+        },
+        {
+          "id": 302330,
+          "title": "Heritage and Horizon: American Painting 1776 - 1976",
+          "description": "<i>Heritage and Horizon: American Painting 1776 - 1976</i>. Buffalo AKG Art Museum, Buffalo, NY (organizer) (March 7-April 11, 1976); The Detroit Institute of Arts, Detroit, MI (May 2-June 13, 1976); The Toledo Museum of Art, Toledo, OH (July 4-August 15, 1976); The Cleveland Museum of Art, Cleveland, OH (September 8-October 10, 1976).",
+          "opening_date": "1976-03-07T05:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>An Important Collection of Paintings and Bronzes by Modern Masters of American and European Art. </em>C.W. Kraushaar Art Galleries, New York(December 3–December 31, 1921)",
+          "opening_date": "1921-12-03T00:00:00"
+        },
+        {
+          "description": "New York, C.W. Kraushaar Art Galleries,<em> Retrospective Exhibition of Paintings by George Luks</em> (8 January-27 January 1923); cat. no. 28, not illus.",
+          "opening_date": "1923-01-08T00:00:00"
+        },
+        {
+          "description": "New York, Radio City assembled by The College Art Association, (May, 1933) Cleveland, The Cleveland Museum of Art, Philadelphia, Philadelphia Museum of Art, <em>Artists of the Philadelphia Press </em>(14 October-18 November 1945), pp. 5-15, cat. no. 24, not illus., includes essays by John Sloan and Everett Shin; catalogue in The Philadelphia Museum Bulletin (November, 1945), vol. XLI, no. 207. (16 June-16 July 1933), The Bulletin of The Cleveland Museum of Art (June, 1933), pp. 98-102, listed p. 101.",
+          "opening_date": "1933-06-16T00:00:00"
+        },
+        {
+          "description": "Milwaukee, Milwaukee Art Institute, <em>Sports and Adventure in American Art</em> (15 February-30 March 1947), cat. no. 50, not illus.",
+          "opening_date": "1947-02-15T00:00:00"
+        },
+        {
+          "description": "Palm Beach, Fla, <em>The Society of the Four Arts</em>, From Plymouth Rock to the Armory (9 February-5 March 1950), cat. no. 45, not illus.",
+          "opening_date": "1950-02-09T00:00:00"
+        },
+        {
+          "description": "Vancouver, Vancouver Art Gallery, <em>Two Hundred Years of American Painting </em>(8 March-3 April 1955), cat. no. 38, illus.",
+          "opening_date": "1955-03-08T00:00:00"
+        },
+        {
+          "description": "Oxford, OH, Miami University, <em>Sesquicentennial Celebration </em>(15 May-15 June 1959)",
+          "opening_date": "1959-05-15T00:00:00"
+        },
+        {
+          "description": "San Diego, The Fine Arts Gallery of San Diego, <em>Modern American Painting: 1915</em> (6 December 1962-6 January 1963), cat. no. 30, pp. 5-9, listed p. 18, illus. on back of catalogue.",
+          "opening_date": "1962-12-06T00:00:00"
+        },
+        {
+          "description": "Utica, New York, Munson-Williams-Proctor Institute, <em>George Luks 1866-1933: An Exhibition of Paintings and Drawings Dating from 1889 to 1931</em> (1 April-20 May 1973); pp. 5-9, 14-19, cat. no. 83, listed p. 49, illus. p. 15.",
+          "opening_date": "1973-04-01T00:00:00"
+        },
+        {
+          "description": "Buffalo, Albright-Knox Art Gallery, <em>Heritage and Horizon: American Painting, 1776-1976 </em>(6 March-11 April 1976); traveled to Detroit, Detroit Institute of Arts (5 May-13 June 1976); to Toledo, The Toledo Museum of Art (4 July-15 August 1976); to Cleveland, The Cleveland Museum of Art (8 September-10 October 1976); cat. no. 37.",
+          "opening_date": "1976-03-06T00:00:00"
+        },
+        {
+          "description": "Milwaukee, Milwaukee Art Museum, <em>Painters of a New Century: The Eight &amp; American Art</em> (6 September-3 November 1991); traveled to Denver, The Denver Art Museum (7 December 1991-16 February 1992); to Ottawa, National Gallery of Canada (16 April-7 June 1992); to Brooklyn, The Brooklyn Museum (26 June-21 September 1992); cat. no. 82, listed p. 179, illus. p. 14.",
+          "opening_date": "1991-09-06T00:00:00"
+        },
+        {
+          "description": "Philadelphia, Philadelphia Museum of Art, Artists of the Philadelphia Press (14 October-18 November 1945).",
+          "opening_date": "1945-10-14T05:00:00Z"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "(C. W. Kraushaar Galleries, New York).",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": null
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [
+      "2231.1933",
+      "2291.1933"
+    ],
+    "did_you_know": "Luks often boasted about being an amateur boxing champion, but this was later revealed to be a tall tale.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "A sun-dappled scene of middle-class leisure, <em>Holiday on the Hudson</em> is an atypical work by Luks, who more often turned to gritty tenement subjects for inspiration. Throughout his career, the painter fashioned himself as a brash, profane, and hard-drinking antagonist to New York’s genteel art-world establishment. The museum purchased this work just four months before the artist was beaten to death in the wake of a speakeasy argument.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q117230189",
+        "https://www.wikidata.org/wiki/Q60482529"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1933.2291-holiday-on-the-hudso"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "C. Owen Lublin, \"Arts and Decoration,\" <em>Town and Country</em> (1 February 1916), vol. 39.",
+        "page_number": "pp. 20-21, illus. p. 21",
+        "url": null
+      },
+      {
+        "citation": "New York, C.W. Kraushaar Art Galleries, <em>An Important Collection of Paintings and Bronzes by Modern Masters of American and European Art </em>(December 3–December 31, 1921)",
+        "page_number": "cat. no. 6, illus.",
+        "url": ""
+      },
+      {
+        "citation": "Francis, Henry S. \"Memorial Note on a Picture by George Luks.\" <em>The</em> <em>Bulletin of The Cleveland Museum of Art XXXIII</em>, no.1 (January, 1934): 6-8.",
+        "page_number": "Reproduced: p. 2",
+        "url": "https://www.jstor.org/stable/25137592"
+      },
+      {
+        "citation": "Cleveland Museum of Art. Catalogue of the Twentieth Anniversary Exhibition of the Cleveland Museum of Art: The Official Art Exhibit of the Great Lakes Exposition : June Twenty-Sixth to October Fourth 1936. [Cleveland, Ohio]: [Cleveland Museum of Art], 1936.",
+        "page_number": "cat. no. 363, listed p. 134-135, not illus.",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. Catalogue of an Exhibition of American Painting from 1860 Until Today at the Cleveland Museum of Art. [Cleveland]: [Printed by the Artcraft Printing Co.], 1937.",
+        "page_number": "cat. no. 127, listed p. 32, not illus.",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>Catalogue of an Exhibition of American Painting from 1860 until Today at the Cleveland Museum of Art.</em> [Cleveland]: [Printed by the Artcraft Printing Co.], 1937.",
+        "page_number": "Mentioned: p. 32, no. 127",
+        "url": ""
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+        "page_number": "Mentioned and Reproduced: cat. no. 547",
+        "url": "https://archive.org/details/CMAHandbook1958/page/n101"
+      },
+      {
+        "citation": "<em>The Beauty of America in Great American Art: With Selections from the Writings of Renowned American Authors</em>. Waukesha, WS. : Country Beautiful Foundation in association with W. Morrow, New York,1965.",
+        "page_number": "Reproduced: p. 104",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 190",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n214"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 190",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n214"
+      },
+      {
+        "citation": "Adams, Celeste, Rita Myers, and Adele Z. Silver. <em>An Introduction to American Art in the Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art, 1972.",
+        "page_number": "Mentioned: p. 16-17; Reproduced: p. 16",
+        "url": null
+      },
+      {
+        "citation": "“A Check List. American Paintings and Water Colors of the Eighteenth, Nineteenth, and Early Twentieth Centuries in the Cleveland Museum of Art.” <em>The Bulletin of the Cleveland Museum of Art</em> 60, no. 1 (January 1973): 21–35.",
+        "page_number": "Mentioned and reproduced: p. 30, no. 125",
+        "url": "http://www.jstor.org/stable/25152465"
+      },
+      {
+        "citation": "Albright-Knox Art Gallery, Detroit Institute of Arts, and Toledo Museum of Art. <em>Heritage and Horizon: American Painting, 1776-1976 : </em>Toledo, OH: Toledo Museum of Art, 1976.",
+        "page_number": "Reproduced: p. 51",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 237",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n257"
+      },
+      {
+        "citation": "Chong, Alan. <em>European &amp; American Painting in the Cleveland Museum of Art: A Summary Catalogue</em>. Cleveland, OH: Cleveland Museum of Art, 1993",
+        "page_number": "Reproduced: p. 137",
+        "url": null
+      },
+      {
+        "citation": "Gambone, Robert L. <em>Lusty Luks: The Art, Life and Times of George Benjamin Luks</em>. San Bernardino,CA : Robert L. Gambone, 2015.",
+        "page_number": "Mentioned: P. 6, 72-73, 83; reproduced: fig. 2",
+        "url": null
+      },
+      {
+        "citation": "<em>Paintings in the Cleveland Museum of Art: Picture Book No. 4 .</em> [Cleveland]: The Cleveland Museum of Art, 1952.",
+        "page_number": "Reproduced: p. 18",
+        "url": "https://archive.org/details/CMAPaintings1952/page/n19/mode/2up"
+      }
+    ],
+    "url": "https://clevelandart.org/art/1933.2291",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1933.2291/1933.2291_web.jpg",
+        "width": "900",
+        "height": "752",
+        "filesize": "389609",
+        "filename": "1933.2291_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1933.2291/1933.2291_print.jpg",
+        "width": "3400",
+        "height": "2839",
+        "filesize": "4821239",
+        "filename": "1933.2291_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1933.2291/1933.2291_full.tif",
+        "width": "11189",
+        "height": "9344",
+        "filesize": "313682428",
+        "filename": "1933.2291_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1933.2291/1933.2291_alt0_web.jpg",
+          "width": "900",
+          "height": "680",
+          "filesize": "304112"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1933.2291/1933.2291_alt0_print.jpg",
+          "width": "3400",
+          "height": "2570",
+          "filesize": "3268186"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1933.2291/1933.2291_alt0_full.tif",
+          "width": "14061",
+          "height": "10627",
+          "filesize": "448312512"
+        },
+        "date_created": "2023-03-06T15:30:08",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1933.2291/1933.2291_alt1_web.jpg",
+          "width": "1066",
+          "height": "893",
+          "filesize": "745088"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1933.2291/1933.2291_alt1_print.jpg",
+          "width": "3400",
+          "height": "2849",
+          "filesize": "2180193"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1933.2291/1933.2291_alt1_full.tif",
+          "width": "4664",
+          "height": "3908",
+          "filesize": "54711780"
+        },
+        "annotation": ""
+      }
+    ],
+    "creditline": "Hinman B. Hurlbut Collection",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "The Cleveland Foundation Gallery",
+    "athena_id": 172828,
+    "creators": [
+      {
+        "id": 4062,
+        "description": "George Luks (American, 1866–1933)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1866",
+        "death_year": "1933",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1933-06-19T00:00:00",
+    "sortable_date": 1907,
+    "date_added_to_oa": 20261117,
+    "date_text": "c. 1912",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-11-17 12:58:06.466000"
+  }
+}

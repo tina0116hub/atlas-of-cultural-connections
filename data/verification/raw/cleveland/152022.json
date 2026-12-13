@@ -1,0 +1,287 @@
+{
+  "data": {
+    "id": 152022,
+    "accession_number": "1984.70",
+    "share_license_status": "CC0",
+    "tombstone": "Seated Guanyin (觀音坐像), late 1100s–1200s. China, late Northern Song dynasty (960-1127) - Jin dynasty (1115-1234). Wood with polychromy and gilding; overall: 138 cm (54 5/16 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1984.70",
+    "current_location": "241C Chinese Buddhist Sculptures",
+    "title": "Seated Guanyin",
+    "title_in_original_language": "觀音坐像",
+    "creation_date": "late 1100s–1200s",
+    "creation_date_earliest": 1175,
+    "creation_date_latest": 1234,
+    "artists_tags": [],
+    "culture": [
+      "China, late Northern Song dynasty (960-1127) - Jin dynasty (1115-1234)"
+    ],
+    "technique": "wood with polychromy and gilding",
+    "support_materials": [],
+    "department": "Chinese Art",
+    "collection": "China - Song Dynasty",
+    "type": "Sculpture",
+    "measurements": "Overall: 138 cm (54 5/16 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 1.38,
+        "height_inch": 54,
+        "height_inch_fraction": 0.3125
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 309849,
+          "title": "Year in Review for 1984",
+          "description": "<i>Year in Review for 1984</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (April 3-May 5, 1985).",
+          "opening_date": "1985-04-03T05:00:00"
+        }
+      ],
+      "legacy": []
+    },
+    "provenance": [
+      {
+        "description": "Yamanaka & Co., Inc., New York, NY, consigned to Sotheby Parke Bernet Galleries, New York, for auction",
+        "citations": [],
+        "footnotes": null,
+        "date": "? by 1943–May 1944",
+        "sortorder": 1
+      },
+      {
+        "description": "(Sotheby Parke Bernet Galleries, New York.  \"Oriental Art: the Entire Stock of the New York Store with Additions from the Chicago Store of Yamanaka & Co., Inc.,\"  Part I. May 24–27, 1944 sale. Lot 782)",
+        "citations": [],
+        "footnotes": null,
+        "date": "May 24–27, 1944",
+        "sortorder": 2
+      },
+      {
+        "description": "Collection of Baron Jean Germain Léon Cassel van Doorn [1882–1952]",
+        "citations": [],
+        "footnotes": null,
+        "date": "after 1944–by 1958",
+        "sortorder": 3
+      },
+      {
+        "description": "Florence J. Gould [1895–1983], Juan-les Pins, France",
+        "citations": [],
+        "footnotes": [],
+        "date": "after 1952–1984",
+        "sortorder": 4
+      },
+      {
+        "description": "(Sotheby Parke Bernet, Monaco. \"Porcelaines de Chine et Objets d'art Chinois: Succession de Florence J. Gould.\" June 27, 1984 sale. Lot 104. Sold to J. E. Eskenazi ,Ltd.)",
+        "citations": [],
+        "footnotes": [],
+        "date": "June 27, 1984",
+        "sortorder": 5
+      },
+      {
+        "description": "(J. E. Eskenazi, Ltd., sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": [],
+        "date": "June 27-September 24, 1984",
+        "sortorder": 6
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": "September 24, 1984–",
+        "sortorder": 7
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "After acquisition, the CMA conservator meticulously used surgical knives and etching tools to uncover the sculpture's original polychromy and gilding, hidden beneath layers of protective varnish and paint.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "The South Sea Guanyin was originally seated on a rocky throne to represent the shore of his home in the mythical island of Potala. His right leg is raised, the arm resting on the folded knee in a relaxed position. With an expression of grace, calmness, and compassion, the Guanyin is especially appealing as the \"guide of souls\" who offers hope for salvation.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60740082"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1984.70-seated-guanyin"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Yamanaka &amp; Company. <em>Collection of Chinese and Other Far Eastern Art</em>. New York, N.Y.: [Printed by the John B. Watkins Co., New York], 1943.",
+        "page_number": "no. 408",
+        "url": ""
+      },
+      {
+        "citation": "Sotheby Parke Bernet Inc., New York. <em>Oriental Art, Part I, Liquidation of the Entire Stock of the New York Store with Additions from the Chicago Store of Yamanaka &amp; Co., Inc.. </em>May 24–27, 1944<em>. </em>",
+        "page_number": "Reproduced: p. 151, Lot no. 782",
+        "url": null
+      },
+      {
+        "citation": "Wilson, Philip and Alison Brand. <em>Art at Auction: The Year at Sotheby's 1983-84.</em> London: Sotheby's Publications, 1984.",
+        "page_number": "Reproduced: p. 385",
+        "url": null
+      },
+      {
+        "citation": "Sotheby Parke Bernet. Monaco. <em>Porcelaines de Chine et objets d'art chinois: [succession de Florence J. Gould, provenant de la villa a Cannes, el Patio] ; mercredi 27 juin 1984. </em>June 27, 1984.",
+        "page_number": "Mentioned: p. 104; Reproduced: p. 105, Lot no. 1452",
+        "url": null
+      },
+      {
+        "citation": "Turner, Evan H. “The Year in Review for 1984.” <em>The Bulletin of the Cleveland Museum of Art</em> 72, no. 2 (April 1985): 163–207.",
+        "page_number": "Reproduced: p. 173; Mentioned: p. 207, no. 173",
+        "url": "http://www.jstor.org/stable/25159897"
+      },
+      {
+        "citation": "Dempsey, James H. “The Annual Report for 1984.” <em>The Bulletin of the Cleveland Museum of Art</em> 72, no. 4 (July 1985): 242–298.",
+        "page_number": "Mentioned and reproduced: p. 254",
+        "url": "http://www.jstor.org/stable/25159905"
+      },
+      {
+        "citation": "Guo li gu gong bo wu yuan 國立故宮博物院. <em>Hai wai yi zhen. fo xiang</em> [海外遺珎. 佛像 = Chinese art in overseas collections. Buddhist sculpture]. Taibei Shi: Guo li gu gong bo wu yuan, 1990.",
+        "page_number": "Reproduced: p. 150",
+        "url": ""
+      },
+      {
+        "citation": "Turner, Evan H. <em>Object Lessons: Cleveland Creates an Art Museum</em>. Cleveland: Cleveland Museum of Art, 1991.",
+        "page_number": "Reproduced: p. 185",
+        "url": ""
+      },
+      {
+        "citation": "Sun, Di 孙迪, editor. <em>Zhongguo liu shi hai wai Fo jiao zao xiang zong he tu mu</em> [中国流失海外佛教造像总合图目= Comprehensive Illustrated Catalogue of Chinese Buddhist Statues in Overseas Collections]. Beijing: Wai wen chu ban she, 2005.",
+        "page_number": "vol.7, 1348",
+        "url": ""
+      },
+      {
+        "citation": "Eskenazi, Giuseppe and Hajni Elias.<em> A Dealer's Hand: The Chinese Art World Through the Eyes of Giuseppe Eskenazi.</em> London: Scala Publishers Ltd., 2012.",
+        "page_number": "Reproduced: p. 96, fig. 90",
+        "url": null
+      },
+      {
+        "citation": "Chung, Anita. \"Re-Emergence: New Chinese Galleries and Art Acquisitions of The Cleveland Museum of Art.\" <em>Orientations</em> 44, no. 8 (November/December 2013): 64-75.",
+        "page_number": "Reproduced: p. 64",
+        "url": null
+      }
+    ],
+    "url": "https://clevelandart.org/art/1984.70",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1984.70/1984.70_web.jpg",
+        "width": "579",
+        "height": "900",
+        "filesize": "220476",
+        "filename": "1984.70_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1984.70/1984.70_print.jpg",
+        "width": "2189",
+        "height": "3400",
+        "filesize": "1683879",
+        "filename": "1984.70_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1984.70/1984.70_full.tif",
+        "width": "4875",
+        "height": "7572",
+        "filesize": "110769448",
+        "filename": "1984.70_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1984.70/1984.70_alt0_web.jpg",
+          "width": "590",
+          "height": "893",
+          "filesize": "62782"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1984.70/1984.70_alt0_print.jpg",
+          "width": "2247",
+          "height": "3400",
+          "filesize": "781398"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1984.70/1984.70_alt0_full.tif",
+          "width": "4779",
+          "height": "7229",
+          "filesize": "103669128"
+        },
+        "date_created": "2012-09-27T13:54:50",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1984.70/1984.70_alt1_web.jpg",
+          "width": "586",
+          "height": "893",
+          "filesize": "64580"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1984.70/1984.70_alt1_print.jpg",
+          "width": "2232",
+          "height": "3400",
+          "filesize": "792857"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1984.70/1984.70_alt1_full.tif",
+          "width": "4891",
+          "height": "7449",
+          "filesize": "109342268"
+        },
+        "date_created": "2012-09-27T15:24:16",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1984.70/1984.70_alt2_web.jpg",
+          "width": "734",
+          "height": "893",
+          "filesize": "73874"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1984.70/1984.70_alt2_print.jpg",
+          "width": "2795",
+          "height": "3400",
+          "filesize": "853318"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1984.70/1984.70_alt2_full.tif",
+          "width": "4703",
+          "height": "5721",
+          "filesize": "80747376"
+        },
+        "date_created": "2012-09-27T16:28:07",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Purchase from the J. H. Wade Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "Clara T. Rankin Galleries of Chinese Art",
+    "athena_id": 152022,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1984-09-24T00:00:00",
+    "sortable_date": 1175,
+    "date_added_to_oa": null,
+    "date_text": "late 1100s–1200s",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-05-29 07:51:45.336000"
+  }
+}

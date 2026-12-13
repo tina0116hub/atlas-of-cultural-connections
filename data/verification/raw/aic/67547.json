@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 67547,
+    "title": "Medusa",
+    "main_reference_number": "1912.1014",
+    "date_start": 1775,
+    "date_end": 1780,
+    "date_display": "1775/80",
+    "artist_display": "Wedgwood Manufactory\nEngland, founded 1759\nModeled by John Flaxman, Jr. \nEnglish, 1755-1826\nEtruria, Staffordshire, England",
+    "place_of_origin": "Etruria",
+    "description": null,
+    "medium_display": "Stoneware (jasperware), gilded wooden frame",
+    "credit_line": "The Frank W. Gunsaulus Collection of Old Wedgwood",
+    "is_public_domain": true,
+    "department_title": "Applied Arts of Europe",
+    "classification_title": "sculpture",
+    "image_id": "d321b678-9186-97c0-6bfe-86d4dd62bc2f"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

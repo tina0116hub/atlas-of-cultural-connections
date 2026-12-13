@@ -1,10 +1,10 @@
 {
-  "atlas_version": "0.6.0",
+  "atlas_version": "1.0.0",
   "schema_version": "1.2.0",
-  "generated_at": "2026-12-05",
+  "generated_at": "2026-12-14",
   "counts": {
-    "entities": 1244,
-    "relations": 1356,
+    "entities": 1016,
+    "relations": 1086,
     "collections": 0
   },
   "files": {
@@ -13,5 +13,5 @@
     "collections": "collections/collections.json",
     "geography": "geography/places.geojson"
   },
-  "note": "Official museum open-data catalogue. Primary sources: The Metropolitan Museum of Art, Cleveland Museum of Art and Art Institute of Chicago open-access APIs. No records are duplicated or inferred; human review pending."
+  "note": "Formal catalogue: 1000 artifacts from The Met, Cleveland and AIC. Each has official identity plus at least two substantive official fields. Three relations only; SAME_FUNCTION removed."
 }

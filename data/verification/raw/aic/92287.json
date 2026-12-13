@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 92287,
+    "title": "Eight Point Star Tile with a Phoenix",
+    "main_reference_number": "1926.2175",
+    "date_start": 1250,
+    "date_end": 1290,
+    "date_display": "Ilkhanid dynasty (1256–1353), late 13th century",
+    "artist_display": "Iran\nProbably Kashan",
+    "place_of_origin": "Iran",
+    "description": "<p>Phoenixes were common motifs of Ilkhanid ceramics and regularly featured on eight-pointed star tiles. This tile features a phoenix with outstretched wings and a sweeping tail reserved against a luster ground. This tile's decoration is similar to tiles depicting phoenixes made for the Ilkhanid palace known as Takht-i Sulaiman, which was constructed in the 1270s. While the exact provenance of this tile is uncertain, the use of such designs at Takht-i Sulaiman provides an approximate date for this piece. Modern-day excavations of Takht-i Sulaiman have revealed thousands of tile fragments, which were once used as lavish ornamentation for palace walls that must have gleamed when light reflected their brilliant luster.</p>\n",
+    "medium_display": "Lusterware, fritware molded and painted in luster, blue, and turquoise over an opaque white glaze",
+    "credit_line": "Lucy Maud Buckingham Collection",
+    "is_public_domain": true,
+    "department_title": "Arts of Asia",
+    "classification_title": "earthenware",
+    "image_id": "0d28a51b-a777-7b82-7364-ccd29e2a8813"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 235667,
+    "title": "Altar Set",
+    "main_reference_number": "2016.47a-e",
+    "date_start": 1644,
+    "date_end": 1911,
+    "date_display": "Qing dynasty (1644–1911), Jiaqing reign mark and period",
+    "artist_display": "China",
+    "place_of_origin": "China",
+    "description": "<p>This exquisitely crafted porcelain altar set comprises a tripod censer, two pricket candlesticks with dished drip trays, and two beaker vases. While the shapes of these objects were inspired by ancient bronze vessels, the intricate patterns rendered in pastel colors showcase the newly developed porcelain enameling techniques and aesthetics of the Qing Dynasty. According to the inscriptions on each vessel, the set was commissioned by the Jiaqing emperor (reigned 1796-1820), who was the son of the mighty Emperor Qianlong.</p>\n",
+    "medium_display": "Porcelain painted in overglaze enamels (famille rose)",
+    "credit_line": "Charles H. and Mary F. Worcester Collection Fund",
+    "is_public_domain": true,
+    "department_title": "Arts of Asia",
+    "classification_title": "ceramics",
+    "image_id": "98325971-f2f2-31dc-00de-a16214ceaf79"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

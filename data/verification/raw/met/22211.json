@@ -1,0 +1,77 @@
+{
+  "objectID": 22211,
+  "isHighlight": false,
+  "accessionNumber": "14.25.466",
+  "accessionYear": "1914",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/aa/original/DP163318.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/aa/web-large/DP163318.jpg",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/aa/original/DP163319.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/sfsb14.25.466s1d1.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/sfsb14.25.466s2d2.jpg"
+  ],
+  "constituents": null,
+  "department": "Arms and Armor",
+  "objectName": "Field ensign",
+  "title": "Field Ensign",
+  "culture": "possibly Turkish",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "possibly 15th–16th century",
+  "objectBeginDate": 1375,
+  "objectEndDate": 1625,
+  "medium": "Steel",
+  "dimensions": "L. 14 3/4 in. (37.47 cm); W. 6 1/8 in. (15.6 cm)",
+  "measurements": [
+    {
+      "elementName": "Other",
+      "elementDescription": "Length",
+      "elementMeasurements": {
+        "Length": 37.47
+      }
+    }
+  ],
+  "creditLine": "Gift of William H. Riggs, 1913",
+  "geographyType": "Country of Origin",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "possibly Turkey",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Shafted Weapons",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2026-01-10T04:49:19.703Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/22211",
+  "tags": [
+    {
+      "term": "Arabic",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300387843",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q13955"
+    }
+  ],
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116327212",
+  "isTimelineWork": false,
+  "GalleryNumber": "379"
+}

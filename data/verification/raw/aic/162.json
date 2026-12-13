@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 162,
+    "title": "Hydria (Water Jar)",
+    "main_reference_number": "1889.15",
+    "date_start": -515,
+    "date_end": -500,
+    "date_display": "about 515-500 BCE",
+    "artist_display": "Attributed to a painter of the Leagros group\nGreek; Athens",
+    "place_of_origin": "Athens",
+    "description": "<p>This large handled jar held the water used to dilute large quantities of wine in preparation for the Greek symposium. It was considered uncivilized for a Greek to consume undiluted wine, so water was fetched from a public fountain house in a jar like this one. The horizontal handles made it easier to carry, while the vertical handle at the back was used for pouring.</p>\n<p>On the front of this vase, the hero Hercules wrestles Triton -  the messenger of the sea who is depicted as a merman - as a man and a woman look on. They are likely Nereus and Triton's mother Amphitrite, but we cannot be certain.  The intricate composition has the Greek hero astride the monster, his arms locked around Triton's neck in an implacable grip, while Triton flails his arms, black fingers stretched against the red background. They face different directions-Herakles to the viewers' right and up, victorious, and Triton to the left and down, vanquished. Precise incision renders the outline and details of the lion skin that Herakles wears, as well as the contour and detail of Triton's scales and fins. Above this scenethe artist has written kalo[s]p[u]this – or &quot;Pythis [is] beautiful&quot;; exactly who Pythis is is another mystery.</p>\n<p>On the shoulder of the vessel, the area above the front scene on the flat surface between the handles, another mythological scene plays out. This time it is the judgement of Paris, in which the handsome youth must judge a beauty contest between three goddesses - Aphrodite, Hera and Athena (shown seated). Aphrodite famously wins the contest by promising Paris the love of the most beautiful woman in the world. The woman in question turns out to be Helen of Troy, whose love affair with Paris would set in motion the deadly Trojan war.</p>\n",
+    "medium_display": "terracotta, black-figure",
+    "credit_line": "Gift of Philip D. Armour and Charles L. Hutchinson",
+    "is_public_domain": true,
+    "department_title": "Arts of Greece, Rome, and Byzantium",
+    "classification_title": "vessel",
+    "image_id": "4a81239a-1bb6-d899-03f8-ee4a88e3a8f8"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

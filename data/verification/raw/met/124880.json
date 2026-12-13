@@ -1,0 +1,81 @@
+{
+  "objectID": 124880,
+  "isHighlight": false,
+  "accessionNumber": "2005.356a–e",
+  "accessionYear": "2005",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/TR.364.2a-e.2005.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/TR.364.2a-e.2005.jpg",
+  "additionalImages": [],
+  "constituents": null,
+  "department": "Asian Art",
+  "objectName": "Jewelry Set",
+  "title": "Jewelry set",
+  "culture": "China (Miao-Geyi)",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "ca. 1900",
+  "objectBeginDate": 1890,
+  "objectEndDate": 1910,
+  "medium": "silver",
+  "dimensions": "Diameter (a): 9 in. (22.9 cm)\r\nWidth (b, c): 3 in. (7.6 cm)\r\nWidth (d, e): 3 in. (7.6 cm)",
+  "measurements": [
+    {
+      "elementName": "Width",
+      "elementDescription": "d, e",
+      "elementMeasurements": {
+        "Width": 7.62
+      }
+    },
+    {
+      "elementName": "Width",
+      "elementDescription": "b, c",
+      "elementMeasurements": {
+        "Width": 7.62
+      }
+    },
+    {
+      "elementName": "Diameter",
+      "elementDescription": "a",
+      "elementMeasurements": {
+        "Diameter": 22.86
+      }
+    }
+  ],
+  "creditLine": "Purchase, Gould Family Foundation Gift, in memory of Jo Copeland, 2005",
+  "geographyType": "",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Accessory-Jewelry",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2021-06-04T04:43:13.757Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/124880",
+  "tags": null,
+  "objectWikidata_URL": "",
+  "isTimelineWork": false,
+  "GalleryNumber": ""
+}

@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 21296,
+    "title": "Dish with Paired Dragons, Cloudscrolls, and Flaiming Pearl",
+    "main_reference_number": "1964.679",
+    "date_start": 1522,
+    "date_end": 1566,
+    "date_display": "Ming dynasty (1368–1644), Jiajing reign mark and period (1522–1566)",
+    "artist_display": "China",
+    "place_of_origin": "China",
+    "description": null,
+    "medium_display": "Porcelain painted in overglaze green and red enamels",
+    "credit_line": "Bequest of Russell Tyson",
+    "is_public_domain": true,
+    "department_title": "Arts of Asia",
+    "classification_title": "dish (vessel)",
+    "image_id": "37e28f84-f09c-8dbf-189d-d1f5c90a3f06"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

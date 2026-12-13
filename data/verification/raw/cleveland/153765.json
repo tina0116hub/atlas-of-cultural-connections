@@ -1,0 +1,1358 @@
+{
+  "data": {
+    "id": 153765,
+    "accession_number": "1987.62",
+    "share_license_status": "CC0",
+    "tombstone": "Commemorative figure (lefem), mid-1800s–1910. Probably carved by Ateu Atsa (Bangwa, c. 1840–1910). Wood; overall: 92.1 x 20.3 cm (36 1/4 x 8 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1987.62",
+    "current_location": "108A African",
+    "title": "Commemorative figure (lefem)",
+    "creation_date": "mid-1800s–1910",
+    "creation_date_earliest": 1850,
+    "creation_date_latest": 1910,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "Africa, Central Africa, Cameroon, Bangwa Kingdom"
+    ],
+    "technique": "wood",
+    "support_materials": [],
+    "department": "African Art",
+    "collection": "African Art",
+    "type": "Sculpture",
+    "measurements": "Overall: 92.1 x 20.3 cm (36 1/4 x 8 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.921,
+        "height_inch": 36,
+        "height_inch_fraction": 0.25,
+        "width": 0.203,
+        "width_inch": 8,
+        "width_inch_fraction": 0.0
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 310231,
+          "title": "The Year in Review for 1987",
+          "description": "<i>The Year in Review for 1987</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 24-April 17, 1988).",
+          "opening_date": "1988-02-24T05:00:00"
+        },
+        {
+          "id": 207389,
+          "title": "Heroic Africans: Legendary Leaders, Iconic Sculptures",
+          "description": "<i>Heroic Africans: Legendary Leaders, Iconic Sculptures</i>. The Metropolitan Museum of Art, New York, NY (organizer) (September 21, 2011-January 29, 2012).",
+          "opening_date": "2011-09-21T00:00:00"
+        },
+        {
+          "id": 441481,
+          "title": "Gallery One 2012",
+          "description": "<i>Gallery One 2012</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 12, 2012-March 5, 2017).",
+          "opening_date": "2012-12-12T05:00:00"
+        },
+        {
+          "id": 287107,
+          "title": "African Master Carvers: Known and Famous",
+          "description": "<i>African Master Carvers: Known and Famous</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 26-July 16, 2017).",
+          "opening_date": "2017-03-26T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "CMA 1988: \"Year in Review 1987,\" Bulletin 75 (February 1988), p. 70, no. 180, repr. p. 60.",
+          "opening_date": "1988-02-01T00:00:00"
+        },
+        {
+          "description": "The Metropolitan Museum of Art, NYC (October 4, 2011 - 1/29/2012): \"Heroic Africans: Legendary Leaders, Iconic Sculptures\", figure 118, p. 130.",
+          "opening_date": "2012-01-29T00:00:00"
+        },
+        {
+          "description": "The Cleveland Museum of Art (3/26/2017-7/16/2017); “African Master Carvers: Known and Famous”.",
+          "opening_date": "2017-03-26T00:00:00"
+        },
+        {
+          "description": "<em>African Art: Recent Acquisitions</em>. Pace Primitive and Ancient Art. New York, NY (October 24–December 6, 1986).",
+          "opening_date": "1986-12-06T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "probably Ateu Atsa, Cameroon",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": 1
+      },
+      {
+        "description": "Charles Ratton, Paris, France",
+        "citations": [],
+        "footnotes": null,
+        "date": "?–1987",
+        "sortorder": 2
+      },
+      {
+        "description": "Henri Kamer",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->Cited in caption for figure 5, Harter 1990</div>"
+        ],
+        "date": "?",
+        "sortorder": 3
+      },
+      {
+        "description": "Pace Primitive and Ancient Art, New York, NY",
+        "citations": [],
+        "footnotes": null,
+        "date": "1987",
+        "sortorder": 4
+      },
+      {
+        "description": "Cleveland Museum of Art by purchase 1987",
+        "citations": [],
+        "footnotes": null,
+        "date": "1987–",
+        "sortorder": 5
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Ateu Atsa was both a famous and infamous artist! It is said that he enraged a ruler by portraying him realistically rather than in an idealized way, and was chased out of town after the sculpture was revealed.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Carved during their subject's lifetime, such idealized portraits function as their living stand-ins or intermediaries. Adorned with royal attire consisting of a bristled cloth cap, beaded necklace, pleated loincloth, drinking horn, and now-broken pipe, this figure was carved as a commemorative portrait of a historical king or high dignitary. It was kept by a secret association called <em>Lefem</em>, whose members gathered weekly in a sacred space in the forest to discuss matters related to the kingdom's welfare. Placed in a royal shrine, the figure witnessed sacrifices made to the skulls of the chief’s ancestors. Meant to safeguard the kingdom and protect the fecundity of its inhabitants, it was also exhibited during funerals and royal ceremonies.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q79940023"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1987.62-commemorative-figure"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Petridis, Constantijn. <em>South of the Sahara: selected works of African art. </em>Cleveland: Cleveland Museum of Art, 2003.",
+        "page_number": "Reproduced: cat. 30, p. 90 - 91",
+        "url": ""
+      },
+      {
+        "citation": "Lintig, Bettina von. 2014. “A Grasslands Beaded Leopard Skin.” <em>Tribal Art: Quarterly Journal of the Art Culture and History of Traditional Peoples and New World Civilizations</em> 18 (3) No. 72 Summer 2014 Pp 108-117.",
+        "page_number": "",
+        "url": ""
+      },
+      {
+        "citation": "New Orleans Museum of Art, Museum of Fine Arts, Houston, Field Museum of Natural History, American Museum of Natural History, Smithsonian Institution Traveling Exhibition Service, and National Museum of Natural History (U.S.). 1984. <em>The Art of Cameroon</em>. Washington, D.C: Smithsonian Institution Traveling Exhibition Service, cat. no. 7, pp. 86-87.",
+        "page_number": "",
+        "url": ""
+      },
+      {
+        "citation": "Cleveland Museum of Art, and Henry John Drewal. 1989. <em>African Art : A Brief Guide to the Collection : The Cleveland Museum of Art</em>. Cleveland: Museum, fig. 18.",
+        "page_number": "",
+        "url": ""
+      },
+      {
+        "citation": "CMA Handbook, 1991b, p. 143.",
+        "page_number": "",
+        "url": ""
+      },
+      {
+        "citation": "LaGamma, Alisa, Metropolitan Museum of Art (New York, N.Y.), and Museum Rietberg. 2011. <em>Heroic Africans : Legendary Leaders, Iconic Sculptures</em>. New York, New Haven Conn: Metropolitan Museum of Art ; Distributed by Yale University Press, fig. 18, p. 130.",
+        "page_number": "",
+        "url": ""
+      },
+      {
+        "citation": "Turner, Evan H. “The Year in Review for 1987.” <em>The Bulletin of the Cleveland Museum of Art</em> 75, no. 2 (February 1988): 30–71.",
+        "page_number": "Reproduced: p. 60; Mentioned: p. 70, no. 180",
+        "url": "http://www.jstor.org/stable/25160017"
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and reproduced: P. 33",
+        "url": ""
+      },
+      {
+        "citation": "Lintig, Bettina von. \"From Fontem to Berlin: The Long Journey of a Bangwa Lefem Staff.\" Tribal Art 19, no. 3 (Summer 2015): 130-135.",
+        "page_number": "Reproduced: p. 130, fig. 1",
+        "url": null
+      },
+      {
+        "citation": "Harter, Pierre. “Royal Commemorative Figures in the Cameroon Grasslands: Ateu Atsa, a Bangwa Artist.” African Arts 23, no. 4 (1990): 70–96. http://dx.doi.org/10.2307/3336946.",
+        "page_number": "figure 5",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1987.62",
+    "images": {
+      "annotation": "2009 Photography, Remastered 2026",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_web.jpg",
+        "width": "622",
+        "height": "900",
+        "filesize": "102440",
+        "filename": "1987.62_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_print.jpg",
+        "width": "2348",
+        "height": "3400",
+        "filesize": "1115257",
+        "filename": "1987.62_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_full.tif",
+        "width": "6100",
+        "height": "8832",
+        "filesize": "161650084",
+        "filename": "1987.62_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt0_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "57602"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt0_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "786809"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt0_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:37:18.008000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt1_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "57544"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt1_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "786116"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt1_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:37:35.007000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt2_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "57161"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt2_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "783918"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt2_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:37:43.008000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt3_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "57347"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt3_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "783317"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt3_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:37:51.072000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt4_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "57722"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt4_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "784000"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt4_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:38:48.055000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt5_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "57221"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt5_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "781637"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt5_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:38:58.001000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt6_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "57107"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt6_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "780532"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt6_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:39:07.089000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt7_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "57194"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt7_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "781506"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt7_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:39:17.012000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt8_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "57324"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt8_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "779715"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt8_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:39:28.049000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt9_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "57389"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt9_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "781100"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt9_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:39:39.057000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt10_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "57422"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt10_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "781330"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt10_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:39:56.092000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt11_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "57547"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt11_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "781153"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt11_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:40:09.024000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt12_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "57527"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt12_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "781969"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt12_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:40:20.049000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt13_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "57617"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt13_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "785202"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt13_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:40:27.001000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt14_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "57802"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt14_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "786289"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt14_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:40:34.052000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt15_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "57455"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt15_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "786161"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt15_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:40:41.077000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt16_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "57250"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt16_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "784142"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt16_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:40:48.005000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt17_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "57066"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt17_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "784847"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt17_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:40:55.006000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt18_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "57265"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt18_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "785334"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt18_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:41:01.018000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt19_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "56763"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt19_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "781819"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt19_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:41:08.003000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt20_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "57217"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt20_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "782603"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt20_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:41:15.087000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt21_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "56907"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt21_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "782432"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt21_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:41:23.004000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt22_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "56933"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt22_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "781996"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt22_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131420"
+        },
+        "date_created": "2012-02-16T11:42:15.058000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt23_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "56743"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt23_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "778044"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt23_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:41:38.038000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt24_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "56603"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt24_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "775641"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt24_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:44:20.036000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt25_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "56160"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt25_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "772284"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt25_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:44:47.061000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt26_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "55578"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt26_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "766551"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt26_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:44:56.067000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt27_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "55274"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt27_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "765035"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt27_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:45:03.036000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt28_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "55042"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt28_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "759230"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt28_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:45:11.013000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt29_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "54761"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt29_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "758443"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt29_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:45:37.067000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt30_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "54218"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt30_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "752082"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt30_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:45:48.008000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt31_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "53795"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt31_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "750314"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt31_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:45:56.001000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt32_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "53500"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt32_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "747024"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt32_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131416"
+        },
+        "date_created": "2012-02-16T11:46:02.074000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt33_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "53468"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt33_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "745032"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt33_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:46:09.041000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt34_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "53174"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt34_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "743467"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt34_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:46:21.004000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt35_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "53133"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt35_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "742183"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt35_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:47:03.094000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt36_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "52981"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt36_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "741167"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt36_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131420"
+        },
+        "date_created": "2012-02-16T11:47:12.057000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt37_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "52889"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt37_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "739954"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt37_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:47:19.003000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt38_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "52404"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt38_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "737696"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt38_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:47:26.032000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt39_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "52860"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt39_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "739598"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt39_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:47:34.058000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt40_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "52584"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt40_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "737768"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt40_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:47:41.051000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt41_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "52692"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt41_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "738904"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt41_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:47:49.005000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt42_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "53007"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt42_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "741372"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt42_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:48:05.056000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt43_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "52713"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt43_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "740347"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt43_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:48:14.077000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt44_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "52681"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt44_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "740134"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt44_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:48:23.026000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt45_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "52794"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt45_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "741814"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt45_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:48:30.004000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt46_web.jpg",
+          "width": "595",
+          "height": "893",
+          "filesize": "52976"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt46_print.jpg",
+          "width": "2266",
+          "height": "3400",
+          "filesize": "742675"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt46_full.tif",
+          "width": "3467",
+          "height": "5201",
+          "filesize": "54131424"
+        },
+        "date_created": "2012-02-16T11:48:38.018000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt47_web.jpg",
+          "width": "582",
+          "height": "893",
+          "filesize": "265074"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt47_print.jpg",
+          "width": "2216",
+          "height": "3400",
+          "filesize": "3760193"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt47_full.tif",
+          "width": "5150",
+          "height": "7900",
+          "filesize": "122087324"
+        },
+        "date_created": "2009-10-27T19:39:46",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt48_web.jpg",
+          "width": "571",
+          "height": "893",
+          "filesize": "259112"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt48_print.jpg",
+          "width": "2175",
+          "height": "3400",
+          "filesize": "3666605"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt48_full.tif",
+          "width": "5054",
+          "height": "7900",
+          "filesize": "119812268"
+        },
+        "date_created": "2009-10-27T19:41:26",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt49_web.jpg",
+          "width": "589",
+          "height": "893",
+          "filesize": "257391"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt49_print.jpg",
+          "width": "2244",
+          "height": "3400",
+          "filesize": "3617537"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_alt49_full.tif",
+          "width": "5110",
+          "height": "7741",
+          "filesize": "118701872"
+        },
+        "date_created": "2009-10-27T19:40:39",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Purchase from the J. H. Wade Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 153765,
+    "creators": [
+      {
+        "id": 49917,
+        "description": "Ateu Atsa (Bangwa, c. 1840–1910)",
+        "extent": "carved by",
+        "qualifier": "probably carved by",
+        "role": "carver",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1840",
+        "death_year": "1910",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1987-08-19T00:00:00",
+    "sortable_date": 1850,
+    "date_added_to_oa": null,
+    "date_text": "mid-1800s–1910",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-11-05 13:17:25.477000"
+  }
+}

@@ -1,0 +1,491 @@
+{
+  "data": {
+    "id": 149379,
+    "accession_number": "1978.39",
+    "share_license_status": "CC0",
+    "tombstone": "Set of Three Panels from a Casket with Scenes from Courtly Romances, c. 1330–50. France, Lorraine?, Gothic period, 14th century. Ivory; overall: 13 x 26.2 x 1 cm (5 1/8 x 10 5/16 x 3/8 in.). The Cleveland Museum of Art, John L. Severance Fund, 1978.39",
+    "current_location": "106C Medieval Treasury",
+    "title": "Set of Three Panels from a Casket with Scenes from Courtly Romances",
+    "creation_date": "c. 1330–50",
+    "creation_date_earliest": 1330,
+    "creation_date_latest": 1350,
+    "artists_tags": [],
+    "culture": [
+      "France, Lorraine?, Gothic period, 14th century"
+    ],
+    "technique": "ivory",
+    "support_materials": [],
+    "department": "Medieval Art",
+    "collection": "MED - Gothic",
+    "type": "Ivory",
+    "measurements": "Overall: 13 x 26.2 x 1 cm (5 1/8 x 10 5/16 x 3/8 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.13,
+        "height_inch": 5,
+        "height_inch_fraction": 0.125,
+        "width": 0.262,
+        "width_inch": 10,
+        "width_inch_fraction": 0.3125,
+        "depth": 0.01,
+        "depth_inch": 0,
+        "depth_inch_fraction": 0.375
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 304286,
+          "title": "Year in Review: 1978",
+          "description": "<i>Year in Review: 1978</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 13-March 18, 1979).",
+          "opening_date": "1979-02-13T05:00:00"
+        },
+        {
+          "id": 304550,
+          "title": "A Cleveland Bestiary",
+          "description": "<i>A Cleveland Bestiary</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 15-December 16, 1981).",
+          "opening_date": "1981-10-15T04:00:00"
+        },
+        {
+          "id": 309851,
+          "title": "Textiles in Daily Life in the Middle Ages",
+          "description": "<i>Textiles in Daily Life in the Middle Ages</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 22-March 17, 1985).",
+          "opening_date": "1985-01-22T05:00:00"
+        },
+        {
+          "id": 310042,
+          "title": "Images of the Mind",
+          "description": "<i>Images of the Mind</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 7-August 30, 1987).",
+          "opening_date": "1987-07-07T04:00:00"
+        },
+        {
+          "id": 203147,
+          "title": "Myth and Mystique: Cleveland's Gothic Table Fountain",
+          "description": "<i>Myth and Mystique: Cleveland's Gothic Table Fountain</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 9, 2016-February 26, 2017).",
+          "opening_date": "2016-10-09T00:00:00"
+        }
+      ],
+      "legacy": []
+    },
+    "provenance": [
+      {
+        "description": "Trivulzio, Milan, Italy",
+        "citations": [],
+        "footnotes": null,
+        "date": "before 1897",
+        "sortorder": 1
+      },
+      {
+        "description": "Robert von Hirsch, Frankfurt, Germany and Basel, Switzerland",
+        "citations": [],
+        "footnotes": [],
+        "date": "before 1933",
+        "sortorder": 2
+      },
+      {
+        "description": "(Sale, Sotheby Parke Bernet, London, 22 June 1978, no. 290)",
+        "citations": [],
+        "footnotes": [],
+        "date": "1978",
+        "sortorder": 3
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": "1978-",
+        "sortorder": 4
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "In the center panel two knights in mail surcoats and helms joust here with blunted lances \"for courtesy,\" a version of the joust known as the Joust of Peace.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Among the most lavish and deluxe products of French ivory workshops of the 1300s were large caskets carved with elaborate scenes drawn from courtly romances. The panels shown here come from such a casket. The largest panel (center) once formed the lid and depicts a tournament, the most splendid and romantic of knightly activities. Just to the right is a favorite allegory of chivalric love: knights assaulting the castle of love. The two side panels depict other scenes such as the fountain of youth, Sir Gawain and the Lion, and Lancelot crossing the sword bridge. These images suggesting chivalry, fertility, virginity, youth, and an idealized courtly love likely derive from manuscripts including the Roman de la Rose and the poems of Chrétien de Troyes. Such texts were often found within the libraries of the aristocracy, so the casket’s symbolic images would have been readily understood. Such caskets may have originally been gifts between a man and a woman. The expense of the material, ivory, suggests they were produced for an elite, aristocratic clientele.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60742222"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1978.39-set-of-three-panels"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Liverpool Museum (Liverpool, England), and Charles T. Gatty.<em> Catalogue of Mediæval &amp; Later Antiquities Contained in the Mayer Museum, Including the Mather Collection of Miniatures and Medals Relating to the Bonaparte Family. </em>Liverpool: G.G. Walmsley, 1883.",
+        "page_number": "p. 23, no. 67, pl. XI",
+        "url": null
+      },
+      {
+        "citation": "W. Hugelshofer, \"Aus Einer Basler Privatsammlung,\" <em>DU</em> vol 12 (1951).",
+        "page_number": "pp. 53 & 58",
+        "url": null
+      },
+      {
+        "citation": "Kleinbauer, Eugene, \"Recent Major Acquisitions of Medieval Art by American Museums\" <em>Gesta </em>19/1 (1977).",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Wixom, William D. “Eleven Additions to the Medieval Collection.” <em>The Bulletin of the Cleveland Museum of Art</em> 66, no. 3 (1979): 87–151.",
+        "page_number": "Mentioned and reproduced: P. 110-117",
+        "url": "http://www.jstor.org/stable/25159622"
+      },
+      {
+        "citation": "<em>Deutsche Literatur im Mittelalter: Kontakte und Perspektiven. </em>Stuttgart: J.B. Metzler, 1979.",
+        "page_number": "abb. 28",
+        "url": null
+      },
+      {
+        "citation": "Lee, Sherman E. \"The Year in Review for 1978.\" <em>The Bulletin of the Cleveland Museum of Art</em> 66, no. 1 (1979).",
+        "page_number": "p. 11, no. 27",
+        "url": "https://www.jstor.org/stable/25159613"
+      },
+      {
+        "citation": "Cleveland Museum of Art, and Barbara A. Kathman<em>. A Cleveland Bestiary. </em>[Cleveland, Ohio]: The Department of Art History and Education, The Cleveland Museum of Art, 1981.",
+        "page_number": "pp. 2 & ad, cat. no. 6",
+        "url": null
+      },
+      {
+        "citation": "Martin Nagy, Rebecca.<em> Textiles in Daily Life in the Middle Ages</em>. Cleveland, Ohio: Cleveland Museum of Art in cooperation with Indiana University Press, 1985.",
+        "page_number": "p. 60, repr. p. 48",
+        "url": null
+      },
+      {
+        "citation": "Brown University, and David Winton Bell Gallery (Brown University).<em> Survival of the Gods: Classical Mythology in Medieval Art </em>: an Exhibition by the Department of Art, Brown University, Bell Gallery, List Art Center, Brown University, Providence, Rhode Island, February 28-March 29, 1987. Providence, R.I.: The Department, 1987.",
+        "page_number": "pp. 64-5, cat. no. 20",
+        "url": null
+      },
+      {
+        "citation": "<em>Ivory: An International History and Illustrated Survey. </em>New York: Abrams, 1987.",
+        "page_number": "p. 106, fig. B",
+        "url": null
+      },
+      {
+        "citation": "Gibson, Margaret T.<em> The Liverpool Ivories: Late Antique and Medieval Ivory and Bone Carving in Liverpool Museum and the Walker Art Gallery.</em> [Liverpool]: National Museums and Galleries on Merseyside, 1994.",
+        "page_number": "pl. XLIC, p.v98",
+        "url": null
+      },
+      {
+        "citation": "Fliegel, Stephen N.<em> Arms and Armor: The Cleveland Museum of Art</em>. [Cleveland, Ohio]: The Museum, 1998.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Wixom, William. \"A Glimpse at the Fountains of the Middle Ages.\" <em>Cleveland Studies in the History of Art </em>8 (2003): 6-23.",
+        "page_number": "Mentioned and reproduced: P. 17",
+        "url": "https://www.jstor.org/stable/20079727"
+      },
+      {
+        "citation": "Cleveland Museum of Art, and Holger A. Klein.<em> Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art. </em>Cleveland, Ohio: Cleveland Museum of Art, 2007.",
+        "page_number": "Mentioned and reproduced: P. 188-189, no. 67",
+        "url": null
+      },
+      {
+        "citation": "Eikelmann, Renate, Holger A. Klein, Stephen N. Fliegel, and Virginia Brilliant. <em>The Cleveland Museum of Art: Meisterwerke von 300 bis 1550</em>. München: Hirmer, 2007.",
+        "page_number": "p. 205, no. 75",
+        "url": null
+      },
+      {
+        "citation": "Fliegel, Stephen N.<em> Arms &amp; Armor: The Cleveland Museum of Art.</em> [Cleveland, Ohio]: Cleveland Museum of Art, 2007.",
+        "page_number": "p. 68",
+        "url": null
+      },
+      {
+        "citation": "J. Paul Getty Museum, Elizabeth Morrison, and Larisa Grollemond. <em>Book of Beasts: The Bestiary in the Medieval World.</em> 2019.",
+        "page_number": "Mentioned and reproduced: p. 214, cat. 63",
+        "url": null
+      },
+      {
+        "citation": "Mikolic, Amanda. <em>Hunting for a Unicorn Horn: Narwhal Tusks in Medieval Monsters</em>. The Cleveland Museum of Art The Thinker Blog on Medium, September 6, 2019.",
+        "page_number": null,
+        "url": "https://medium.com/cma-thinker/hunting-for-a-unicorn-horn-narwhal-tusks-in-medieval-monsters-1455c03fb529"
+      },
+      {
+        "citation": "Kopp, V. &amp; E. Lapina, \"Games and Visual Culture in the Middle Ages and the Renaissance\". <em>Studies in the History of Daily Life (800-1600) V</em>olume 8, Turnhout: Brepols Publishers, 2020.",
+        "page_number": "pp. 226-28",
+        "url": null
+      }
+    ],
+    "url": "https://clevelandart.org/art/1978.39",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_web.jpg",
+        "width": "627",
+        "height": "900",
+        "filesize": "230849",
+        "filename": "1978.39_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_print.jpg",
+        "width": "2367",
+        "height": "3400",
+        "filesize": "1964045",
+        "filename": "1978.39_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_full.tif",
+        "width": "4705",
+        "height": "6758",
+        "filesize": "95424112",
+        "filename": "1978.39_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt0_web.jpg",
+          "width": "650",
+          "height": "900",
+          "filesize": "151424"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt0_print.jpg",
+          "width": "2454",
+          "height": "3400",
+          "filesize": "1454301"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt0_full.tif",
+          "width": "4975",
+          "height": "6892",
+          "filesize": "102894392"
+        },
+        "date_created": "2014-09-16T14:15:08",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt1_web.jpg",
+          "width": "661",
+          "height": "893",
+          "filesize": "505206"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt1_print.jpg",
+          "width": "2516",
+          "height": "3400",
+          "filesize": "5612122"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt1_full.tif",
+          "width": "3840",
+          "height": "5190",
+          "filesize": "59823768"
+        },
+        "date_created": "2005-11-15T16:17:33",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt2_web.jpg",
+          "width": "661",
+          "height": "893",
+          "filesize": "505206"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt2_print.jpg",
+          "width": "2516",
+          "height": "3400",
+          "filesize": "5612122"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt2_full.tif",
+          "width": "3840",
+          "height": "5190",
+          "filesize": "59823768"
+        },
+        "date_created": "2005-11-15T16:17:33",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt3_web.jpg",
+          "width": "661",
+          "height": "893",
+          "filesize": "505206"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt3_print.jpg",
+          "width": "2516",
+          "height": "3400",
+          "filesize": "5612122"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt3_full.tif",
+          "width": "3840",
+          "height": "5190",
+          "filesize": "59823768"
+        },
+        "date_created": "2005-11-15T16:17:33",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt4_web.jpg",
+          "width": "1263",
+          "height": "586",
+          "filesize": "624257"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt4_print.jpg",
+          "width": "3400",
+          "height": "1577",
+          "filesize": "3806948"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt4_full.tif",
+          "width": "5000",
+          "height": "2319",
+          "filesize": "34793324"
+        },
+        "date_created": "2003-12-18T15:31:02",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt5_web.jpg",
+          "width": "1263",
+          "height": "586",
+          "filesize": "624257"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt5_print.jpg",
+          "width": "3400",
+          "height": "1577",
+          "filesize": "3806948"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt5_full.tif",
+          "width": "5000",
+          "height": "2319",
+          "filesize": "34793324"
+        },
+        "date_created": "2003-12-18T15:31:02",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt6_web.jpg",
+          "width": "1263",
+          "height": "586",
+          "filesize": "624257"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt6_print.jpg",
+          "width": "3400",
+          "height": "1577",
+          "filesize": "3806948"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt6_full.tif",
+          "width": "5000",
+          "height": "2319",
+          "filesize": "34793324"
+        },
+        "date_created": "2003-12-18T15:31:02",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt7_web.jpg",
+          "width": "1263",
+          "height": "575",
+          "filesize": "620319"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt7_print.jpg",
+          "width": "3400",
+          "height": "1548",
+          "filesize": "3771248"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt7_full.tif",
+          "width": "5000",
+          "height": "2276",
+          "filesize": "34148540"
+        },
+        "date_created": "2003-12-18T15:42:27",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt8_web.jpg",
+          "width": "1263",
+          "height": "575",
+          "filesize": "620319"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt8_print.jpg",
+          "width": "3400",
+          "height": "1548",
+          "filesize": "3771248"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt8_full.tif",
+          "width": "5000",
+          "height": "2276",
+          "filesize": "34148540"
+        },
+        "date_created": "2003-12-18T15:42:27",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt9_web.jpg",
+          "width": "1263",
+          "height": "575",
+          "filesize": "620319"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt9_print.jpg",
+          "width": "3400",
+          "height": "1548",
+          "filesize": "3771248"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1978.39/1978.39_alt9_full.tif",
+          "width": "5000",
+          "height": "2276",
+          "filesize": "34148540"
+        },
+        "date_created": "2003-12-18T15:42:27",
+        "annotation": ""
+      }
+    ],
+    "creditline": "John L. Severance Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 149379,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1978-08-10T00:00:00",
+    "sortable_date": 1330,
+    "date_added_to_oa": null,
+    "date_text": "c. 1330–50",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "cover",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Lid from a Casket with a Joust and the Siege of the Castle of Love"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-06-25 11:12:54.710000"
+  }
+}

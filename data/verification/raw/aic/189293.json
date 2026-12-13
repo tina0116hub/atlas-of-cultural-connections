@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 189293,
+    "title": "Parrot Olla",
+    "main_reference_number": "2006.749",
+    "date_start": 1880,
+    "date_end": 1889,
+    "date_display": "c. 1880s",
+    "artist_display": "Ceramist unknown (Acoma)\nPueblo of Acoma, New Mexico",
+    "place_of_origin": "Pueblo of Acoma",
+    "description": "<p>In the American Southwest, there is an Indian ceramic tradition that began to take form in the early centuries A.D. and has continued unbroken to the present time. Characterized by its many superbly varied styles, the art has been sustained by diverse Pueblo peoples and some of their neighbors, whose ancient and more recent settlements have long been established in the arid regions of Arizona and New Mexico. Ceramic artists of the Acoma Pueblo, west of Albuquerque, produced an especially distinguished series of vessels during the late nineteenth and early twentieth centuries.</p>\n<p>This large, rounded, and beautifully proportioned vessel is covered by exuberant, colorful figures representing macaws and other birds, double rainbows, flowers, and plants. The fluid, lively pattern breaks from the disciplined, abstract symmetry that widely prevails in Puebloan tradition, possibly reflecting the influence of designs from Mexico or perhaps the printed or embroidered textiles from the eastern United States that reached New Mexico beginning in the mid-nineteenth century. Nevertheless, traditional indigenous perceptions remained in play, for macaws have been featured for centuries in Puebloan rituals devoted to the sun, rain, and agricultural fertility, as shown in corresponding ceramic and mural imagery. In this context the rainbows, flowers, and the sense of thriving life also faithfully adhere to an ancient and ongoing theme of communal participation in nature's eternal renewal.</p>\n",
+    "medium_display": "Earthenware and slip",
+    "credit_line": "Ethel T. Scarborough and Major Acquisitions funds; Gladys N. Anderson Endowment Fund",
+    "is_public_domain": true,
+    "department_title": "Arts of the Americas",
+    "classification_title": "vessel",
+    "image_id": "b4a219be-d650-106e-d3d7-6de7325dcc50"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 63533,
+    "title": "Borghese Vase",
+    "main_reference_number": "1909.120a-b",
+    "date_start": 1850,
+    "date_end": 1900,
+    "date_display": "1850/1900",
+    "artist_display": "Wedgwood Manufactory\nEngland, founded 1759",
+    "place_of_origin": "Burslem",
+    "description": null,
+    "medium_display": "Stoneware (jasperware)",
+    "credit_line": "Gift of James Viles",
+    "is_public_domain": true,
+    "department_title": "Applied Arts of Europe",
+    "classification_title": "vase",
+    "image_id": "093be8f3-cc10-57a3-8522-772977796e42"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

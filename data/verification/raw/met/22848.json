@@ -1,0 +1,78 @@
+{
+  "objectID": 22848,
+  "isHighlight": false,
+  "accessionNumber": "29.158.165a, b",
+  "accessionYear": "1929",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/aa/original/DP219403.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/aa/web-large/DP219403.jpg",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/aa/original/DP219404.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/DP219405.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/DP219406.jpg"
+  ],
+  "constituents": null,
+  "department": "Arms and Armor",
+  "objectName": "Cuirass",
+  "title": "Cuirass",
+  "culture": "Indian, Hyderabad",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "dated  A.H. 1192/ 1778–79 CE",
+  "objectBeginDate": 1778,
+  "objectEndDate": 1779,
+  "medium": "Steel, iron, textile (velvet)",
+  "dimensions": "Breastplate (a); H. 16 in. (40.6 cm); Wt. 3 lb. 13 oz. (1733 g); backplate (b); H. 18 1/4 in. (46.4 cm); Wt. 3 lb. 9 oz. (1620 g)",
+  "measurements": [
+    {
+      "elementName": "Other",
+      "elementDescription": "Height (a)",
+      "elementMeasurements": {
+        "Height": 40.64
+      }
+    },
+    {
+      "elementName": "Other",
+      "elementDescription": "Height (b)",
+      "elementMeasurements": {
+        "Height": 46.36
+      }
+    }
+  ],
+  "creditLine": "Bashford Dean Memorial Collection, Funds from various donors, 1929",
+  "geographyType": "Country of Origin",
+  "city": "",
+  "state": "Hyderabad",
+  "county": "",
+  "country": "India",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Armor Parts-Cuirasses",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2026-10-30T04:55:01.35Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/22848",
+  "tags": null,
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116324355",
+  "isTimelineWork": false,
+  "GalleryNumber": "379"
+}

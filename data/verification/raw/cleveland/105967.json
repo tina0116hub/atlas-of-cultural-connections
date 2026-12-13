@@ -1,0 +1,1292 @@
+{
+  "data": {
+    "id": 105967,
+    "accession_number": "1924.1046",
+    "share_license_status": "CC0",
+    "tombstone": "Statue of an Athlete, 1–100 CE. Italy, Roman. Marble; overall: 173.9 cm (68 7/16 in.). The Cleveland Museum of Art, Gift of the John Huntington Art and Polytechnic Trust, 1924.1046",
+    "current_location": "103 Roman",
+    "title": "Statue of an Athlete",
+    "creation_date": "1–100 CE",
+    "creation_date_earliest": 1,
+    "creation_date_latest": 100,
+    "artists_tags": [],
+    "culture": [
+      "Italy, Roman"
+    ],
+    "technique": "marble",
+    "support_materials": [],
+    "department": "Greek and Roman Art",
+    "collection": "GR - Roman",
+    "type": "Sculpture",
+    "measurements": "Overall: 173.9 cm (68 7/16 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 1.739,
+        "height_inch": 68,
+        "height_inch_fraction": 0.4375
+      },
+      "platform": {
+        "height": 0.229,
+        "height_inch": 9,
+        "height_inch_fraction": 0.0,
+        "width": 0.686,
+        "width_inch": 27,
+        "width_inch_fraction": 0.0,
+        "depth": 0.533,
+        "depth_inch": 21,
+        "depth_inch_fraction": 0.0
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 311952,
+          "title": "Art, A Means to World Understanding",
+          "description": "<i>Art, A Means to World Understanding</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 16-April 10, 1949).",
+          "opening_date": "1949-03-16T05:00:00"
+        },
+        {
+          "id": 441481,
+          "title": "Gallery One 2012",
+          "description": "<i>Gallery One 2012</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 12, 2012-March 5, 2017).",
+          "opening_date": "2012-12-12T05:00:00"
+        },
+        {
+          "id": 383281,
+          "title": "Stories from Storage",
+          "description": "<i>Stories from Storage</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 7-May 16, 2021).",
+          "opening_date": "2021-02-06T05:00:00"
+        }
+      ],
+      "legacy": []
+    },
+    "provenance": [],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [
+      "486.1924"
+    ],
+    "did_you_know": "For many years, this sculpture stood in the rotunda of the Cleveland Museum of Art.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "This idealized athlete recalls Greek sculptural types invented and popularized during the 400s BC. Large-scale athletes and other sculptures like this were originally created by famous artists as sanctuary dedications. Centuries later, they were widely copied and adapted by Roman sculptors, whose clients sought their own versions of earlier masterpieces. Working in marble rather than bronze, these sculptors added certain elements for stability, such as the struts and the large tree trunk beside the right leg here. Sculptures like this one are profoundly complex, made by and for Romans but descended from Greek ancestors.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q79892140"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1924.1046-statue-of-an-athlete"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "R. Howard. \"An Athlete Attributed to Myron.\" <em>The Bulletin of the Cleveland Museum of Art</em> 11, no. 9 (1924): 170-173, 180.",
+        "page_number": "Illus. cover.",
+        "url": "http://www.jstor.org/stable/25136793"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art</em>. Cleveland, OH: The Cleveland Museum of Art, 1925.",
+        "page_number": "Mentioned and Reproduced: p. 61",
+        "url": "https://archive.org/details/CMAHandbook_80839/page/n63"
+      },
+      {
+        "citation": "Amelung, W. \"Der Meister des Apollon auf dem Omphalos und seince Schule,\" <em>Jahrbuch des Deutschen Archäologischen Instituts </em>XLI, Heft 3/4 (1926),",
+        "page_number": "pp. 247-287. Ill Taf 6-7.",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art</em>. Cleveland, OH: The Cleveland Museum of Art, 1928.",
+        "page_number": "Reproduced: p. 76",
+        "url": "https://archive.org/details/CMAHandbook1928/page/n80"
+      },
+      {
+        "citation": "Blümel, Carl. <em>Der diskosträger Polyklets</em>. Berlin: W. de Gruyter &amp; Co, 1930.",
+        "page_number": "Ill, p. 10, Abb. 5.",
+        "url": null
+      },
+      {
+        "citation": "Poulsen, Vagn Hager. “Myron: Ein stilkritischer Versuch.” In <em>Acta Archaeologica</em>, vol. 11. Copenhagen, 1940. p.1-42.",
+        "page_number": "p. 28",
+        "url": ""
+      },
+      {
+        "citation": "Bieber, Margarete. \"Greek Sculpture in the Cleveland Museum of Art,\" <em>Art in America </em>Vol. 31 No. 3 (July 1943).",
+        "page_number": "Pp. 119-120, fig. 6.",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+        "page_number": "Mentioned and Reproduced: cat. no. 20",
+        "url": "https://archive.org/details/CMAHandbook1958/page/n20"
+      },
+      {
+        "citation": "Carter, Martha L. <em>Classical Art.</em> Cleveland: Cleveland Museum of Art, 1961.",
+        "page_number": "Mentioned and reproduced: p .11",
+        "url": "https://archive.org/details/ClassicalArt/page/n15"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 25",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n49"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 25",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n47"
+      }
+    ],
+    "url": "https://clevelandart.org/art/1924.1046",
+    "images": {
+      "annotation": "",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_web.jpg",
+        "width": "473",
+        "height": "893",
+        "filesize": "239950",
+        "filename": "1924.1046_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_print.jpg",
+        "width": "1802",
+        "height": "3400",
+        "filesize": "2836949",
+        "filename": "1924.1046_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_full.tif",
+        "width": "2171",
+        "height": "4096",
+        "filesize": "26688356",
+        "filename": "1924.1046_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt0_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "44318"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt0_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "502512"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt0_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:29:13",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt1_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "44222"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt1_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "503422"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt1_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:30:09",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt2_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "44173"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt2_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "501529"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt2_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:30:54",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt3_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "44118"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt3_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "498668"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt3_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:31:30",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt4_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "44103"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt4_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "501588"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt4_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:32:05",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt5_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "44050"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt5_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "498342"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt5_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:32:41",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt6_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "44089"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt6_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "497911"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt6_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:33:15",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt7_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "43838"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt7_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "494799"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt7_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:34:42",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt8_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "43700"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt8_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "494317"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt8_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:35:20",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt9_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "43714"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt9_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "492106"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt9_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:35:55",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt10_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "43672"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt10_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "492448"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt10_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:36:31",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt11_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "43400"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt11_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "490528"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt11_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:37:53",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt12_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "43462"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt12_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "489879"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt12_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:38:29",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt13_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "42921"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt13_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "482864"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt13_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:39:05",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt14_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "42801"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt14_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "481131"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt14_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:39:43",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt15_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "42419"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt15_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "479937"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt15_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522776"
+        },
+        "date_created": "2012-02-28T11:40:19",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt16_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "42208"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt16_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "477206"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt16_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:41:04",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt17_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "42009"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt17_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "474233"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt17_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:41:48",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt18_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "41624"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt18_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "468464"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt18_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:42:23",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt19_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "41238"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt19_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "465692"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt19_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:43:04",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt20_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "40773"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt20_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "460354"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt20_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:43:40",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt21_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "40328"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt21_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "454104"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt21_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:44:17",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt22_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "39676"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt22_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "449032"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt22_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:44:52",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt23_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "39319"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt23_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "440901"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt23_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:45:27",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt24_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "38540"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt24_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "438869"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt24_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:46:07",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt25_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "38354"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt25_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "435256"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt25_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:46:44",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt26_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "38015"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt26_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "430822"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt26_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:47:21",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt27_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "37607"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt27_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "423372"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt27_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:47:56",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt28_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "37183"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt28_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "422703"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt28_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:48:34",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt29_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "37098"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt29_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "422523"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt29_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522772"
+        },
+        "date_created": "2012-02-28T11:49:09",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt30_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "37054"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt30_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "416181"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt30_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522772"
+        },
+        "date_created": "2012-02-28T11:49:47",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt31_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "37016"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt31_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "418095"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt31_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:52:45",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt32_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "36775"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt32_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "414737"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt32_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:53:20",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt33_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "36767"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt33_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "413038"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt33_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:53:57",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt34_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "36813"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt34_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "413925"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt34_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:54:29",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt35_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "36812"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt35_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "415130"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt35_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:55:03",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt36_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "37155"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt36_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "416764"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt36_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:55:40",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt37_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "37304"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt37_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "419006"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt37_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:56:21",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt38_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "37980"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt38_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "427719"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt38_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522776"
+        },
+        "date_created": "2012-02-28T11:57:01",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt39_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "38361"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt39_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "428820"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt39_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T11:57:36",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt40_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "38969"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt40_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "431556"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt40_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T13:35:10",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt41_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "39635"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt41_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "438890"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt41_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T13:35:50",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt42_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "40125"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt42_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "447556"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt42_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T13:36:33",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt43_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "40849"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt43_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "452246"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt43_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T13:41:37",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt44_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "41639"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt44_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "458904"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt44_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T13:37:50",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt45_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "42304"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt45_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "463247"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt45_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T13:43:13",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt46_web.jpg",
+          "width": "481",
+          "height": "893",
+          "filesize": "42891"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt46_print.jpg",
+          "width": "1830",
+          "height": "3400",
+          "filesize": "472363"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt46_full.tif",
+          "width": "3506",
+          "height": "6512",
+          "filesize": "68522780"
+        },
+        "date_created": "2012-02-28T13:44:07",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt47_web.jpg",
+          "width": "681",
+          "height": "893",
+          "filesize": "318166"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt47_print.jpg",
+          "width": "2593",
+          "height": "3400",
+          "filesize": "4051373"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt47_full.tif",
+          "width": "",
+          "height": "",
+          "filesize": ""
+        },
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt48_web.jpg",
+          "width": "746",
+          "height": "893",
+          "filesize": "366029"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt48_print.jpg",
+          "width": "2839",
+          "height": "3400",
+          "filesize": "4148248"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt48_full.tif",
+          "width": "3072",
+          "height": "3679",
+          "filesize": "33920564"
+        },
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt49_web.jpg",
+          "width": "710",
+          "height": "893",
+          "filesize": "357011"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt49_print.jpg",
+          "width": "2703",
+          "height": "3400",
+          "filesize": "4435009"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_alt49_full.tif",
+          "width": "",
+          "height": "",
+          "filesize": ""
+        },
+        "annotation": ""
+      }
+    ],
+    "creditline": "Gift of the John Huntington Art and Polytechnic Trust",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "David and Inez Myers Foundation Gallery",
+    "athena_id": 105967,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1924-04-08T00:00:00",
+    "sortable_date": 1,
+    "date_added_to_oa": null,
+    "date_text": "1–100 CE",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-05-29 05:43:02.088000"
+  }
+}

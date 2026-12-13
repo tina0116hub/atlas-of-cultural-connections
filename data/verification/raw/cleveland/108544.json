@@ -1,0 +1,681 @@
+{
+  "data": {
+    "id": 108544,
+    "accession_number": "1926.25",
+    "share_license_status": "CC0",
+    "tombstone": "Orpheus, c. 1903–10. Odilon Redon (French, 1840–1916). Pastel on brown paper; sheet: 68.8 x 56.8 cm (27 1/16 x 22 3/8 in.). The Cleveland Museum of Art, Gift from J. H. Wade, 1926.25",
+    "current_location": null,
+    "title": "Orpheus",
+    "creation_date": "c. 1903–10",
+    "creation_date_earliest": 1898,
+    "creation_date_latest": 1915,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "France"
+    ],
+    "technique": "pastel on brown paper",
+    "support_materials": [],
+    "department": "Drawings",
+    "collection": "DR - French",
+    "type": "Drawing",
+    "measurements": "Sheet: 68.8 x 56.8 cm (27 1/16 x 22 3/8 in.)",
+    "dimensions": {
+      "sheet": {
+        "height": 0.688,
+        "height_inch": 27,
+        "height_inch_fraction": 0.0625,
+        "width": 0.568,
+        "width_inch": 22,
+        "width_inch_fraction": 0.375
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "inscribed, lower left, in black pastel: ODILON REDON",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 616624,
+          "title": "Fifty Years of French Art",
+          "description": "<i>Fifty Years of French Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 29-November 29, 1926).",
+          "opening_date": "1926-10-29T05:00:00"
+        },
+        {
+          "id": 338065,
+          "title": "French Art Since Eighteen Hundred",
+          "description": "<i>French Art Since Eighteen Hundred</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 8-December 8, 1929).",
+          "opening_date": "1929-11-08T05:00:00"
+        },
+        {
+          "id": 312517,
+          "title": "The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition",
+          "description": "<i>The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 26-October 4, 1936).",
+          "opening_date": "1936-06-26T04:00:00"
+        },
+        {
+          "id": 312428,
+          "title": "Expressionism and Related Movements",
+          "description": "<i>Expressionism and Related Movements</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 26-February 28, 1939).",
+          "opening_date": "1939-01-26T05:00:00"
+        },
+        {
+          "id": 312341,
+          "title": "The Silver Jubilee Exhibition",
+          "description": "<i>The Silver Jubilee Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-September 28, 1941).",
+          "opening_date": "1941-06-23T04:00:00"
+        },
+        {
+          "id": 312333,
+          "title": "French Drawings and Watercolors from French Public and Private Collections",
+          "description": "<i>French Drawings and Watercolors from French Public and Private Collections</i>. The Cleveland Museum of Art, Cleveland, OH (January 6-February 15, 1942).",
+          "opening_date": "1942-01-06T05:00:00"
+        },
+        {
+          "id": 312176,
+          "title": "19th and 20th Century French Art and Leonard C. Hanna, Jr. Loans",
+          "description": "<i>19th and 20th Century French Art and Leonard C. Hanna, Jr. Loans</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 22-September 1, 1943).",
+          "opening_date": "1943-06-22T04:00:00"
+        },
+        {
+          "id": 311904,
+          "title": "Odilon Redon (1840-1916): Pastels and Drawings",
+          "description": "<i>Odilon Redon (1840-1916): Pastels and Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (November 29, 1951-January 20, 1952); Walker Art Center, Minneapolis, MN (February 1-March 1, 1952).",
+          "opening_date": "1951-10-22T04:00:00"
+        },
+        {
+          "id": 300904,
+          "title": "Fifty Years of Modern Art",
+          "description": "<i>Fifty Years of Modern Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 15-July 31, 1966).",
+          "opening_date": "1966-06-15T04:00:00"
+        },
+        {
+          "id": 309840,
+          "title": "Odilon Redon: Dream Creatures and Anemones",
+          "description": "<i>Odilon Redon: Dream Creatures and Anemones</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 21-October 14, 1984).",
+          "opening_date": "1984-08-21T04:00:00"
+        },
+        {
+          "id": 310042,
+          "title": "Images of the Mind",
+          "description": "<i>Images of the Mind</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 7-August 30, 1987).",
+          "opening_date": "1987-07-07T04:00:00"
+        },
+        {
+          "id": 361099,
+          "title": "La Reverie Esthetique: Symbolist Works on Paper",
+          "description": "<i>La Reverie Esthetique: Symbolist Works on Paper</i>. Allen Memorial Art Museum, Oberlin, OH (organizer) (March 29-May 22, 1988).",
+          "opening_date": "1988-03-29T05:00:00"
+        },
+        {
+          "id": 311444,
+          "title": "Object Lessons: Cleveland Creates an Art Museum",
+          "description": "<i>Object Lessons: Cleveland Creates an Art Museum</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 7-September 8, 1991).",
+          "opening_date": "1991-06-07T04:00:00"
+        },
+        {
+          "id": 192019,
+          "title": "Master Drawings from the Cleveland Museum of Art",
+          "description": "<i>Master Drawings from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 27-October 17, 2000).",
+          "opening_date": "2000-08-27T00:00:00"
+        },
+        {
+          "id": 184132,
+          "title": "Masterworks from The Phillips Collection",
+          "description": "<i>Masterworks from The Phillips Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 20-May 29, 2005).",
+          "opening_date": "2005-02-20T00:00:00"
+        },
+        {
+          "id": 182153,
+          "title": "Monet to Dalí: Modern Masters from the Cleveland Museum of Art",
+          "description": "<i>Monet to Dalí: Modern Masters from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 21, 2007-January 13, 2008).",
+          "opening_date": "2006-05-27T00:00:00"
+        },
+        {
+          "id": 203744,
+          "title": "Themes and Variations: Musical Drawings and Prints",
+          "description": "<i>Themes and Variations: Musical Drawings and Prints</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 25-May 17, 2015).",
+          "opening_date": "2015-01-25T00:00:00"
+        },
+        {
+          "id": 283693,
+          "title": "Pure Color: Pastels from the Cleveland Museum of Art",
+          "description": "<i>Pure Color: Pastels from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 19, 2016-March 19, 2017).",
+          "opening_date": "2016-11-19T05:00:00"
+        },
+        {
+          "id": 393854,
+          "title": "Collecting Dreams: Odilon Redon",
+          "description": "<i>Collecting Dreams: Odilon Redon</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 19, 2021-January 23, 2022).",
+          "opening_date": "2021-09-19T04:00:00"
+        },
+        {
+          "id": 324628,
+          "title": "Nineteenth-Century French Drawings from the Cleveland Museum of Art",
+          "description": "<i>Nineteenth-Century French Drawings from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 20-June 11, 2023).",
+          "opening_date": "2023-01-19T05:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>International Exhibition of Modern Art</em>. Armory of the Sixty-Ninth Infantry, New York (February 17 - March 15, 1913); Art Institute of Chicago (March 24 - April 16, 1913); Copley Society, Boston (April 23 - May 14, 1913).",
+          "opening_date": "1913-02-17T00:00:00"
+        },
+        {
+          "description": "<em>Loan Exhibition of Impressionist and Post-Impressionist Paintings</em>. Metropolitan Museum of Art, New York (May 3 - September 15, 1921).",
+          "opening_date": "1921-05-03T00:00:00"
+        },
+        {
+          "description": "<em>Odilon Redon</em>. Museum of French Art, New York (April 3 - May 1, 1922).",
+          "opening_date": "1922-04-03T00:00:00"
+        },
+        {
+          "description": "<em>Fifty Years of French Art</em>. Cleveland Museum of Art, Cleveland, OH (October 29 - November 28, 1926).",
+          "opening_date": "1926-10-29T00:00:00"
+        },
+        {
+          "description": "<em>\"The Noble Buyer\": John Quinn, Patron of the Avant-Garde</em>. Washington, DC: Hirshhorn Museum and Sculpture Garden (1978).",
+          "opening_date": "1978-01-01T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "purchased by Henri Matisse [1869–1954] for his father, Émile Hippolyte Matisse [1840–1910]",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->According to Walter Pach, \"...among the pictures which Matisse bought for his father were some by Redon, to whose color he gave the most eager study. He would have liked to retain the works himself when settling the estate. But it was too hard to distribute among the family, and so he sent the Redons to America for sale. One of them is the magnificent <em>Head of Orpheus</em> now in the Cleveland Museum, which acquired it from the heirs of John Quinn, that great collector having bought the work and others from the Matisse family.\" See <em>Queer Thing, Painting: Forty Years in the World of Art </em>(New York: Harper &amp; Brothers, 1938), p. 166.</div>"
+        ],
+        "date": "after 1903-1910",
+        "sortorder": 1
+      },
+      {
+        "description": "Wilhelm Uhde [1874-1947], Paris",
+        "citations": [],
+        "footnotes": null,
+        "date": "? - by 1915",
+        "sortorder": 2
+      },
+      {
+        "description": "(Carroll Galleries, New York, sold to John Quinn, New York)",
+        "citations": [],
+        "footnotes": null,
+        "date": "1915 - 1917",
+        "sortorder": 3
+      },
+      {
+        "description": "John Quinn [1870-1924], New York, purchased from his estate by the Cleveland Museum of Art through Joseph Brummer",
+        "citations": [],
+        "footnotes": null,
+        "date": "1917-1924",
+        "sortorder": 4
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Another version of this pastel (now in the collection of the Musée Fabre de Montpellier) was part of a group of later works by Redon shown at the 1913 International Exhibition of Modern Art—better known as the Armory Show—which introduced the artist to American audiences.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Drawn in vivid layers of pastel crayon, this work depicts the head of the poet and musician Orpheus. The story of the god of music, whose music carried on after his death through his lyre and head, fascinated Redon, who related to Orpheus's dedication to his art. The subject also aligned with Redon's broader interest in dreams and spirituality around this time and he represented Orpheus several times throughout his career, in various media. Here, the god's head floats as if in stasis while Mount Parnassus—the home of Apollo and the Muses—soars from behind.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60745842"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1926.25-orpheus"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "<em>Catalogue of International Exhibition of Modern Art: Association of American Painters and Sculptors : at the Armory of the Sixty-Ninth Infantry, Lexington Avenue, Twenty-Fifth and Twenty-Sixth Streets, New York, from February Fifteenth to March Fifteenth, Nineteen Hundred and Thirteen from Ten a.M. to Ten P.M. (Sundays Included)</em>. New York: Vreeland Advertising Press, 1913.",
+        "page_number": "Mentioned: p. 32, no. 307",
+        "url": null
+      },
+      {
+        "citation": "<em>Loan Exhibition of Impressionist and Post-Impressionist Paintings</em>. New York: Metropolitan Museum of Art, 1921.",
+        "page_number": "Mentioned and reproduced: no. 96",
+        "url": null
+      },
+      {
+        "citation": "Watson, Margaret W. \"Odilon Redon, A Great French Lyricist.\" <em>The Arts</em> 2, no. 5 (1922): 273-276.",
+        "page_number": "Reproduced: p. 275",
+        "url": null
+      },
+      {
+        "citation": "Pach, Walter. <em>The Masters of Modern Art</em>. New York: B.W. Huebsch, 1924.",
+        "page_number": "Mentioned and reproduced: no. 14",
+        "url": null
+      },
+      {
+        "citation": "<em>John Quinn, 1870-1925: Collection of Paintings, Water Colors, Drawings &amp; Sculpture</em>. Huntington, NY: Pidgeon Hill, 1926.",
+        "page_number": "Mentioned: p. 14; Reproduced: p. 107",
+        "url": null
+      },
+      {
+        "citation": "Milliken, W. M. \"Orpheus, by Odilon Redon.\" <em>Bulletin of the Cleveland Museum of Art</em> 13, no. 6 (June 1926): 139-141.",
+        "page_number": "Mentioned: pp. 139-141.",
+        "url": null
+      },
+      {
+        "citation": "\"Cleveland Museum Buys a Redon.\" <em>The Art News</em> (January 1, 1927): 1-2.",
+        "page_number": "Mentioned: p. 2",
+        "url": null
+      },
+      {
+        "citation": "\"Cleveland's New Redon.\" <em>Art Digest</em> 1, no. 5 (January 1, 1927): 12.",
+        "page_number": "Mentioned: p. 12",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art</em>. Cleveland, OH: The Cleveland Museum of Art, 1928.",
+        "page_number": "Reproduced: p. 39",
+        "url": "https://archive.org/details/CMAHandbook1928/page/n43"
+      },
+      {
+        "citation": "Wilenski, R.H. <em>French Painting</em>. Boston: Hale, Cushman &amp; Flint, 1931.",
+        "page_number": "Mentioned: p. 332; Reproduced: pl. 141",
+        "url": null
+      },
+      {
+        "citation": "Pach, Walter. <em>Queer Thing, Painting: Forty Years in the World of Art</em>. New York: Harper &amp; Brothers, 1938.",
+        "page_number": "Mentioned: p. 166",
+        "url": null
+      },
+      {
+        "citation": "Holme, Bryan. <em>Master Drawings</em>. New York: The Studio, 1943.",
+        "page_number": "Reproduced: pl. 114",
+        "url": null
+      },
+      {
+        "citation": "Francis, Henry Sayles and Ary Leblond. <em>Odilon Redon, 1840-1916: Pastels and Drawings.</em> Cleveland: Cleveland Museum of Art, 1951.",
+        "page_number": "Mentioned and reproduced: no. 17",
+        "url": null
+      },
+      {
+        "citation": "Sandström, Sven. <em>Le monde imaginaire d'Odilon Redon</em>. Lund: CWK Gleerup, 1955.",
+        "page_number": "Mentioned: p. 177; Reproduced: p. 175",
+        "url": null
+      },
+      {
+        "citation": "Rewald, John. \"Quelques notes et documents sur Odilon Redon.\" <em>Gazette des Beaux-Arts</em> 48 (November 1956): 81-124.",
+        "page_number": "Reproduced: p. 114",
+        "url": null
+      },
+      {
+        "citation": "Berger, Klaus. \"The Pastels of Odilon Redon.\" <em>College Art Journal</em> 16, no. 1 (Autumn 1956): 23-33.",
+        "page_number": "Mentioned: p. 32; Reproduced: p. 33",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+        "page_number": "Mentioned and Reproduced: cat. no. 512",
+        "url": "https://archive.org/details/CMAHandbook1958/page/n94"
+      },
+      {
+        "citation": "Berger, Klaus. <em>Odilon Redon: Fantasy and Colour</em>. Trans. Michael Bullock. New York: McGraw-Hill, 1965.",
+        "page_number": "Mentioned: p. 208, no. 365; Reproduced p. 35",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 181",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n205"
+      },
+      {
+        "citation": "Henning, Edward B. <em>Fifty Years of Modern Art, 1916-1966</em>. Cleveland: Cleveland Museum of Art, 1966.",
+        "page_number": "Mentioned: p. 7, 206; Reproduced: p. 7",
+        "url": null
+      },
+      {
+        "citation": "Hamilton, George Heard. <em>Painting and Sculpture in Europe, 1880 to 1940</em>. London: Penguin Books, 1967.",
+        "page_number": "Mentioned: p. 47; Reproduced: pl. 23B",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 181",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n205"
+      },
+      {
+        "citation": "Muehsam, Gerd. <em>French Painters and Paintings from the Fourteenth Century to Post-Impressionism</em>. New York: Frederick Ungar Publishing Co., 1970.",
+        "page_number": "Mentioned: pp. 490-491; Reproduced: p. 490",
+        "url": null
+      },
+      {
+        "citation": "Berman, Greta. \"The Paradox of Odilon Redon.\" <em>Konsthistorisk Tidskrift</em>. 39, no. 1-2 (May 1970): 70-79.",
+        "page_number": "Reproduced: p. 78.",
+        "url": null
+      },
+      {
+        "citation": "Selz, Jean. <em>Odilon Redon</em>. Lugano: Uffici Press, 1971.",
+        "page_number": "Mentioned: p. 68; Reproduced: p. 54",
+        "url": null
+      },
+      {
+        "citation": "Cassou, Jean. <em>Odilon Redon</em>. Milan: Fratelli Fabbri, 1972.",
+        "page_number": "Reproduced: p. 47",
+        "url": null
+      },
+      {
+        "citation": "Lucie-Smith, Edward. <em>Symbolist Art</em>. London: Thames and Hudson, 1972.",
+        "page_number": "Mentioned: p. 78; Reproduced: p. 70",
+        "url": null
+      },
+      {
+        "citation": "Hobbs, Richard. <em>Odilon Redon</em>. London: Studio Vista, 1977.",
+        "page_number": "Reproduced: p. 150",
+        "url": null
+      },
+      {
+        "citation": "Christian, John. <em>Symbolists and Decadents</em>. London: Thames and Hudson, 1977.",
+        "page_number": "Mentioned: p. 14, no. 4; Reproduced: p. 15",
+        "url": null
+      },
+      {
+        "citation": "Keay, Carolyn, ed. <em>Odilon Redon. </em>London: Academy Editions, 1977.",
+        "page_number": "Reproduced: p. 19",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 224",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n244"
+      },
+      {
+        "citation": "Wilson, Michael. <em>Nature and Imagination: The Work of Odilon Redon</em>. Oxford: Phaidon, 1978.",
+        "page_number": "Mentioned: pp. 56, 58; Reproduced: p. 57",
+        "url": null
+      },
+      {
+        "citation": "Zilczer, Judith. <em>\"The Noble Buyer\": John Quinn, Patron of the Avant-Garde</em>. Washington, DC: Hirshhorn Museum and Sculpture Garden, 1978.",
+        "page_number": "Mentioned: p. 180",
+        "url": null
+      },
+      {
+        "citation": "Canaday, John. <em>Mainstreams of Modern Art</em>. 2nd ed. New York: Holt, Rinehart and Winston, 1981.",
+        "page_number": "Mentioned: p. 370; Reproduced: p. 373",
+        "url": null
+      },
+      {
+        "citation": "Coustet, Robert. <em>L'Univers d'Odilon Redon</em>. Paris: Carnets de Dessins, 1984.",
+        "page_number": "Reproduced: p. 23",
+        "url": null
+      },
+      {
+        "citation": "Henning, Edward B. “‘Woman in the Waves’ by Paul Gauguin.” <em>The Bulletin of the Cleveland Museum of Art</em> 71, no. 8 (October 1984): 280–289.",
+        "page_number": "Mentioned and reproduced: p. 283-285, fig. 8",
+        "url": "http://www.jstor.org/stable/25159880"
+      },
+      {
+        "citation": "Nobuo Abe. Rudon = Redon. Tōkyō: Shūeisha, 1986.",
+        "page_number": "Reproduced: no. 34",
+        "url": null
+      },
+      {
+        "citation": "Sackerlotzky, Rotraud. “Giovanni Segantini: Stone Pine and Alpine Roses.” <em>The Bulletin of the Cleveland Museum of Art</em> 73, no. 1 (January 1986): 2–13.",
+        "page_number": "Mentioned and reproduced: p. 11-12, fig. 13",
+        "url": "http://www.jstor.org/stable/25159926"
+      },
+      {
+        "citation": "Bacou, Roseline. <em>Odilon Redon: Pastels</em>. Trans. Beatrice Rehl. New York: George Braziller, 1987.",
+        "page_number": "Mentioned: pp. 18, 122, no. 41; Reproduced: p. 123",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>Images of the Mind.</em> Cleveland, Ohio: Cleveland Museum of Art, 1987.",
+        "page_number": "Reproduced: front cover",
+        "url": ""
+      },
+      {
+        "citation": "Zelanski, Paul and Mary Pat Fisher. <em>The Art of Seeing</em>. New Jersey: Prentice-Hall, 1988.",
+        "page_number": "Mentioned: p. 90; Reproduced: p. 91",
+        "url": null
+      },
+      {
+        "citation": "\"'La Rêverie esthétique': Symbolist Works on Paper.\" <em>Allen Memorial Art Museum Bulletin</em> 43, no. 1 (Summer 1988): 3-47.",
+        "page_number": "Mentioned: p. 34, no. 40; Reproduced: p. 45",
+        "url": null
+      },
+      {
+        "citation": "Kosinski, Dorothy M. <em>Orpheus in Nineteenth-Century Symbolism</em>. Ann Arbor, MI: UMI Research Press, 1989.",
+        "page_number": "Mentioned and reproduced: p. 199",
+        "url": null
+      },
+      {
+        "citation": "Mindell, Arnold. <em>Coma: Key to Awakening</em>. Boston: Shambhala, 1989.",
+        "page_number": "Reproduced on cover",
+        "url": null
+      },
+      {
+        "citation": "Robinson, William H. \"Puvis De Chavannes's \"Summer\" and the Symbolist Avant-Garde.\" <em>The Bulletin of the Cleveland Museum of Art</em> 78, no. 1 (1991): 2-27.",
+        "page_number": "Reproduced and Mentioned: p. 14",
+        "url": "https://www.jstor.org/stable/25161310"
+      },
+      {
+        "citation": "Strickland, Carol and John Boswell. <em>The Annotated Mona Lisa: A Crash Course in Art History from Prehistoric to Post-Modern</em>. Kansas City: Andrews and McMeel, 1992.",
+        "page_number": "Mentioned and reproduced: p. 125",
+        "url": null
+      },
+      {
+        "citation": "Wildenstein, Alec. <em>Odilon Redon, catalogue raisonné de l'oeuvre peint et dessiné</em>. Paris: Wildenstein Institute, 1992.",
+        "page_number": "Mentioned: vol. II, pp. 69-70, no. 885; Reproduced: p. 70",
+        "url": null
+      },
+      {
+        "citation": "Kapos, Martha, ed. <em>The Post-Impressionists: A Retrospective</em>. New York: Hugh Lauter Levin, 1993.",
+        "page_number": "Reproduced: p. 165",
+        "url": null
+      },
+      {
+        "citation": "\"Abschied vom Traum einer Heilen Welt.\" <em>Art, </em>no. 7 (July 1994): 14-17.",
+        "page_number": "Mentioned: p. 16; Reproduced: p. 17",
+        "url": null
+      },
+      {
+        "citation": "Druick, Douglas W., et al. <em>Odilon Redon: Prince of Dreams, 1840-1916</em>.Chicago: Art Institute of Chicago, 1994.",
+        "page_number": "Mentioned: p. 230; Reproduced: p. 233",
+        "url": null
+      },
+      {
+        "citation": "Jarrassé, Dominique. <em>Odilon Redon, le rêve</em>. Paris: Herscher, 1996.",
+        "page_number": "Mentioned: p. 46; Reproduced: p. 47",
+        "url": null
+      },
+      {
+        "citation": "Orizet, Jean, ed. <em>Anthologie de la poésie française: les poètes et les oeuvres, les mouvements et les écoles</em>. Paris: Larousse, 1998.",
+        "page_number": "Reproduced on cover",
+        "url": null
+      },
+      {
+        "citation": "Dempsey, Amy. <em>Styles, Schools and Movements: An Encyclopaedic Guide to Modern Art</em>. London: Thames &amp; Hudson, 2002.",
+        "page_number": "Mentioned and reproduced: p. 43",
+        "url": null
+      },
+      {
+        "citation": "Bamford, Christopher. <em>An Endless Trace: The Passionate Pursuit of Wisdom in the West</em>. New Paltz, NY: Codhill Press, 2003.",
+        "page_number": "Reproduced on cover",
+        "url": null
+      },
+      {
+        "citation": "Janson, H.W. and Anthony Janson. <em>History of Art: The Western Tradition</em>. Rev 6th ed. Upper Saddle River, NJ: Pearson Prentice Hall, 2004.",
+        "page_number": "Mentioned and reproduced: p. 778",
+        "url": null
+      },
+      {
+        "citation": "Stefano, Eva di. \"Il colore fiorisce.\" <em>Art e Dossier </em>(2005): 33-46.",
+        "page_number": "Reproduced: p. 37",
+        "url": null
+      },
+      {
+        "citation": "Sturgis, Alexander, Rupert Christiansen, Lois Oliver, and Michael Wilson. <em>Rebels and Martyrs: The Image of the Artist in the Nineteenth Century</em>. London: National Gallery, 2006.",
+        "page_number": "Mentioned and reproduced: p. 25",
+        "url": null
+      },
+      {
+        "citation": "Robinson, William. \"World Tour Comes to Cleveland.\" <em>Cleveland Art :</em> <em>Cleveland Museum of Art Members Magazine</em> (October 2007): 3-5.",
+        "page_number": "Mentioned and reproduced: p. 5",
+        "url": null
+      },
+      {
+        "citation": "Robinson, William, \"World Tour Comes to Cleveland\", Cleveland Museum of Art. <em>Cleveland Art: The Cleveland Museum of Art Members Magazine</em>. Vol. 47 no. 08, October 2007",
+        "page_number": "Mentioned & reproduced: p. 5",
+        "url": "https://archive.org/details/CMAMM2007-08/page/4"
+      },
+      {
+        "citation": "Prettejohn, Elizabeth, Peter Trippi, Robert Upstone, and Patty Wageman. <em>J.W. Waterhouse: The Modern Pre-Raphaelite</em>. Groningen: Groninger Museum, 2008.",
+        "page_number": "Mentioned: p. 59; Reproduced: p. 61",
+        "url": null
+      },
+      {
+        "citation": "Yamamoto, Atsuko, and Akiya Takahashi. Motto shiritai rudon: shōgai to sakuhin. Tōkyō: Tōkyōbijutsu, 2011.",
+        "page_number": "Mentioned and reproduced: p. 64",
+        "url": null
+      },
+      {
+        "citation": "Chevrier, Jean-François. <em>L'Hallucination artistique de William Blake à Sigmar Polke</em>. Paris: L'Arachneen, 2012.",
+        "page_number": "Reproduced.",
+        "url": null
+      },
+      {
+        "citation": "Lemonedes, Heather. \"Themes and Variations: Works on Paper from the Museum's Collection with a Musical Motif.\" <em>Cleveland Art :</em> <em>Cleveland Museum of Art Members Magazine</em> (January/February 2015): 4-5.",
+        "page_number": "Reproduced: p. 4",
+        "url": "http://clevelandart.org/magazine/cleveland-art-2015-highlights/themes-and-variations"
+      },
+      {
+        "citation": "Illiano, Roberto, ed. <em>Music and Figurative Arts in the Twentieth Century.</em> Turnhout: Brepols, 2016.",
+        "page_number": "Reproduced: Appendix, no.4",
+        "url": ""
+      },
+      {
+        "citation": "Homburg, Cornelia, \"Redon's Femmes aux Fleurs: Variations on a Theme.\" In <em>Odilon Redon: Literature and Music</em>, edited by Cornelia Homburg,175-95. Exh. Cat. Otterlo: Kröller-Müller Museum, 2018.",
+        "page_number": "Mentioned: 184, 207, no. 183; Reproduced: p. 184",
+        "url": null
+      },
+      {
+        "citation": "Schmunk, Peter L. \"Artists as Musicians and Musical Connoisseurs.\" In <em>The Routledge Companion to Music and Visual Culture,</em> Tim Shephard,  and Anne Leonard, eds., 265-273. New York, NY: Routledge, 2014.",
+        "page_number": "Mentioned: p. 272-273; Reproduced: Cover",
+        "url": ""
+      },
+      {
+        "citation": "Henning, Edward B. <em>The Spirit of Surrealism</em>. Cleveland: The Cleveland Museum of Art, 1979.",
+        "page_number": "Mentioned: p. 44-45, 185; Reproduced: p.44, fig. 4; colorplate II",
+        "url": null
+      },
+      {
+        "citation": "Salsbury, Britany. “Collecting Dreams: An exhibition of the museum's outstanding collection of works by Odilon Redon.\" <em>Cleveland Art: Cleveland Museum of Art Members Magazine </em>61, no. 3 (Summer 2021): 12-15.",
+        "page_number": "Reproduced: p. 12; Mentioned: p. 14-15",
+        "url": "https://archive.org/details/cmamm2021-03_202304/page/n11/mode/2up"
+      },
+      {
+        "citation": "Salsbury, Britany. <em>Nineteenth-Century French Drawings: The Cleveland Museum of Art</em>. Lewes, UK, Cleveland, Ohio: GILES; Cleveland Museum of Art, 2023.",
+        "page_number": "Mentioned and reproduced: p. 188-191, no. 40",
+        "url": ""
+      },
+      {
+        "citation": "Lemonedes, Heather. “Themes and Variations: Works on paper from the museum's collection with a musical motif.” <em>Cleveland Art: Cleveland Museum of Art Members Magazine</em> 55, no. 1 (January/February 2015): Cover, 4-5.",
+        "page_number": "Reproduced: p. 4; Mentioned: p. 5",
+        "url": "https://archive.org/details/CMAMM2015-01"
+      }
+    ],
+    "catalogue_raisonne": "Wildenstein 885",
+    "url": "https://clevelandart.org/art/1926.25",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1926.25/1926.25_web.jpg",
+        "width": "744",
+        "height": "900",
+        "filesize": "235146",
+        "filename": "1926.25_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1926.25/1926.25_print.jpg",
+        "width": "2812",
+        "height": "3400",
+        "filesize": "3366933",
+        "filename": "1926.25_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1926.25/1926.25_full.tif",
+        "width": "11795",
+        "height": "14260",
+        "filesize": "504617072",
+        "filename": "1926.25_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1926.25/1926.25_alt0_web.jpg",
+          "width": "735",
+          "height": "893",
+          "filesize": "125139"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1926.25/1926.25_alt0_print.jpg",
+          "width": "1536",
+          "height": "1872",
+          "filesize": "2498462"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1926.25/1926.25_alt0_full.tif",
+          "width": "1536",
+          "height": "1872",
+          "filesize": "8629356"
+        },
+        "date_created": "2013-10-15T10:48:06",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Gift from J. H. Wade",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 108544,
+    "creators": [
+      {
+        "id": 1748,
+        "description": "Odilon Redon (French, 1840–1916)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": "A leader of the symbolist movement in France, Odilon Redon was born in Bordeaux in 1840 and grew up in the surrounding region. During his early years he studied drawing, architecture, and the violin. A friendship with Armand Clavaud, a local botanist and philosopher, stimulated Redon's passion for romantic art and literature. In 1864, after a brief and discouraging period of instruction with Gérôme in Paris, Redon returned to Bordeaux, where he studied printmaking with Rodolphe Bresdin (1825-1885). Deploring the emphasis on rational, phenomenal experience in academic and naturalist art, Redon turned for inspiration to the imaginative paintings of Delacroix, the prints of Francisco José de Goya (1746-1828), and the poetry of Charles Baudelaire. In 1870, after military service in the Franco-Prussian War, Redon settled in Paris and produced his first <em>Noirs</em>. These visionary images, featuring floating eyes and severed heads born aloft on wings, reflect Redon's belief in the superiority of the imagination and fantasy, which he considered \"the messenger of the unconscious.\" After producing his initial <em>Noirs </em>in charcoal, Redon discovered a method of transferring his drawings to lithography in 1876. Throughout the 1880s he continued to use charcoal, etching, and lithography as his primary media, and he produced twelve lithography albums before abandoning the genre in the late 1890s. During the 1880s Redon emerged as a leader of the symbolist reaction against impressionism. The publication in 1879 of his first lithographic album, <em>Dans le rêve</em>, followed by his first solo exhibition in 1881, attracted the admiration of J. K. Huysmans, who included illustrations by Redon in his novel <em>À rebours</em> (1884). Around the same time, Redon developed a personal and artistic relationship with poet Stéphane Mallarmé. Increasingly drawn into the public arena, Redon helped organize the Société des Artistes Indépendants in 1884. In 1886 he participated in the last impressionist exhibition and began showing with Les XX in Brussels. Redon's antinaturalist, visionary, art inspired many symbolist and Nabi artists, including Gauguin and Vuillard. Maurice Denis praised Redon as \"our Mallarmé,\" and in 1892 critic Albert Aurier described Redon as a leader of the new \"idealistic\" tendency in art. After 1890 the focus of Redon's activity shifted from monochromatic drawings and prints toward exploring color in richly worked pastels. His innovations in luminous color, as seen in the pastel and oil paintings he exhibited at the Galeries Durand-Ruel in 1900 were greatly admired by Henri Matisse (1869-1954) and the Fauves. Awarded the Legion of Honor in 1903, Redon continued his leadership role in the avant-garde and in 1904 became a founding member of the Salon d'Automne. In 1913 forty of his works were selected for exhibition in the Armory Show, the most by any artist. Redon died at his home in Paris in the summer of 1916.",
+        "name_in_original_language": null,
+        "birth_year": "1840",
+        "death_year": "1916",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1926-02-18T00:00:00",
+    "sortable_date": 1898,
+    "date_added_to_oa": null,
+    "date_text": "c. 1903–10",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": true,
+    "updated_at": "2026-10-15 11:29:43.454000"
+  }
+}

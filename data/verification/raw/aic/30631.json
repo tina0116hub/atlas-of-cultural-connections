@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 30631,
+    "title": "Tile Fragment with Figure in a Niche",
+    "main_reference_number": "1939.368",
+    "date_start": 1265,
+    "date_end": 1275,
+    "date_display": "Ilkhanid dynasty (1256–1353), late 13th/early 14th century",
+    "artist_display": "Iran\nProbably Takht-e Soleyman",
+    "place_of_origin": "Persia",
+    "description": "<p>This tile is one of the few instances where all four major types of Islamic ornamentation are used in a single object. Vegetal scrolls are depicted in various shapes and sizes in the background of the piece; calligraphy runs across the central arch; geometric patterning is present on the garment worn by the central figure; and figural imagery related to humans and animals is found both in the person seated beneath the arch and band of running animals at the base of the tile. Also notable are the features of the central figure: a round face with slanted eyes, meant to represent a Turco-Mongol, or Central Asian, face.</p>\n",
+    "medium_display": "Lusterware, fritware molded and painted in luster and blue over an opaque white glaze",
+    "credit_line": "Gift of Mrs. Joseph L. Valentine",
+    "is_public_domain": true,
+    "department_title": "Arts of Asia",
+    "classification_title": "earthenware",
+    "image_id": "26a74fe5-ced2-7ff8-00bf-a53263cdb163"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

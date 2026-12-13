@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 185,
+    "title": "Kylix (Drinking Cup)",
+    "main_reference_number": "1889.27",
+    "date_start": -460,
+    "date_end": -460,
+    "date_display": "about 460 BCE",
+    "artist_display": "Attributed to the Penthesilea Painter\nGreek; Athens",
+    "place_of_origin": "Ancient Greece",
+    "description": "<p>This is an example of the most popular type of wine cup, the kylix. Rising from a round foot and a thin stem, the cup flares out to a wide bowl with two handles on opposite sides. The interior of a kylix typically has a painted scene within a tondo, or circular frame, which would have been gradually revealed to the drinker as the wine was consumed. Here a youth stands before a woman.</p>\n",
+    "medium_display": "terracotta, red-figure",
+    "credit_line": "Gift of Philip D. Armour and Charles L. Hutchinson",
+    "is_public_domain": true,
+    "department_title": "Arts of Greece, Rome, and Byzantium",
+    "classification_title": "drinking vessel",
+    "image_id": "9312601d-c20c-289e-c026-eafc676c5116"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

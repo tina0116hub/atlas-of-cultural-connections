@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 202468,
+    "title": "Teapot",
+    "main_reference_number": "2010.273",
+    "date_start": 1882,
+    "date_end": 1882,
+    "date_display": "1882",
+    "artist_display": "Royal Worcester Porcelain Factory (1751–2009)\nDesigned by James Hadley (born England, 1837–1903)\nWorcester, England\nEnameled Parian ware",
+    "place_of_origin": "England",
+    "description": "<p>Made by James Hadley, the preeminent modeler at the Royal Worcester Porcelain Factory, this teapot references the Aesthetic Movement that was fashionable in the late 19th century. The teapot partly capitalized on the success of W. S. Gilbert and Sir Arthur Sullivan’s operetta <em>Patience</em>, a satire of the Aesthetic Movement that was first performed in 1881, the year the vessel was produced. <em>Patience</em> prominently featured a poet called Bunthorne, a caricature of writer and aesthete Oscar Wilde. Like Wilde, disciples of the Aesthetic Movement had specific ideas about the most beautiful flowers (sunflowers and calla lilies) and colors (purple), and they subscribed to the notion that by surrounding oneself with beautiful objects one would become beautiful.On the base of the teapot appear the words <em>Fearful Consequences Through the Laws of Natural Selection &amp; Evolution of Living up to One’s Teapot</em>—an allusion to something Oscar Wilde said while he was a student at Oxford University in England: “I find it harder and harder every day to live up to my blue china.” The teapot’s base is a double-edged satire, mocking Wilde’s overwrought attention to all things aesthetic, as well as Darwin’s newly introduced theory of natural selection, which was scoffed at for its implication that humans descended from apes. Taking Wilde’s quip to its logical conclusion, the young man and woman on the teapot have so successfully lived up to their china that they have literally morphed into a teapot.</p>\n",
+    "medium_display": "Enameled Parian ware",
+    "credit_line": "Eloise W. Martin Acquisition Fund; purchased with funds provided by Maureen Savaiano, Jamie Maloney, Mr. and Mrs. James Knox, and Mr. and Mrs. Terry Perucca",
+    "is_public_domain": true,
+    "department_title": "Applied Arts of Europe",
+    "classification_title": "teapot",
+    "image_id": "cd10a672-a993-3862-ebd2-b23bc4c97d20"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

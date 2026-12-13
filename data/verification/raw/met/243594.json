@@ -1,0 +1,79 @@
+{
+  "objectID": 243594,
+  "isHighlight": false,
+  "accessionNumber": "74.51.4181",
+  "accessionYear": "1874",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/gr/original/DP-31265-001.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/gr/web-large/DP-31265-001.jpg",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/gr/original/DP136014.jpg",
+    "https://images.metmuseum.org/CRDImages/gr/original/DP-31265-002.jpg"
+  ],
+  "constituents": null,
+  "department": "Greek and Roman Art",
+  "objectName": "Ring with scarab",
+  "title": "Silver ring with \"Men-kheper-ra\" scarab",
+  "culture": "Egyptian",
+  "period": "Dynasty 19–20",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "1303-1085 BCE",
+  "objectBeginDate": -1303,
+  "objectEndDate": -1085,
+  "medium": "Silver, ivory",
+  "dimensions": "3/8 × 9/16 × 3/4 in. (1 × 1.4 × 1.9 cm)\r\nDiameter: 2 in. (5.1 cm)",
+  "measurements": [
+    {
+      "elementName": "Diameter",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Diameter": 5.08001
+      }
+    },
+    {
+      "elementName": "Overall",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Depth": 1.9050038,
+        "Height": 0.9525019,
+        "Width": 1.4287529
+      }
+    }
+  ],
+  "creditLine": "The Cesnola Collection, Purchased by subscription, 1874–76",
+  "geographyType": "",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Gold and Silver",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-03-26T04:52:46.47Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/243594",
+  "tags": null,
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116291568",
+  "isTimelineWork": false,
+  "GalleryNumber": "171"
+}

@@ -1,0 +1,107 @@
+{
+  "objectID": 313623,
+  "isHighlight": false,
+  "accessionNumber": "1979.206.1434a, b",
+  "accessionYear": "1979",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ao/original/DP-22951-001.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ao/web-large/DP-22951-001.jpg",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/ao/original/DP-22951-006.jpg",
+    "https://images.metmuseum.org/CRDImages/ao/original/DP-22951-008.jpg",
+    "https://images.metmuseum.org/CRDImages/ao/original/DP-22951-003.jpg",
+    "https://images.metmuseum.org/CRDImages/ao/original/DP-22951-007.jpg",
+    "https://images.metmuseum.org/CRDImages/ao/original/DP-22951-004.jpg",
+    "https://images.metmuseum.org/CRDImages/ao/original/DP-22951-005.jpg",
+    "https://images.metmuseum.org/CRDImages/ao/original/DP-22951-002.jpg",
+    "https://images.metmuseum.org/CRDImages/ao/original/DP302809.jpg",
+    "https://images.metmuseum.org/CRDImages/ao/original/DP302810.jpg",
+    "https://images.metmuseum.org/CRDImages/ao/original/DP303568.jpg"
+  ],
+  "constituents": [
+    {
+      "constituentID": 222225,
+      "role": "Artist",
+      "name": "Māori artist",
+      "constituentULAN_URL": "",
+      "constituentWikidata_URL": "",
+      "gender": ""
+    }
+  ],
+  "department": "The Michael C. Rockefeller Wing",
+  "objectName": "Box",
+  "title": "Waka huia (treasure box)",
+  "culture": "Maori people",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "Artist",
+  "artistPrefix": "",
+  "artistDisplayName": "Māori artist",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "Māori artist",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "1850s",
+  "objectBeginDate": 1800,
+  "objectEndDate": 2000,
+  "medium": "Wood, pāua shell",
+  "dimensions": "Overall: 3 3/4 × 3 3/4 × 18 3/4 in. (9.5 × 9.6 × 47.6 cm)\r\nOther (Box): 2 7/8 × 3 3/4 × 18 3/4 in. (7.3 × 9.6 × 47.6 cm)\r\nOther (Lid): 1 1/2 × 3 5/8 × 13 9/16 in. (3.8 × 9.2 × 34.5 cm)",
+  "measurements": [
+    {
+      "elementName": "Other",
+      "elementDescription": "Box",
+      "elementMeasurements": {
+        "Depth": 47.599693,
+        "Height": 7.2898145,
+        "Width": 9.575819
+      }
+    },
+    {
+      "elementName": "Overall",
+      "elementDescription": "Overall",
+      "elementMeasurements": {
+        "Depth": 47.599693,
+        "Height": 9.499619,
+        "Width": 9.575819
+      }
+    },
+    {
+      "elementName": "Other",
+      "elementDescription": "Lid",
+      "elementMeasurements": {
+        "Depth": 34.49327,
+        "Height": 3.7846076,
+        "Width": 9.1948185
+      }
+    }
+  ],
+  "creditLine": "The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979",
+  "geographyType": "",
+  "city": "Aotearoa",
+  "state": "",
+  "county": "",
+  "country": "New Zealand",
+  "region": "North Island",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Wood-Containers",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2026-11-09T12:40:25.78Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/313623",
+  "tags": null,
+  "objectWikidata_URL": "",
+  "isTimelineWork": false,
+  "GalleryNumber": "352"
+}

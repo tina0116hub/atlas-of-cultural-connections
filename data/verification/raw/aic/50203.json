@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 50203,
+    "title": "Pyxis (Container for Personal Objects)",
+    "main_reference_number": "1976.2a-b",
+    "date_start": -730,
+    "date_end": -720,
+    "date_display": "730-720 BCE",
+    "artist_display": "Greek; Athens",
+    "place_of_origin": "Athens",
+    "description": "<p>Ceramic vessels decorated with repetitive linear designs were so popular during the 8th and 7th centuries BC that the term Geometric applies to both the style and the time period (800–600 BC). The body of this container is decorated with popular ornamentations, among them Greek key pattern, or meanders, as well as checkerboard patterns, dotted and crosshatched lozenges, and chevrons.</p>\n<p>The handle of this vase takes the form of horses standing side by side, suggesting a team for a four-horse chariot. Ownership of horses was an important indicator of financial status, since only the wealthy could afford to possess and train them.</p>\n",
+    "medium_display": "terracotta",
+    "credit_line": "Costa A. Pandaleon Greek Art Memorial Fund",
+    "is_public_domain": true,
+    "department_title": "Arts of Greece, Rome, and Byzantium",
+    "classification_title": "earthenware",
+    "image_id": "cb9ff11b-235e-b3aa-138e-0f74b73065a1"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

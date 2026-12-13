@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 185165,
+    "title": "Bottle with Underwater Serpents",
+    "main_reference_number": "2005.156",
+    "date_start": 1300,
+    "date_end": 1500,
+    "date_display": "1300–1500",
+    "artist_display": "Mississippian, Nodena red and white\nPossibly Arkansas, Mississippi County, Lacy site, United States",
+    "place_of_origin": "Arkansas",
+    "description": null,
+    "medium_display": "Earthenware and pigment",
+    "credit_line": "Gift of Mrs. Leonard S. Florsheim, Jr.; Curator’s Discretionary Fund",
+    "is_public_domain": true,
+    "department_title": "Arts of the Americas",
+    "classification_title": "vessel",
+    "image_id": "d1a62af6-0fc8-bceb-c78b-5ea7b5bc3afb"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

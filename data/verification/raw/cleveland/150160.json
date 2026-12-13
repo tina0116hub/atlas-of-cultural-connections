@@ -1,0 +1,478 @@
+{
+  "data": {
+    "id": 150160,
+    "accession_number": "1980.74.4",
+    "share_license_status": "CC0",
+    "tombstone": "Tea Pot, c. 1907. Carlo Bugatti (Italian, 1856–1940), Adrien-Aurélien Hebrard (French, 1866–1937). Gilt silver and ivory; overall: 17.7 x 15.9 x 9.7 cm (6 15/16 x 6 1/4 x 3 13/16 in.). The Cleveland Museum of Art, The Thomas L. Fawick Memorial Collection, 1980.74.4",
+    "current_location": "223 20th Century Avant-Garde",
+    "title": "Tea Pot",
+    "creation_date": "c. 1907",
+    "creation_date_earliest": 1902,
+    "creation_date_latest": 1912,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "France, Paris"
+    ],
+    "technique": "Gilt silver and ivory",
+    "support_materials": [],
+    "department": "Decorative Art and Design",
+    "collection": "Decorative Arts",
+    "type": "Silver",
+    "measurements": "Overall: 17.7 x 15.9 x 9.7 cm (6 15/16 x 6 1/4 x 3 13/16 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.177,
+        "height_inch": 6,
+        "height_inch_fraction": 0.9375,
+        "width": 0.159,
+        "width_inch": 6,
+        "width_inch_fraction": 0.25,
+        "depth": 0.097,
+        "depth_inch": 3,
+        "depth_inch_fraction": 0.8125
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "Made by A. A. Hebrard Firm, Paris",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 191440,
+          "title": "Bugatti",
+          "description": "<i>Bugatti</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 18-September 19, 1999).",
+          "opening_date": "1999-07-18T00:00:00"
+        },
+        {
+          "id": 220633,
+          "title": "Carlo Bugatti",
+          "description": "<i>Carlo Bugatti</i>. Musée d'Orsay, Paris, France (organizer) (April 9-July 15, 2001).",
+          "opening_date": "2001-04-09T00:00:00"
+        },
+        {
+          "id": 194450,
+          "title": "Artistic Luxury: Fabergé Tiffany Lalique ",
+          "description": "<i>Artistic Luxury: Fabergé Tiffany Lalique </i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 19, 2008-January 18, 2009); Fine Arts Museums of San Francisco, San Francisco, CA (February 7-May 31, 2009).",
+          "opening_date": "2008-10-19T04:00:00"
+        },
+        {
+          "id": 441598,
+          "title": "Artlens Exhibition 2019",
+          "description": "<i>Artlens Exhibition 2019</i>. The Cleveland Museum of Art, Cleveland, OH (organizer).",
+          "opening_date": "2019-06-11T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "Possibly exhibited at the Galerie Hebrard, Paris, France (1907).",
+          "opening_date": "1907-01-01T00:00:00"
+        },
+        {
+          "description": "Possibly exhibited at the Prima Esposizione Internazionale d'Arte Decorativa Moderna, Turin, Italy (May 10-November 10, 1902).",
+          "opening_date": "1902-05-10T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Carlo Bugatti [1856-1940], sold to Mrs. Anna Blake",
+        "citations": [],
+        "footnotes": [],
+        "date": "c. 1907",
+        "sortorder": 1
+      },
+      {
+        "description": "Mrs. Anna Blake, Cape Town, South Africa. [d. 1956], by descent to her son Robert da Costa Blake",
+        "citations": [],
+        "footnotes": [],
+        "date": "c. 1907-c. 1956",
+        "sortorder": 2
+      },
+      {
+        "description": "Robert da Costa Blake, Cape Town, South Africa, sold (Kirkcaldzs, Cape Town, South Africa, 24 May 1965, lot 34)",
+        "citations": [],
+        "footnotes": [],
+        "date": "c. 1956-1965",
+        "sortorder": 3
+      },
+      {
+        "description": "Private collection, South Africa, sold (Martin-Forest, London)",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 4
+      },
+      {
+        "description": "(Martin-Forest, London, sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": null,
+        "date": "1980",
+        "sortorder": 5
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "1980-",
+        "sortorder": 6
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [
+      "1980.77"
+    ],
+    "did_you_know": "This tea pot is part of a tea and coffee service designed by Carlo Bugatti.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "This tea and coffee service, salver, and table, together with some now missing cups, were all designed by Carlo Bugatti as an ensemble and presented at the 1902 exposition devoted to decorative arts in Turin, Italy. The set was probably acquired from Bugatti's 1907 exhibition at the Galerie Hébrard in Paris by a wealthy South African widow, Anna Blake, who was living there at the time. Some of the animal and insect motifs suggest mythical beasts or the fossils of prehistoric animals. When Mrs. Blake returned to Cape Town, she took these and other pieces designed by Bugatti with her, and they remained in South Africa throughout her lifetime.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60751115"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1980.74.4-tea-pot"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Cleveland Museum of Art. <em>Images of the Mind.</em> Cleveland, Ohio: Cleveland Museum of Art, 1987.",
+        "page_number": "Reproduced: back cover",
+        "url": ""
+      },
+      {
+        "citation": "Duncan, J. Alastair. \"The Silver of Carlo Bugatti,\" <em>The Magazine Antiques </em>136, no. 6, (December 1989): 1344-55.",
+        "page_number": null,
+        "url": "http://library.clevelandart.org/opac/?func=item-global&doc_library=CMA01&doc_number=000001278&year=&volume=&sub_library=CMA"
+      },
+      {
+        "citation": "Hawley, Henry. \"Some Furniture and Silver of Carlo Bugatti.\" <em>The Bulletin of the Cleveland Museum of Art</em> 79, no. 5 (May 1992): 130-43.",
+        "page_number": "Reproduced: p. 140; Mentioned: p. 136-41",
+        "url": "www.jstor.org/stable/25161359"
+      },
+      {
+        "citation": "Duncan, Alastair. <em>The Paris Salons, 1895-1914</em>. Vol. 5 of <em>Objets d'Art and Metalware</em>. Suffolk: Antique Collectors' Club, 1994.",
+        "page_number": "Reproduced P 157",
+        "url": "http://library.clevelandart.org/opac/?func=find-b&find_code=OCL&submit=Search&request=31823650"
+      },
+      {
+        "citation": "Hawley, Henry H. <em>Bugatti</em>. Cleveland: Cleveland Museum of Art, 1999.",
+        "page_number": "Mentioned & reproduced P 26, cat. no. 41, fig. 37",
+        "url": "http://library.clevelandart.org/opac/?func=find-b&find_code=OCL&submit=Search&request=41002835"
+      },
+      {
+        "citation": "Musée d’Orsay. <em>Carlo Bugatti. </em>Paris: Réunion des musées nationaux, 2001.",
+        "page_number": "Reproduced P 39, cat. no. 137",
+        "url": "http://library.clevelandart.org/opac/?func=full-set-set&set_number=000221&set_entry=000002&format=999"
+      },
+      {
+        "citation": "May, Sally Ruth, Jane Takac, and Barbara J. Bradley. <em>Knockouts: A Pocket Guide</em>. Cleveland: Cleveland Museum of Art, 2001.",
+        "page_number": "Mentioned & reproduced PP 55-6",
+        "url": "http://library.clevelandart.org/opac/?func=find-b&find_code=OCL&submit=Search&request=50820863"
+      },
+      {
+        "citation": "Harrison, Stephen, Emmanuel Ducamp, and Jeannine J. Falino. <em>Artistic Luxury: Fabergé Tiffany Lalique.</em> Cleveland: Cleveland Museum of Art, 2008.",
+        "page_number": "Mentioned P 37, cat. no. 10",
+        "url": "http://library.clevelandart.org/opac/?func=find-b&find_code=OCL&submit=Search&request=230187932"
+      },
+      {
+        "citation": "Fromanger, Véronique. <em>Rembrandt Bugatti Sculpteur: Répertoire Monographique</em>. Paris: L'Amateur, 2009.",
+        "page_number": "Mentioned P 8, fig. 69",
+        "url": "http://library.clevelandart.org/opac/?func=find-b&find_code=OCL&submit=Search&request=537862059"
+      },
+      {
+        "citation": "Piña, Leslie A. <em>Furniture in History, 3000 B.C.-2000 A.D.</em> Boston: Prentice Hall, 2010.",
+        "page_number": "Mentioned P 30",
+        "url": "http://library.clevelandart.org/opac/?func=find-b&find_code=OCL&submit=Search&request=268788668"
+      },
+      {
+        "citation": "Franklin, David and C. Griffith Mann. <em>Treasures from the Cleveland Museum of Art. </em>Cleveland: Cleveland Museum of Art, 2012.",
+        "page_number": "Mentioned & reproduced PP 294-5",
+        "url": "http://library.clevelandart.org/opac/?func=find-b&find_code=OCL&submit=Search&request=813973055"
+      },
+      {
+        "citation": "Fromanger, Véronique and Carla Briner. <em>Rembrandt Bugatti, Sculptor: Répertoire Monographique: A Meteoric Rise</em>. Paris: Les Éditions de l’Amateur, 2016.",
+        "page_number": "Mentioned P 20",
+        "url": "http://library.clevelandart.org/opac/?func=find-b&find_code=OCL&submit=Search&request=949868383"
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and reproduced: P. 144",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1980.74.4",
+    "images": {
+      "annotation": "2019 Photography, Remastered 2026",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_web.jpg",
+        "width": "841",
+        "height": "900",
+        "filesize": "115896",
+        "filename": "1980.74.4_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_print.jpg",
+        "width": "3176",
+        "height": "3400",
+        "filesize": "1155575",
+        "filename": "1980.74.4_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_full.tif",
+        "width": "4151",
+        "height": "4444",
+        "filesize": "55379192",
+        "filename": "1980.74.4_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt0_web.jpg",
+          "width": "900",
+          "height": "685",
+          "filesize": "157405"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt0_print.jpg",
+          "width": "2967",
+          "height": "2257",
+          "filesize": "685585"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt0_full.tif",
+          "width": "2967",
+          "height": "2257",
+          "filesize": "20123728"
+        },
+        "date_created": "2019-04-11T08:30:51.073000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt1_web.jpg",
+          "width": "860",
+          "height": "900",
+          "filesize": "189815"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt1_print.jpg",
+          "width": "3250",
+          "height": "3400",
+          "filesize": "1244325"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt1_full.tif",
+          "width": "3456",
+          "height": "3616",
+          "filesize": "37525720"
+        },
+        "date_created": "2019-04-09T13:29:54.043000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt2_web.jpg",
+          "width": "712",
+          "height": "900",
+          "filesize": "175459"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt2_print.jpg",
+          "width": "2688",
+          "height": "3400",
+          "filesize": "1045256"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt2_full.tif",
+          "width": "2888",
+          "height": "3653",
+          "filesize": "31684344"
+        },
+        "date_created": "2019-04-09T13:31:02.063000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt3_web.jpg",
+          "width": "686",
+          "height": "900",
+          "filesize": "178346"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt3_print.jpg",
+          "width": "2592",
+          "height": "3400",
+          "filesize": "1026987"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt3_full.tif",
+          "width": "2675",
+          "height": "3509",
+          "filesize": "28194808"
+        },
+        "date_created": "2019-04-09T13:33:26.096000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt4_web.jpg",
+          "width": "647",
+          "height": "900",
+          "filesize": "181188"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt4_print.jpg",
+          "width": "2427",
+          "height": "3376",
+          "filesize": "1104247"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt4_full.tif",
+          "width": "2427",
+          "height": "3376",
+          "filesize": "24615636"
+        },
+        "date_created": "2019-04-09T13:36:21.056000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt5_web.jpg",
+          "width": "600",
+          "height": "900",
+          "filesize": "171214"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt5_print.jpg",
+          "width": "2235",
+          "height": "3351",
+          "filesize": "1038716"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt5_full.tif",
+          "width": "2235",
+          "height": "3351",
+          "filesize": "22502968"
+        },
+        "date_created": "2019-04-09T14:25:10.043000",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt6_web.jpg",
+          "width": "709",
+          "height": "900",
+          "filesize": "114828"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt6_print.jpg",
+          "width": "2679",
+          "height": "3400",
+          "filesize": "1108859"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt6_full.tif",
+          "width": "3939",
+          "height": "5000",
+          "filesize": "59124888"
+        },
+        "date_created": "2007-11-15T20:07:34",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt7_web.jpg",
+          "width": "758",
+          "height": "900",
+          "filesize": "136004"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt7_print.jpg",
+          "width": "2863",
+          "height": "3400",
+          "filesize": "1189007"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_alt7_full.tif",
+          "width": "4211",
+          "height": "5000",
+          "filesize": "63210132"
+        },
+        "date_created": "2007-11-15T20:16:24",
+        "annotation": ""
+      }
+    ],
+    "creditline": "The Thomas L. Fawick Memorial Collection",
+    "image_credit": null,
+    "sketchfab_id": "272512c8c7c740c98f3aecadf533b595",
+    "sketchfab_url": "https://sketchfab.com/models/272512c8c7c740c98f3aecadf533b595",
+    "models": {
+      "mobile": {
+        "url": "https://3d.clevelandart.org/1980.74.4/mobile/1980.74.4.glb",
+        "sha256": "c62ef634d3d74708675aa8526c87dac92e6a0971ede2108fb7864c7557b2d2e8",
+        "updated_at": "2026-11-18T21:39:53"
+      }
+    },
+    "gallery_donor_text": "Michael J. Horvitz Family Gallery",
+    "athena_id": 150160,
+    "creators": [
+      {
+        "id": 15830,
+        "description": "Carlo Bugatti (Italian, 1856–1940)",
+        "extent": null,
+        "qualifier": null,
+        "role": "designer",
+        "biography": "active in France after c. 1902.",
+        "name_in_original_language": null,
+        "birth_year": "1856",
+        "death_year": "1940",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      },
+      {
+        "id": 15899,
+        "description": "Adrien-Aurélien Hebrard (French, 1866–1937)",
+        "extent": null,
+        "qualifier": null,
+        "role": "maker",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1866",
+        "death_year": "1937",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 2
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1980-09-09T00:00:00",
+    "sortable_date": 1902,
+    "date_added_to_oa": null,
+    "date_text": "c. 1907",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "component",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": "1980.74",
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-12-11 22:32:01.655000"
+  }
+}

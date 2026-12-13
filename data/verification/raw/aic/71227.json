@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 71227,
+    "title": "Cross-Shaped Tile with Qur'anic Inscriptions",
+    "main_reference_number": "1915.242",
+    "date_start": 1262,
+    "date_end": 1262,
+    "date_display": "Ilkhanid dynasty (1256–1353), Mid-13th century",
+    "artist_display": "Iran\nProbaly Kashan",
+    "place_of_origin": "Varamin",
+    "description": "<p>These <a href=\"https://www.artic.edu/artworks/71231\">star</a> and cross-shaped luster tiles were originally part of the dado (lower part of the wall) decoration of the mausoleum of a holy man in Varamin, Iran. Tiles in these two shapes were fitted together to form a continuous panel of decoration. Appropriate for a religious context, each tile features vegetal patterns framed by Qur'anic inscription and is devoid of figural representation.These tiles belong to a larger group of about 150 luster-painted tiles attributed to the mausoleum in Varamin. All 150 tiles are either star or cross-shaped, and they share many typological affinities, such as the use of rich brown luster, the inclusion of Qur’anic scripts, and the predominant appearance of vegetal motifs and arabesques. By the end of the 19th century, all tiles had been removed from the mausoleum by European collectors.</p>\n",
+    "medium_display": "Lusterware, fritware painted in lustre over an opaque white glaze",
+    "credit_line": "Mary Jane Gunsaulus Collection",
+    "is_public_domain": true,
+    "department_title": "Arts of Asia",
+    "classification_title": "earthenware",
+    "image_id": "4161a361-17fc-fb29-4121-b14498469775"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

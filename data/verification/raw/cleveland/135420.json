@@ -1,0 +1,476 @@
+{
+  "data": {
+    "id": 135420,
+    "accession_number": "1958.42",
+    "share_license_status": "CC0",
+    "tombstone": "Morning Glory with Black, 1926. Georgia O'Keeffe (American, 1887–1986). Oil on canvas; framed: 96.5 x 81.3 x 5.4 cm (38 x 32 x 2 1/8 in.); unframed: 91 x 75.5 cm (35 13/16 x 29 3/4 in.). The Cleveland Museum of Art, Bequest of Leonard C. Hanna Jr., 1958.42",
+    "current_location": "226A American Modern",
+    "title": "Morning Glory with Black",
+    "creation_date": "1926",
+    "creation_date_earliest": 1926,
+    "creation_date_latest": 1926,
+    "artists_tags": [
+      "female"
+    ],
+    "culture": [
+      "United States"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "American Painting and Sculpture",
+    "collection": "American - Painting",
+    "type": "Painting",
+    "measurements": "Framed: 96.5 x 81.3 x 5.4 cm (38 x 32 x 2 1/8 in.); Unframed: 91 x 75.5 cm (35 13/16 x 29 3/4 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 0.965,
+        "height_inch": 38,
+        "height_inch_fraction": 0.0,
+        "width": 0.813,
+        "width_inch": 32,
+        "width_inch_fraction": 0.0,
+        "depth": 0.054,
+        "depth_inch": 2,
+        "depth_inch_fraction": 0.125
+      },
+      "unframed": {
+        "height": 0.91,
+        "height_inch": 35,
+        "height_inch_fraction": 0.8125,
+        "width": 0.755,
+        "width_inch": 29,
+        "width_inch_fraction": 0.75
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "Verso:  \"G OKeeffe -- 1926\" (white paint)",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 318718,
+          "title": "January Show",
+          "description": "<i>January Show</i>. Kingwood Center Gardens, Mansfield, OH (organizer) (January 11-31, 1959).",
+          "opening_date": "1959-01-11T05:00:00"
+        },
+        {
+          "id": 703004,
+          "title": "1959 January Show",
+          "description": "<i>1959 January Show</i>. Kingwood Center Gardens, Mansfield, OH (organizer) (January 11-31, 1959).",
+          "opening_date": "1959-01-11T05:00:00"
+        },
+        {
+          "id": 318721,
+          "title": "The Precisionist View in American Art",
+          "description": "<i>The Precisionist View in American Art</i>. Walker Art Center, Minneapolis, MN (organizer) (November 13-December 25, 1960); Whitney Museum of American Art, New York, NY (January 24-February 28, 1961); The Detroit Institute of Arts, Detroit, MI (March 21-April 23, 1961); Los Angeles County Museum of Art, Los Angeles, CA (May 17-June 18, 1961); Fine Arts Museum of San Francisco, Legion of Honor, San Francisco, CA (July 2-August 6, 1961).",
+          "opening_date": "1960-11-13T05:00:00"
+        },
+        {
+          "id": 315762,
+          "title": "Four Centuries of American Art",
+          "description": "<i>Four Centuries of American Art</i>. Minneapolis Institute of Arts, MN (organizer) (co-organizer) (November 27, 1963-January 19, 1964).",
+          "opening_date": "1963-11-27T05:00:00"
+        },
+        {
+          "id": 318730,
+          "title": "Georgia O'Keeffe: An Exhibition of the work of the artist from 1915-1966",
+          "description": "<i>Georgia O'Keeffe: An Exhibition of the work of the artist from 1915-1966</i>. Amon Carter Museum, Fort Worth, TX (organizer) (March 17-May 8, 1966).",
+          "opening_date": "1966-03-17T05:00:00"
+        },
+        {
+          "id": 318738,
+          "title": "First Indian Triennale of World Art",
+          "description": "<i>First Indian Triennale of World Art</i>. Indian National Academy of Art, New Delhi, India (organizer) (February 10-March 30, 1968).",
+          "opening_date": "1968-02-10T05:00:00"
+        },
+        {
+          "id": 301294,
+          "title": "Works from the Contemporary Collection",
+          "description": "<i>Works from the Contemporary Collection</i>. The Cleveland Museum of Art, Cleveland, OH (July 1-October 15, 1969).",
+          "opening_date": "1969-07-01T04:00:00"
+        },
+        {
+          "id": 319852,
+          "title": "Georgia O'Keeffe Retrospective Exhibition",
+          "description": "<i>Georgia O'Keeffe Retrospective Exhibition</i>. Whitney Museum of American Art, New York, NY (organizer) (October 8-November 29, 1970); The Art Institute of Chicago, Chicago, IL (January 6-February 7, 1971); Fine Arts Museum of San Francisco, Legion of Honor, San Francisco, CA (March 15-April 30, 1971).",
+          "opening_date": "1970-10-08T04:00:00"
+        },
+        {
+          "id": 310024,
+          "title": "The Georgia O'Keeffe Gift",
+          "description": "<i>The Georgia O'Keeffe Gift</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 4-November 15, 1987).",
+          "opening_date": "1987-09-04T04:00:00"
+        },
+        {
+          "id": 310243,
+          "title": "The Precisionist Aesthetic in American Art",
+          "description": "<i>The Precisionist Aesthetic in American Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 24-April 9, 1989).",
+          "opening_date": "1989-01-24T05:00:00"
+        },
+        {
+          "id": 213897,
+          "title": "Georgia O'Keeffe: The Poetry of Things",
+          "description": "<i>Georgia O'Keeffe: The Poetry of Things</i>. The Phillips Collection (organizer) (April 24-July 18, 1999); Georgia O'Keeffe Museum (August 14-October 10, 1999); The Dallas Museum of Art (October 30, 1999-January 30, 2000); Fine Arts Museum of San Francisco, Legion of Honor (February 19-May 14, 2000).",
+          "opening_date": "1999-04-24T00:00:00"
+        },
+        {
+          "id": 177143,
+          "title": "Modern Art in America: Alfred Stieglitz and His New York Galleries",
+          "description": "<i>Modern Art in America: Alfred Stieglitz and His New York Galleries</i>. National Gallery of Art, Landover, MD (organizer) (January 28-April 22, 2001).",
+          "opening_date": "2001-01-28T00:00:00"
+        },
+        {
+          "id": 227084,
+          "title": "Made in U.S.A., l'art américain, 1908-1943, entre nationalisme et internationalisme [FRAME]",
+          "description": "<i>Made in U.S.A., l'art américain, 1908-1943, entre nationalisme et internationalisme [FRAME]</i>. Musée des Beaux-Arts de Bordeaux, F-33000 Bordeaux, France (organizer) (October 5-December 31, 2001); Musée des Beaux-Arts de Rennes, Rennes, France (January 17-March 31, 2002); Musée Fabre, Montpellier, France (April 10-June 25, 2002).",
+          "opening_date": "2001-10-05T00:00:00"
+        },
+        {
+          "id": 181802,
+          "title": "The Persistence of Geometry: Form, Content and Culture in the Collection of the Cleveland Museum of Art",
+          "description": "<i>The Persistence of Geometry: Form, Content and Culture in the Collection of the Cleveland Museum of Art</i>. Museum of Contemporary Art Cleveland (MOCA), Cleveland, OH (June 9-August 20, 2006).",
+          "opening_date": "2006-06-09T00:00:00"
+        },
+        {
+          "id": 224250,
+          "title": "Georgia O'Keeffe and the Women of the Stieglitz Circle",
+          "description": "<i>Georgia O'Keeffe and the Women of the Stieglitz Circle</i>. High Museum of Art, Atlanta, GA (organizer) (February 9-May 4, 2008).",
+          "opening_date": "2008-02-09T00:00:00"
+        },
+        {
+          "id": 218458,
+          "title": "Georgia O'Keeffe: Abstraction",
+          "description": "<i>Georgia O'Keeffe: Abstraction</i>. Whitney Museum of American Art, New York, NY (organizer) (September 17, 2009-January 17, 2010).",
+          "opening_date": "2009-09-17T00:00:00"
+        },
+        {
+          "id": 317416,
+          "title": "Georgia O'Keeffe: Living Modern",
+          "description": "<i>Georgia O'Keeffe: Living Modern</i>. The Cleveland Museum of Art, Cleveland, OH (November 21, 2018-March 3, 2019).",
+          "opening_date": "2018-11-23T05:00:00"
+        },
+        {
+          "id": 176944,
+          "title": "Georgia O'Keeffe: Living Modern",
+          "description": "<i>Georgia O'Keeffe: Living Modern</i>. The Cleveland Museum of Art, Cleveland, OH (November 21, 2018-March 3, 2019); Wichita Art Museum, Wichita, KS (March 29-June 23, 2019); Nevada Museum of Art, Reno, NV (July 18-October 20, 2019); Norton Museum of Art, West Palm Beach, FL (November 21, 2019-February 9, 2020).",
+          "opening_date": "2019-03-29T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>Georgia O'Keeffe Paintings. </em>The Intimate Gallery, New York (January 11-February 27, 1927).",
+          "opening_date": "1927-01-11T05:00:00Z"
+        },
+        {
+          "description": "Speed Memorial Museum. Louisville, KY (February 13-March 5, 1944).",
+          "opening_date": "1944-02-13T04:00:00Z"
+        },
+        {
+          "description": "<em>Georgia O’Keeffe. </em>Museum of Modern Art, New York (May 14-August 25, 1946).",
+          "opening_date": "1946-05-14T04:00:00Z"
+        },
+        {
+          "description": "<em>Contemporary Painting in the United States: A Special Exhibition. </em>The Metropolitan Museum of Art. New York, NY (April 19-April 27, 1941).",
+          "opening_date": "1941-04-19T05:00:00Z"
+        }
+      ]
+    },
+    "provenance": [],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "The morning glory rests against a black petunia, seen partially at lower right.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "O'Keeffe is best known for close-up flower subjects whose magnified forms fill the entire space of each canvas. Likely inspired by similar compositions in modern photography, these images are not only celebrations of nature, but also striking essays in abstract design. Although many critics interpreted O'Keeffe's flower paintings as reflections of femininity in general and female sexuality in particular, the artist strongly opposed such readings. Throughout most of her career, she frequently attempted to persuade others to discuss her work without referring to her gender, writing on one occasion, \"I have always been very annoyed at being referred to as a 'woman artist' rather than an 'artist.'\"",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60465130"
+      ],
+      "internet_archive": []
+    },
+    "citations": [
+      {
+        "citation": "Messinger, Lisa Mintz. <em>Georgia O'Keeffe</em>. New York: Thames &amp; Hudson, 2001.",
+        "page_number": "Mentioned: p. 74; Reproduced: p. 73",
+        "url": null
+      },
+      {
+        "citation": "O'Keeffe, Georgia, Alfred Stieglitz, and Sarah Greenough. <em>My Faraway One: Selected Letters of Georgia O'Keeffe and Alfred Stieglitz.</em> New Haven [Conn.]: Yale University Press, 2011.",
+        "page_number": "Mentioned p. 539, n. 219.",
+        "url": ""
+      },
+      {
+        "citation": "Cole, Mark, \"Exhibition: Georgia O'Keeffe,\" <em>Cleveland Art</em> 58, no. 6 (November/December 2018).",
+        "page_number": "Reproduced cover (detail).",
+        "url": ""
+      },
+      {
+        "citation": "Metropolitan Museum of Art. <em>Contemporary Painting in the United States: A Special Exhibition April 19 Through April 27</em>. New York: The Museum Press, 1941.",
+        "page_number": "Mentioned: p. 16",
+        "url": null
+      },
+      {
+        "citation": "Milliken, William Mathewson. <em>In Memoriam Leonard C. Hanna, Jr</em>. Cleveland: Cleveland Museum of Art, 1958.",
+        "page_number": "Mentioned, unpaginated [p.2]; reproduced, fig. 26",
+        "url": null
+      },
+      {
+        "citation": "Friedman, Martin. <em>The Precisionist View in American Art: November 13 Through December 25, 1960: An Exhibition</em>. Minneapolis, MN: Walker Art Center, 1960.",
+        "page_number": "Mentioned: p. 57",
+        "url": null
+      },
+      {
+        "citation": "Wilder, Mitchell. <em>Georgia O'Keeffe: An Exhibition of the Work of the Artist from 1915 to 1966</em>. Fort Worth: Amon Carter Museum of Western Art,1966.",
+        "page_number": "Mentioned: p. 28",
+        "url": null
+      },
+      {
+        "citation": "Goodrich, Lloyd, and Doris Bry. <em>Georgia O'Keeffe</em>. New York, NY: Published for the Whitney Museum of American Art by Praeger, 1970.",
+        "page_number": "Mentioned: p. 18-19",
+        "url": null
+      },
+      {
+        "citation": "Hoffman, Katherine. <em>An Enduring Spirit: The Art of Georgia O'Keeffe</em>. Metuchen, NJ: Scarecrow Press, 1984.",
+        "page_number": "Mentioned: p. 103; Reproduced: fig. Q",
+        "url": null
+      },
+      {
+        "citation": "Castro, Jan Garden. <em>The Art &amp; Life of Georgia O'Keeffe</em>. New York: Crown Publishers, Inc., 1985.",
+        "page_number": "Reproduced: p. 28",
+        "url": null
+      },
+      {
+        "citation": "\"Art Museum Gets O'Keeffe Paintings.\" <em>The Cleveland Plain Dealer</em>, April 22, 1986.",
+        "page_number": "Mentioned: p. 5C",
+        "url": null
+      },
+      {
+        "citation": "Callaway, Nicholas. <em>Georgia O'Keeffe: One Hundred Flowers</em>. New York: Knopf in association with Callaway Editions, 1987.",
+        "page_number": "Reproduced: p. 40, 110",
+        "url": null
+      },
+      {
+        "citation": "Culllinan, Helen. \"Georgia On Our Minds; O'Keeffe Legacy: 5 Glowing New Oils at Museum.\" <em>The Cleveland Plain Dealer, </em>September 5, 1987.",
+        "page_number": "Mentioned",
+        "url": null
+      },
+      {
+        "citation": "Callaway, Nicholas. \"Ostentatious Perfectionism.\" Interview by Ingrid Sischy. <em>Artforum International </em>26, no. 5 (January 1988).",
+        "page_number": "Reproduced: p. 100",
+        "url": null
+      },
+      {
+        "citation": "Bry, Doris, Nicholas Callaway, and Bram Dijkstra. <em>Georgia O'Keeffe: The New York Years</em>. New York: A.A. Knopf in association with Callaway, 1991.",
+        "page_number": "Reproduced: p. 54",
+        "url": null
+      },
+      {
+        "citation": "Montgomery, Elizabeth Miles. <em>Georgia O'Keeffe</em>. New York: Barnes &amp; Noble Books, 1993.",
+        "page_number": "Reproduced: p. 42",
+        "url": null
+      },
+      {
+        "citation": "Chong, Alan. <em>European &amp; American Painting in the Cleveland Museum of Art: A Summary Catalogue</em>. Cleveland: Cleveland Museum of Art, 1993.",
+        "page_number": "Reproduced: p. 170",
+        "url": null
+      },
+      {
+        "citation": "Welton, Jude. <em>Looking at Paintings</em>. London: Dorling Kindersley, 1994.",
+        "page_number": "Mentioned: p. 9; Reproduced: p. 9",
+        "url": null
+      },
+      {
+        "citation": "Pelfrey, Robert H. <em>Art and Mass Media</em>. Dubuque, Iowa: Kendall/Hunt, 1996.",
+        "page_number": "Mentioned: p. 311; Reproduced: p. 312",
+        "url": null
+      },
+      {
+        "citation": "Tsutsumi, Tomoko, and Yōko Yano. <em>Seiyō kaiga no naka no hana</em>. Tokyo: Asahi Shinbunsha, 1997.",
+        "page_number": "Reproduced: fig. 73",
+        "url": null
+      },
+      {
+        "citation": "Hutton Turner, Elizabeth, and Marjorie P. Balge-Crozier. <em>Georgia O'Keeffe: The Poetry of Things</em>. Washington, DC: Phillips Collection, 1999.",
+        "page_number": "Mentioned: p. 150; Reproduced: p. 85, pl. 31",
+        "url": null
+      },
+      {
+        "citation": "Lynes, Barbara Buhler. <em>Georgia O'Keeffe: Catalogue Raisonné</em>, 2 vols. New Haven: Yale University Press, 1999.",
+        "page_number": "Mentioned; Reproduced: p. 320",
+        "url": null
+      },
+      {
+        "citation": "Greenough, Sarah. <em>Modern Art and America: Alfred Stieglitz and His New York Galleries</em>. Washington, D.C.; Boston, MA: National Gallery of Art; Bulfinch Press, 2000.",
+        "page_number": "Mentioned: p. 535; Reproduced: p. 311, pl. 106",
+        "url": null
+      },
+      {
+        "citation": "de Chassey, Eric. <em>Made in USA: l'art américain, 1908-1947. </em>Paris: Réunion des musées nationaux, 2001.",
+        "page_number": "Reproduced: p. 133",
+        "url": null
+      },
+      {
+        "citation": "\"L’art Américain débarqu.\" <em>Le Magazine: Arts &amp; Spectacles, </em>no. 328 (January 2002).",
+        "page_number": "Reproduced",
+        "url": null
+      },
+      {
+        "citation": "Souter, Janet. <em>Georgia O'Keeffe</em>. New York: Parkstone Press, 2005.",
+        "page_number": "Reproduced: p. 95",
+        "url": null
+      },
+      {
+        "citation": "Sims, Lowery Stokes. <em>The Persistence of Geometry: Form, Content, and Culture in the Collection of the Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art, 2006.",
+        "page_number": "Reproduced: p. 119, no. 68; p. 70",
+        "url": null
+      },
+      {
+        "citation": "Haskell, Barbara and Sasha Nicholas. <em>Georgia O'Keeffe: Abstraction</em>. New Haven, CT: Yale University Press, 2009.",
+        "page_number": "Reproduced: p. 111",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and reproduced: P. 57",
+        "url": ""
+      },
+      {
+        "citation": "Bernard, Sophie. <em>Georgia O'Keeffe et ses amis photographes.</em> Paris: Somogy; Grenoble: Musée de Grenoble, 2015.",
+        "page_number": "Mentioned: p. 52; Reproduced: p. 53, fig. 34",
+        "url": null
+      },
+      {
+        "citation": "Corn, Wanda M., <em>Georgia O'Keeffe: Living Modern</em>. Brooklyn, NY: Brooklyn Museum; DelMonico Books/Prestel, 2017.",
+        "page_number": "Mentioned: p. 75, Reproduced: fig. 64, p. 76",
+        "url": null
+      },
+      {
+        "citation": "\"New in the Galleries.” <em>Cleveland Art: Cleveland Museum of Art Members Magazine</em> 57, no. 5 (September/October 2017): Back cover.",
+        "page_number": "Reproduced and Mentioned: Back cover",
+        "url": "https://archive.org/details/CMAMM2017-05/page/n13/mode/2up"
+      }
+    ],
+    "url": "https://clevelandart.org/art/1958.42",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1958.42/1958.42_web.jpg",
+        "width": "749",
+        "height": "900",
+        "filesize": "141963",
+        "filename": "1958.42_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1958.42/1958.42_print.jpg",
+        "width": "2829",
+        "height": "3400",
+        "filesize": "2335959",
+        "filename": "1958.42_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1958.42/1958.42_full.tif",
+        "width": "6000",
+        "height": "7210",
+        "filesize": "129811784",
+        "filename": "1958.42_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.42/1958.42_alt0_web.jpg",
+          "width": "703",
+          "height": "900",
+          "filesize": "125322"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.42/1958.42_alt0_print.jpg",
+          "width": "2656",
+          "height": "3400",
+          "filesize": "1585698"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.42/1958.42_alt0_full.tif",
+          "width": "6000",
+          "height": "7682",
+          "filesize": "138313048"
+        },
+        "date_created": "2017-03-27T11:17:19",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.42/1958.42_alt1_web.jpg",
+          "width": "738",
+          "height": "893",
+          "filesize": "330136"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.42/1958.42_alt1_print.jpg",
+          "width": "2810",
+          "height": "3400",
+          "filesize": "5767428"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1958.42/1958.42_alt1_full.tif",
+          "width": "4959",
+          "height": "6000",
+          "filesize": "89293372"
+        },
+        "date_created": "2007-06-07T17:56:30",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Bequest of Leonard C. Hanna Jr.",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "Dr. Robert B. Benyo Trust Gallery",
+    "athena_id": 135420,
+    "creators": [
+      {
+        "id": 3228,
+        "description": "Georgia O'Keeffe (American, 1887–1986)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1887",
+        "death_year": "1986",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1958-11-29T00:00:00",
+    "sortable_date": 1926,
+    "date_added_to_oa": 20261117,
+    "date_text": "1926",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Morning Glory with Black, No. 3 (White Flower)"
+    ],
+    "is_highlight": true,
+    "updated_at": "2026-11-17 10:06:56.675000"
+  }
+}

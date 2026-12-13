@@ -1,0 +1,335 @@
+{
+  "data": {
+    "id": 168759,
+    "accession_number": "2010.459.2",
+    "share_license_status": "CC0",
+    "tombstone": "Female Figure of a Pair, late 1800s–early 1900s. Africa, Central Africa, Democratic Republic of Congo, probably Ngbandi-style carver. Wood, iron alloy, glass beads, plant fiber, and cloth; overall: 41 x 13 x 11.5 cm (16 1/8 x 5 1/8 x 4 1/2 in.). The Cleveland Museum of Art, René and Odette Delenne Collection, Leonard C. Hanna Jr. Fund, 2010.459.2",
+    "current_location": "108A African",
+    "title": "Female Figure of a Pair",
+    "creation_date": "late 1800s–early 1900s",
+    "creation_date_earliest": 1880,
+    "creation_date_latest": 1920,
+    "artists_tags": [],
+    "culture": [
+      "Africa, Central Africa, Democratic Republic of Congo, probably Ngbandi-style carver"
+    ],
+    "technique": "Wood, iron alloy, glass beads, plant fiber, and cloth",
+    "support_materials": [],
+    "department": "African Art",
+    "collection": "African Art",
+    "type": "Sculpture",
+    "measurements": "Overall: 41 x 13 x 11.5 cm (16 1/8 x 5 1/8 x 4 1/2 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.41,
+        "height_inch": 16,
+        "height_inch_fraction": 0.125,
+        "width": 0.13,
+        "width_inch": 5,
+        "width_inch_fraction": 0.125,
+        "depth": 0.115,
+        "depth_inch": 4,
+        "depth_inch_fraction": 0.5
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 202001,
+          "title": "Fragments of the Invisible: The René and Odette Delenne Collection of Congo Sculpture",
+          "description": "<i>Fragments of the Invisible: The René and Odette Delenne Collection of Congo Sculpture</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 27, 2013-February 9, 2014).",
+          "opening_date": "2013-10-27T00:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "Kunsthaus Zürich, Zürich, Switzerland (October 31, 1970 - February 10, 1971)",
+          "opening_date": "1970-10-31T00:00:00"
+        },
+        {
+          "description": "<em>Afrikanische Kunstwerke: Kulturen am Niger</em>. Villa Hügel, Essen, Germany (March 25-June 13, 1971)",
+          "opening_date": "1971-03-25T00:00:00"
+        },
+        {
+          "description": "Société des Expositions du Palais des Beaux-Arts, Brussels, BE (March 25-June 5, 1988)",
+          "opening_date": "1988-03-25T00:00:00"
+        },
+        {
+          "description": "Museum Ludwig, Cologne, Germany (July 7-September 30, 1990)",
+          "opening_date": "1990-07-07T00:00:00"
+        },
+        {
+          "description": "Gemeentemuseum Den Haag, The Hague, Netherlands (November-January 1991)",
+          "opening_date": "1991-11-01T00:00:00"
+        },
+        {
+          "description": "Centre Wallonie-Bruxelles, Paris, FR, June 2000",
+          "opening_date": "2000-06-01T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Jef and René Vanderstraete, Lasne, BE, 1959, sold to René and Odette Delenne",
+        "citations": [],
+        "footnotes": null,
+        "date": "?-1959",
+        "sortorder": 1
+      },
+      {
+        "description": "René [1901-1998] and Odette Delenne [1925-2012], Brussels, BE, 2010, sold to the Cleveland Museum of Art",
+        "citations": [],
+        "footnotes": [],
+        "date": "1959-2010",
+        "sortorder": 2
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH, 2010",
+        "citations": [],
+        "footnotes": null,
+        "date": "2010",
+        "sortorder": 3
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Few examples of Ngbandi sculpture exist, and even fewer retain their adornments.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "One of a pair, this female figure is adorned with metal, bead, and shell ornaments at the ears, waist, and ankles. Each figure has a series of vertically aligned bumps on the forehead. These represent highly raised keloid scars that were culturally meaningful forms of body modification. Carving of paired figures is well documented among the Ngbandi and their neighbors, the Ngbaka-Minagende, where such sculptures are said to represent the mythical ancestor Seto and his sister-wife, Nabo. Field-based research cannot confirm the existence of figurative couples among the Ngbandi.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60746827"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-2010.459.2-female-figure-of-a-p"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Leuzinger, Elsy. <em>Afrikanische Kunstwerke: Kulturen am Niger</em>, exh. cat. (March 25-June 13, 1971), Villa Hügel, Essen, Belgium. Recklinghausen: Verlag Aurel Bongers, 1971 [p. 335, cat. X27]",
+        "page_number": "",
+        "url": ""
+      },
+      {
+        "citation": "\"Recent acquisitions (2005-11) at the Cleveland Museum of Art.\" The Burlington Magazine 1312:154 (July 2012): 525-32. Fig I, pg 525.",
+        "page_number": "",
+        "url": ""
+      },
+      {
+        "citation": "Leuzinger, Elsy. <em>Die Kunst von Schwarz-Afrika</em>, 331. Exh. Cat. Recklinghausen: Verlag Aurel Bongers, in association with Kunsthaus Zürich, October 31, 1970-February 10, 1971.",
+        "page_number": "p. 331",
+        "url": null
+      },
+      {
+        "citation": "Bastin, Marie-Louise, et al. <em>Utotombo. L'Art d'Afrique noire dans les collections privées belges: Société des Expositions du Palais des Beaux-Arts, Bruxelles, 25 mars-5 juin 1988</em>, 248, 309. Exh. Cat. Brussels: Société des Expositions du Palais des Beaux-Arts, March 25-June 5, 1988.",
+        "page_number": "p. 248",
+        "url": null
+      },
+      {
+        "citation": "Grootaers, Jan-Lodewijk, ed. <em>Ubangi. Art et cultures au Coeur de l'Afrique</em>, 154-155. Exh. Cat. Brussels: Fonds Mercator, in association with Afrika Museum, October 13, 2007-March 31, 2008.",
+        "page_number": "pp. 154-155",
+        "url": null
+      },
+      {
+        "citation": "Petridis, Constantine. \"René and Odette Delenne.\" In <em>Tribal Art</em> XV-4, no. 61 (Autumn 2011): pp. 118-124.",
+        "page_number": "p. 120",
+        "url": null
+      },
+      {
+        "citation": "Franklin, David. \"Recent acquisitions (2005-11) at the Cleveland Museum of Art.\" In <em>The</em> <em>Burlington Magazine</em> 154, no. 1312 (July 2012): 525-532.",
+        "page_number": "p. 525",
+        "url": null
+      },
+      {
+        "citation": "Petridis, Constantine, et al. <em>Fragments of the Invisible: The René and Odette Delenne Collection of Congo Sculpture.</em> Cleveland, OH: Cleveland Museum of Art. Milan: 5 Continents Editions, 2013, 26, 89, 94-95.",
+        "page_number": "pp. 12, 26, 89-91",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and reproduced: P. 38",
+        "url": ""
+      },
+      {
+        "citation": "Bangerter, Walter, and Elsy Leuzinger. <em>Afrikanische Kunstwerke: Kulturen am Niger</em>, 335. Exh. Cat. Recklinghausen: Verlag Aurel Bongers, in association with Villa Hügel, March 25-June 13, 1971.",
+        "page_number": "p. 335",
+        "url": null
+      },
+      {
+        "citation": "Heymer, Kay, and Siegfried Gohr. <em>Afrikanische Skulptur: Die Erfindung der Figur</em>, 200. Exh. Cat. Cologne: Museum Ludwig, July 7-September 30, 1990.",
+        "page_number": "p. 200",
+        "url": null
+      }
+    ],
+    "url": "https://clevelandart.org/art/2010.459.2",
+    "images": {
+      "annotation": "2011 Photography, Remastered 2026",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/2010.459.2/2010.459.2_web.jpg",
+        "width": "721",
+        "height": "900",
+        "filesize": "105591",
+        "filename": "2010.459.2_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/2010.459.2/2010.459.2_print.jpg",
+        "width": "2722",
+        "height": "3400",
+        "filesize": "1051328",
+        "filename": "2010.459.2_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/2010.459.2/2010.459.2_full.tif",
+        "width": "4680",
+        "height": "5846",
+        "filesize": "82106724",
+        "filename": "2010.459.2_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2010.459.2/2010.459.2_alt0_web.jpg",
+          "width": "614",
+          "height": "893",
+          "filesize": "260349"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2010.459.2/2010.459.2_alt0_print.jpg",
+          "width": "2336",
+          "height": "3400",
+          "filesize": "4761214"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2010.459.2/2010.459.2_alt0_full.tif",
+          "width": "3720",
+          "height": "5413",
+          "filesize": "60441460"
+        },
+        "date_created": "2011-05-09T15:23:54",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2010.459.2/2010.459.2_alt1_web.jpg",
+          "width": "702",
+          "height": "893",
+          "filesize": "281724"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2010.459.2/2010.459.2_alt1_print.jpg",
+          "width": "2671",
+          "height": "3400",
+          "filesize": "5235983"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2010.459.2/2010.459.2_alt1_full.tif",
+          "width": "4245",
+          "height": "5403",
+          "filesize": "68839056"
+        },
+        "date_created": "2011-05-09T14:57:47",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2010.459.2/2010.459.2_alt2_web.jpg",
+          "width": "609",
+          "height": "893",
+          "filesize": "259409"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2010.459.2/2010.459.2_alt2_print.jpg",
+          "width": "2318",
+          "height": "3400",
+          "filesize": "4618380"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2010.459.2/2010.459.2_alt2_full.tif",
+          "width": "3521",
+          "height": "5163",
+          "filesize": "54568192"
+        },
+        "date_created": "2011-05-09T14:39:17",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2010.459.2/2010.459.2_alt3_web.jpg",
+          "width": "677",
+          "height": "893",
+          "filesize": "275970"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2010.459.2/2010.459.2_alt3_print.jpg",
+          "width": "2578",
+          "height": "3400",
+          "filesize": "5186833"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2010.459.2/2010.459.2_alt3_full.tif",
+          "width": "4001",
+          "height": "5276",
+          "filesize": "63362568"
+        },
+        "date_created": "2011-05-09T15:37:35",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2010.459.2/2010.459.2_alt4_web.jpg",
+          "width": "922",
+          "height": "893",
+          "filesize": "562567"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2010.459.2/2010.459.2_alt4_print.jpg",
+          "width": "3400",
+          "height": "3293",
+          "filesize": "8259308"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2010.459.2/2010.459.2_alt4_full.tif",
+          "width": "3210",
+          "height": "3109",
+          "filesize": "29970464"
+        },
+        "date_created": "2011-05-09T18:33:21",
+        "annotation": ""
+      }
+    ],
+    "creditline": "René and Odette Delenne Collection, Leonard C. Hanna Jr. Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 168759,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "2010-09-07T04:00:00Z",
+    "sortable_date": 1880,
+    "date_added_to_oa": null,
+    "date_text": "late 1800s–early 1900s",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "component",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": "2010.459",
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Female Figure of a Pair"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-11-05 13:17:26.303000"
+  }
+}

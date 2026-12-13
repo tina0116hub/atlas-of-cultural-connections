@@ -1,0 +1,470 @@
+{
+  "data": {
+    "id": 107008,
+    "accession_number": "1925.1005",
+    "share_license_status": "CC0",
+    "tombstone": "The Presentation in the Temple, c. 1770. François Boucher (French, 1703–1770). Pen and brown ink, brush and brown wash, and black chalk, heightened with white paint; framing lines in pen and brown ink; sheet: 32.3 x 20 cm (12 11/16 x 7 7/8 in.); framed: 66 x 50.9 x 6.4 cm (26 x 20 1/16 x 2 1/2 in.). The Cleveland Museum of Art, Gift of Leonard C. Hanna Jr., 1925.1005",
+    "current_location": null,
+    "title": "The Presentation in the Temple",
+    "creation_date": "c. 1770",
+    "creation_date_earliest": 1765,
+    "creation_date_latest": 1775,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "France"
+    ],
+    "technique": "pen and brown ink, brush and brown wash, and black chalk, heightened with white paint; framing lines in pen and brown ink",
+    "support_materials": [
+      {
+        "description": "cream(3) laid paper",
+        "watermarks": []
+      }
+    ],
+    "department": "Drawings",
+    "collection": "DR - French",
+    "type": "Drawing",
+    "measurements": "Sheet: 32.3 x 20 cm (12 11/16 x 7 7/8 in.); Framed: 66 x 50.9 x 6.4 cm (26 x 20 1/16 x 2 1/2 in.)",
+    "dimensions": {
+      "sheet": {
+        "height": 0.323,
+        "height_inch": 12,
+        "height_inch_fraction": 0.6875,
+        "width": 0.2,
+        "width_inch": 7,
+        "width_inch_fraction": 0.875
+      },
+      "framed": {
+        "height": 0.66,
+        "height_inch": 26,
+        "height_inch_fraction": 0.0,
+        "width": 0.509,
+        "width_inch": 20,
+        "width_inch_fraction": 0.0625,
+        "depth": 0.064,
+        "depth_inch": 2,
+        "depth_inch_fraction": 0.5
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "verso, center, in graphite: G; lower left, in graphite: Lest R./-oc-.\r\n",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 350090,
+          "title": "Drawings in the Classic and Romantic Tradition before 1830",
+          "description": "<i>Drawings in the Classic and Romantic Tradition before 1830</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 7, 1932-January 8, 1933).",
+          "opening_date": "1932-12-07T05:00:00"
+        },
+        {
+          "id": 346817,
+          "title": "Art of the Seventeenth and Eighteenth Centuries",
+          "description": "<i>Art of the Seventeenth and Eighteenth Centuries</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 9-December 2, 1934).",
+          "opening_date": "1934-11-09T05:00:00"
+        },
+        {
+          "id": 346109,
+          "title": "Old Master Drawings from the Museum Collection",
+          "description": "<i>Old Master Drawings from the Museum Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 4-March 26, 1939).",
+          "opening_date": "1939-01-04T05:00:00"
+        },
+        {
+          "id": 347490,
+          "title": "Drawings from the Museum Collection",
+          "description": "<i>Drawings from the Museum Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 17-August 24, 1942).",
+          "opening_date": "1942-06-17T04:00:00"
+        },
+        {
+          "id": 360891,
+          "title": "Eighteenth Century Masterpieces",
+          "description": "<i>Eighteenth Century Masterpieces</i>. Society of the Four Arts (organizer) (December 12, 1952-January 4, 1953).",
+          "opening_date": "1952-12-12T05:00:00"
+        },
+        {
+          "id": 301184,
+          "title": "Department of Prints and Drawings Opening Exhibition",
+          "description": "<i>Department of Prints and Drawings Opening Exhibition</i>. The Cleveland Museum of Art (organizer) (March 3, 1958-October 11, 1959).",
+          "opening_date": "1958-03-03T05:00:00"
+        },
+        {
+          "id": 360892,
+          "title": "French Drawings from American Collections: Clouet to Matisse",
+          "description": "<i>French Drawings from American Collections: Clouet to Matisse</i>. Museum Boijmans Van Beuningen, Rotterdam, Netherlands (July 31-September 28, 1958); Musée de l'Orangerie, Paris, France (October 24, 1958-January 2, 1959); The Metropolitan Museum of Art, New York, NY (February 3-March 15, 1959).",
+          "opening_date": "1958-07-31T04:00:00"
+        },
+        {
+          "id": 301678,
+          "title": "Italian and French Drawings",
+          "description": "<i>Italian and French Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 13, 1959-February 2, 1960).",
+          "opening_date": "1959-10-13T04:00:00"
+        },
+        {
+          "id": 302020,
+          "title": "Aspects of Drawing",
+          "description": "<i>Aspects of Drawing</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 10-April 2, 1961).",
+          "opening_date": "1961-01-10T05:00:00"
+        },
+        {
+          "id": 304645,
+          "title": "Drawings",
+          "description": "<i>Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 11-September 10, 1963).",
+          "opening_date": "1963-01-11T05:00:00"
+        },
+        {
+          "id": 350931,
+          "title": "Drawings: France, Italy, Netherlands",
+          "description": "<i>Drawings: France, Italy, Netherlands</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 1-March 24, 1965).",
+          "opening_date": "1965-01-01T05:00:00"
+        },
+        {
+          "id": 350269,
+          "title": "Prints and Drawings from the Cleveland Museum of Art Collection",
+          "description": "<i>Prints and Drawings from the Cleveland Museum of Art Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (May 6-September 9, 1965).",
+          "opening_date": "1965-05-06T04:00:00"
+        },
+        {
+          "id": 351191,
+          "title": "Drawings",
+          "description": "<i>Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 11-October 21, 1968).",
+          "opening_date": "1968-06-11T04:00:00"
+        },
+        {
+          "id": 360893,
+          "title": "François Boucher in North American Collections: 100 Drawings",
+          "description": "<i>François Boucher in North American Collections: 100 Drawings</i>. National Gallery of Art, Landover, MD (organizer) (December 23, 1973-March 15, 1974); The Art Institute of Chicago, Chicago, IL (April 1-May 20, 1974).",
+          "opening_date": "1973-12-23T05:00:00"
+        },
+        {
+          "id": 357309,
+          "title": "Seventeenth-, Eighteenth-, and Early Nineteenth-Century Genre and French Prints and Drawings",
+          "description": "<i>Seventeenth-, Eighteenth-, and Early Nineteenth-Century Genre and French Prints and Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (May 31-August 19, 1979).",
+          "opening_date": "1979-05-31T04:00:00"
+        },
+        {
+          "id": 304545,
+          "title": "18th Century Master Drawings",
+          "description": "<i>18th Century Master Drawings</i>. The Cleveland Museum of Art (organizer) (October 6-November 22, 1981).",
+          "opening_date": "1981-10-06T04:00:00"
+        },
+        {
+          "id": 309577,
+          "title": "French Prints and Drawings in the Age of the Bourbons, 1589-1792",
+          "description": "<i>French Prints and Drawings in the Age of the Bourbons, 1589-1792</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 2-May 16, 1982).",
+          "opening_date": "1982-02-02T05:00:00"
+        },
+        {
+          "id": 309584,
+          "title": "Northern European Drawings from the Cleveland Museum of Art",
+          "description": "<i>Northern European Drawings from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 16, 1982-January 9, 1983).",
+          "opening_date": "1982-11-16T05:00:00"
+        },
+        {
+          "id": 309855,
+          "title": "I and Thou",
+          "description": "<i>I and Thou</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 21-May 27, 1984).",
+          "opening_date": "1984-02-21T05:00:00"
+        },
+        {
+          "id": 311635,
+          "title": "French Drawings from the Collection",
+          "description": "<i>French Drawings from the Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 13, 1994-March 12, 1995).",
+          "opening_date": "1994-12-13T05:00:00"
+        },
+        {
+          "id": 192019,
+          "title": "Master Drawings from the Cleveland Museum of Art",
+          "description": "<i>Master Drawings from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 27-October 17, 2000); The Morgan Library & Museum, New York, NY (May 23-August 19, 2001); Museum of Fine Arts, Houston, Houston, TX (October 14, 2001-January 6, 2002).",
+          "opening_date": "2000-08-27T00:00:00"
+        },
+        {
+          "id": 218303,
+          "title": "The Drawings of François Boucher",
+          "description": "<i>The Drawings of François Boucher</i>. Frick Collection, New York, NY (October 24-December 14, 2003).",
+          "opening_date": "2003-10-24T00:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>The French Eighteenth Century: Drawings Coming From the J. P. Heseltine Collection</em>. E. Gimpel &amp; Wildenstein, New York (March 21 - April 16, 1914).",
+          "opening_date": "1914-03-21T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Probably Barthélemy-Augustin Blondel d'Azincourt [1719-1783], Paris",
+        "citations": [],
+        "footnotes": null,
+        "date": "?-1770",
+        "sortorder": 1
+      },
+      {
+        "description": "(Paris, Cabinet curieux...de M. d'Azincourt, April 18, 1770, no. 61, sold to Chariot)",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->As \"Une Présentation au Temple: dessein très spirituel, à la plume, par M. Boucher: hauteur 11 pouces 3 lignes, largeur 7 pouces 3 lignes.\" Sold to Chariot for 58.19 livres, according to annotated catalogue in Rijksbureau voor kunsthistorische en ikonografische Documentatie, The Hague.</div>"
+        ],
+        "date": "1770",
+        "sortorder": 2
+      },
+      {
+        "description": "M. Chariot, Paris",
+        "citations": [],
+        "footnotes": null,
+        "date": "1770-1788",
+        "sortorder": 3
+      },
+      {
+        "description": "(possibly Hotel de Bullion, Paris, Collection choisie...du Cabinet de M. Chariot, January 28, 1788, no. 128, sold to Pierre-François Basan)",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->&nbsp;\"La Présentation au Temple, très-beau dessin à la plume, lavé de bistre &amp; de sanguine, dans le stile de Rembrandt. Hauteur 14 pouces, largeur 10 pou. De la vente de M. Baudoin, Peintre\" Sold for 34 livres, according to annotated copy of catalogue in library of the Institut de France, Paris.</div>"
+        ],
+        "date": "1788",
+        "sortorder": 4
+      },
+      {
+        "description": "Possibly Pierre-François Basan [1723-1797], Paris",
+        "citations": [],
+        "footnotes": null,
+        "date": "1788-?",
+        "sortorder": 5
+      },
+      {
+        "description": "Jan Baptist de Graaf [1742-1804; Lugt 1120], Amsterdam",
+        "citations": [],
+        "footnotes": null,
+        "date": "?-?",
+        "sortorder": 6
+      },
+      {
+        "description": "Possibly Eugénie Tripier-LeFranc [1805-1872], Paris",
+        "citations": [],
+        "footnotes": null,
+        "date": "?-1883",
+        "sortorder": 7
+      },
+      {
+        "description": "(Paris, Tripier-LeFranc sale, June 5-7, 1883, no. 45)",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->As \"La Presentation au Temple. Plume et sepia.\"</div>"
+        ],
+        "date": "1883",
+        "sortorder": 8
+      },
+      {
+        "description": "John Postle Heseltine [1843-1929; Lugt 1507], London",
+        "citations": [],
+        "footnotes": null,
+        "date": "by 1900-after 1914",
+        "sortorder": 9
+      },
+      {
+        "description": "(Richard Owen, Paris)",
+        "citations": [],
+        "footnotes": null,
+        "date": "?-?",
+        "sortorder": 10
+      },
+      {
+        "description": "Leonard C. Hanna Jr., Cleveland, OH, given to the Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "?-1925",
+        "sortorder": 11
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "1925-",
+        "sortorder": 12
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "This drawing was probably a sketch for an oil painting that Boucher was unable to complete before his death.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Late in his career, François Boucher adopted a drawing style characterized by strong pen lines and loosely brushed washes. This sheet, which dates from that period, depicts the blind priest Simeon, at left, who was promised that he would see the Messiah before his death. When the Christ child was brought into the temple near him, Simeon regained his sight. Boucher emphasized the miraculous event by showing divine light streaming down onto the priest from the dove above, which represents the Holy Spirit. The drawing is similar to an oil sketch (Louvre, Paris) that Boucher completed during the last year of his life -- one of the very last projects he ever completed.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q79894209"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1925.1005-the-presentation-in"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "<em>Catalogue d'une collection choisie de tableaux originaux et dessins précieux des trois écoles...du cabinet de M. Chariot</em>. Paris: Paillet, 1788.",
+        "page_number": "Possibly mentioned: no. 128",
+        "url": null
+      },
+      {
+        "citation": "Heseltine, J[ohn] P[ostle]. <em>Drawings by François Boucher, Jean Honoré Fragonard, and Antoine Watteau in the Collection of J</em>[ohn] <em>P</em>[ostle] <em>H</em>[eseltine]. London: Autotype Company, 1900.",
+        "page_number": "Mentioned and reproduced: no. 16",
+        "url": null
+      },
+      {
+        "citation": "Michel, André. <em>François Boucher</em>. Paris: H. Piazza, 1906.",
+        "page_number": "Mentioned: p. 45, no. 819",
+        "url": null
+      },
+      {
+        "citation": "Heseltine, J[ohn] P[ostle] and Lucien Guiraud. <em>Dessins de l'école française du dix-huitième siècle provenant de la collectoin H</em>[eseltine]<em>. </em>Paris: Frazier-Soye, 1913.",
+        "page_number": "Mentioned and reproduced: no. 4",
+        "url": null
+      },
+      {
+        "citation": "<em>The French Eighteenth Century: Drawings Coming from the J.P. Heseltine Collection</em>. Exh. Cat. New York: E. Gimpel &amp; Wildenstein, 1914.",
+        "page_number": "Mentioned: no. 4",
+        "url": null
+      },
+      {
+        "citation": "Sizer, Theodore. \"Drawings by Boucher and Fragonard.\" <em>Bulletin of the Cleveland Museum of Art </em>13, no. 1 (January 1926): 5-8.",
+        "page_number": "Mentioned: pp. 5-7",
+        "url": null
+      },
+      {
+        "citation": "<em>Eighteenth Century Masterpieces</em>. Exh. Cat. Palm Beach, FL: Society of the Four Arts, 1952.",
+        "page_number": "Mentioned: no. 16",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+        "page_number": "Mentioned and Reproduced: cat. no. 593",
+        "url": "https://archive.org/details/CMAHandbook1958/page/n111"
+      },
+      {
+        "citation": "Houghton, Amory and Jacqueline Bouchot Saupique. <em>Les Dessins français dans les collections américaines, de Clouet à Matisse</em>. Paris: Art et Style, 1958.",
+        "page_number": "Mentioned and reproduced: n.p.",
+        "url": null
+      },
+      {
+        "citation": "<em>French Drawings from American Collections: Clouet to Matisse</em>. Exh. Cat. New York: Metropolitan Museum of Art, 1959. (also published in French and Dutch)",
+        "page_number": "Mentioned and reproduced: no. 37",
+        "url": null
+      },
+      {
+        "citation": "Ananoff, Alexandre. <em>L'Oeuvre dessiné de François Boucher (1703-1770): catalogue raisonné</em>. Paris: F. de Nobele, 1966",
+        "page_number": "Mentioned: p. 175, no. 651",
+        "url": null
+      },
+      {
+        "citation": "Sérullaz, Maurice. <em>Great Drawings of the Louvre Museum: The French Drawings</em>. New York: George Braziller, 1968.",
+        "page_number": "Mentioned: under no. 50",
+        "url": null
+      },
+      {
+        "citation": "<em>François Boucher, gravures et dessins provenant du Cabinet des Dessins et de la Collection Edmond de Rothschild au Musée du Louvre</em>. Exh. Cat. Paris: Musée du Louvre, 1971.",
+        "page_number": "Mentioned: p. 104",
+        "url": null
+      },
+      {
+        "citation": "Rosenberg, Pierre. <em>French Master Drawings of the 17th &amp; 18th Centuries in North American Collections</em>. Translated by Catherine Johnston. Exh. Cat. Toronto: Art Gallery of Ontario, 1972.",
+        "page_number": "Mentioned: p. 138, under no. 14",
+        "url": null
+      },
+      {
+        "citation": "Slatkin, Regina Shoolman. <em>François Boucher in North American Collections: 100 Drawings</em>. Exh. Cat. Washington, D.C.: National Gallery of Art, 1973.",
+        "page_number": "Mentioned and reproduced: no. 99",
+        "url": null
+      },
+      {
+        "citation": "Ananoff, Alexandre. <em>François Boucher</em>. Lausanne: La Bibliothèque des Arts, 1976.",
+        "page_number": "Mentioned and reproduced: p. 311, under no. 686",
+        "url": null
+      },
+      {
+        "citation": "Ananoff, Alexandre and Daniel Wildenstein. <em>L'opera completa di Boucher</em>. Milan: Rizzoli, 1980.",
+        "page_number": "Mentioned and reproduced: p. 143, under no. 724",
+        "url": null
+      },
+      {
+        "citation": "DeGrazia, Diane, and Carter E. Foster. <em>Master Drawings from the Cleveland Museum of Art</em>. Exh. Cat. Cleveland: Cleveland Museum of Art, 2000.",
+        "page_number": "Mentioned: p. 3, p. 7, pp. 104-105, 288, no. 38; Reproduced: p. 105",
+        "url": null
+      }
+    ],
+    "catalogue_raisonne": "Michel 819; Ananoff 651",
+    "url": "https://clevelandart.org/art/1925.1005",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1925.1005/1925.1005_web.jpg",
+        "width": "570",
+        "height": "893",
+        "filesize": "486660",
+        "filename": "1925.1005_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1925.1005/1925.1005_print.jpg",
+        "width": "1307",
+        "height": "2048",
+        "filesize": "2509684",
+        "filename": "1925.1005_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1925.1005/1925.1005_full.tif",
+        "width": "1307",
+        "height": "2048",
+        "filesize": "8033124",
+        "filename": "1925.1005_full.tif"
+      }
+    },
+    "alternate_images": [],
+    "creditline": "Gift of Leonard C. Hanna Jr.",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 107008,
+    "creators": [
+      {
+        "id": 1888,
+        "description": "François Boucher (French, 1703–1770)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": "French Rococo artist who epitomizes the frivolous and elegant court life of France in the mid-18th century. During his early career he was closely associated with Watteau, many of whose paintings he engraved. Boucher was a successful and incredibly prolific artistic who had a major impact on both fine and decorative art of the 18th century. He is particularly noted for having reinvented the genre of the pastoral, creating images of shepherds and shepherdesses as sentimental lovers that was taken up in a variety of medium. Boucher's sketchy manner of painting helped to promote painterliness as an end in itself. This trend dominated French painting until the emergence of Neoclassicism, when the tides of criticism turned against Boucher and his followers.",
+        "name_in_original_language": null,
+        "birth_year": "1703",
+        "death_year": "1770",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1925-12-08T00:00:00",
+    "sortable_date": 1765,
+    "date_added_to_oa": null,
+    "date_text": "c. 1770",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-08-22 11:53:10.801000"
+  }
+}

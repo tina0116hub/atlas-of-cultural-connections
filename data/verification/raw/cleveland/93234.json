@@ -1,0 +1,428 @@
+{
+  "data": {
+    "id": 93234,
+    "accession_number": "1926.1653",
+    "share_license_status": "CC0",
+    "tombstone": "On the Beach, No. 3, c. 1915–18. Maurice Prendergast (American, born Newfoundland [now Canada], 1858–1924). Oil on canvas; framed: 81 x 103 x 6.5 cm (31 7/8 x 40 9/16 x 2 9/16 in.); unframed: 66 x 85.1 cm (26 x 33 1/2 in.). The Cleveland Museum of Art, Hinman B. Hurlbut Collection, 1926.1653",
+    "current_location": "208 American Gilded Age and Realism",
+    "title": "On the Beach, No. 3",
+    "creation_date": "c. 1915–18",
+    "creation_date_earliest": 1915,
+    "creation_date_latest": 1915,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "United States"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "American Painting and Sculpture",
+    "collection": "American - Painting",
+    "type": "Painting",
+    "measurements": "Framed: 81 x 103 x 6.5 cm (31 7/8 x 40 9/16 x 2 9/16 in.); Unframed: 66 x 85.1 cm (26 x 33 1/2 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 0.81,
+        "height_inch": 31,
+        "height_inch_fraction": 0.875,
+        "width": 1.03,
+        "width_inch": 40,
+        "width_inch_fraction": 0.5625,
+        "depth": 0.065,
+        "depth_inch": 2,
+        "depth_inch_fraction": 0.5625
+      },
+      "unframed": {
+        "height": 0.66,
+        "height_inch": 26,
+        "height_inch_fraction": 0.0,
+        "width": 0.851,
+        "width_inch": 33,
+        "width_inch_fraction": 0.5
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "signed lower left:  Prendergast; annotated on verso, \"The Beach.\"",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 354889,
+          "title": "The Maurice Prendergast Memorial Exhibition",
+          "description": "<i>The Maurice Prendergast Memorial Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 15-February 15, 1926).",
+          "opening_date": "1926-01-15T05:00:00"
+        },
+        {
+          "id": 312517,
+          "title": "The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition",
+          "description": "<i>The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 26-October 4, 1936).",
+          "opening_date": "1936-06-26T04:00:00"
+        },
+        {
+          "id": 312462,
+          "title": "Exhibition of American Painting from 1860 Until Today",
+          "description": "<i>Exhibition of American Painting from 1860 Until Today</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-October 4, 1937).",
+          "opening_date": "1937-06-23T04:00:00"
+        },
+        {
+          "id": 312153,
+          "title": "The Eight",
+          "description": "<i>The Eight</i>. The Cleveland Museum of Art, Cleveland, OH (February 9-March 4, 1944).",
+          "opening_date": "1944-02-09T05:00:00"
+        },
+        {
+          "id": 444775,
+          "title": "Puvis de Chavannes and The Modern Tradition",
+          "description": "<i>Puvis de Chavannes and The Modern Tradition</i>. Art Gallery of Ontario, Ontario M5T 1G4, Canada (organizer) (October 24-November 30, 1975).",
+          "opening_date": "1975-10-24T04:00:00"
+        },
+        {
+          "id": 222616,
+          "title": "Verso l'Arte Moderna, da Puvis de Chavannes a Matisse e Picasso",
+          "description": "<i>Verso l'Arte Moderna, da Puvis de Chavannes a Matisse e Picasso</i>. Palazzo Grassi spa, 30124 Venice, Italy (organizer) (February 10-June 16, 2002).",
+          "opening_date": "2002-02-10T00:00:00"
+        },
+        {
+          "id": 184052,
+          "title": "Cleveland Collects American Art of the Gilded Age",
+          "description": "<i>Cleveland Collects American Art of the Gilded Age</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 23-May 18, 2003).",
+          "opening_date": "2003-02-23T00:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "New York, C.W.Kraushaar Art Galleries, Memorial Exhibition of Paintings and Water Colors by Maurice Prendergast (16 February-4 March 1925), cat. no. 33, title given: Beach Scene, No. 3.",
+          "opening_date": "1925-02-16T00:00:00"
+        },
+        {
+          "description": "Chicago, Art Insitute of Chicago, Special Exhibition: Sculpture by Nancy Cox-McCormack, Mural Paintings by Puvis de Chavvanes, Albert Besnard, and the National Society of Mural Painters, Decorative Paintings by Eduard Buk Ulreich, Drawings and Lithographs by C.O. Woodbury, Paintings by Maurice Prendergast (17 March-24 April 1925), cat. no. 22",
+          "opening_date": "1925-03-17T00:00:00"
+        },
+        {
+          "description": "Cleveland, The Cleveland Museum of Art, The Maurice Prendergast Memorial Exhibition (16 January-15 February 1926), cat. no. 9.",
+          "opening_date": "1926-01-16T00:00:00"
+        },
+        {
+          "description": "New York, Whitney Museum of American Art, Maurice Prendergast Memorial Exhibition (21 February-22 March 1934).",
+          "opening_date": "1934-02-21T00:00:00"
+        },
+        {
+          "description": "Saginaw, MI, Saginaw Museum, An Exhibition of American Painting from Colonial Times Until Today (10 January-15 February 1948), no. 46.",
+          "opening_date": "1948-01-10T00:00:00"
+        },
+        {
+          "description": "Boston, Museum of Fine Arts, Maurice Prendergast, 1859-1924 (26 October-4 December 1960); traveled to Hartford, Wadsworth Athenaeum (29 December 1960-5 February 1961); to New York, Whitney Museum of American Art (21 February-2 April 1961); to San Francisco, California Palace of the Legion of Honor (22 April-3 June 1961); to Cleveland, The Cleveland Museum of Art (20 June-30 July 1961); cat. no. 43, illus. p. 57.",
+          "opening_date": "1960-10-26T00:00:00"
+        },
+        {
+          "description": "San Francisco, San Francisco Museum of Art; simultaneously held at San Francisco, M. H. de Young Memorial Museum, and San Francisco, California Palace of the Legion of Honor (see Foreword), Man: Glory, Jest, Riddle, A Survey of the Human Form Through the Ages (10 November 1964-3 January 1965), cat. no. 277.",
+          "opening_date": "1964-11-10T00:00:00"
+        },
+        {
+          "description": "Grand Rapids, MI, Grand Rapids Museum, 20th Century American Painting (1-30 April 1967), cat. no. 7, illus. p. 7.",
+          "opening_date": "1967-04-01T00:00:00"
+        },
+        {
+          "description": "Toronto, Art Gallery of Ontario, Puvis de Chavannes and The Modern Tradition (24 October-30 November 1970), cat. no. 84, illus. p. 188.",
+          "opening_date": "1970-10-24T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "(Kraushaar Galleries, New York). (bought by CMA 1926)",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": null
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [
+      "209.1926",
+      "1653.1926"
+    ],
+    "did_you_know": "Three modes of transportation appear in this composition: a ship, horse, and donkey cart.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Prendergast developed a distinctive painting style featuring rounded patches of thickly applied color. Like many of his works, <em>On the Beach, No. 3</em> visually approximates a densely woven tapestry.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q107336327",
+        "https://www.wikidata.org/wiki/Q60502128"
+      ],
+      "internet_archive": []
+    },
+    "citations": [
+      {
+        "citation": "Whitney Museum of American Art. Maurice Prendergast Memorial Exhibition, February Twenty-First to March Twenty-Second, Nineteen-Thirty-Four. New York: Whitney Museum of American Art, 1934.",
+        "page_number": "cat. no. 63, listed p. 14.",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. Catalogue of the Twentieth Anniversary Exhibition of the Cleveland Museum of Art: The Official Art Exhibit of the Great Lakes Exposition : June Twenty-Sixth to October Fourth 1936. [Cleveland, Ohio]: [Cleveland Museum of Art], 1936.",
+        "page_number": "cat. no. 365",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>Catalogue of an Exhibition of American Painting from 1860 until Today at the Cleveland Museum of Art.</em> [Cleveland]: [Printed by the Artcraft Printing Co.], 1937.",
+        "page_number": "Mentioned: p. 36, no. 154",
+        "url": null
+      },
+      {
+        "citation": "Milliken, William M. \"Department of Paintings.\" <em>Annual Report</em>. 11. Cleveland, OH: Cleveland Museum of Art, 1922.",
+        "page_number": "Mentioned: pp. 33-35",
+        "url": null
+      },
+      {
+        "citation": "Milliken, William M. \"Two Recent American Paintings Acquired for the Hinman B. Hurlbut Collection.\" <em>The Bulletin of The Cleveland Museum of Art. </em>14:1 (January, 1927).",
+        "page_number": "Mentioned: pp. 9-11; Reproduced: p. 15",
+        "url": null
+      },
+      {
+        "citation": "\"The Story of American Painting is Retold in Cleveland Exhibition.\" <em>The Art Digest. </em>11:19 (1 August 1937). pp. 5-9.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "<em>National Cyclopedia of American Biography</em>. New York: 1943.",
+        "page_number": "Mentioned: pp. 398-399",
+        "url": null
+      },
+      {
+        "citation": "Rhys, Hadley Howell<em>. Maurice Prendergast: The Sources and Development of His Style.</em> Ph.D. dissertation,Harvard University, 1952.",
+        "page_number": "Mentioned: p. 162",
+        "url": null
+      },
+      {
+        "citation": "Simon, John. \"Maurice Prendergast.\" <em>The New York Times,</em> February 26, 1967.",
+        "page_number": "Reproduced",
+        "url": null
+      },
+      {
+        "citation": "Hamilton, George Heard. <em>19th and 20th Century Art: Painting, Sculpture, Architecture</em>. New York: H.N. Abrams, 1970.",
+        "page_number": "Mentioned: pp. 281, 283; Reproduced: p. 287",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. \"A Check List: American Paintings and Water Colors of the Eighteenth, Nineteenth, and Early Twentieth Centuries in The Cleveland Museum of Art.\" <em>The Bulletin of the Cleveland Museum of Art</em>. 60:1 (January, 1973). pp. 1-36.",
+        "page_number": "Mentioned: p. 32",
+        "url": null
+      },
+      {
+        "citation": "Argan, Giulio Carlo, and Rossana Bossaglia. <em>Die Kunst des 20. Jahrhunderts, 1880-1940</em>. Berlin: Propyläen-Verlag, 1977.",
+        "page_number": "Mentioned: pp. 115-116, 139; Reproduced: 38b",
+        "url": null
+      },
+      {
+        "citation": "\"Selection VII: American Paintings from the Museum's Collection, c.1800-1930.\" <em>Bulletin of Rhode Island School of Design. </em>63:5 (April, 1977).",
+        "page_number": "Reproduced: cat. 100",
+        "url": null
+      },
+      {
+        "citation": "Sims, Patterson. <em>Maurice B. Prendergast: A Concentration of Works from the Permanent Collection. </em>New York: Whitney Museum of American Art, 1979.",
+        "page_number": "Mentioned: pp. 3-9, 26, 30-31",
+        "url": null
+      },
+      {
+        "citation": "Clark, Carol, Nancy Mowll Mathews, and Gwendolyn Owens. <em>Maurice Brazil Prendergast, Charles Prendergast: A Catalogue Raisonné</em>. Williamstown, MA: Williams College Museum of Art, 1990.",
+        "page_number": "Mentioned: p. 308; Reproduced: cat. 430",
+        "url": null
+      },
+      {
+        "citation": "Adams, Henry. \"Maurice Prendergast.\" <em>International Dictionary of Art and Artists,</em> ed. James Vinson. Chicago: St. James Press, 1990.",
+        "page_number": "Reproduced: p. 751",
+        "url": null
+      },
+      {
+        "citation": "Chong, Alan. <em>European &amp; American Painting in the Cleveland Museum of Art: A Summary Catalogue</em>. Cleveland, OH: Cleveland Museum of Art, 1993.",
+        "page_number": "Reproduced: p. 186",
+        "url": null
+      },
+      {
+        "citation": "Wattenmaker, Richard J. <em>Maurice Prendergast</em>. New York: Harry N. Abrams in association with the National Museum of American Art, Smithsonian Institution, 1994. pp. 117-156",
+        "page_number": "Reproduced: p. 136, fig. 119",
+        "url": null
+      },
+      {
+        "citation": "Clark, Carol. \"Prendergast, Maurice (Brazil).\" <em>The</em> <em>Dictionary of Art, </em>ed. J. S. Turner<em>. </em>25.New York: Grove, 1996.",
+        "page_number": "Mentioned: pp. 552-554; Reproduced: p. 553",
+        "url": null
+      },
+      {
+        "citation": "Hughes, Robert. <em>American Visions: The Epic History of Art in America</em>. New York: Alfred A. Knopf, 1997.",
+        "page_number": "Mentioned: pp. 266-269; Reproduced: p. 269",
+        "url": null
+      },
+      {
+        "citation": "Lemoine, Serge. <em>From Puvis De Chavannes to Matisse and Picasso: Toward Modern Art.</em> Milano: Bompiani, 2002.",
+        "page_number": "Reproduced: p. 450, fig. 156",
+        "url": null
+      }
+    ],
+    "url": "https://clevelandart.org/art/1926.1653",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1926.1653/1926.1653_web.jpg",
+        "width": "900",
+        "height": "683",
+        "filesize": "507062",
+        "filename": "1926.1653_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1926.1653/1926.1653_print.jpg",
+        "width": "3400",
+        "height": "2581",
+        "filesize": "5625392",
+        "filename": "1926.1653_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1926.1653/1926.1653_full.tif",
+        "width": "12613",
+        "height": "9576",
+        "filesize": "362380236",
+        "filename": "1926.1653_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1926.1653/1926.1653_alt0_web.jpg",
+          "width": "900",
+          "height": "684",
+          "filesize": "509897"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1926.1653/1926.1653_alt0_print.jpg",
+          "width": "3400",
+          "height": "2583",
+          "filesize": "5306340"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1926.1653/1926.1653_alt0_full.tif",
+          "width": "12619",
+          "height": "9588",
+          "filesize": "363007528"
+        },
+        "date_created": "2023-08-14T14:07:05",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1926.1653/1926.1653_alt1_web.jpg",
+          "width": "900",
+          "height": "677",
+          "filesize": "188328"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1926.1653/1926.1653_alt1_print.jpg",
+          "width": "3400",
+          "height": "2559",
+          "filesize": "1565314"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1926.1653/1926.1653_alt1_full.tif",
+          "width": "12917",
+          "height": "9721",
+          "filesize": "376725572"
+        },
+        "date_created": "2023-08-14T14:17:50",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1926.1653/1926.1653_alt2_web.jpg",
+          "width": "900",
+          "height": "727",
+          "filesize": "434526"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1926.1653/1926.1653_alt2_print.jpg",
+          "width": "3400",
+          "height": "2748",
+          "filesize": "4646954"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1926.1653/1926.1653_alt2_full.tif",
+          "width": "11058",
+          "height": "8936",
+          "filesize": "296475816"
+        },
+        "date_created": "2023-08-14T10:13:29",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1926.1653/1926.1653_alt3_web.jpg",
+          "width": "1164",
+          "height": "893",
+          "filesize": "1072006"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1926.1653/1926.1653_alt3_print.jpg",
+          "width": "3400",
+          "height": "2608",
+          "filesize": "3340305"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1926.1653/1926.1653_alt3_full.tif",
+          "width": "5000",
+          "height": "3836",
+          "filesize": "57580984"
+        },
+        "annotation": ""
+      }
+    ],
+    "creditline": "Hinman B. Hurlbut Collection",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "The Cleveland Foundation Gallery",
+    "athena_id": 93234,
+    "creators": [
+      {
+        "id": 3246,
+        "description": "Maurice Prendergast (American, born Newfoundland [now Canada], 1858–1924)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1858",
+        "death_year": "1924",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1926-02-18T00:00:00",
+    "sortable_date": 1915,
+    "date_added_to_oa": null,
+    "date_text": "c. 1915–18",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-10-20 11:25:15.169000"
+  }
+}

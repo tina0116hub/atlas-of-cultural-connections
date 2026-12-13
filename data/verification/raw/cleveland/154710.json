@@ -1,0 +1,362 @@
+{
+  "data": {
+    "id": 154710,
+    "accession_number": "1989.3",
+    "share_license_status": "CC0",
+    "tombstone": "Bell (Lai Zhong) (逨鐘), c. 800–700 BCE. China, Shaanxi province, Meixian, Western Zhou dynasty (c. 1046–771 BCE). Bronze; overall: 70.3 x 37 x 26.6 cm (27 11/16 x 14 9/16 x 10 1/2 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1989.3",
+    "current_location": "241A Arts of Ancient China",
+    "title": "Bell (Lai Zhong)",
+    "title_in_original_language": "逨鐘",
+    "creation_date": "c. 800–700 BCE",
+    "creation_date_earliest": -810,
+    "creation_date_latest": -690,
+    "artists_tags": [],
+    "culture": [
+      "China, Shaanxi province, Meixian, Western Zhou dynasty (c. 1046–771 BCE)"
+    ],
+    "technique": "bronze",
+    "support_materials": [],
+    "department": "Chinese Art",
+    "collection": "China - Zhou Dynasty",
+    "type": "Metalwork",
+    "measurements": "Overall: 70.3 x 37 x 26.6 cm (27 11/16 x 14 9/16 x 10 1/2 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.703,
+        "height_inch": 27,
+        "height_inch_fraction": 0.6875,
+        "width": 0.37,
+        "width_inch": 14,
+        "width_inch_fraction": 0.5625,
+        "depth": 0.266,
+        "depth_inch": 10,
+        "depth_inch_fraction": 0.5
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "\tLai proclaimed: \"Great and illustrious was my august late father who made his heart clean following the disciplined virtue of his forefathers and dutifully served the past king. I, Lai, now succeed him in service and dare not fail. Respectfully, from dawn to dusk I will earnestly--even unto death--serve the Son of Heaven, taking as a model the obligation of my forefathers.\"\r\n\r\n\tI, Lai, was presented with many things.\r\n\r\n\tThen came the [king's] gracious command: \"Manage the fisheries and forests of the realm.\"\r\n\r\n\t\"I, Lai, dare to respond to the great, illustrious, sagely, and gracious favor of the Son of Heaven, extolling him and using this as cause to make for my august late father Gongshu a set of harmonized bells. Ding, dong, bing, bong, ding, dong, bing, bong. May they be used in acts of piety, reverently gladdening past luminaries. May the past luminaries who dwell on high help perpetuate this command, sending down upon me good fortune, tranquility, and purity. May I, Lai, live long in service to the Son of Heaven.\"\r\n\r\n\tMay sons' sons and grandsons' grandsons forever treasure these [bells].",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 311440,
+          "title": "Notable Acquisitions",
+          "description": "<i>Notable Acquisitions</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 7-September 15, 1991).",
+          "opening_date": "1991-06-07T04:00:00"
+        },
+        {
+          "id": 311620,
+          "title": "Asian Autumn: New Objects/New Insights: Cleveland's Recent Chinese Acquisitions",
+          "description": "<i>Asian Autumn: New Objects/New Insights: Cleveland's Recent Chinese Acquisitions</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 18-December 31, 1994).",
+          "opening_date": "1994-10-18T04:00:00"
+        }
+      ],
+      "legacy": []
+    },
+    "provenance": [
+      {
+        "description": "(Robert H. Ellsworth, Ltd., New York, NY, sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": [],
+        "date": "?-1989",
+        "sortorder": 1
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": "1989-",
+        "sortorder": 2
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "The technical sophistication of the unusual lens-shaped cavity allowed the bell to produce two different tones.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "In ancient China, music and ritual had political significance and were linked inseparably to the power of states. During the Zhou dynasty, bronze bells were made in sets of eight to sixty bells. This bell is the second largest from a set of eight. <br><br>This bell bears an inscription of 118 characters about its owner, Lai, and why it was cast. Lai's ancestors dutifully served the Western Zhou royal court, and he was granted a hereditary position by the \"Son of Heaven\" (the ruler). To express filial piety, Lai commissioned a set of bells as an offering to his father, Gongshu, in the hope that they would be forever treasured by future generations. This important inscription also provides an early example of Chinese calligraphy highlighting the purely abstract lines and construction of characters.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60759551"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1989.3-bell-lai-zhong"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Liu Huaijun. \"Meixian chutu yipi Xi Zhou jiaocang qingtong yueqi (A group of Western Zhou bronze musical instruments buried in a pit and excavated at Meixian).\" <em>Wen bo </em>文博, vol. 17, no. 2 (1987): 17-25.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art</em>. Cleveland, OH: The Cleveland Museum of Art, 1991.",
+        "page_number": "Reproduced: p. 7",
+        "url": "https://archive.org/details/CMAHandbook1991/page/n22"
+      },
+      {
+        "citation": "Turner, Evan H., et al. “Notable Acquisitions.” <em>The Bulletin of the Cleveland Museum of Art</em>, vol. 78, no. 3, 1991, pp. 63–147.",
+        "page_number": "Reproduced: p. 125",
+        "url": "https://www.jstor.org/stable/25161319"
+      },
+      {
+        "citation": "Wilson, J. Keith, and Anne E. Wardwell. \"New Objects/New Insights: Cleveland's Recent Chinese Acquisitions.\" <em>The Bulletin of the Cleveland Museum of Art </em>81, no. 8 (1994): 270-347.",
+        "page_number": "Reproduced: p. 288; Mentioned: p. 287-291, 346",
+        "url": "https://www.jstor.org/stable/25161465"
+      },
+      {
+        "citation": "Cunningham, Michael R., Stanislaw J. Czuma, Anne E. Wardwell, and J. Keith Wilson. <em>Masterworks of Asian Art</em>. Cleveland: Cleveland Museum of Art, 1998.",
+        "page_number": "Reproduced: pp. 26-27",
+        "url": null
+      },
+      {
+        "citation": "Liu Huaijun. \"Shaanxi Meixian chutu jiaocang qingtong qi bitan (Discussion on the bronzes buried in a pit at Meixian, Shaanxi province). <em>Wen wu </em>文物, no. 6 (2003): 49-50.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and reproduced: P. 93",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1989.3",
+    "images": {
+      "annotation": "2011 Photography, Remastered 2026",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_web.jpg",
+        "width": "687",
+        "height": "900",
+        "filesize": "169200",
+        "filename": "1989.3_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_print.jpg",
+        "width": "2597",
+        "height": "3400",
+        "filesize": "1562532",
+        "filename": "1989.3_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_full.tif",
+        "width": "4992",
+        "height": "6536",
+        "filesize": "97941752",
+        "filename": "1989.3_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt0_web.jpg",
+          "width": "668",
+          "height": "893",
+          "filesize": "148508"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt0_print.jpg",
+          "width": "2545",
+          "height": "3400",
+          "filesize": "1913189"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt0_full.tif",
+          "width": "4992",
+          "height": "6668",
+          "filesize": "99887012"
+        },
+        "date_created": "2011-12-20T13:47:36",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt1_web.jpg",
+          "width": "1193",
+          "height": "893",
+          "filesize": "143699"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt1_print.jpg",
+          "width": "3400",
+          "height": "2545",
+          "filesize": "966217"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt1_full.tif",
+          "width": "6668",
+          "height": "4992",
+          "filesize": "99883076"
+        },
+        "date_created": "2011-12-20T14:42:47",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt2_web.jpg",
+          "width": "690",
+          "height": "893",
+          "filesize": "62356"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt2_print.jpg",
+          "width": "2627",
+          "height": "3400",
+          "filesize": "859675"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt2_full.tif",
+          "width": "4579",
+          "height": "5926",
+          "filesize": "81441112"
+        },
+        "date_created": "2011-12-20T15:28:29",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt3_web.jpg",
+          "width": "695",
+          "height": "893",
+          "filesize": "217367"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt3_print.jpg",
+          "width": "2646",
+          "height": "3400",
+          "filesize": "2559907"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt3_full.tif",
+          "width": "3309",
+          "height": "4251",
+          "filesize": "42222984"
+        },
+        "date_created": "2011-12-20T17:44:51",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt4_web.jpg",
+          "width": "684",
+          "height": "893",
+          "filesize": "208990"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt4_print.jpg",
+          "width": "2603",
+          "height": "3400",
+          "filesize": "2741806"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt4_full.tif",
+          "width": "3314",
+          "height": "4328",
+          "filesize": "43053312"
+        },
+        "date_created": "2011-12-20T17:47:28",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt5_web.jpg",
+          "width": "690",
+          "height": "893",
+          "filesize": "173338"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt5_print.jpg",
+          "width": "2627",
+          "height": "3400",
+          "filesize": "2078402"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt5_full.tif",
+          "width": "3573",
+          "height": "4624",
+          "filesize": "49588156"
+        },
+        "date_created": "2011-12-20T18:07:37",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt6_web.jpg",
+          "width": "668",
+          "height": "893",
+          "filesize": "59341"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt6_print.jpg",
+          "width": "2545",
+          "height": "3400",
+          "filesize": "784269"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt6_full.tif",
+          "width": "4992",
+          "height": "6668",
+          "filesize": "99921380"
+        },
+        "date_created": "2011-12-19T16:05:31",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt7_web.jpg",
+          "width": "686",
+          "height": "893",
+          "filesize": "382365"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt7_print.jpg",
+          "width": "1180",
+          "height": "1536",
+          "filesize": "1236555"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1989.3/1989.3_alt7_full.tif",
+          "width": "1180",
+          "height": "1536",
+          "filesize": "5439668"
+        },
+        "annotation": ""
+      }
+    ],
+    "creditline": "Leonard C. Hanna Jr. Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 154710,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1989-02-24T00:00:00",
+    "sortable_date": -810,
+    "date_added_to_oa": null,
+    "date_text": "c. 800–700 BCE",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Master Lai's Bell"
+    ],
+    "is_highlight": true,
+    "updated_at": "2026-11-05 13:17:25.515000"
+  }
+}

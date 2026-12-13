@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 16160,
+    "title": "Tile with Floral Design",
+    "main_reference_number": "1925.529",
+    "date_start": 1500,
+    "date_end": 1700,
+    "date_display": "Ottoman dynasty (1299–1923), 16th/17th century",
+    "artist_display": "Syria",
+    "place_of_origin": "Damascus",
+    "description": "<p>This tile belongs to group of ceramics sometimes referred to as Damascus or Syrian ware that are closely related to Iznik ceramics. These wares were produced in Damascus in the mid-16th century when the Ottoman sultan, Suleyman the Magnificent, sent Iznik potters to repair and restore tilework at the Dome of the Rock in Jerusalem. After refurbishing the tilework, these artisans settled in Damascus, where they continued to produce tiles and vessels. While similar in style to the tiles produced in Iznik, tiles made in Syria in the Ottoman period employ a different color palette to depict vegetal and geometric forms. Syrian ceramics did not use the crisp white ground and only rarely used the vibrant tomato red typical of Iznik ceramics. Instead, Syrian tilework tended toward a more muted color palette of natural greens and blues.</p>\n",
+    "medium_display": "Fritware with polychrome painting under transparent glaze",
+    "credit_line": "Logan-Patten-Ryerson Collection",
+    "is_public_domain": true,
+    "department_title": "Arts of Asia",
+    "classification_title": "earthenware",
+    "image_id": "3e72c2e7-c515-43f0-c60d-839bda8f142a"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

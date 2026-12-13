@@ -1,0 +1,276 @@
+{
+  "data": {
+    "id": 129216,
+    "accession_number": "1952.109",
+    "share_license_status": "CC0",
+    "tombstone": "Front Cover for a Gospel Book of French Cardinal Jean La Balou (1421–1491), c. 1467–68. Italy, Florence. Nielloed silver plaques within gilt-silver borders; overall: 41.6 x 29.6 x 1.6 cm (16 3/8 x 11 5/8 x 5/8 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1952.109",
+    "current_location": "117A Italian Renaissance",
+    "title": "Front Cover for a Gospel Book of French Cardinal Jean La Balou (1421–1491)",
+    "creation_date": "c. 1467–68",
+    "creation_date_earliest": 1462,
+    "creation_date_latest": 1473,
+    "artists_tags": [],
+    "culture": [
+      "Italy, Florence"
+    ],
+    "technique": "nielloed silver plaques within gilt-silver borders",
+    "support_materials": [],
+    "department": "Medieval Art",
+    "collection": "MED - Renaissance",
+    "type": "Metalwork",
+    "measurements": "Overall: 41.6 x 29.6 x 1.6 cm (16 3/8 x 11 5/8 x 5/8 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.416,
+        "height_inch": 16,
+        "height_inch_fraction": 0.375,
+        "width": 0.296,
+        "width_inch": 11,
+        "width_inch_fraction": 0.625,
+        "depth": 0.016,
+        "depth_inch": 0,
+        "depth_inch_fraction": 0.625
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 301170,
+          "title": "Prints 1400-1800",
+          "description": "<i>Prints 1400-1800</i>. The Cleveland Museum of Art, Cleveland, OH (December 18, 1956-January 20, 1957); The Art Institute of Chicago, Chicago, IL (February 1-March 3, 1957); Minneapolis Institute of Art, Minneapolis, MN (November 1-December 1, 1957).",
+          "opening_date": "1956-12-18T05:00:00"
+        },
+        {
+          "id": 301412,
+          "title": "Florence and the Arts: Five Centuries of Patronage",
+          "description": "<i>Florence and the Arts: Five Centuries of Patronage</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 13-September 19, 1971).",
+          "opening_date": "1971-07-13T04:00:00"
+        },
+        {
+          "id": 304558,
+          "title": "When Angels Bent Near the Earth to Touch Their Harps of Gold: The Christmas Story",
+          "description": "<i>When Angels Bent Near the Earth to Touch Their Harps of Gold: The Christmas Story</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 1, 1981-January 17, 1982).",
+          "opening_date": "1981-12-01T05:00:00"
+        },
+        {
+          "id": 309581,
+          "title": "Master Goldsmiths of the Renaissance: Their Models and Designs",
+          "description": "<i>Master Goldsmiths of the Renaissance: Their Models and Designs</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 2, 1982-March 20, 1983).",
+          "opening_date": "1982-11-02T05:00:00"
+        },
+        {
+          "id": 310235,
+          "title": "Lutes, Lovers, and Lyres: Musical Imagery in the Collection",
+          "description": "<i>Lutes, Lovers, and Lyres: Musical Imagery in the Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 14-June 11, 1989).",
+          "opening_date": "1989-02-14T05:00:00"
+        },
+        {
+          "id": 311637,
+          "title": "All That Glitters: Great Silver Vessels in Cleveland's Collection",
+          "description": "<i>All That Glitters: Great Silver Vessels in Cleveland's Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 23, 1994-January 8, 1995).",
+          "opening_date": "1994-11-23T05:00:00"
+        },
+        {
+          "id": 189675,
+          "title": "Vatican Treasures: Early Christian, Renaissance, and Baroque Art from the Papal Collections",
+          "description": "<i>Vatican Treasures: Early Christian, Renaissance, and Baroque Art from the Papal Collections</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 8-April 12, 1998).",
+          "opening_date": "1998-02-08T00:00:00"
+        },
+        {
+          "id": 185724,
+          "title": "Battle of the Nudes: Pollaiuolo's Renaissance Masterpiece",
+          "description": "<i>Battle of the Nudes: Pollaiuolo's Renaissance Masterpiece</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 25-October 27, 2002).",
+          "opening_date": "2002-08-25T00:00:00"
+        },
+        {
+          "id": 699500,
+          "title": "The Renaissance Engraver at Work",
+          "description": "<i>The Renaissance Engraver at Work</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 5-November 1, 2026).",
+          "opening_date": "2026-07-05T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "Cleveland, Ohio:  The Cleveland Museum of Art; February 8 - April 12, 1998.  \"Vatican Treasures:  Early Christian, Reniassance, and Baroque Art from the Papal Collections,\" exh. cat. no. 33, pp. 111.",
+          "opening_date": "1998-02-08T00:00:00"
+        },
+        {
+          "description": "Florence and the Arts: Five Centuries of Patronage (1971), no.44",
+          "opening_date": "1971-01-01T00:00:00"
+        },
+        {
+          "description": "Cleveland, Ohio:  The Cleveland Museum of Art; August 25-October 27, 2002.  \"Battle of the Nudes:  Pollaiuolo's Rennaissance Masterpiece\". exh. cat. number 22, p. 23.",
+          "opening_date": "2002-08-25T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Jean La Balue.  Pope Paul II.  The Vatican.  Manfrin, Venice.  Barker, England (1862).  Baron Anselm de Rothschild (1864).  Baron Nathaniel de Rothschild, Vienna.  Baron Alphonse de Rothschild.  (Rosenberg & Stiebel, Inc., New York).",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": null
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": null,
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Scenes from Christ’s infancy decorate this cover that once adorned the front of a gospel book. It is made up of a series of silver plaques held together by gilt-silver borders. The plaques are engraved, and the resulting fine lines or depressions have been filled with a silver sulfide alloy, lustrous black in color, in a technique called niello. It is one of the finest examples of this decorative technique for which Florence was renowned in the 15th century. This cover and its manuscript once belonged to the French cardinal, Jean La Balou, who was jailed in 1469. He presented his gospel book to Pope Paul II as a gift, perhaps in the hope of receiving his freedom. The gospel book, of which its two covers have survived (the back cover is in the Minneapolis Institute of Arts), remained in the papal apartments until the end of the 18th century, perhaps leaving when Napoleon’s troops held the Vatican.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60746272"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1952.109-front-cover-for-a-go"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Milliken, William M. “A Niello Book Cover of the Fifteenth Century.” <em>The Bulletin of the Cleveland Museum of Art</em> 39, no. 6 (June 1952): 119–121.",
+        "page_number": "Mentioned: p. 119-121",
+        "url": "http://www.jstor.org/stable/25141799"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+        "page_number": "Mentioned and Reproduced: cat. no. 230",
+        "url": "https://archive.org/details/CMAHandbook1958/page/n50"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 80",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n104"
+      },
+      {
+        "citation": "Degenhart, Bernhard, Annegrit Schmitt, Hans-Joachim Eberhardt, Susanne Wagini, and Lorenza Melli. Corpus der italienischen Zeichnungen, 1300-1450. Berlin : Mann, 1968-1990. München : Biering &amp; Brinkmann, 2004-2010. Petersberg : Michael Imhof Verlag, 1968.",
+        "page_number": "Mentioned and reproduced: p. 139, fig. 3",
+        "url": ""
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 80",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n104"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 91",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n111"
+      },
+      {
+        "citation": "Winter, Patrick M. de. “Recent Accessions of Italian Renaissance Decorative Arts, Part I: Incorporating Notes on the Sculptor Severo Da Ravenna.” <em>The Bulletin of the Cleveland Museum of Art</em> 73, no. 3 (March 1986): 74–138.",
+        "page_number": "Mentioned and reproduced: p. 80, fig. 15",
+        "url": "http://www.jstor.org/stable/25159934"
+      },
+      {
+        "citation": "Melli, Lorenza. <em>Corpus der Italienischen Zeichnungen, 1300-1450. </em>Petersberg : Michael Imhof Verlag, 2023.",
+        "page_number": "Mentioned and Reproduced: p. 139, fig. 3",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1952.109",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1952.109/1952.109_web.jpg",
+        "width": "666",
+        "height": "893",
+        "filesize": "561504",
+        "filename": "1952.109_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1952.109/1952.109_print.jpg",
+        "width": "2535",
+        "height": "3400",
+        "filesize": "7654916",
+        "filename": "1952.109_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1952.109/1952.109_full.tif",
+        "width": "4441",
+        "height": "5957",
+        "filesize": "79399948",
+        "filename": "1952.109_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.109/1952.109_alt0_web.jpg",
+          "width": "659",
+          "height": "893",
+          "filesize": "447610"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.109/1952.109_alt0_print.jpg",
+          "width": "2509",
+          "height": "3400",
+          "filesize": "7987238"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.109/1952.109_alt0_full.tif",
+          "width": "4308",
+          "height": "5839",
+          "filesize": "75493144"
+        },
+        "date_created": "2009-01-09T20:10:05",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.109/1952.109_alt1_web.jpg",
+          "width": "654",
+          "height": "893",
+          "filesize": "552332"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.109/1952.109_alt1_print.jpg",
+          "width": "1499",
+          "height": "2048",
+          "filesize": "3010116"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.109/1952.109_alt1_full.tif",
+          "width": "1499",
+          "height": "2048",
+          "filesize": "9213316"
+        },
+        "annotation": ""
+      }
+    ],
+    "creditline": "Purchase from the J. H. Wade Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 129216,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1952-03-27T00:00:00",
+    "sortable_date": 1462,
+    "date_added_to_oa": null,
+    "date_text": "c. 1467–68",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Front Cover for a Gospel Book with Scenes from the Infancy of Christ and Bearing the Arms of Cardinal Jean La Balue (1421-1491)",
+      "Front Cover for a Gospel Book of Cardinal Jean Balue"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-11-05 15:15:59.629000"
+  }
+}

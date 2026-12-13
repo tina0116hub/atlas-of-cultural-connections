@@ -1,0 +1,379 @@
+{
+  "data": {
+    "id": 155499,
+    "accession_number": "1990.22",
+    "share_license_status": "CC0",
+    "tombstone": "Memorial head (nsodie), late 1600s–early 1700s. Ghana, Akan-style sculpture, unknown female ceramicist. Terracotta; overall: 19.1 x 13.6 x 15.5 cm (7 1/2 x 5 3/8 x 6 1/8 in.). The Cleveland Museum of Art, Edwin R. and Harriet Pelton Perkins Memorial Fund, 1990.22",
+    "current_location": "108A African",
+    "title": "Memorial head (nsodie)",
+    "creation_date": "late 1600s–early 1700s",
+    "creation_date_earliest": 1675,
+    "creation_date_latest": 1725,
+    "artists_tags": [],
+    "culture": [
+      "Ghana, Akan-style sculpture, unknown female ceramicist"
+    ],
+    "technique": "Terracotta",
+    "support_materials": [],
+    "department": "African Art",
+    "collection": "African Art",
+    "type": "Sculpture",
+    "measurements": "Overall: 19.1 x 13.6 x 15.5 cm (7 1/2 x 5 3/8 x 6 1/8 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.191,
+        "height_inch": 7,
+        "height_inch_fraction": 0.5,
+        "width": 0.136,
+        "width_inch": 5,
+        "width_inch_fraction": 0.375,
+        "depth": 0.155,
+        "depth_inch": 6,
+        "depth_inch_fraction": 0.125
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 663599,
+          "title": "From the Earth through Her Hands: African Ceramics",
+          "description": "<i>From the Earth through Her Hands: African Ceramics</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 21, 2024-September 21, 2025).",
+          "opening_date": "2024-09-21T04:00:00"
+        }
+      ],
+      "legacy": []
+    },
+    "provenance": [
+      {
+        "description": "(Arts Primitifs, Paris, France, sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": [],
+        "date": "by at least 1990",
+        "sortorder": null
+      },
+      {
+        "description": "Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": "1990–",
+        "sortorder": 2
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "The woman who sculpted this head did so without making a sketch, working from her memory of the subject.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "This is an idealized portrait of an Akan royal. The Akan states formed in West Africa around the 1400s. Akan royal family members commissioned terracotta portraits like this from female artists during someone’s life. Following their death and burial, the family placed these sculptures in a sacred grove. The woman who sculpted this head over 300 years ago worked from memory, without sketches. The resulting sculpture combined idealized physical qualities of elite figures with individual details. The hairstyle and skin color of this portrait reflect its subject’s individuality. In contrast, his calm expression reflects the desired “cool composure” of elites.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60740206"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1990.22-memorial-head-nsodie"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Turner, Evan H. “Acquisitions: 1990.” <em>The Bulletin of the Cleveland Museum of Art </em>78, no. 2 (February 1991): 44, no. 62, repr. p. 36.",
+        "page_number": "",
+        "url": "https://www.jstor.org/stable/i25161312"
+      },
+      {
+        "citation": "Young-Sánchez, Margaret. \"The Cleveland Museum of Art.\" <em>African Arts</em> 30, no. 1 (1997): 66-71, p .68.",
+        "page_number": "",
+        "url": ""
+      },
+      {
+        "citation": "Petridis, Constantijn. <em>South of the Sahara: Selected works of African Art</em>. Cleveland: Cleveland Museum of Art, 2003. Reproduced: cat. 20, p. 70 – 71.",
+        "page_number": "Reproduced: cat. 20, p. 70 - 71",
+        "url": ""
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and reproduced: P. 30-31",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1990.22",
+    "images": {
+      "annotation": "2024 Photography, Remastered 2026",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_web.jpg",
+        "width": "822",
+        "height": "900",
+        "filesize": "185832",
+        "filename": "1990.22_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_print.jpg",
+        "width": "3106",
+        "height": "3400",
+        "filesize": "2521185",
+        "filename": "1990.22_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_full.tif",
+        "width": "10153",
+        "height": "11113",
+        "filesize": "338519992",
+        "filename": "1990.22_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt0_web.jpg",
+          "width": "820",
+          "height": "900",
+          "filesize": "245181"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt0_print.jpg",
+          "width": "3098",
+          "height": "3400",
+          "filesize": "2556395"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt0_full.tif",
+          "width": "10153",
+          "height": "11143",
+          "filesize": "339433604"
+        },
+        "date_created": "2024-02-06T16:28:00",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt1_web.jpg",
+          "width": "818",
+          "height": "900",
+          "filesize": "244985"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt1_print.jpg",
+          "width": "3092",
+          "height": "3400",
+          "filesize": "2575428"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt1_full.tif",
+          "width": "10153",
+          "height": "11164",
+          "filesize": "340073280"
+        },
+        "date_created": "2024-02-06T16:49:18",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt2_web.jpg",
+          "width": "815",
+          "height": "900",
+          "filesize": "246726"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt2_print.jpg",
+          "width": "3078",
+          "height": "3400",
+          "filesize": "2592591"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt2_full.tif",
+          "width": "10153",
+          "height": "11214",
+          "filesize": "341596260"
+        },
+        "date_created": "2024-02-06T17:55:18",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt3_web.jpg",
+          "width": "819",
+          "height": "900",
+          "filesize": "247744"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt3_print.jpg",
+          "width": "3093",
+          "height": "3400",
+          "filesize": "2609461"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt3_full.tif",
+          "width": "10153",
+          "height": "11160",
+          "filesize": "339951528"
+        },
+        "date_created": "2024-02-06T17:58:37",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt4_web.jpg",
+          "width": "816",
+          "height": "900",
+          "filesize": "247780"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt4_print.jpg",
+          "width": "3082",
+          "height": "3400",
+          "filesize": "2608274"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt4_full.tif",
+          "width": "10153",
+          "height": "11200",
+          "filesize": "341170028"
+        },
+        "date_created": "2024-02-06T18:01:33",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt5_web.jpg",
+          "width": "816",
+          "height": "900",
+          "filesize": "244932"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt5_print.jpg",
+          "width": "3084",
+          "height": "3400",
+          "filesize": "2568448"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt5_full.tif",
+          "width": "10153",
+          "height": "11192",
+          "filesize": "340926068"
+        },
+        "date_created": "2024-02-06T18:04:55",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt6_web.jpg",
+          "width": "900",
+          "height": "824",
+          "filesize": "277041"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt6_print.jpg",
+          "width": "3400",
+          "height": "3112",
+          "filesize": "3018182"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt6_full.tif",
+          "width": "9335",
+          "height": "8543",
+          "filesize": "239276588"
+        },
+        "date_created": "2024-02-06T22:07:47",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt7_web.jpg",
+          "width": "900",
+          "height": "825",
+          "filesize": "279576"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt7_print.jpg",
+          "width": "3400",
+          "height": "3117",
+          "filesize": "2976450"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt7_full.tif",
+          "width": "9335",
+          "height": "8559",
+          "filesize": "239724844"
+        },
+        "date_created": "2024-02-06T22:12:19",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt8_web.jpg",
+          "width": "670",
+          "height": "893",
+          "filesize": "351671"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt8_print.jpg",
+          "width": "2550",
+          "height": "3400",
+          "filesize": "5210300"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt8_full.tif",
+          "width": "4096",
+          "height": "5461",
+          "filesize": "67137492"
+        },
+        "date_created": "2009-10-26T18:11:12",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt9_web.jpg",
+          "width": "707",
+          "height": "893",
+          "filesize": "383382"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt9_print.jpg",
+          "width": "2693",
+          "height": "3400",
+          "filesize": "5604650"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_alt9_full.tif",
+          "width": "4096",
+          "height": "5172",
+          "filesize": "63586512"
+        },
+        "date_created": "2009-10-26T18:15:09",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Edwin R. and Harriet Pelton Perkins Memorial Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 155499,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1990-09-06T00:00:00",
+    "sortable_date": 1675,
+    "date_added_to_oa": null,
+    "date_text": "late 1600s–early 1700s",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Head (Mma)",
+      "Memorial Figure (mma)"
+    ],
+    "is_highlight": true,
+    "updated_at": "2026-11-05 13:17:25.549000"
+  }
+}

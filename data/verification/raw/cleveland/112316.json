@@ -1,0 +1,671 @@
+{
+  "data": {
+    "id": 112316,
+    "accession_number": "1930.739",
+    "share_license_status": "CC0",
+    "tombstone": "Arm Reliquary of the Apostles, c. 1190. Germany, Lower Saxony, Hildesheim, Romanesque period, late 12th century. Gilt silver, champlevé enamel, oak; overall: 51 x 14 x 9.2 cm (20 1/16 x 5 1/2 x 3 5/8 in.). The Cleveland Museum of Art, Gift of the John Huntington Art and Polytechnic Trust, 1930.739",
+    "current_location": "106C Medieval Treasury",
+    "title": "Arm Reliquary of the Apostles",
+    "creation_date": "c. 1190",
+    "creation_date_earliest": 1180,
+    "creation_date_latest": 1200,
+    "artists_tags": [],
+    "culture": [
+      "Germany, Lower Saxony, Hildesheim, Romanesque period, late 12th century"
+    ],
+    "technique": "gilt silver, champlevé enamel, oak",
+    "support_materials": [],
+    "department": "Medieval Art",
+    "collection": "MED - Romanesque",
+    "type": "Metalwork",
+    "measurements": "Overall: 51 x 14 x 9.2 cm (20 1/16 x 5 1/2 x 3 5/8 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.51,
+        "height_inch": 20,
+        "height_inch_fraction": 0.0625,
+        "width": 0.14,
+        "width_inch": 5,
+        "width_inch_fraction": 0.5,
+        "depth": 0.092,
+        "depth_inch": 3,
+        "depth_inch_fraction": 0.625
+      },
+      "No Extent Specified": {
+        "height": 0.508,
+        "height_inch": 20,
+        "height_inch_fraction": 0.0,
+        "width": 0.127,
+        "width_inch": 5,
+        "width_inch_fraction": 0.0,
+        "depth": 0.095,
+        "depth_inch": 3,
+        "depth_inch_fraction": 0.75
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 312517,
+          "title": "The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition",
+          "description": "<i>The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 26-October 4, 1936).",
+          "opening_date": "1936-06-26T04:00:00"
+        },
+        {
+          "id": 302145,
+          "title": "Traditions and Revisions: Themes from the History of Sculpture",
+          "description": "<i>Traditions and Revisions: Themes from the History of Sculpture</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 24-November 16, 1975).",
+          "opening_date": "1975-09-24T04:00:00"
+        },
+        {
+          "id": 444322,
+          "title": "Die Zeit der Staufer: Geschichte, Kunst, Kultur (The Staufer Period: History, Art, Culture)",
+          "description": "<i>Die Zeit der Staufer: Geschichte, Kunst, Kultur (The Staufer Period: History, Art, Culture)</i>. Landesmuseum Württemberg Stuttgart, 70173 Stuttgart, Germany (organizer) (March 26-June 5, 1977).",
+          "opening_date": "1977-03-26T05:00:00"
+        },
+        {
+          "id": 311637,
+          "title": "All That Glitters: Great Silver Vessels in Cleveland's Collection",
+          "description": "<i>All That Glitters: Great Silver Vessels in Cleveland's Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 23, 1994-January 8, 1995).",
+          "opening_date": "1994-11-23T05:00:00"
+        },
+        {
+          "id": 423337,
+          "title": "Heinrich der Löwe und seine Zeit (Henry the Lion and his time)",
+          "description": "<i>Heinrich der Löwe und seine Zeit (Henry the Lion and his time)</i>. Herzog Anton Ulrich-Museum (organizer) (August 6-November 12, 1995).",
+          "opening_date": "1995-08-06T04:00:00"
+        },
+        {
+          "id": 180667,
+          "title": "Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art",
+          "description": "<i>Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art</i>. National Museum of Bavaria, Munich, Germany (May 10-September 16, 2007); J. Paul Getty Museum, Los Angeles, CA (October 30, 2007-January 20, 2008); Frist Art Museum, Nashville, TN (February 13-June 7, 2009).",
+          "opening_date": "2007-05-10T00:00:00"
+        },
+        {
+          "id": 196195,
+          "title": "Treasures of Heaven: Saints, Relics, and Devotion in Medieval Europe",
+          "description": "<i>Treasures of Heaven: Saints, Relics, and Devotion in Medieval Europe</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 17, 2010-January 17, 2011); The Walters Art Museum, Baltimore, MD (February 13-May 15, 2011); The British Museum, London, United Kingdom of Great Britain and Northern Ireland (June 23-October 9, 2011).",
+          "opening_date": "2010-10-17T00:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "Guelph Museum, Hanover, Germany (1861-66).",
+          "opening_date": null
+        },
+        {
+          "description": "Österreichisches Museum für Kunst und Industrie, Vienna, Austria (1869).",
+          "opening_date": null
+        },
+        {
+          "description": "Städelsche Kunstinstitut, Frankfurt-am-Main, Germany (1930).",
+          "opening_date": "1930-01-01T00:00:00"
+        },
+        {
+          "description": "Goldschmidt Gallery, New York, NY (1931).",
+          "opening_date": "1931-01-01T00:00:00"
+        },
+        {
+          "description": "<em>Zeit der Staufer I, </em>Würtemburgisches Landesmuseum, Stuttgart, (March-August 1977).",
+          "opening_date": "1977-03-01T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Monastery of St. Cyriakus, Brunswick",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 1
+      },
+      {
+        "description": "Treasury, Cathedral of St. Blaise, Brunswick",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 2
+      },
+      {
+        "description": "House of Brunswick-Lüneburg (part of Guelph Treasure)",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 3
+      },
+      {
+        "description": "(Goldschmidt Galleries, New York, NY, sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": [],
+        "date": "?-1930",
+        "sortorder": 4
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": "1930-",
+        "sortorder": 5
+      }
+    ],
+    "find_spot": null,
+    "related_works": [
+      {
+        "id": 112021,
+        "description": "Medallion with the Bust of Christ (\"The Cumberland Medallion\"), from the Guelph Treasure, late 700s. Germany, Weserraum, Migration period, late 8th century. Cloisonné enamel and gold on copper; diameter: 5.1 x 0.2 cm (2 x 1/16 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund 1930.504",
+        "relationship": null
+      },
+      {
+        "id": 112022,
+        "description": "Monstrance with the \"Paten of Saint Bernward\", c. 1180–1190. Saint Oswald Reliquary Workshop (German). Silver, gilded silver, niello, rock crystal; overall: 34.5 x 15.9 x 14 cm (13 9/16 x 6 1/4 x 5 1/2 in.); part 1: 13.5 cm (5 5/16 in.); part 2: 34.3 cm (13 1/2 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund with additional gift from Mrs. R. Henry Norweb, 1930.505",
+        "relationship": null
+      },
+      {
+        "id": 112318,
+        "description": "The So-called Horn of Saint Blaise, 1100–1200. South Italy or Sicily, 12th century. Ivory; overall: 12 cm (4 3/4 in.). The Cleveland Museum of Art, Gift of the John Huntington Art and Polytechnic Trust 1930.740",
+        "relationship": null
+      },
+      {
+        "id": 112319,
+        "description": "Book-Shaped Reliquary, c. 1000. Circle of The Master of the Registrum Gregorii (German, active c. 972–1000). Ivory, silver: gilded, pearls, rubies, emeralds, crystals, onyx, carnelian, oak; overall: 31.6 x 24.4 x 7.5 cm (12 7/16 x 9 5/8 x 2 15/16 in.); part 1: 17.8 x 14 cm (7 x 5 1/2 in.). The Cleveland Museum of Art, Gift of the John Huntington Art and Polytechnic Trust 1930.741",
+        "relationship": null
+      },
+      {
+        "id": 112958,
+        "description": "Ceremonial Cross of Countess Gertrude, 1038 or shortly after. Germany, Lower Saxony?, 11th century. Gold: worked in repoussé; cloisonné enamel, intaglio gems, pearls, wood core; overall: 24.2 x 21.6 cm (9 1/2 x 8 1/2 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund with the addition of a gift from Mrs. Edward B. Greene 1931.55",
+        "relationship": null
+      },
+      {
+        "id": 112971,
+        "description": "Monstrance with a Relic of Saint Sebastian, 1484. Germany, Lower Saxony, Brunswick, Gothic period, 15th century. Gilded silver, rock crystal, bone, parchment; overall: 47 cm (18 1/2 in.). The Cleveland Museum of Art, Gift of Julius F. Goldschmidt, Z. M. Hackenbroch, and J. Rosenbaum in memory of the Exhibition of the Guelph Treasure held in the Cleveland Museum of Art from 10 January to 1 February 1931, 1931.65",
+        "relationship": null
+      },
+      {
+        "id": 112875,
+        "description": "Ceremonial Cross of Count Liudolf, shortly after 1038. Germany, Lower Saxony?, Romanesque period, 11th century. Gold: worked in repoussé; cloisonné enamel; intaglio gems; pearls; wood core; overall: 24.2 x 21.6 cm (9 1/2 x 8 1/2 in.). The Cleveland Museum of Art, Gift of the John Huntington Art and Polytechnic Trust 1931.461",
+        "relationship": null
+      },
+      {
+        "id": 112876,
+        "description": "Portable Altar of Countess Gertrude, c. 1045. Germany, Lower Saxony?, Romanesque period, 11th century. Gold, cloisonné enamel, porphyry, gems, pearls, niello, wood core; overall: 10.5 x 27.5 x 21 cm (4 1/8 x 10 13/16 x 8 1/4 in.). The Cleveland Museum of Art, Gift of the John Huntington Art and Polytechnic Trust 1931.462",
+        "relationship": null
+      }
+    ],
+    "former_accession_numbers": [],
+    "did_you_know": "Reliquaries were prized not for the opulence that you see, but for the items that they held. They enshrined items associated with saints, like a piece of clothing they wore or a small portion of their remains. In this case, an arm bone is encased within.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Taking the form of a clothed lower arm with an outstretched hand, this reliquary from the Guelph Treasure appropriately enshrines a piece of an unidentified saint’s arm bone. Arm reliquaries like this one served as liturgical props; during religious services and processions, the clergy used them to bless and touch the faithful, thus making the presence of the saint more palpable and immediate. The apostle busts that decorate this arm reliquary seem to indicate that the relic it contains is that of an apostle. Duke Henry the Lion, a major patron of the church of Saint Blaise, is known to have received such relics from the Byzantine emperor Manuel I (1143-1180) upon his return from a pilgrimage to Jerusalem.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60762779"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1930.739-arm-reliquary-of-the"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Neumann, Wilhelm Anton, and Wenzel August Neumann. <em>Der Reliquienschatz des Hauses Braundschweig-Lüneburg.</em> Wien: Alfred Hölder, 1891.",
+        "page_number": "no. 47",
+        "url": null
+      },
+      {
+        "citation": "Städtische Galerie im Städelschen Kunstinstitut Frankfurt am Main. <em>Stadel-Jahrbuch.</em> Munchen: Prestel Verlag, 1921.",
+        "page_number": "pp. 326, 329-331, 333-4, 338, 381",
+        "url": null
+      },
+      {
+        "citation": "Bossert, Helmuth Theodor. <em>Geschichte des Kunstgewerbes aller Zeiten und Völker, in Verbindung mit zahlreichen Fachgelehrten herausgegeben von Dr. H. Th. Bossert.</em> Berlin: E. Wasmuth, a.g, 1928.",
+        "page_number": "p. 289",
+        "url": null
+      },
+      {
+        "citation": "Guelph Treasure, Catalogue of the Exhibition. [NEW YORK, NEW YORK]: [GOLDSCHMIDT, LUCIEN, GALLERY], 1930.",
+        "page_number": "Cat. no. 30, pls 65-6",
+        "url": null
+      },
+      {
+        "citation": "Falke, Otto von, Robert Schmidt, and Georg Swarzenski. Der Welfenschatz. <em>Der Reliquienschatz des Braunschweiger Domes aus dem Besitze des herzoglichen Hauses Braunschweig-Lüneburg</em>. Frankfurt am Main: Frankfurter Verlagsanstalt a. g, 1930.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Eckhardt, Ferdinand. 1930. “Exhibition of the Guelph Treasure in Frankfort and Berlin.” <em>Apollo: The International Magazine for Collectors</em> 12 (October): 305–6.",
+        "page_number": "p. 306",
+        "url": "http://search.ebscohost.com/login.aspx?direct=true&db=asu&AN=513257711&site=ehost-live"
+      },
+      {
+        "citation": "Falke, Otto von \"Hildesheimer Goldschmiedewerke des 12. Jahrhunderts im Welfenschatz,\" <em>Pantheon</em> vol 5 (June 1930).",
+        "page_number": "p. 274",
+        "url": null
+      },
+      {
+        "citation": "W. M. M. “The Acquisition of Six Objects from the Guelph Treasure for the Cleveland Museum of Art: Foreword.” <em>The Bulletin of the Cleveland Museum of Art</em> 17, no. 9 (November 1930): 163–165.",
+        "page_number": "Mentioned: p. 163-165; Reproduced: p. 162",
+        "url": "https://www.jstor.org/stable/25137331"
+      },
+      {
+        "citation": "<em>Art Digest</em> (September 1930).",
+        "page_number": "p. 5",
+        "url": null
+      },
+      {
+        "citation": "<em>Illus. London News</em> (November 29, 1930).",
+        "page_number": "p. 5",
+        "url": null
+      },
+      {
+        "citation": "Frankfurter, A.M. <em>Antiquariun</em> (Dec. 1930).",
+        "page_number": "p. 66",
+        "url": null
+      },
+      {
+        "citation": "W. M. M. “The Acquisition of Six Objects from the Guelph Treasure for the Cleveland Museum of Art.” <em>The Bulletin of the Cleveland Museum of Art</em> 17, no. 9 (November 1930): 165–178, 183.",
+        "page_number": "Mentioned: p. 165-166; reproduced: p. 183",
+        "url": "http://www.jstor.org/stable/25137332"
+      },
+      {
+        "citation": "Milliken, William Mathewson \"The Guelph Treasure\" <em>The American Magazine of Art</em> 22, no. 3 (1931).",
+        "page_number": "p. 168, 171",
+        "url": "https://www.jstor.org/stable/23935911"
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>Catalogue of the Twentieth Anniversary Exhibition of the Cleveland Museum of Art: The Official Art Exhibit of the Great Lakes Exposition: June Twenty-Sixth to October Fourth 1936</em>. [Cleveland, Ohio]: [Cleveland Museum of Art], 1936.",
+        "page_number": "Cat nbr 4; Mentioned: p. 14",
+        "url": ""
+      },
+      {
+        "citation": "<em>ARTS Magazine</em> 29 (October 1, 1954).",
+        "page_number": "pp. 10-11",
+        "url": null
+      },
+      {
+        "citation": "Leitermann,Heinz, <em>Deutsche Goldschmide-Kunst </em>(Stuttgart, 1954).",
+        "page_number": "p. 123, pl. 19",
+        "url": null
+      },
+      {
+        "citation": "Milliken, WIlliam \"The Guelph Treasure in Cleveland\" <em>The American-German Review</em> (Dec. 1955-Jan. 1956).",
+        "page_number": "pp. 5-10",
+        "url": null
+      },
+      {
+        "citation": "<em>ART News</em> (Summer, 1957).",
+        "page_number": "p. 46",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+        "page_number": "Mentioned and Reproduced: cat. no. 104",
+        "url": "https://archive.org/details/CMAHandbook1958/page/n32"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 50",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n74"
+      },
+      {
+        "citation": "Swarzenski, Hanns. <em>Monuments of Romanesque Art: The Art of Church Treasures in North-Western Europe. </em>London: Faber, 1967.",
+        "page_number": "cat. no. 212, pl. 212, figs. 496-98",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 50",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n72"
+      },
+      {
+        "citation": "Elsen, Albert E. <em>The Partial Figure in Modern Sculpture; From Rodin to 1969</em>. 1969.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Hoffmann, Konrad, and Florens Deuchler.<em> The Year 1200: A Centennial Exhibition at the Metropolitan Museum of Art, February 12 Through May 10, 1970</em>. 1970.",
+        "page_number": "p. 104, no. 110",
+        "url": null
+      },
+      {
+        "citation": "Sauerländer, Willibald. \"\"The Year 1200,\" a Centennial Exhibition at the Metropolitan Museum of Art. February 12-May 10, 1970.\" <em>The Art Bulletin</em> 53, no. 4 (1971)",
+        "page_number": "p. 515-6, fig. 6",
+        "url": "https://www.jstor.org/stable/3048906"
+      },
+      {
+        "citation": "Württembergisches Landesmuseum, and Reiner Haussherr. <em>Die Zeit der Staufer: Geschichte, Kunst, Kultur : Katalog der Ausstellung [Stuttgart, Altes Schloss und Kunstgebäude, 26. März-5. Juni 1977]. </em>Stuttgart: Württembergisches Landesmuseum, 1977.",
+        "page_number": "no. 578, p. 448",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 56",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n76"
+      },
+      {
+        "citation": "Avril, François, Xavier Barral i Altet, and Danielle Gaborit-Chopin. <em>Le temps des Croisades</em>. [Paris]: Gallimard, 1982.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Strayer, Joseph R. <em>Dictionary of the Middle Ages</em>. 1982.",
+        "page_number": "p. 67",
+        "url": null
+      },
+      {
+        "citation": "Benjamin, Susan. <em>Enamels</em>. [New York]: Cooper-Hewitt Museum, 1983.",
+        "page_number": "p. 66, no. 51",
+        "url": null
+      },
+      {
+        "citation": "Van der Marck, Jan.<em> In Quest of Excellence: Civic Pride, Patronage, Connoisseurship</em>. Miami, Fla., U.S.A.: The Center, 1984.",
+        "page_number": "p. 72",
+        "url": null
+      },
+      {
+        "citation": "De Winter, Patrick M. \"The Sacral Treasure of the Guelphs.\" <em>The Bulletin of the Cleveland Museum of Art</em> 72, no. 1 (1985).",
+        "page_number": "pp. 82, 87- 88, 131, 133-134, 136, 140; no. 27, nn.64, 96, fig. 111; color plates XIV-XVIII",
+        "url": "https://www.jstor.org/stable/25159893"
+      },
+      {
+        "citation": "Turner, Evan H.<em> Object Lessons: Cleveland Creates an Art Museum</em>. Cleveland: Cleveland Museum of Art, 1991.",
+        "page_number": "p. 90",
+        "url": null
+      },
+      {
+        "citation": "Lasko, Peter. <em>Ars Sacra, 800-1200</em>. New Haven: Yale University Press, 1994.",
+        "page_number": "pp. 203-6, 214, fig. 226, 292",
+        "url": null
+      },
+      {
+        "citation": "Luckhardt, Jochen, and Franz Niehoff. <em>Heinrich der Löwe und seine Zeit: Herrschaft und Repräsentation der Welfen 1125-1235</em> : Katalog der Ausstellung, Braunschweig 1995. München: Hirmer, 1995.",
+        "page_number": "p. 247, D60",
+        "url": null
+      },
+      {
+        "citation": "Ehlers, Joachim, and Dietrich Kötzsche.<em> Der Welfenschatz und sein Umkreis</em>. Mainz: P. von Zabern, 1998.",
+        "page_number": "taf. 19; abb. 2, 7-8, pp. 355, 362-3",
+        "url": null
+      },
+      {
+        "citation": "Brandt, Michael. <em>Abglanz des Himmels: Romanik in Hildesheim : Katalog zur Ausstellung des Dom-Museums Hildesheim, Hildesheim 2001</em>. Regensburg: Schnell + Steiner, 2001.",
+        "page_number": "p. 148, fig. 55",
+        "url": null
+      },
+      {
+        "citation": "Buser, Thomas. <em>Experiencing Art Around Us</em>. Australia: Thomson Wadsworth, 2006.",
+        "page_number": "p. 38, fig. 2-14",
+        "url": null
+      },
+      {
+        "citation": "Eikelmann, Renate, Holger A. Klein, Stephen N. Fliegel, and Virginia Brilliant. T<em>he Cleveland Museum of Art: Meisterwerke von 300 bis 1550</em>. München: Hirmer, 2007.",
+        "page_number": "p. 122-3, no. 39",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art, and Holger A. Klein. <em>Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art. </em>Cleveland, Ohio: Cleveland Museum of Art, 2007.",
+        "page_number": "p. 123, cat. no. 38",
+        "url": null
+      },
+      {
+        "citation": "Fliegel, Stephen N. <em>Resplendent Faith: Liturgical Treasuries of the Middle Ages. </em>Kent, Ohio: Kent State University Press, 2009.",
+        "page_number": "p. 54, fig. 47",
+        "url": null
+      },
+      {
+        "citation": "Bagnoli, Martina. Treasures of Heaven: Saints, Relics, and Devotion in Medieval Europe. [Cleveland, Ohio]: Cleveland Museum of Art, 2010.",
+        "page_number": "Cat. no. 41",
+        "url": null
+      },
+      {
+        "citation": "Weinryb, Ittai. \"Treasures of Heaven: Saints, Relics, and Devotion in Medieval Europe\". <em>West 86th: A Journal of Decorative Arts, Design History, and Material Culture</em> 18(2) (2011).",
+        "page_number": "p. 284",
+        "url": null
+      },
+      {
+        "citation": "Mackenzie, Sophie. \"Treasures of Heaven\" <em>Minerva</em> vol. 22, No. 4 (2011).",
+        "page_number": "pp. 36-9, fig. 11",
+        "url": null
+      },
+      {
+        "citation": "Gertsman, Elina. <em>Worlds Within: Opening the Medieval Shrine Madonna. </em>University Park, Pennsylvania: The Pennsylvania State University Press, 2015.",
+        "page_number": "Reproduced: pl. 15",
+        "url": null
+      },
+      {
+        "citation": "Klein, Holger A. \"Das Apostel-Armreliquiar aus dem Welfenschatz in Cleveland und der Typus der Armreliquiare.\" In <em>Typen mittelalterlicher Reliquiare zwischen Innovation und Tradition: Beiträge einer Tagung des Kunsthistorischen Instituts der Christian-Albrechts-Universität zu Kiel am 22. Oktober 2016. </em>Klaus Gereon Beuckers, and Dorothee Kemper, 23-46. Regensburg: Schnell + Steiner; Hildesheim: Bernward.Medien, 2017.",
+        "page_number": "Reproduced: p. 24-30",
+        "url": null
+      },
+      {
+        "citation": "Gertsman, Elina and Barbara H. Rosenwein. <em>The Middle Ages in 50 Objects</em>. Cambridge: Cambridge University Press, 2018.",
+        "page_number": "Mentioned: p. 30-33; Reproduced: p. 31",
+        "url": null
+      },
+      {
+        "citation": "Freundeskreis des Bayerischen Nationalmuseums. <em>Hommage: Renate Eikelmann</em>. München: Sieveking Verlag, 2018.",
+        "page_number": "Reproduced: p. 60",
+        "url": null
+      },
+      {
+        "citation": "Thümmel, Hans Georg. Ikonologie der christlichen Kunst. 2019.",
+        "page_number": "Mentioned; p. 112",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1930.739",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_web.jpg",
+        "width": "552",
+        "height": "900",
+        "filesize": "160252",
+        "filename": "1930.739_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_print.jpg",
+        "width": "2087",
+        "height": "3400",
+        "filesize": "965455",
+        "filename": "1930.739_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_full.tif",
+        "width": "8563",
+        "height": "13950",
+        "filesize": "358388596",
+        "filename": "1930.739_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_alt0_web.jpg",
+          "width": "552",
+          "height": "900",
+          "filesize": "139031"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_alt0_print.jpg",
+          "width": "2087",
+          "height": "3400",
+          "filesize": "726950"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_alt0_full.tif",
+          "width": "8563",
+          "height": "13948",
+          "filesize": "358336544"
+        },
+        "date_created": "2024-04-11T20:49:02",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_alt1_web.jpg",
+          "width": "552",
+          "height": "900",
+          "filesize": "160366"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_alt1_print.jpg",
+          "width": "2085",
+          "height": "3400",
+          "filesize": "947627"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_alt1_full.tif",
+          "width": "8563",
+          "height": "13964",
+          "filesize": "358748212"
+        },
+        "date_created": "2024-04-11T20:14:27",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_alt2_web.jpg",
+          "width": "553",
+          "height": "900",
+          "filesize": "139517"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_alt2_print.jpg",
+          "width": "2090",
+          "height": "3400",
+          "filesize": "724251"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_alt2_full.tif",
+          "width": "8563",
+          "height": "13933",
+          "filesize": "357951368"
+        },
+        "date_created": "2024-04-11T20:36:43",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_alt3_web.jpg",
+          "width": "900",
+          "height": "681",
+          "filesize": "171996"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_alt3_print.jpg",
+          "width": "3400",
+          "height": "2574",
+          "filesize": "1180763"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_alt3_full.tif",
+          "width": "8791",
+          "height": "6656",
+          "filesize": "175566016"
+        },
+        "date_created": "2024-04-11T21:15:38",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_alt4_web.jpg",
+          "width": "900",
+          "height": "678",
+          "filesize": "221859"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_alt4_print.jpg",
+          "width": "3400",
+          "height": "2562",
+          "filesize": "1956606"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_alt4_full.tif",
+          "width": "8791",
+          "height": "6625",
+          "filesize": "174749336"
+        },
+        "date_created": "2024-04-11T21:21:01",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_alt5_web.jpg",
+          "width": "690",
+          "height": "893",
+          "filesize": "300084"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_alt5_print.jpg",
+          "width": "2627",
+          "height": "3400",
+          "filesize": "4628990"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_alt5_full.tif",
+          "width": "4250",
+          "height": "5500",
+          "filesize": "70156028"
+        },
+        "date_created": "2008-05-20T19:10:46",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_alt6_web.jpg",
+          "width": "690",
+          "height": "893",
+          "filesize": "297279"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_alt6_print.jpg",
+          "width": "2627",
+          "height": "3400",
+          "filesize": "4626502"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_alt6_full.tif",
+          "width": "4250",
+          "height": "5500",
+          "filesize": "70156436"
+        },
+        "date_created": "2008-05-20T19:22:00",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Gift of the John Huntington Art and Polytechnic Trust",
+    "image_credit": null,
+    "sketchfab_id": "df98bbcd1c3b46f0a9d640e925490f4a",
+    "sketchfab_url": "https://sketchfab.com/models/df98bbcd1c3b46f0a9d640e925490f4a",
+    "models": {
+      "mobile": {
+        "url": "https://3d.clevelandart.org/1930.739/mobile/1930.739.glb",
+        "sha256": "47b6fcb37d901b2833b627d32d4618340039fb89ea0aff1aea5b00a1747aa616",
+        "updated_at": "2026-11-18T21:42:29"
+      }
+    },
+    "gallery_donor_text": null,
+    "athena_id": 112316,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1930-10-27T00:00:00",
+    "sortable_date": 1180,
+    "date_added_to_oa": null,
+    "date_text": "c. 1190",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-12-11 22:31:34.382000"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 40879,
+    "title": "Pyxis (Container for Personal Objects)",
+    "main_reference_number": "1905.343a-b",
+    "date_start": -580,
+    "date_end": -570,
+    "date_display": "580-570 BCE",
+    "artist_display": "Attributed to the Ampersand Painter\nGreek; Corinth",
+    "place_of_origin": "Corinth",
+    "description": "<p>Located on the narrow isthmus that joins the Greek mainland  and the Peloponnese, with natural harbors facing east and west, Corinth was the major port of trade in Greece for most of the Archaic period (700–480BC). Producers exported scented oil around the Mediterranean in terra-cotta containers that survive today in the thousands.</p>\n<p>Around the time that this jar was made, Egypt’s king, Amasis (r. 570–526 B.C.), in the interest of trade, gave the Greeks the Egyptian port city of Naucratis, where Greek and Egyptian cultures mingled. The small sphinx on this jar is indicative of this cultural encounter, as Greeks would have been familiar with the part human, part-lion creatures, which lined the entryway to most Egyptian temples. Including a sphinx on this jar added a touch of the exotic East, which would have appealed to the citizens of Corinth.</p>\n<p>The identities of most Greek vase painters are unknown, so sometimes they are named after a distinctive feature. The artist who decorated this container is called the Ampersand Painter because here and elsewhere the looping tail of the sphinx (a winged feline with a human head) takes the shape of an ampersand, the proper name for the symbol &amp;, which is shorthand for the word &quot;and&quot;.</p>\n",
+    "medium_display": "terracotta, black-figure",
+    "credit_line": "Museum Purchase Fund",
+    "is_public_domain": true,
+    "department_title": "Arts of Greece, Rome, and Byzantium",
+    "classification_title": "earthenware",
+    "image_id": "2595d1df-7dec-0f89-7209-230664c1e3a6"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

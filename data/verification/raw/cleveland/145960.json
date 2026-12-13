@@ -1,0 +1,302 @@
+{
+  "data": {
+    "id": 145960,
+    "accession_number": "1971.166",
+    "share_license_status": "CC0",
+    "tombstone": "Terminus, the Device of Erasmus, c. 1532. Hans Holbein the Younger (German, active England and Switzerland, 1497/98–1543). Oil on wood; framed: 32.4 x 32.4 x 4.5 cm (12 3/4 x 12 3/4 x 1 3/4 in.); unframed: 21.6 x 21.6 cm (8 1/2 x 8 1/2 in.). The Cleveland Museum of Art, Gift of Dr. and Mrs. Sherman E. Lee in memory of Milton S. Fox, 1971.166",
+    "current_location": "114 Late Northern Renaissance",
+    "title": "Terminus, the Device of Erasmus",
+    "creation_date": "c. 1532",
+    "creation_date_earliest": 1527,
+    "creation_date_latest": 1537,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "Germany"
+    ],
+    "technique": "oil on wood",
+    "support_materials": [],
+    "department": "European Painting and Sculpture",
+    "collection": "P - German before 1800",
+    "type": "Painting",
+    "measurements": "Framed: 32.4 x 32.4 x 4.5 cm (12 3/4 x 12 3/4 x 1 3/4 in.); Unframed: 21.6 x 21.6 cm (8 1/2 x 8 1/2 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 0.324,
+        "height_inch": 12,
+        "height_inch_fraction": 0.75,
+        "width": 0.324,
+        "width_inch": 12,
+        "width_inch_fraction": 0.75,
+        "depth": 0.045,
+        "depth_inch": 1,
+        "depth_inch_fraction": 0.75
+      },
+      "unframed": {
+        "height": 0.216,
+        "height_inch": 8,
+        "height_inch_fraction": 0.5,
+        "width": 0.216,
+        "width_inch": 8,
+        "width_inch_fraction": 0.5
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "Inscribed in the middle: \"CONCEDO NVLLI. [lower right: TERMI / NVS\"",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 301427,
+          "title": "Year in Review: 1971",
+          "description": "<i>Year in Review: 1971</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 28, 1971-February 6, 1972).",
+          "opening_date": "1971-12-28T05:00:00"
+        },
+        {
+          "id": 309658,
+          "title": "Portraiture: The Image of the Individual",
+          "description": "<i>Portraiture: The Image of the Individual</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 22, 1983-January 22, 1984).",
+          "opening_date": "1983-11-22T05:00:00"
+        },
+        {
+          "id": 227523,
+          "title": "Erasmus in Spain:  Humanism in Spanish early Renaissance",
+          "description": "<i>Erasmus in Spain:  Humanism in Spanish early Renaissance</i>. Universidad de Salamanca, Escuelas Menores, Salamanca, Spain (September 25, 2002-January 6, 2003).",
+          "opening_date": "2002-09-25T00:00:00"
+        },
+        {
+          "id": 393196,
+          "title": "Holbein: Capturing Character in the Renaissance",
+          "description": "<i>Holbein: Capturing Character in the Renaissance</i>. J. Paul Getty Museum, Los Angeles, CA (organizer) (October 18, 2021-January 9, 2022) https://www.getty.edu/art/exhibitions/holbein/index.html; The Morgan Library & Museum, New York, NY (February 11-May 15, 2022) https://www.themorgan.org/exhibitions/holbein.",
+          "opening_date": "2021-10-19T04:00:00"
+        }
+      ],
+      "legacy": []
+    },
+    "provenance": [
+      {
+        "description": "Charlotte Frank (London, England)",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": null
+      },
+      {
+        "description": "Dr. and Mrs. Sherman Lee, by gift to the Cleveland Museum of Art, 1971.",
+        "citations": [],
+        "footnotes": null,
+        "date": "-1971",
+        "sortorder": null
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "1971-",
+        "sortorder": 3
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Tree ring analysis helped determine the date of this painting.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "In the spirit of the Italian Renaissance, Erasmus of Rotterdam (c. 1466–1536), the celebrated Dutch humanist and scholar, embraced ancient Greek and Roman literature and incorporated much of its moral and ethical messages into his own work. Holbein here conflates Erasmus’s features with Terminus, the Roman god of boundaries, who defied Jupiter by maintaining his position atop Capitoline Hill. Erasmus adopted Terminus, along with the motto <em>concedo nulli </em>(I concede to no one), as a personal symbol for devotion and steadfastness.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60471858"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1971.166-terminus-the-device"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "The Cleveland Museum of Art.<em> The Cleveland Museum of Art Catalogue of Paintings, Part 3: European Paintings of the 16th, 17th, and 18th Centuries</em>. Cleveland, OH: The Cleveland Museum of Art, 1982.",
+        "page_number": "Reproduced: p. 170; Mentioned: p. 169-172",
+        "url": null
+      },
+      {
+        "citation": "Lee, Sherman E. “The Year in Review for 1971.” <em>The Bulletin of the Cleveland Museum of Art</em> 59, no. 1 (1972).",
+        "page_number": "no. 52A, p. 42",
+        "url": "https://www.jstor.org/stable/25152412"
+      },
+      {
+        "citation": "Holbein, Hans, and Hans Werner Grohn. <em>L'opera pittorica completa di Holbein il giovane</em>. Milano: Rizzoli, 1971.",
+        "page_number": "",
+        "url": ""
+      },
+      {
+        "citation": "Rowlands, John. \"Terminus, the Device of Erasmus of Rotterdam: A Painting by Holbein.\" The Bulletin of the Cleveland Museum of Art 67, no. 2 (1980): 50-54.",
+        "page_number": "Reproduced: p. 51; Mentioned: p. 50-54",
+        "url": "https://www.jstor.org/stable/25159663"
+      },
+      {
+        "citation": "Fredericksen, B. B. (1982). E cosi desio me mena. <em>The J. Paul Getty Museum Journal</em>, <em>10.</em>",
+        "page_number": "p. 30",
+        "url": "https://www.jstor.org/stable/4166458"
+      },
+      {
+        "citation": "Rowlands, John, and Hans Holbein. <em>Holbein: The Paintings of Hans Holbein the Younger</em>. Oxford: Phaidon, 1985.",
+        "page_number": "p. 136, cat. no. 35, repr. pl. 67",
+        "url": ""
+      },
+      {
+        "citation": "Jensma, Goffe. <em>Erasmus, de actualiteit van zijn denken. </em>Zutphen: De Walburg Pers, 1986.",
+        "page_number": "p. 176",
+        "url": ""
+      },
+      {
+        "citation": "Holbein, Hans, and Hans Werner Grohn. <em>Tout l'œuvre peint de Holbein le jeune</em>. Paris: Flammarion, 1987.",
+        "page_number": "fig. 66, p. 99.",
+        "url": ""
+      },
+      {
+        "citation": "Bätschmann, Oskar, and Pascal Griener. <em>Hans Holbein</em>. London: Reaktion Books, 1997.",
+        "page_number": "fig. 215, p. 157",
+        "url": ""
+      },
+      {
+        "citation": "Klinger, D. M., Ambrosius Holbein, Hans Holbein, and Antje Höttler. <em>Die Malerbrüder Ambrosius und Hans d.J. Holbein: Werkverzeichnis, Gemälde und Miniaturen</em>. Cheb: H.B. Wilson, 1998.",
+        "page_number": "cat. no. 35, p. 149",
+        "url": ""
+      },
+      {
+        "citation": "Martínez-Burgos García, Palma, and Bart Fransen. <em>Erasmo en España: la recepción del humanismo en el primer Renacimiento español </em>: Escuelas Menores de la Universidad de Salamanca, 26 de septiembre de 2002-6 de enero de 2003. Madrid: Sociedad Estatal para la Acción Cultural Exterior, 2002.",
+        "page_number": "p. 202",
+        "url": ""
+      },
+      {
+        "citation": "Coelen, Peter van der, and Marjolijn Bol. <em>Images of Erasmus. </em>Rotterdam: Museum Boijmans van Beuningen, 2008.",
+        "page_number": "p. 69, fig. 14",
+        "url": ""
+      },
+      {
+        "citation": "Bätschmann, Oskar and Pascal Griener. <em>Hans Holbein</em>. London: Reaktion Books, 2014.",
+        "page_number": "Reproduced: p. 230, fig. 228",
+        "url": null
+      }
+    ],
+    "url": "https://clevelandart.org/art/1971.166",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1971.166/1971.166_web.jpg",
+        "width": "907",
+        "height": "893",
+        "filesize": "534555",
+        "filename": "1971.166_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1971.166/1971.166_print.jpg",
+        "width": "3400",
+        "height": "3346",
+        "filesize": "8070083",
+        "filename": "1971.166_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1971.166/1971.166_full.tif",
+        "width": "4495",
+        "height": "4424",
+        "filesize": "59691016",
+        "filename": "1971.166_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.166/1971.166_alt0_web.jpg",
+          "width": "896",
+          "height": "893",
+          "filesize": "629469"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.166/1971.166_alt0_print.jpg",
+          "width": "3400",
+          "height": "3388",
+          "filesize": "9438497"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.166/1971.166_alt0_full.tif",
+          "width": "4133",
+          "height": "4119",
+          "filesize": "51105652"
+        },
+        "date_created": "2009-05-11T19:18:46",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.166/1971.166_alt1_web.jpg",
+          "width": "904",
+          "height": "893",
+          "filesize": "568273"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.166/1971.166_alt1_print.jpg",
+          "width": "3400",
+          "height": "3360",
+          "filesize": "8559806"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.166/1971.166_alt1_full.tif",
+          "width": "4211",
+          "height": "4162",
+          "filesize": "105191620"
+        },
+        "date_created": "2009-05-11T19:13:57",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Gift of Dr. and Mrs. Sherman E. Lee in memory of Milton S. Fox",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 145960,
+    "creators": [
+      {
+        "id": 2819,
+        "description": "Hans Holbein the Younger (German, active England and Switzerland, 1497/98–1543)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1497",
+        "death_year": "1543",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1971-12-11T00:00:00",
+    "sortable_date": 1527,
+    "date_added_to_oa": null,
+    "date_text": "c. 1532",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": true,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-05-29 07:29:02.587000"
+  }
+}

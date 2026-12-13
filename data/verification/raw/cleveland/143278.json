@@ -1,0 +1,335 @@
+{
+  "data": {
+    "id": 143278,
+    "accession_number": "1967.215",
+    "share_license_status": "CC0",
+    "tombstone": "Composition with Red, Yellow, and Blue, 1927. Piet Mondrian (Dutch, 1872–1944). Oil on canvas; framed: 62.2 x 62.6 x 10.8 cm (24 1/2 x 24 5/8 x 4 1/4 in.); unframed: 49.5 x 49.5 cm (19 1/2 x 19 1/2 in.). The Cleveland Museum of Art, Contemporary Collection of The Cleveland Museum of Art, 1967.215",
+    "current_location": "223 20th Century Avant-Garde",
+    "title": "Composition with Red, Yellow, and Blue",
+    "creation_date": "1927",
+    "creation_date_earliest": 1927,
+    "creation_date_latest": 1927,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "Netherlands"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "Modern European Painting and Sculpture",
+    "collection": "Mod Euro - Painting 1800-1960",
+    "type": "Painting",
+    "measurements": "Framed: 62.2 x 62.6 x 10.8 cm (24 1/2 x 24 5/8 x 4 1/4 in.); Unframed: 49.5 x 49.5 cm (19 1/2 x 19 1/2 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 0.622,
+        "height_inch": 24,
+        "height_inch_fraction": 0.5,
+        "width": 0.626,
+        "width_inch": 24,
+        "width_inch_fraction": 0.625,
+        "depth": 0.108,
+        "depth_inch": 4,
+        "depth_inch_fraction": 0.25
+      },
+      "unframed": {
+        "height": 0.495,
+        "height_inch": 19,
+        "height_inch_fraction": 0.5,
+        "width": 0.495,
+        "width_inch": 19,
+        "width_inch_fraction": 0.5
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "signed lower center:  P M '27",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 301285,
+          "title": "Year in Review for 1968",
+          "description": "<i>Year in Review for 1968</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 29-March 9, 1969).",
+          "opening_date": "1969-01-29T05:00:00"
+        },
+        {
+          "id": 445443,
+          "title": "Mondrian Retrospective",
+          "description": "<i>Mondrian Retrospective</i>. Solomon R. Guggenheim Museum, New York, NY (organizer) (October 7-December 12, 1971); Kunstmuseum Bern, Bern, Switzerland (January 26-March 26, 1972).",
+          "opening_date": "1971-10-07T04:00:00"
+        },
+        {
+          "id": 310025,
+          "title": "Creativity in Art and Science, 1860-1960",
+          "description": "<i>Creativity in Art and Science, 1860-1960</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 16-November 8, 1987).",
+          "opening_date": "1987-09-16T04:00:00"
+        },
+        {
+          "id": 399403,
+          "title": "L'art aux Pays-Bas au XXeme siecle",
+          "description": "<i>L'art aux Pays-Bas au XXeme siecle</i>. Musée d'Art Moderne de Paris (organizer) (March 23-July 18, 1994).",
+          "opening_date": "1994-03-23T05:00:00"
+        },
+        {
+          "id": 182153,
+          "title": "Monet to Dalí: Modern Masters from the Cleveland Museum of Art",
+          "description": "<i>Monet to Dalí: Modern Masters from the Cleveland Museum of Art</i>. Beijing World Art Museum (May 26-August 27, 2006); Mori Art Center (September 16-November 26, 2006); Seoul Art Center, South Korea (December 22, 2006-March 28, 2007); Seoul Olympic Museum of Art, South Korea (April 7-May 20, 2007); Vancouver Art Gallery, Vancouver, Canada (June 9-September 16, 2007); The Cleveland Museum of Art, Cleveland, OH (organizer) (October 21, 2007-January 13, 2008); Frist Art Museum, Nashville, TN (February 15-June 1, 2008); Utah Museum of Fine Arts, Salt Lake City, UT (June 22-September 21, 2008); The Detroit Institute of Arts, Detroit, MI (October 12, 2008-January 18, 2009).",
+          "opening_date": "2006-05-27T00:00:00"
+        },
+        {
+          "id": 227264,
+          "title": "Mondrian / De Stijl ",
+          "description": "<i>Mondrian / De Stijl </i>. Centre national d'art et de culture Georges Pompidou, Paris cedex O4, France (organizer) (December 1, 2010-March 21, 2011).",
+          "opening_date": "2010-12-01T00:00:00"
+        },
+        {
+          "id": 200463,
+          "title": "The Jazz Age: American Style in the 1920s",
+          "description": "<i>The Jazz Age: American Style in the 1920s</i>. Cooper Hewitt, Smithsonian Design Museum, New York, NY (April 7-August 20, 2017); The Cleveland Museum of Art, Cleveland, OH (organizer) (September 30, 2017-January 14, 2018).",
+          "opening_date": "2017-04-07T00:00:00"
+        },
+        {
+          "id": 361598,
+          "title": "Mondrian and De Stijl",
+          "description": "<i>Mondrian and De Stijl</i>. Museo Nacional Centro de Arte Reina SofÍa, Madrid, Spain (organizer) (November 10, 2020-March 1, 2021) https://www.museoreinasofia.es/exposiciones/mondrian-stijl.",
+          "opening_date": "2020-11-10T05:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "Centre national d'art et de culture Georges Pompidou, Paris, France (12/1/2010 - 3/21/2011): \"Mondrian / De Stijl\"Mondrian\", p. 236.",
+          "opening_date": "2010-12-01T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "J. J. P. Oud, Wassenaar (1955).  (E. V. Thaw).",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": null
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "The small strip of wood around the outside of the canvas, painted the same gray as the canvas surface, is Mondrian’s original frame for the painting.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "During the 1910s, Piet Mondrian’s art progressed from Cubism to an increasingly abstract style based on the form of a grid. He completely abandoned the representation of natural appearances, limiting himself to horizontal and vertical rectangles and three primary colors (red, yellow, and blue) along with black and white. Intensely intellectual and deeply philosophical, Mondrian believed that following the devastation of World War I, such abstract compositions could contribute to a more harmonious society by communicating in a universal, visual language.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60469855"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1967.215-composition-with-red"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Henning, Edward B. “A Classic Painting by Piet Mondrian.” <em>The Bulletin of the Cleveland Museum of Art</em> 55, no. 8 (October 1968): 241–249.",
+        "page_number": "Reproduced: Cover",
+        "url": "http://www.jstor.org/stable/25152228"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 198",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n222"
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>Art of the Twentieth Century in the Cleveland Museum of Art</em>. Cleveland, OH: Dept. of Art History &amp; Education, CMA, 1969.",
+        "page_number": "Mentioned and reproduced: p. 2",
+        "url": "https://archive.org/details/20thCenturyArtCMA/page/n3"
+      },
+      {
+        "citation": "Kupka, Frank, Paul Klee, Larry Poons, Richard Hunt, and Edward B. Henning. “A Group of Twentieth-Century Works of Art Recently Acquired.” <em>The Bulletin of the Cleveland Museum of Art</em> 57, no. 4 (April 1970): 107–126.",
+        "page_number": "Mentioned and reproduced: p. 106-107, fig. 2",
+        "url": "http://www.jstor.org/stable/25152324"
+      },
+      {
+        "citation": "Henning, Edward B. “Pablo Picasso: Bouteille, Verre, et Fourchette.” <em>The Bulletin of the Cleveland Museum of Art</em> 59, no. 7 (September 1972): 195–203.",
+        "page_number": "Mentioned and reproduced: p. 199-201, fig. 14",
+        "url": "http://www.jstor.org/stable/25152438"
+      },
+      {
+        "citation": "Henning, Edward B. “Planes, Structure, Color, and Content.” <em>The Bulletin of the Cleveland Museum of Art</em> 61, no. 7 (September 1974): 223–239.",
+        "page_number": "Mentioned and reproduced: p . 230-231, fig. 15",
+        "url": "http://www.jstor.org/stable/25152534"
+      },
+      {
+        "citation": "Diller, Burgoyne, Leon Polk Smith, and Edward B. Henning. “Two New Paintings in the Neo-Plastic Tradition.” <em>The Bulletin of the Cleveland Museum of Art</em> 62, no. 4 (April 1975): 106–119.",
+        "page_number": "Mentioned and reproduced: p. 106-107, fig. 1",
+        "url": "http://www.jstor.org/stable/25152584"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 249",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n269"
+      },
+      {
+        "citation": "Hinson, Tom E. “Recent Paintings by Richard Diebenkorn and Jack Tworkov.” <em>The Bulletin of the Cleveland Museum of Art</em> 67, no. 2 (February 1980): 31–40.",
+        "page_number": "Mentioned and reproduced: p. 34",
+        "url": "http://www.jstor.org/stable/25159661"
+      },
+      {
+        "citation": "Hinson, Tom E. “Eight New Photographs.” <em>The Bulletin of the Cleveland Museum of Art</em> 68, no. 2 (February 1981): 51–62.",
+        "page_number": "Mentioned and reproduced: p. 57, fig. 8",
+        "url": "http://www.jstor.org/stable/25159712"
+      },
+      {
+        "citation": "Landau, Ellen G. “‘Space and Pictorial Life’ Hans Hofmann’s ‘Smaragd Red and Germinating Yellow.’” <em>The Bulletin of the Cleveland Museum of Art</em> 72, no. 5 (September 1985): 310–322.",
+        "page_number": "Mentioned and reproduced: p. 320, fig. 18",
+        "url": "http://www.jstor.org/stable/25159910"
+      },
+      {
+        "citation": "Henning, Edward B. <em>Creativity in Art and Science, 1860-1960.</em> [Cleveland, Ohio]: Published by the Cleveland Museum of Art in cooperation with Indiana University Press, 1987.",
+        "page_number": "Mentioned and reproduced: P. 122, no. 30",
+        "url": ""
+      },
+      {
+        "citation": "Neet, Jane. “Mondrian’s ‘Chrysanthemum.’” <em>The Bulletin of the Cleveland Museum of Art</em> 74, no. 7 (September 1987): 282–303.",
+        "page_number": "Mentioned and reproduced: p. 283, fig. 1",
+        "url": "http://www.jstor.org/stable/25159997"
+      },
+      {
+        "citation": "Foster, Carter, \"A Drawing by Myron Stout\", Cleveland Museum of Art. <em>Cleveland Art: The Cleveland Museum of Art Members Magazine</em>. Vol. 42 no. 02, February 2002",
+        "page_number": "Mentioned & reproduced: p. 6-7",
+        "url": "https://archive.org/details/CMAMM2002-02/page/n5"
+      },
+      {
+        "citation": "Sims, Lowery Stokes. <em>The Persistence of Geometry: Form, Content, and Culture in the Collection of the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2006.",
+        "page_number": "Mentioned and reproduced: P. 64-65, fig. 12",
+        "url": ""
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and reproduced: P. 300",
+        "url": ""
+      },
+      {
+        "citation": "Gemeentemuseum ('s-Gravenhage). Mondriaan. 1955.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Janssen, Hans. <em>Mondrian &amp; De Stijl</em>. Madrid: Museo Nacional Centro de Arte Reina Sofía, 2020.",
+        "page_number": "Reproduced: P. 163",
+        "url": ""
+      },
+      {
+        "citation": "Park, J. P. \"Pastmodern: The Traditions of the Avant-Garde in Early Asian Art.\" <em>Transactions of the Oriental Ceramic Society</em> 87 (February 14, 2023): 43-57.",
+        "page_number": "Mentioned and reproduced: p. 54 (fig. 13)",
+        "url": ""
+      },
+      {
+        "citation": "Léal, Brigitte. <em>Mondrian.</em> Paris: Citadelles &amp; Mazenod, 2024.",
+        "page_number": "Reproduced: p. 215, no. 224; Mentioned: p. 212",
+        "url": ""
+      },
+      {
+        "citation": "Richardson, Margaret. <em>Global Modern Art: Europe, the Americas, Asia, and Africa. </em>New York: Routledge, Taylor &amp; Francis Group, 2026.",
+        "page_number": "Mentioned and reproduced: p. 60-61, fig. 2.4",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1967.215",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1967.215/1967.215_web.jpg",
+        "width": "887",
+        "height": "900",
+        "filesize": "230269",
+        "filename": "1967.215_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1967.215/1967.215_print.jpg",
+        "width": "3352",
+        "height": "3400",
+        "filesize": "2825926",
+        "filename": "1967.215_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1967.215/1967.215_full.tif",
+        "width": "9856",
+        "height": "9998",
+        "filesize": "295646980",
+        "filename": "1967.215_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1967.215/1967.215_alt0_web.jpg",
+          "width": "894",
+          "height": "893",
+          "filesize": "402726"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1967.215/1967.215_alt0_print.jpg",
+          "width": "3400",
+          "height": "3398",
+          "filesize": "5153913"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1967.215/1967.215_alt0_full.tif",
+          "width": "3846",
+          "height": "3844",
+          "filesize": "44381944"
+        },
+        "date_created": "2005-09-26T19:24:23",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Contemporary Collection of The Cleveland Museum of Art",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "Michael J. Horvitz Family Gallery",
+    "athena_id": 143278,
+    "creators": [
+      {
+        "id": 3204,
+        "description": "Piet Mondrian (Dutch, 1872–1944)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1872",
+        "death_year": "1944",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1968-01-12T00:00:00",
+    "sortable_date": 1927,
+    "date_added_to_oa": null,
+    "date_text": "1927",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-11-13 12:27:54.010000"
+  }
+}

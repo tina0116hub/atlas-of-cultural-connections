@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 69763,
+    "title": "Bowl with Birds",
+    "main_reference_number": "1914.51",
+    "date_start": 1281,
+    "date_end": 1349,
+    "date_display": "Ilkhanid dynasty (1256–1353), Late 13th/early 14th century",
+    "artist_display": "Iran",
+    "place_of_origin": "Iran",
+    "description": "<p>This bowl belongs a group of ceramics known as Sultanabad wares, named after the city in western Iran. Although these wares were found in Sultanabad, their origins of production are not certain, but their decorative schemes often illustrate the conflation of Chinese and Iranian visual motifs. The phoenix, depicted three times here, is a common motif of Mongol ceramics. Like the lotus flower depicted on another <a href=\"https://www.artic.edu/artworks/30184\">Sultanabad ware</a>, the phoenix was imported from China, although they both lacked imperial associations in their new Ilkhanid context. In medieval Iran, the phoenix was conflated with the mythical figure of the simurgh, a legendary bird from the epic poem, the <em>Shahnameh</em> (<em>Book of Kings</em>). Sultanabad wares are also distinguished by their hemispherical shape, which approximates the shape of Chinese celadon bowls. The muted brown-grey palette of this bowl reflects a color scheme found in many other Sultanabad vessels, but this bowl also shimmers iridescent under light.</p>\n",
+    "medium_display": "Fritware painted with gray and white slips under a transparent glaze",
+    "credit_line": "Mary Jane Gunsaulus Collection",
+    "is_public_domain": true,
+    "department_title": "Arts of Asia",
+    "classification_title": "bowl",
+    "image_id": "96cde2fb-9d08-4d12-2b4e-ead9dea73a9e"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

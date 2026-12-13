@@ -1,0 +1,258 @@
+{
+  "data": {
+    "id": 99443,
+    "accession_number": "1919.1016",
+    "share_license_status": "CC0",
+    "tombstone": "Jeremiah Belknap, c. 1758. Joseph Badger (American, born the thirteen colonies, 1708–1765). Oil on canvas; framed: 121.9 x 97.2 x 7.6 cm (48 x 38 1/4 x 3 in.); unframed: 107 x 84 cm (42 1/8 x 33 1/16 in.). The Cleveland Museum of Art, Gift of the John Huntington Art and Polytechnic Trust, 1919.1016",
+    "current_location": "204 Colonial American",
+    "title": "Jeremiah Belknap",
+    "creation_date": "c. 1758",
+    "creation_date_earliest": 1753,
+    "creation_date_latest": 1763,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "United States"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "American Painting and Sculpture",
+    "collection": "American - Painting",
+    "type": "Painting",
+    "measurements": "Framed: 121.9 x 97.2 x 7.6 cm (48 x 38 1/4 x 3 in.); Unframed: 107 x 84 cm (42 1/8 x 33 1/16 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 1.219,
+        "height_inch": 48,
+        "height_inch_fraction": 0.0,
+        "width": 0.972,
+        "width_inch": 38,
+        "width_inch_fraction": 0.25,
+        "depth": 0.076,
+        "depth_inch": 3,
+        "depth_inch_fraction": 0.0
+      },
+      "unframed": {
+        "height": 1.07,
+        "height_inch": 42,
+        "height_inch_fraction": 0.125,
+        "width": 0.84,
+        "width_inch": 33,
+        "width_inch_fraction": 0.0625
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 312517,
+          "title": "The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition",
+          "description": "<i>The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 26-October 4, 1936).",
+          "opening_date": "1936-06-26T04:00:00"
+        },
+        {
+          "id": 315762,
+          "title": "Four Centuries of American Art",
+          "description": "<i>Four Centuries of American Art</i>. Minneapolis Institute of Arts, MN (organizer) (co-organizer) (November 27, 1963-January 19, 1964).",
+          "opening_date": "1963-11-27T05:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "Pittsburgh, Department of Fine Arts, Carnegie Institute, <em>Exhibition of Early American Portraits </em>(20 January-8 March 1925), cat. no. 1.",
+          "opening_date": "1925-01-20T00:00:00"
+        },
+        {
+          "description": "Minneapolis, University Gallery, University of Minnesota,<em> Survey of Colonial and Provincial Painting</em> (1 February-1 March 1939), cat. no. 2, illus. p. 12.",
+          "opening_date": "1939-02-01T00:00:00"
+        },
+        {
+          "description": "Palm Beach, FL, <em>The Society of the Four Arts, From Plymouth Rock to the Armory</em> (9 February-5 March 1950), cat. no. 1.",
+          "opening_date": "1950-02-09T00:00:00"
+        },
+        {
+          "description": "Akron, OH, Akron Art Institute, <em>Survey of 19th Century American Paintings</em> (November 2–December 15, 1959).",
+          "opening_date": "1959-11-02T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Elrich Galleries, New York 1919",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": null
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [
+      "564.19"
+    ],
+    "did_you_know": "Badger was also a glazier, a tradesman who fits glass into doors and windows.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Lacking formal training, Badger got his start painting houses and signs in Boston, then shifted his focus to accommodate the increasing market for portraits in the colonies. Jeremiah Belknap is shown here at about 7 years old, but his attire gives him the appearance of a miniature adult. The artist’s portraits of children often include fruit and animals—the ripening peach in Belknap’s right hand suggests maturation, while the dog at his feet symbolizes loyalty.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60503170"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1919.1016-jeremiah-belknap"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Pittsburgh, Department of Fine Arts, Carnegie Institute, <em>Exhibition of Early American Portraits </em>(20 January-8 March 1925)",
+        "page_number": "cat. no. 1.",
+        "url": ""
+      },
+      {
+        "citation": "\"Accessions.\" <em>The Bulletin of The Cleveland Museum of Art</em> 6, no. 5 (1919): 97-98.",
+        "page_number": "Mentioned: p. 97",
+        "url": "http://www.jstor.org/stable/25136292"
+      },
+      {
+        "citation": "L. P. \"Portrait of Jeremiah Belknap by Joseph Badger.\" <em>The Bulletin of The Cleveland Museum of Art</em> 6, no. 7/8 (1919): 123-25.",
+        "page_number": "Reproduced: Front Matter; Mentioned: pp.123-125",
+        "url": "http://www.jstor.org/stable/25136307"
+      },
+      {
+        "citation": "Park, Lawrence. \"Report on the Department of Colonial Art.\" <em>The Bulletin of The Cleveland Museum of Art</em> 6, no. 7/8 (1919): 130-31.",
+        "page_number": "Mentioned: p.130",
+        "url": "http://www.jstor.org/stable/25136313"
+      },
+      {
+        "citation": "Park, Lawrence. \"Joseph Badger of Boston, and His Portraits of Children.\" <em>Old-Time New England</em> 13, no.3 (January 1923). Society for the Preservation of New England Antiquities, Boston, MA.",
+        "page_number": "Mentioned: pp.103-105",
+        "url": ""
+      },
+      {
+        "citation": "Department of Fine Arts, Carnegie Institute.<em> Exhibition of Early American Portraits</em>. Exh. Cat. 1925.",
+        "page_number": "Mentioned: Cat. No.1",
+        "url": ""
+      },
+      {
+        "citation": "Bayley, Frank W. <em>Five Colonial Artists of New England: Joseph Badger, Joseph Blackburn, John Singleton Copley, Robert Feke, John Smibert</em>. Boston, MA: Privately Printed, 1929.",
+        "page_number": "Reproduced: p.27 (as \"John Joy, Jr.\")",
+        "url": ""
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Catalogue of the Twentieth Anniversary Exhibition of the Cleveland Museum of Art: The Official Art Exhibit of the Great Lakes Exposition: June Twenty-Sixth to October Fourth 1936</em>. Cleveland, OH: The Cleveland Museum of Art, 1936.",
+        "page_number": "Mentioned: p. 20; cat. no. 18",
+        "url": ""
+      },
+      {
+        "citation": "University of Minnesota.<em> Survey of Colonial and Provincial Painting</em>. [Place of publication not identified]: [publisher not identified], 1939.",
+        "page_number": "Mentioned: p.36; Reproduced: p.12",
+        "url": ""
+      },
+      {
+        "citation": "Barker, Virgil. <em>American Painting, History and Interpretation</em>. New York, NY: The Macmillan Company, 1950.",
+        "page_number": "Mentioned: p.124",
+        "url": ""
+      },
+      {
+        "citation": "The Society of the Four Arts. <em>From Plymouth Rock to the Armory</em>. Exh. Cat. Palm Beach, FL: The Society of the Four Arts, 1950.",
+        "page_number": "Mentioned: Ca. No.1",
+        "url": ""
+      },
+      {
+        "citation": "Larkin, Oliver W. <em>Art and Life in America</em>. New York, NY: Holt, Rinehart and Winston, 1960.",
+        "page_number": "Mentioned: p.52; Reproduced: p.50",
+        "url": ""
+      },
+      {
+        "citation": "Minneapolis Institute of Arts, and Forrest Selvig. <em>Four Centuries of American Art</em>. Minneapolis, MN: The Minneapolis Institute of Arts, 1963.",
+        "page_number": "Mentioned: p.31",
+        "url": ""
+      },
+      {
+        "citation": "Nylander, Richard C. \"Joseph Badger, American Portrait Painter.\" MA Thesis, State University of New York College at Oneonta at its Cooperstown Graduate Programs, 1972.",
+        "page_number": "Mentioned: p.50",
+        "url": ""
+      },
+      {
+        "citation": "The Cleveland Museum of Art. \"A Check List: American Paintings and Water Colors of the Eighteenth, Nineteenth, and Early Twentieth Centuries in The Cleveland Museum of Art.\" <em>The Bulletin of The Cleveland Museum of Art</em> 60, no.1 (January 1973).",
+        "page_number": "Mentioned: p.22",
+        "url": "https://www.jstor.org/stable/25152465"
+      },
+      {
+        "citation": "Cleveland Museum of Art, and Alan <em>Chong. European &amp; American Painting in the Cleveland Museum of Art: A Summary Catalogue</em>. Cleveland, OH: The Cleveland Museum of Art, 1993.",
+        "page_number": "Mentioned and reproduced: p.6",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1919.1016",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1919.1016/1919.1016_web.jpg",
+        "width": "705",
+        "height": "893",
+        "filesize": "392926",
+        "filename": "1919.1016_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1919.1016/1919.1016_print.jpg",
+        "width": "2684",
+        "height": "3400",
+        "filesize": "5223306",
+        "filename": "1919.1016_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1919.1016/1919.1016_full.tif",
+        "width": "3592",
+        "height": "4551",
+        "filesize": "49056616",
+        "filename": "1919.1016_full.tif"
+      }
+    },
+    "alternate_images": [],
+    "creditline": "Gift of the John Huntington Art and Polytechnic Trust",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "Leigh and Mary Carter Gallery",
+    "athena_id": 99443,
+    "creators": [
+      {
+        "id": 2547,
+        "description": "Joseph Badger (American, born the thirteen colonies, 1708–1765)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1708",
+        "death_year": "1765",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1919-03-14T00:00:00",
+    "sortable_date": 1753,
+    "date_added_to_oa": null,
+    "date_text": "c. 1758",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-12-08 16:47:48.458000"
+  }
+}

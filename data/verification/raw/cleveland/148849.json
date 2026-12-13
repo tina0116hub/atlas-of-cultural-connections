@@ -1,0 +1,858 @@
+{
+  "data": {
+    "id": 148849,
+    "accession_number": "1976.89",
+    "share_license_status": "CC0",
+    "tombstone": "Red-Figure Eye Cup: Warriors (A), Musician and Youths (B), c. 520 BCE. Attributed to Psiax (Greek, Attic, active c. 525–505 BCE), and Group of Leipzig T 3599. Ceramic; diameter of tondo: 6.4 cm (2 1/2 in.); overall: 11.2 x 33.6 cm (4 7/16 x 13 1/4 in.); diameter of rim: 26 cm (10 1/4 in.); diameter of foot: 10.2 cm (4 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1976.89",
+    "current_location": "102B Greek",
+    "title": "Red-Figure Eye Cup: Warriors (A), Musician and Youths (B)",
+    "creation_date": "c. 520 BCE",
+    "creation_date_earliest": -525,
+    "creation_date_latest": -515,
+    "artists_tags": [
+      "gender unknown",
+      "male"
+    ],
+    "culture": [
+      "Greek, Attic"
+    ],
+    "technique": "ceramic",
+    "support_materials": [],
+    "department": "Greek and Roman Art",
+    "collection": "GR - Greek",
+    "type": "Ceramic",
+    "measurements": "Diameter of tondo: 6.4 cm (2 1/2 in.); Overall: 11.2 x 33.6 cm (4 7/16 x 13 1/4 in.); Diameter of rim: 26 cm (10 1/4 in.); Diameter of foot: 10.2 cm (4 in.)",
+    "dimensions": {
+      "diameter of tondo": {
+        "width": 0.064,
+        "width_inch": 2,
+        "width_inch_fraction": 0.5
+      },
+      "overall": {
+        "height": 0.112,
+        "height_inch": 4,
+        "height_inch_fraction": 0.4375,
+        "width": 0.336,
+        "width_inch": 13,
+        "width_inch_fraction": 0.25
+      },
+      "diameter of rim": {
+        "width": 0.26,
+        "width_inch": 10,
+        "width_inch_fraction": 0.25
+      },
+      "diameter of foot": {
+        "width": 0.102,
+        "width_inch": 4,
+        "width_inch_fraction": 0.0
+      },
+      "No Extent Specified": {}
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "Graffito on underside of foot: Ζωιιλος [ZOILOS, perhaps the name of an owner]",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 302374,
+          "title": "Year in Review, 1976",
+          "description": "<i>Year in Review, 1976</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 1-March 6, 1977).",
+          "opening_date": "1977-02-01T05:00:00"
+        },
+        {
+          "id": 310235,
+          "title": "Lutes, Lovers, and Lyres: Musical Imagery in the Collection",
+          "description": "<i>Lutes, Lovers, and Lyres: Musical Imagery in the Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 14-June 11, 1989).",
+          "opening_date": "1989-02-14T05:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "Antikenmuseum, Basel (since before 1971-76)",
+          "opening_date": "1971-01-01T00:00:00"
+        },
+        {
+          "description": "<em>The World of Ceramics: Masterpieces from the Cleveland Museum of Art</em>, Cleveland Museum of Art (30 June-5 September 1982).",
+          "opening_date": "1982-06-30T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Collection Athos Moretti, Bellinzona (Switzerland)",
+        "citations": [],
+        "footnotes": [],
+        "date": "by 1958",
+        "sortorder": null
+      },
+      {
+        "description": "Athos Moretti sold to the Cleveland Museum of Art through Bank Leu",
+        "citations": [],
+        "footnotes": [],
+        "date": "1976",
+        "sortorder": 2
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": "1976-",
+        "sortorder": 3
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "The fallen warrior’s spear is done with added clay (shaft) and incision (head), not red-figure.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Red-figure eye cups, like their more common black-figure brethren (including <a href=\"https://www.clevelandart.org/art/1926.514\">one in Cleveland</a>), feature two large eyes on either side, producing a masking effect for drinkers. Typically, palmettes flank the eyes, with either a nose or figure at center. Here, the innovative painter Psiax, who worked in both black-figure and red-figure, moved the palmettes to the tondo and created three-figure compositions on each exterior side: two warriors converging on a fallen comrade (or enemy); and a youth playing a cithara for an audience of two. The experimental nature of early red-figure may explain the unusual spear and awkwardly twisted torso and lower leg of the central warrior.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60759830"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1976.89-red-figure-eye-cup-w"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Beazley Archive. n.d. <em>Beazley Archive Pottery Database</em>. Oxford: Beazley Archive.",
+        "page_number": "BAPD 200027",
+        "url": "http://www.beazley.ox.ac.uk/record/C675523A-DEA0-4B81-BFA7-116D96B39142"
+      },
+      {
+        "citation": "Arias, Paolo Enrico. <em>Storia della ceramica di età arcaica, classica e ellenistica e della pittura di età arcaica e classica. </em>Torino: Società editrice internazionale, 1963.",
+        "page_number": "Mentioned p. 216-217, reproduced pl. 61",
+        "url": null
+      },
+      {
+        "citation": "Beazley, J. D. <em>Attic Red-Figure Vase-Painters. 2nd ed.</em> Oxford: Clarendon Press, 1963.",
+        "page_number": "Mentioned p. 7, no. 7, p. 38, no. 8.",
+        "url": ""
+      },
+      {
+        "citation": "Antikenmuseum (Bâle, Suisse), Ernst Berger, Margot Schmidt, and Karl Schefold. <em>Führer durch das Antikenmuseum Basel</em>. 1966.",
+        "page_number": "Mentioned. p. 73-75, reproduced fig. 112.2",
+        "url": null
+      },
+      {
+        "citation": "Beazley, J. D., <em>Paralipomena: Additions to Attic Black-Figure Vase-Painters and to Attic Red-Figure Vase-Painters (Second Edition). </em>Oxford: Clarendon Press, 1971.",
+        "page_number": "321",
+        "url": null
+      },
+      {
+        "citation": "Schauenburg, Konrad, \"Herakles Bei Pholos Zu Zwei Frührotfigurigen Schalen,\" <em>Athenische Mitteilung,</em> vol. 86, 1971",
+        "page_number": "Mentioned p. 52, n. 41",
+        "url": null
+      },
+      {
+        "citation": "Patitucci-Uggeri, Stella. \"Kylix di Psiax in una Collezione Ticinese,\" <em>Numismatica e Antichita Classiche: Quaderni Ticinesi 1 </em>(1972). p. 33-60.",
+        "page_number": "",
+        "url": ""
+      },
+      {
+        "citation": "Schefold, Karl. \"Die Dichterische Wirklichkeit Der Bildenden Kunst: Geschildert Vor Allem an Hauptwerken Des Basler Antikenmuseums Michael Stettier Zum 60. Geburtstag.\" <em>Antike Welt</em> 5, no. 1 (1974)",
+        "page_number": "Mentioned and reproduced p. 17, figs. 18-19",
+        "url": "https://www.jstor.org/stable/44430939"
+      },
+      {
+        "citation": "Lee, Sherman E. \"The Year in Review for 1976.\" <em>The Bulletin of the Cleveland Museum of Art</em> 64, no. 2 (1977)",
+        "page_number": "Mentioned p. 43 & 73",
+        "url": "https://www.jstor.org/stable/25152676"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 22",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n42"
+      },
+      {
+        "citation": "Cohen, Beth.<em> Attic Bilingual Vases and Their Painters.</em> New York: Garland Pub, 1978.",
+        "page_number": "Mentioned pp. 284-87, Reproduced pl. 57",
+        "url": null
+      },
+      {
+        "citation": "Schefold, Karl, and Luca Giuliani. <em>Götter- und Heldensagen der Griechen in der spätarchaischen Kunst.</em> München: Hirmer, 1978.",
+        "page_number": "Mentioned and reproduced p. 232, Fig. 311",
+        "url": null
+      },
+      {
+        "citation": "Moon, Warren G. and Louise Berge. <em>Greek Vase-Painting in Midwestern Collections.</em> Chicago: The Art Institute of Chicago, 1979.",
+        "page_number": "Reproduced & mentioned: pp. 104-105, cat. 60",
+        "url": null
+      },
+      {
+        "citation": "Mertens, Joan R. \"Some New Vases By Psiax.\" <em>Antike Kunst</em> 22, no. 1 (1979)",
+        "page_number": "Mentioned p. 13",
+        "url": "https://www.jstor.org/stable/41320702"
+      },
+      {
+        "citation": "<em>Lexicon Iconographicum Mythologiae Classicae (LIMC )Tome IV: Eros- Herakles</em>. Zürich: Artemis, 1981.",
+        "page_number": "Mentioned p. 491, no. 67; reproduced pl. 287, no. 67",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art, and Adele Z. <em>Silver. Guide to the Galleries. </em>Cleveland, Ohio: Cleveland Museum of Art, 1981.",
+        "page_number": "pp. 13-14, fig. 12, 143, no. 12",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art, and Jenifer Neils.<em> The World of Ceramics: Masterpieces from the Cleveland Museum of Art. </em>Cleveland: The Museum in cooperation with Indiana University Press, 1982.",
+        "page_number": "Mentioned and reproduced : p. 13, no. 15",
+        "url": null
+      },
+      {
+        "citation": "Burn, Lucilla, Ruth Glynn, and J. D. <em>Beazley. Beazley Addenda: Additional References to ABV, ARV² &amp; Paralipomena</em>. Oxford: Published for the British Academy by Oxford University Press, 1982.",
+        "page_number": "Mentioned p. 72",
+        "url": null
+      },
+      {
+        "citation": "Berger, Ernst<em>. Antike Kunstwerke Aus Der Sammlung Ludwig. II. Terrakotten Und Bronzen.</em> Basel: Archäolog. Verl., 1982.",
+        "page_number": "Mentioned vol. 2 p.263, reproduced fig. 17",
+        "url": null
+      },
+      {
+        "citation": "Paquette, Daniel. <em>L'Instrument de Musique dans la Céramique de la Grèce Antique</em> (Lyon, 1984).",
+        "page_number": "Mentioned p. 118-19, reproduced fig. C33",
+        "url": null
+      },
+      {
+        "citation": "Berard, Claude, ed. <em> Le Cité Des Images : Religion et Société En Grèce Antique.</em> [Paris]: F. Nathan, 1984.",
+        "page_number": "Mentioned p. 156, reproduced fig 220",
+        "url": ""
+      },
+      {
+        "citation": "Frontisi-Ducroux, F. \"La mort en face,\" <em>Metis: Anthropologie des mondes grecs anciens</em> 1 no.2 (1986). p. 197-217.",
+        "page_number": "Mentioned p. 206-7, reproduced fig. 3",
+        "url": null
+      },
+      {
+        "citation": "Korshak, Yvonne. <em>Frontal Faces in Attic Vase Painting of the Archaic Period</em>. Chicago: Ares Publishers, 1987.",
+        "page_number": "Mentioned p. 60, no. 160",
+        "url": null
+      },
+      {
+        "citation": "Bérard, Claude. <em>A City of Images: Iconography and Society in Ancient Greece.</em> Princeton, N.J.: Princeton University Press, 1989.",
+        "page_number": "Mentioned p. 160-161, reproduced fig. 220",
+        "url": null
+      },
+      {
+        "citation": "Carpenter, Thomas H., J. D. Beazley, Thomas Mannack, Melanie Mendonça, and Lucilla Burn.<em> Beazley Addenda: Additional References to ABV, ARV² &amp; Paralipomena</em>. Oxford: Published for the British Academy by Oxford University Press, 1989.",
+        "page_number": "Mentioned p. 151",
+        "url": null
+      },
+      {
+        "citation": "Maas, Martha, and Jane McIntosh Snyder.<em> Stringed Instruments of Ancient Greece. </em>New Haven: Yale University Press, 1989.",
+        "page_number": "Mentioned and reproduced p. 77, fig. 15",
+        "url": null
+      },
+      {
+        "citation": "Boardman, John. <em>Athenian Red Figure Vases: The Archaic Period :</em> a Handbook. London: Thames and Hudson, 1989.",
+        "page_number": "Mentioned p. 17-18, reproduced fig. 15",
+        "url": null
+      },
+      {
+        "citation": "Denoyelle, Martine, ed. <em>Euphronios, Peintre: Actes de La Journée d’Étude Organisée Par l’Ecole Du Louvre et Le Département Des Antiquités Grecques, Étrusques et Romaines Du Musée Du Louvre, 10 Octobre 1990.</em> Paris: Documentation française, 1992.",
+        "page_number": "Mentioned and reproduced p. 15, fig. 1",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art</em>. Cleveland, OH: The Cleveland Museum of Art, 1991.",
+        "page_number": "Reproduced: p. 9",
+        "url": "https://archive.org/details/CMAHandbook1991/page/n24"
+      },
+      {
+        "citation": "Bettini, Maurizio. <em>La Maschera, il doppio e il ritratto: strategie dell'identità</em>. Roma: Laterza, 1991.",
+        "page_number": "Mentioned and reproduced p. 151, fig. 11",
+        "url": null
+      },
+      {
+        "citation": "Schefold, Karl, and Luca Giuliani. <em>Gods and Heroes in Late Archaic Greek Art.</em> Cambridge [England]: Cambridge University Press, 1992.",
+        "page_number": "Mentioned and reproduced p. 257, fig. 311",
+        "url": null
+      },
+      {
+        "citation": "Frontisi-Ducroux, Françoise. <em>Du masque au visage: aspects de l'identité en Grèce ancienne. </em>[Paris]: Flammarion, 1995.",
+        "page_number": "Mentioned p. 93, 165, reprduced fig. 40",
+        "url": null
+      },
+      {
+        "citation": "Immerwahr, Henry R. <em>A Corpus of Attic Vase Inscriptions (CAVI).</em> Chapel Hill: UNC Press, 1998.",
+        "page_number": "Mentioned p. 793, no. 3206",
+        "url": null
+      },
+      {
+        "citation": "Neils, Jenifer, Gisela Walberg, Cleveland Museum of Art, and Union académique internationale. <em>Corpus Vasorum Antiquorum. [United States of America]. The Cleveland Museum of Art. Fasc. 35</em> Princeton, N.J.: Princeton University Press, 2000.",
+        "page_number": "Mentioned p. 37-40, Reproduced pl. 75-77, fig. 6",
+        "url": null
+      },
+      {
+        "citation": "Muth, Susanne. <em>Gewalt im Bild: das Phänomen der medialen Gewalt im Athen des 6. und 5. Jahrhunderts v. Chr</em>. Berlin: Walter de Gruyter, 2008.",
+        "page_number": "Mentioned and reproduced p. 207, fig. 129",
+        "url": null
+      },
+      {
+        "citation": "Kunze, Christian. \"Red and Black: The Invention of Red-Figure Painting in Late Archaic Athens\" inMarion Meyer and Gianfranco Adornato, eds.<em> Innovations and Inventions in Athens c. 530 to 470 BCE--Two Crucial Generations.</em> Wien: Phoibos Verlag, 2020.",
+        "page_number": "Reproduced fig. 8.11",
+        "url": null
+      },
+      {
+        "citation": "Kéi, Nikolina.<em> L’esthétique Des Fleurs: Kosmos, Poikilia et Kharis Dans La Céramique Attique Du VIe et Du Ve Siècle Av. N. Ère.</em> Berlin: De Gruyter, 2022.",
+        "page_number": "Mentioned: p. 296; Reproduced: p. 297, fig. 236",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1976.89",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_web.jpg",
+        "width": "900",
+        "height": "515",
+        "filesize": "84711",
+        "filename": "1976.89_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_print.jpg",
+        "width": "3400",
+        "height": "1946",
+        "filesize": "653292",
+        "filename": "1976.89_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_full.tif",
+        "width": "11959",
+        "height": "6845",
+        "filesize": "50591612",
+        "filename": "1976.89_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt0_web.jpg",
+          "width": "900",
+          "height": "515",
+          "filesize": "81561"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt0_print.jpg",
+          "width": "3400",
+          "height": "1944",
+          "filesize": "622759"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt0_full.tif",
+          "width": "11959",
+          "height": "6838",
+          "filesize": "49513032"
+        },
+        "date_created": "2026-11-18T20:12:49",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt1_web.jpg",
+          "width": "900",
+          "height": "515",
+          "filesize": "76168"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt1_print.jpg",
+          "width": "3400",
+          "height": "1946",
+          "filesize": "588294"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt1_full.tif",
+          "width": "11959",
+          "height": "6846",
+          "filesize": "48583064"
+        },
+        "date_created": "2026-11-18T20:43:15",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt2_web.jpg",
+          "width": "900",
+          "height": "519",
+          "filesize": "79622"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt2_print.jpg",
+          "width": "3400",
+          "height": "1962",
+          "filesize": "611965"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt2_full.tif",
+          "width": "11857",
+          "height": "6841",
+          "filesize": "49267832"
+        },
+        "date_created": "2026-11-18T20:50:10",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt3_web.jpg",
+          "width": "900",
+          "height": "520",
+          "filesize": "79792"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt3_print.jpg",
+          "width": "3400",
+          "height": "1964",
+          "filesize": "580691"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt3_full.tif",
+          "width": "11857",
+          "height": "6850",
+          "filesize": "47698656"
+        },
+        "date_created": "2026-11-18T20:57:58",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt4_web.jpg",
+          "width": "900",
+          "height": "520",
+          "filesize": "79250"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt4_print.jpg",
+          "width": "3400",
+          "height": "1963",
+          "filesize": "600330"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt4_full.tif",
+          "width": "11857",
+          "height": "6847",
+          "filesize": "48860832"
+        },
+        "date_created": "2026-11-18T21:10:02",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt5_web.jpg",
+          "width": "900",
+          "height": "520",
+          "filesize": "75580"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt5_print.jpg",
+          "width": "3400",
+          "height": "1963",
+          "filesize": "577923"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt5_full.tif",
+          "width": "11857",
+          "height": "6846",
+          "filesize": "47979144"
+        },
+        "date_created": "2026-11-18T21:16:56",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt6_web.jpg",
+          "width": "900",
+          "height": "520",
+          "filesize": "81037"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt6_print.jpg",
+          "width": "3400",
+          "height": "1964",
+          "filesize": "623067"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt6_full.tif",
+          "width": "11857",
+          "height": "6849",
+          "filesize": "49148644"
+        },
+        "date_created": "2026-11-18T21:25:50",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt7_web.jpg",
+          "width": "900",
+          "height": "806",
+          "filesize": "120387"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt7_print.jpg",
+          "width": "3400",
+          "height": "3043",
+          "filesize": "1319566"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt7_full.tif",
+          "width": "10979",
+          "height": "9825",
+          "filesize": "90598872"
+        },
+        "date_created": "2026-11-18T22:00:59",
+        "annotation": "Top"
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt8_web.jpg",
+          "width": "900",
+          "height": "804",
+          "filesize": "178571"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt8_print.jpg",
+          "width": "3400",
+          "height": "3037",
+          "filesize": "1795928"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt8_full.tif",
+          "width": "10979",
+          "height": "9807",
+          "filesize": "101460348"
+        },
+        "date_created": "2026-11-18T22:23:40",
+        "annotation": "Bottom"
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt9_web.jpg",
+          "width": "900",
+          "height": "697",
+          "filesize": "152242"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt9_print.jpg",
+          "width": "3400",
+          "height": "2632",
+          "filesize": "1317543"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt9_full.tif",
+          "width": "14204",
+          "height": "10996",
+          "filesize": "134074384"
+        },
+        "date_created": "2026-11-18T23:07:38",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt10_web.jpg",
+          "width": "900",
+          "height": "696",
+          "filesize": "149964"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt10_print.jpg",
+          "width": "3400",
+          "height": "2631",
+          "filesize": "1321193"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt10_full.tif",
+          "width": "14204",
+          "height": "10991",
+          "filesize": "130911508"
+        },
+        "date_created": "2026-11-18T23:16:34",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt11_web.jpg",
+          "width": "900",
+          "height": "482",
+          "filesize": "86618"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt11_print.jpg",
+          "width": "3400",
+          "height": "1822",
+          "filesize": "677252"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt11_full.tif",
+          "width": "11890",
+          "height": "6370",
+          "filesize": "227244812"
+        },
+        "date_created": "2024-10-22T18:02:03",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt12_web.jpg",
+          "width": "900",
+          "height": "484",
+          "filesize": "85205"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt12_print.jpg",
+          "width": "3400",
+          "height": "1828",
+          "filesize": "657435"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt12_full.tif",
+          "width": "11890",
+          "height": "6392",
+          "filesize": "228029560"
+        },
+        "date_created": "2024-10-22T19:13:33",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt13_web.jpg",
+          "width": "900",
+          "height": "482",
+          "filesize": "78318"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt13_print.jpg",
+          "width": "3400",
+          "height": "1820",
+          "filesize": "623031"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt13_full.tif",
+          "width": "11890",
+          "height": "6366",
+          "filesize": "227101728"
+        },
+        "date_created": "2024-10-22T19:21:59",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt14_web.jpg",
+          "width": "900",
+          "height": "485",
+          "filesize": "76416"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt14_print.jpg",
+          "width": "3400",
+          "height": "1833",
+          "filesize": "600163"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt14_full.tif",
+          "width": "11890",
+          "height": "6410",
+          "filesize": "228671228"
+        },
+        "date_created": "2024-10-22T19:27:43",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt15_web.jpg",
+          "width": "900",
+          "height": "736",
+          "filesize": "150043"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt15_print.jpg",
+          "width": "3400",
+          "height": "2779",
+          "filesize": "1919150"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt15_full.tif",
+          "width": "12669",
+          "height": "10356",
+          "filesize": "393628076"
+        },
+        "date_created": "2024-10-22T19:48:29",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt16_web.jpg",
+          "width": "900",
+          "height": "701",
+          "filesize": "204806"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt16_print.jpg",
+          "width": "3400",
+          "height": "2648",
+          "filesize": "2233886"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt16_full.tif",
+          "width": "11385",
+          "height": "8866",
+          "filesize": "302848604"
+        },
+        "date_created": "2024-10-22T20:10:26",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt17_web.jpg",
+          "width": "1263",
+          "height": "831",
+          "filesize": "425580"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt17_print.jpg",
+          "width": "3400",
+          "height": "2237",
+          "filesize": "3221224"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt17_full.tif",
+          "width": "5972",
+          "height": "3930",
+          "filesize": "70431788"
+        },
+        "date_created": "2009-11-12T18:47:15",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt18_web.jpg",
+          "width": "1263",
+          "height": "856",
+          "filesize": "535956"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt18_print.jpg",
+          "width": "3400",
+          "height": "2305",
+          "filesize": "3730270"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt18_full.tif",
+          "width": "5972",
+          "height": "4048",
+          "filesize": "72544936"
+        },
+        "date_created": "2009-11-12T18:47:19",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt19_web.jpg",
+          "width": "1263",
+          "height": "812",
+          "filesize": "534981"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt19_print.jpg",
+          "width": "3400",
+          "height": "2185",
+          "filesize": "3575143"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt19_full.tif",
+          "width": "6144",
+          "height": "3948",
+          "filesize": "72790504"
+        },
+        "date_created": "2009-11-12T18:47:24",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt20_web.jpg",
+          "width": "1263",
+          "height": "808",
+          "filesize": "531563"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt20_print.jpg",
+          "width": "3400",
+          "height": "2175",
+          "filesize": "3568119"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1976.89/1976.89_alt20_full.tif",
+          "width": "6144",
+          "height": "3930",
+          "filesize": "72458728"
+        },
+        "date_created": "2009-11-12T18:47:28",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Purchase from the J. H. Wade Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 148849,
+    "creators": [
+      {
+        "id": 10924,
+        "description": "Psiax (Greek, Attic, active c. 525–505 BCE)",
+        "extent": null,
+        "qualifier": "attributed to",
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      },
+      {
+        "id": 379282,
+        "description": "Group of Leipzig T 3599",
+        "extent": null,
+        "qualifier": "and",
+        "role": "artist",
+        "biography": "Chalcidian vase painters",
+        "name_in_original_language": null,
+        "birth_year": "-590",
+        "death_year": "-500",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 2
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1976-10-28T00:00:00",
+    "sortable_date": -525,
+    "date_added_to_oa": null,
+    "date_text": "c. 520 BCE",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Red-Figured Eye Kylix by Psiax",
+      "Eye Kylix"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-12-05 14:41:32.596000"
+  }
+}

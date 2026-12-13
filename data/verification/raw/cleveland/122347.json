@@ -1,0 +1,342 @@
+{
+  "data": {
+    "id": 122347,
+    "accession_number": "1942.643",
+    "share_license_status": "CC0",
+    "tombstone": "Portrait of a Woman as Diana, 1752. Jean-Marc Nattier (French, 1685–1766). Oil on canvas; framed: 127.5 x 107.5 x 10 cm (50 3/16 x 42 5/16 x 3 15/16 in.); unframed: 100.4 x 79.5 cm (39 1/2 x 31 5/16 in.). The Cleveland Museum of Art, Bequest of John L. Severance, 1942.643",
+    "current_location": null,
+    "title": "Portrait of a Woman as Diana",
+    "creation_date": "1752",
+    "creation_date_earliest": 1752,
+    "creation_date_latest": 1752,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "France"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "European Painting and Sculpture",
+    "collection": "P - French 18th Century",
+    "type": "Painting",
+    "measurements": "Framed: 127.5 x 107.5 x 10 cm (50 3/16 x 42 5/16 x 3 15/16 in.); Unframed: 100.4 x 79.5 cm (39 1/2 x 31 5/16 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 1.275,
+        "height_inch": 50,
+        "height_inch_fraction": 0.1875,
+        "width": 1.075,
+        "width_inch": 42,
+        "width_inch_fraction": 0.3125,
+        "depth": 0.1,
+        "depth_inch": 3,
+        "depth_inch_fraction": 0.9375
+      },
+      "unframed": {
+        "height": 1.004,
+        "height_inch": 39,
+        "height_inch_fraction": 0.5,
+        "width": 0.795,
+        "width_inch": 31,
+        "width_inch_fraction": 0.3125
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "signed lower left:  Nattier P.x. / 1752",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 346817,
+          "title": "Art of the Seventeenth and Eighteenth Centuries",
+          "description": "<i>Art of the Seventeenth and Eighteenth Centuries</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 9-December 2, 1934).",
+          "opening_date": "1934-11-09T05:00:00"
+        },
+        {
+          "id": 335856,
+          "title": "Exhibition of the John L. Severance Collection",
+          "description": "<i>Exhibition of the John L. Severance Collection</i>. The Cleveland Museum of Art, Cleveland, OH (November 12, 1942-March 14, 1943).",
+          "opening_date": "1942-11-12T04:00:00"
+        },
+        {
+          "id": 304248,
+          "title": "Style, Truth and the Portrait",
+          "description": "<i>Style, Truth and the Portrait</i>. The Cleveland Museum of Art, Cleveland, OH (October 1-November 19, 1963).",
+          "opening_date": "1963-10-01T04:00:00"
+        },
+        {
+          "id": 517563,
+          "title": "France in the 18th Century",
+          "description": "<i>France in the 18th Century</i>. Royal Academy of Arts, London, United Kingdom of Great Britain and Northern Ireland (organizer) (January 5-March 3, 1968).",
+          "opening_date": "1968-01-05T05:00:00"
+        },
+        {
+          "id": 219132,
+          "title": "Jean Marc Nattier (1685-1766)",
+          "description": "<i>Jean Marc Nattier (1685-1766)</i>. Musée National du Château de Versailles et de Trianon, France (October 25, 1999-January 30, 2000).",
+          "opening_date": "1999-10-25T00:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "C.M.A, 1934: \"Art of the XVII and XVIIIth centuries\".",
+          "opening_date": "1934-01-01T00:00:00"
+        },
+        {
+          "description": "C.M.A., 1936: \"20th Anniversary Exhibition,\" cat. no. 62.",
+          "opening_date": "1936-01-01T00:00:00"
+        },
+        {
+          "description": "C.M.A, 1942: \"Exhibition of the John L Severance Collection\", cat. no. 11, pl. VIII.",
+          "opening_date": "1942-01-01T00:00:00"
+        },
+        {
+          "description": "New York, Wildenstein &amp;Co., Nov. 7-Dec. 15, 1951: \"Jubillee Exhibition\", (Celebrating the 50th Anniversary of Firm's Establishment in N.Y.City.).",
+          "opening_date": "1951-11-07T00:00:00"
+        },
+        {
+          "description": "CMA, Oct. 1-Nov 10, 1963: \"Style, Truth, and the Portrait\", cat. no. 54, repr..",
+          "opening_date": "1963-10-01T00:00:00"
+        },
+        {
+          "description": "Royal Academy of Arts, London, January 5 to March 3, 1968, \"France in the 18th Century.\" cat. no. 498.",
+          "opening_date": "1968-01-05T00:00:00"
+        },
+        {
+          "description": "Versailles, France: Musée National du Château de Versailles et de Trianon (10/25/99 - 1/30/00) \"Jean Marc Nattier (1685-1766)\" exh. cat. no. 69, pp 244-246.",
+          "opening_date": "1999-10-25T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Comte de Pimodan (probably Georges Pimodan [1822-1860]), Paris",
+        "citations": [],
+        "footnotes": [],
+        "date": "Before 1860",
+        "sortorder": 1
+      },
+      {
+        "description": "Madame Dhainaut",
+        "citations": [],
+        "footnotes": [
+          ""
+        ],
+        "date": "Possibly until 19130",
+        "sortorder": 2
+      },
+      {
+        "description": "(Wildenstein & Co., New York, NY, sold to John L. Severance)",
+        "citations": [],
+        "footnotes": [],
+        "date": "By 1930",
+        "sortorder": 3
+      },
+      {
+        "description": "John L. Severance [1863-1936], Cleveland, OH, upon his death, held in trust by the estate",
+        "citations": [],
+        "footnotes": [],
+        "date": "1930-1936",
+        "sortorder": 4
+      },
+      {
+        "description": "Estate of John L. Severance, bequeathed to the Cleveland Museum of Art",
+        "citations": [],
+        "footnotes": [],
+        "date": "1936-1942",
+        "sortorder": 5
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, Ohio\n \nBequest of John L. Severance",
+        "citations": [],
+        "footnotes": [],
+        "date": "1942-",
+        "sortorder": 6
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "The sitter was once thought to be King Louis XV’s daughter Henriette or his mistress Madame de Pompadour. Today, her identity is unknown.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "For many years, this sitter was identified as Madame de Pompadour, but she bears little resemblance to this pivotal figure in French art and politics of the mid 1700s. Nattier specialized in portraits of women in mythological guises—in this case, the bow, quiver, and leopard skin, all attributes of Diana, goddess of the hunt.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60514834"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1942.643-portrait-of-a-woman"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Salmon, Xavier. <em>Jean Marc Nattier: 1685-1766</em>. Paris: Réunion des Musées Nationaux, 1999.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Joseph Baillio, email to Victoria Sears Goldman, Feb. 18. 2014, in CMA curatorial file.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Renard, Philippe, and Jean-Marc Nattier. <em>Jean-Marc Nattier (1685-1766): un artiste parisien à la cour de Louis XV</em>. Saint-Rémy-en-l'Eau: Monelle Hayot, 1999.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "<br>Salmon, Xavier. <em>Jean Marc Nattier: 1685-1766</em>. Paris: Réunion des Musées Nationaux, 1999.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "<br>Joseph Baillio, email to Victoria Sears Goldman, Feb. 18. 2014, in CMA curatorial file.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Salmon, Xavier. <em>Jean Marc Nattier: 1685-1766</em>. Paris: Réunion des Musées Nationaux, 1999.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Joseph Baillio, email to Victoria Sears Goldman, Feb. 18, 2014, in CMA curatorial file.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Salmon, Xavier. <em>Jean Marc Nattier: 1685-1766</em>. Paris: Réunion des Musées Nationaux, 1999.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "<em>Catalogue of the John L. Severance Collection: Bequest of John L. Severance, 1936.</em> [Cleveland, Ohio]: Cleveland Museum of Art, 1942.",
+        "page_number": "Reproduced: p. [20], Plate VIII, cat. no. 11; Mention: p. 22, cat. no. 11",
+        "url": "https://archive.org/details/SeveranceBequest/page/n26"
+      },
+      {
+        "citation": "Francis, Henry. \"Department of Paintings.\" <em>The Bulletin of the Cleveland Museum of Art </em>29, no. 9 (November 1942): 132-136",
+        "page_number": "Reproduced: p. 130; Mentioned: p. 135",
+        "url": "https://www.jstor.org/stable/25141016"
+      },
+      {
+        "citation": "<em>Paintings in the Cleveland Museum of Art.</em> [Cleveland]: The Cleveland Museum of Art, 1945.",
+        "page_number": "Reproduced: p. 30",
+        "url": "https://archive.org/details/CMAPaintings1945/page/n38"
+      },
+      {
+        "citation": "Francis, Henry S. “Two Portraits by Aved and Gros.” <em>The Bulletin of the Cleveland Museum of Art</em> 51, no. 8 (October 1964): 196–205.",
+        "page_number": "Mentioned and reproduced: p. 198, fig. 2",
+        "url": "http://www.jstor.org/stable/25152012"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 136",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n160"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 136",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n160"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 179",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n199"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Catalogue of Paintings, Part 3: European Paintings of the 16th, 17th, and 18th Centuries</em>. Cleveland, OH: The Cleveland Museum of Art, 1982.",
+        "page_number": "Mentioned: p. 102; Reproduced: p. 103",
+        "url": null
+      },
+      {
+        "citation": "Landau, Ellen G. “‘A Fairytale Circumstance’ the Influence of Stage Design on the Work of François Boucher.” <em>The Bulletin of the Cleveland Museum of Art</em> 70, no. 9 (November 1983): 360–78.",
+        "page_number": "Mentioned and reproduced: p. 361-362, fig. 2",
+        "url": "http://www.jstor.org/stable/25159834"
+      },
+      {
+        "citation": "Saisselin, Rémy G. The Enlightenment against the Baroque: Economics and Aesthetics in the Eighteenth Century. Berkeley: University of California Press, 1992.",
+        "page_number": "Reproduced: Book Jacket",
+        "url": null
+      }
+    ],
+    "url": "https://clevelandart.org/art/1942.643",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1942.643/1942.643_web.jpg",
+        "width": "719",
+        "height": "893",
+        "filesize": "384643",
+        "filename": "1942.643_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1942.643/1942.643_print.jpg",
+        "width": "2737",
+        "height": "3400",
+        "filesize": "5372672",
+        "filename": "1942.643_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1942.643/1942.643_full.tif",
+        "width": "3900",
+        "height": "4845",
+        "filesize": "56718672",
+        "filename": "1942.643_full.tif"
+      }
+    },
+    "alternate_images": [],
+    "creditline": "Bequest of John L. Severance",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 122347,
+    "creators": [
+      {
+        "id": 1935,
+        "description": "Jean-Marc Nattier (French, 1685–1766)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1685",
+        "death_year": "1766",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1942-07-24T00:00:00",
+    "sortable_date": 1752,
+    "date_added_to_oa": null,
+    "date_text": "1752",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": true,
+    "impression": null,
+    "alternate_titles": [
+      "Madame de Pompadour as Diana"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-11-10 12:42:49.490000"
+  }
+}

@@ -1,0 +1,807 @@
+{
+  "data": {
+    "id": 128842,
+    "accession_number": "1951.454",
+    "share_license_status": "CC0",
+    "tombstone": "Saint Peter Repentant, 1645. Georges de La Tour (French, 1593–1652). Oil on canvas; framed: 140.3 x 119.1 x 7 cm (55 1/4 x 46 7/8 x 2 3/4 in.); unframed: 114 x 95 cm (44 7/8 x 37 3/8 in.). The Cleveland Museum of Art, Gift of the Hanna Fund, 1951.454",
+    "current_location": "217 Italian Baroque",
+    "title": "Saint Peter Repentant",
+    "creation_date": "1645",
+    "creation_date_earliest": 1645,
+    "creation_date_latest": 1645,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "France"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "European Painting and Sculpture",
+    "collection": "P - French 17th Century",
+    "type": "Painting",
+    "measurements": "Framed: 140.3 x 119.1 x 7 cm (55 1/4 x 46 7/8 x 2 3/4 in.); Unframed: 114 x 95 cm (44 7/8 x 37 3/8 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 1.403,
+        "height_inch": 55,
+        "height_inch_fraction": 0.25,
+        "width": 1.191,
+        "width_inch": 46,
+        "width_inch_fraction": 0.875,
+        "depth": 0.07,
+        "depth_inch": 2,
+        "depth_inch_fraction": 0.75
+      },
+      "unframed": {
+        "height": 1.14,
+        "height_inch": 44,
+        "height_inch_fraction": 0.875,
+        "width": 0.95,
+        "width_inch": 37,
+        "width_inch_fraction": 0.375
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "signed upper right:  Georgs delaTour Invet et Pin / 1645",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 701945,
+          "title": "Masterpieces",
+          "description": "<i>Masterpieces</i>. Columbus Museum of Art, Columbus, OH (organizer) (November 8-December 16, 1956).",
+          "opening_date": "1956-11-08T05:00:00"
+        },
+        {
+          "id": 301477,
+          "title": "In Memoriam: Leonard C. Hanna, Jr.",
+          "description": "<i>In Memoriam: Leonard C. Hanna, Jr.</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 4-April 7, 1958).",
+          "opening_date": "1958-03-04T05:00:00"
+        },
+        {
+          "id": 445521,
+          "title": "Georges de La Tour",
+          "description": "<i>Georges de La Tour</i>. Musée de l'Orangerie, Paris, France (organizer) (May 10-September 25, 1972).",
+          "opening_date": "1972-05-10T04:00:00"
+        },
+        {
+          "id": 177035,
+          "title": "Georges de la Tour and His World: Masterpieces in Focus",
+          "description": "<i>Georges de la Tour and His World: Masterpieces in Focus</i>. National Gallery of Art (organizer) (October 6, 1996-January 5, 1997); Kimbell Art Museum (February 1-May 10, 1997).",
+          "opening_date": "1996-10-06T00:00:00"
+        },
+        {
+          "id": 215166,
+          "title": "Georges de la Tour (1593-1652)",
+          "description": "<i>Georges de la Tour (1593-1652)</i>. Galeries Nationales du Grand Palais, Paris, France (October 1, 1997-January 26, 1998).",
+          "opening_date": "1997-10-01T00:00:00"
+        },
+        {
+          "id": 223411,
+          "title": "The Light of Truth. Caravaggio, La Tour, Rembrandt, Zurbarán",
+          "description": "<i>The Light of Truth. Caravaggio, La Tour, Rembrandt, Zurbarán</i>. Galleria d’Arte Moderna e Contemporanea Accademia Carrara di Bergamo, Bergamo, Italy (September 9-December 17, 2000).",
+          "opening_date": "2000-09-09T00:00:00"
+        },
+        {
+          "id": 214251,
+          "title": "Georges de la Tour",
+          "description": "<i>Georges de la Tour</i>. National Museum of Western Art, Tokyo, Tokyo, Japan (organizer) (March 7-May 29, 2005).",
+          "opening_date": "2005-03-07T00:00:00"
+        },
+        {
+          "id": 222394,
+          "title": "Masterpieces of European Painting from The Cleveland Museum of Art",
+          "description": "<i>Masterpieces of European Painting from The Cleveland Museum of Art</i>. Frick Collection, New York, NY (organizer) (November 8, 2006-January 28, 2007).",
+          "opening_date": "2006-11-08T00:00:00"
+        },
+        {
+          "id": 179662,
+          "title": "Masterpieces of European Painting from the Cleveland Museum of Art",
+          "description": "<i>Masterpieces of European Painting from the Cleveland Museum of Art</i>. Maltz Museum of Jewish Heritage, Beachwood, OH (March 29-July 8, 2007).",
+          "opening_date": "2007-03-29T00:00:00"
+        },
+        {
+          "id": 220311,
+          "title": "Georges de la Tour",
+          "description": "<i>Georges de la Tour</i>. Museo Nacional del Prado, Madrid, Spain (organizer) (February 23-June 12, 2016).",
+          "opening_date": "2016-02-23T00:00:00"
+        },
+        {
+          "id": 677024,
+          "title": "Georges de la Tour: Between Shadow and Light",
+          "description": "<i>Georges de la Tour: Between Shadow and Light</i>. Musée Jacquemart-André, Paris, France (September 11, 2025-February 22, 2026) https://www.musee-jacquemart-andre.com/fr/georges-tour.",
+          "opening_date": "2025-09-11T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>Caravaggio and His Followers</em>. The Cleveland Museum of Art, Cleveland, Ohio (October 29, 1971–January 2, 1972).",
+          "opening_date": "1971-10-29T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Possibly Alleyn's College of God's Gift, Dulwich, Surrey",
+        "citations": [],
+        "footnotes": null,
+        "date": "–1857",
+        "sortorder": 1
+      },
+      {
+        "description": "Reverend William Lucas Chafy, by inheritance to his heirs",
+        "citations": [],
+        "footnotes": null,
+        "date": "–1878",
+        "sortorder": 2
+      },
+      {
+        "description": "Heirs of Reverend Chafy, Bath, Somerset",
+        "citations": [],
+        "footnotes": null,
+        "date": "1878–May 1951",
+        "sortorder": 3
+      },
+      {
+        "description": "[Marshall Spink, London] sold to [M. Knoedler & Co., New York].",
+        "citations": [],
+        "footnotes": null,
+        "date": "November 1951",
+        "sortorder": 4
+      },
+      {
+        "description": "[M. Knoedler & Co., New York], sold to the Cleveland Museum of Art, 1951",
+        "citations": [],
+        "footnotes": null,
+        "date": "November 16,1951",
+        "sortorder": 5
+      },
+      {
+        "description": "The Cleveland Museum of Art",
+        "citations": [],
+        "footnotes": null,
+        "date": "1951–present",
+        "sortorder": 6
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "The rooster next to Peter is a reference to Jesus's prediction that Peter will betray him, stating: \"Before the rooster crows, you will disown me three times.\"",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "During Jesus’s arrest on the night of the Last Supper, the apostle Peter denied knowing him. Although Christ forgave his betrayal, Peter was consumed by guilt. Georges de La Tour represents Peter as an old man, reflecting on his past actions in a state of perpetual repentance. The apostle’s red-rimmed eyes and the uncertain light of the lantern suggest anxious sleepless nights; muted colors and simple forms give visual expression to Peter’s somber emotions. Unlike other artists inspired by Caravaggio, La Tour worked in relative isolation in northeastern France, and his connection to his Italian counterpart remains unclear.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60515901"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1951.454-saint-peter-repentan"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Wright, Christopher. <em>The Masters of Candlelight: An Anthology of Great Masters Including Georges de La Tour, Godfried Schalcken, Joseph Wright of Derby. </em>Landshut: Arvos Verlag, 1995.",
+        "page_number": "Mentioned: pp. 62, 127, cat. 35; Reproduced: pp. 62–63",
+        "url": ""
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>Paintings in the Cleveland Museum of Art.</em> [Cleveland], 1945.",
+        "page_number": "Reproduced: p. 32",
+        "url": "https://archive.org/details/CMAPaintings1952"
+      },
+      {
+        "citation": "Bloch, Vitale. <em>Georges de La Tour; een beschouwing over zijn werk voorafgegaan door een catalogus van zijn oeuvre</em>. Amsterdam, Netherlands: J.H. de Bussy, 1950.",
+        "page_number": "Reproduced: p. 53",
+        "url": null
+      },
+      {
+        "citation": "Bloch, Vitale. <em>Georges de La Tour; een beschouwing over zijn werk voorafgegaan door een catalogus van zijn oeuvre.</em> Amsterdam: J.H. de Bussy, 1950.",
+        "page_number": "Mentioned: p. 53, no. 18; reproduced: Pl. 18",
+        "url": null
+      },
+      {
+        "citation": "Pariset, Francois-Georges. \"Le Saint Pierre Repentant de Georges de la Tour.\" <em>Arts-loisirs</em> no. 304 (1951): 1, 4.",
+        "page_number": "Mentioned: p. 1, 4; Reproduced: p. 1",
+        "url": null
+      },
+      {
+        "citation": "Sterling, Charles. \"Observations sur Georges de la Tour à propos d'un Livre Recent.\" <em>La Revue des Arts </em>I (September 1951): 147–58.",
+        "page_number": "Mentioned: p. 154; Reproduced: p. 153, fig. 7",
+        "url": null
+      },
+      {
+        "citation": "Francis, Henry S. \"The Retentant St. Peter by Georges de La Tour.\" <em>The Bulletin of The Cleveland Museum of Art XXXIX</em>, no. 7 (September, 1952): 174–7.",
+        "page_number": "Reproduced: p. 170",
+        "url": null
+      },
+      {
+        "citation": "\"Accessions of American and Canadian Museums.\" The Art Quarterly (Winter 1952): 344–6.",
+        "page_number": "Reproduced: p. 344",
+        "url": null
+      },
+      {
+        "citation": "Pariset, François-Georges. \"Mise Au Point - Provisoire - Sur Georges De La Tour.\" <em>Cahiers De Bordeaux / Journées Internationales D'etudes D'art</em> 2 (1955): 79–89.",
+        "page_number": "Mentioned: p. 87",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+        "page_number": "Mentioned and Reproduced: cat. no. 480",
+        "url": "https://archive.org/details/CMAHandbook1958/page/n88"
+      },
+      {
+        "citation": "Milliken, William Mathewson. <em>The Cleveland Museum of Art.</em> New York: H.N. Abrams, 1958.",
+        "page_number": "Reproduced: p. 38",
+        "url": null
+      },
+      {
+        "citation": "Pariset, François-Georges. \"La Servante á la Puce.\" <em>Le Pays Lorrain </em>39, no. 3 (1958): 100–08.",
+        "page_number": "Mentioned and Reproduced: p. 105–06",
+        "url": null
+      },
+      {
+        "citation": "Grossmann, F. \"A Painting by Georges De La Tour in the Collection of Archduke Leopold Wilhelm.\" <em>The Burlington Magazine</em> 100, no. 660 (March 1958): 86–91.",
+        "page_number": "Mentioned: p. 90",
+        "url": "http://www.jstor.org/stable/872408"
+      },
+      {
+        "citation": "Myers, Bernard S.<em> Encyclopedia of World Art</em>. New York: McGraw-Hill, 1959.",
+        "page_number": "Mentioned: Vol. IX, p. 164",
+        "url": null
+      },
+      {
+        "citation": "Réau, Louis. <em>Iconographie de l'art Chrétien</em>, Vol. III, Pt. 3. Paris: Presses universitaires de France, 1959. <strong><br></strong>",
+        "page_number": "cat. no. 68",
+        "url": ""
+      },
+      {
+        "citation": "Bougier, Annette Marie. <em>Georges de La Tour, Peintre du Roy</em>. [Paris]: Desclée, De Brouwer, 1963.",
+        "page_number": "Mentioned: pp. 92–3",
+        "url": null
+      },
+      {
+        "citation": "Casa de Velázquez (Madrid). <em>Vélazquez, son temps, son influence Actes du colloque tenu a la Casa de Velázquez les 7, 9 et 10 décembre 1960.</em> Paris: Arts et métiers graphiques, 1963.",
+        "page_number": "Mentioned: p. 62; reproduced: Pl. XXXVIII",
+        "url": null
+      },
+      {
+        "citation": "Birren, Faber. <em>History of Color in Painting, With New Principles of Color Expression</em>. New York, NY: Reinhold Pub. Corp, 1965.",
+        "page_number": "Reproduced: p. 247",
+        "url": null
+      },
+      {
+        "citation": "Birren, Faber. <em>History of Color in Painting, With New Principles of Color Expression</em>. New York: Reinhold Pub. Corp, 1965.",
+        "page_number": "Mentioned and Reproduced: p. 247",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 117",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n141"
+      },
+      {
+        "citation": "Wrightsman, Charles B., Jayne Wrightsman, F. J. B. Watson, Carl Christian Dauterman, and Everett Fahy. <em>The Wrightsman Collection</em>. [New York]: Metropolitan Museum of Art, 1966.",
+        "page_number": "Mentioned: Vol. 5, p. 134",
+        "url": null
+      },
+      {
+        "citation": "Cavina, Anna Ottani. <em>Georges de La Tour.</em> Milano: Fratelli, Fabbri, 1966.",
+        "page_number": "Mentioned: p. 4",
+        "url": null
+      },
+      {
+        "citation": "“Fiftieth Anniversary for the Cleveland Museum of Art.” <em>Art in America</em> 54 (March 1966): 20–56.",
+        "page_number": "Mentioned: p. 23; Reproduced: p. 29",
+        "url": null
+      },
+      {
+        "citation": "Alsop, Joseph. \"Les Chef-d'Oeuvre de Première Importance du Second Musée des Etats-Unis.\" <em>Connaissance des Arts </em>172 (June 1966): 55–63.",
+        "page_number": "Mentioned and Reproduced: p. 57",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>Selected Works: Cleveland Museum of Art</em>. 1967.",
+        "page_number": "Reproduced: no. 155",
+        "url": null
+      },
+      {
+        "citation": "Pariset, François-Georges. \"L'Ermite à la Lanterne et Georges de La Tour.\" <em>Cahiers Alsaciens d'Archéologie, d'Art et d'Histoire </em>XI (1967): 241–6.",
+        "page_number": "Mentioned and Reproduced: pp. 244–6",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 117",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n141"
+      },
+      {
+        "citation": "Wright, Christopher. \"A Suggestion for Etienne De La Tour.\" <em>The Burlington Magazine</em> 111, no. 794 (May 1969): 295–7.",
+        "page_number": "Mentioned: p. 296",
+        "url": "http://www.jstor.org/stable/875939"
+      },
+      {
+        "citation": "Fricke, Berthold, ed. <em>The Cleveland Museum of Art</em>. Hannover: Knorr &amp; Hirth, 1970.",
+        "page_number": "Mentioned and Reproduced: pp. 46–7",
+        "url": null
+      },
+      {
+        "citation": "Szigethi Ágnes. <em>Georges de La Tour.</em> [Budapest]: Corvina, 1971.",
+        "page_number": "Reproduced: Fig. 44",
+        "url": null
+      },
+      {
+        "citation": "Moussalli, Ulysse. <em>A la recherche de Georges de La Tour</em>. Paris, France: Grenier aux livres, 1972.",
+        "page_number": "Reproduced: pp. 66, 72; Mentioned: pp. 75–6",
+        "url": null
+      },
+      {
+        "citation": "Tanaka, Hidemichi. \"Observations sur l'évolution stylistique de Georges de La Tour\". In <em>Evolution Générale Et Développements Régionaux En Histoire De L'Art</em>. (1972): 45–50.",
+        "page_number": "Mentioned: Vol. II, pp. 45–7; Reproduced: Vol. III, pl. 271, no. 13",
+        "url": null
+      },
+      {
+        "citation": "Nicolson, Benedict and Christopher Wright. \"Georges de La Tour et la Grande Bretagne.\" <em>La Revue du Louvre et des Musées de France </em>22, no. 2 (1972): 135–142.",
+        "page_number": "Mentioned: pp. 135, 141, no. 1",
+        "url": null
+      },
+      {
+        "citation": "Gállego, Julián. \"Crónica de Paris: La Tour, Illuminado.\" <em>Goya </em>109 (1972): 35–9.",
+        "page_number": "Mentioned: p. 37",
+        "url": null
+      },
+      {
+        "citation": "Cavini. \"La Tour a l'Orangerie e il suo primo tempo Caravaggesco.\" <em>Paragone: Mensile di Arte Figurativa e Letteratura </em>XXIII, pt. 2, no. 273 (1972): 3–24.",
+        "page_number": "Mentioned: p. 20, no. 17",
+        "url": null
+      },
+      {
+        "citation": "<em>Georges de La Tour</em>. Paris, France: Réunion des musées nationaux, 1972.",
+        "page_number": "Mentioned: pp. 40, 43, 51, 77, 108, 111–12, 188, 190–93, 261, 263.",
+        "url": null
+      },
+      {
+        "citation": "Held, Julius S. “Caravaggio and His Followers.” <em>Art in America</em> 60 (March 1972): 40–47.",
+        "page_number": "Mentioned: p. 43; reproduced: p. 45",
+        "url": null
+      },
+      {
+        "citation": "Blunt, Anthony. \"Georges De La Tour at the Orangerie.\" <em>The Burlington Magazine</em> 114, no. 833 (August 1972): 516–25.",
+        "page_number": "Mentioned: p. 520",
+        "url": "http://www.jstor.org/stable/877063"
+      },
+      {
+        "citation": "Dauriac, Jacques Paul. \"Zur Wiederentdeckung un Wüdigung von Georges de La Tour.\" <em>Die Kunst </em>(December 1972): 725–8.",
+        "page_number": "Mentioned: p. 727",
+        "url": null
+      },
+      {
+        "citation": "Brejon de Lavergnée, Arnauld, and Jean Pierre Cuzin. <em>I Caravaggeschi francesi</em>. Roma, Italy: De Luca, 1973.",
+        "page_number": "Reproduced: p. 94",
+        "url": null
+      },
+      {
+        "citation": "Rosenberg, Pierre and François Macé de Lépinay. <em>Georges de La Tour, vie et œuvre</em>. Fribourg, Switzerland : Office du livre, 1973.",
+        "page_number": "Reproduced: p. 159",
+        "url": null
+      },
+      {
+        "citation": "Solesmes, François. <em>Georges de La Tour</em>. (Lausanne, Switzerland: Éditions Clairefontaine, 1973.",
+        "page_number": "Reproduced: p. 110, p. 162",
+        "url": null
+      },
+      {
+        "citation": "Thuillier, Jacques. <em>Tout l'Oeuvre Peint de Georges de La Tour.</em> Paris: Flammarion, 1973.",
+        "page_number": "Mentioned: pp. 8, 95, no. 51; Reproduced: p. 94, Pl. XL, XLVII",
+        "url": null
+      },
+      {
+        "citation": "Gállego, Julian. \"Actualidad de Georges de La Tour.\" <em>Goya </em>112 (1973): 200–07.",
+        "page_number": "Mentioned: p. 206",
+        "url": null
+      },
+      {
+        "citation": "Held, Julius S. “Emergence of Georges de La Tour.” <em>Art in America</em> 61 (April 1973): 82–7.",
+        "page_number": "Reproduced: p. 86",
+        "url": null
+      },
+      {
+        "citation": "Nicolson, Benedict, and Christopher Wright. <em>Georges De La Tour</em>. London, United Kingdom: Phaidon Press, 1974.",
+        "page_number": "Mentioned: p. 13–15; Reproduced: fig. 96",
+        "url": null
+      },
+      {
+        "citation": "Tribout de Morembert, Henri. \"Considérations sur Georges de La Tour.\" <em>Gazette des Beaux-Arts </em>LXXXIII (April 1974): 227–34.",
+        "page_number": "Mentioned: pp. 227, 230",
+        "url": null
+      },
+      {
+        "citation": "Roskill, Mark W. <em>What Is Art History?</em> New York, NY: Harper &amp; Row, 1976.",
+        "page_number": "Reproduced: p. 39",
+        "url": null
+      },
+      {
+        "citation": "Schleier, Erich. ”Georges de La Tour: Essendes Bauernpaar, Zu einer Neuerwerbung der Gemäldegalerie.” <em>Jahrbuch Preussischer Kulturbesitz.</em> Berlin: Gebrüder Mann, 1976.",
+        "page_number": "Mentioned: p. 235",
+        "url": ""
+      },
+      {
+        "citation": "Spear, Richard E. \"A New Book on La Tour.\" <em>The Burlington Magazine</em> 118, no. 877 (April 1976): 233–5.",
+        "page_number": "Mentioned: p. 235",
+        "url": "http://www.jstor.org/stable/878384"
+      },
+      {
+        "citation": "Rosenberg, Pierre. “Review: <em>Georges de La Tour</em> by Benedict Nicolson, Christopher Wright.” <em>The Art Bulletin</em> 58, No. 3 (September 1976): 452–4.",
+        "page_number": "Mentioned: p. 453",
+        "url": "https://doi.org/10.2307/3049545"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 171",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n191"
+      },
+      {
+        "citation": "Nicolson, Benedict. <em>The International Caravaggesque Movement: Lists of Pictures by Caravaggio and His Followers Throughout Europe from 1590 to 1650</em>. Oxford, United Kingdom: Phaidon, 1979.",
+        "page_number": "Reproduced: p. 65",
+        "url": null
+      },
+      {
+        "citation": "Lurie, Ann Tzeutschler. \"The Weeping Heraclitus by Hendrick Terbrugghen in the Cleveland Museum of Art.\" <em>The Burlington Magazine</em> 121, no. 914 (May 1979): 279-87.",
+        "page_number": "Mentioned: p. 284, n. 31",
+        "url": "http://www.jstor.org/stable/879582"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Catalogue of Paintings, Part 3: European Paintings of the 16th, 17th, and 18th Centuries. </em>Cleveland, OH: The Cleveland Museum of Art, 1982.",
+        "page_number": "pp. 90–92; fig. 37",
+        "url": null
+      },
+      {
+        "citation": "Rosenberg, Pierre. <em>France in the Golden Age: Seventeenth-Century French Paintings in American Collections</em>. New York: Metropolitan Museum of Art, 1982.",
+        "page_number": "Mentioned: p. 258, cat. 40; Reproduced: pp. 85, 259.",
+        "url": null
+      },
+      {
+        "citation": "Galeries nationales du Grand Palais, Paris. <em>La peinture française du XVIIᵉ sièle dans les collections américaines. </em>Paris: Editions de la Reunion des Musees Nationaux, 1982.",
+        "page_number": "Mentioned: pp. 75, 259, cat. 40; Reproduced: pp. 85, 259",
+        "url": ""
+      },
+      {
+        "citation": "Brigstocke, Hugh. “France in the Golden Age {Metropolitan Museum of Art, New York; Exhibit}.” <em>Apollo: The International Magazine for Collectors</em> 116 (July 1982): 8–14.",
+        "page_number": "Mentioned: p. 8",
+        "url": null
+      },
+      {
+        "citation": "Wright, Christopher. <em>The Art of the Forger</em>. New York, NY: Dodd, Mead, 1985.",
+        "page_number": "Mentioned: p. 12; Reproduced: p. 29",
+        "url": null
+      },
+      {
+        "citation": "Bajou, Thierry. <em>De La Tour. </em>Paris: Fernand Hazan, 1985.",
+        "page_number": "Mentioned: pp. 12, 30, 78, 86, 88, 102",
+        "url": ""
+      },
+      {
+        "citation": "Rosenberg, Pierre and Marion C. Stewart. <em>French Paintings 1500–1825. </em>San Francisco: The Fine Arts Museums of San Francisco, 1987.",
+        "page_number": "Mentioned: p. 60",
+        "url": ""
+      },
+      {
+        "citation": "Adams, Steven. <em>The Art of the Pre-Raphaelites</em>. Secaucus, NJ: Chartwell Books, 1988.",
+        "page_number": "Reproduced: p. 29",
+        "url": null
+      },
+      {
+        "citation": "Quignard, Pascal, and Georges du Mesnil de La Tour. <em>Georges de la Tour &amp; Pascal Quignard</em>. Paris, France: Flohic, 1991.",
+        "page_number": "Mentioned: p. 55–6; Reproduced: p. 57",
+        "url": null
+      },
+      {
+        "citation": "Lacau St. Guily, Agnès, and Georges du Mesnil de La Tour. <em>La Tour, une lumière dans la nuit</em>. Paris, France: Mame, 1992.",
+        "page_number": "Reproduced: p. 90",
+        "url": null
+      },
+      {
+        "citation": "Daniels, Stephen. <em>Fields of Vision: Landscape Imagery and National Identity in England and the United States</em>. Cambridge, United Kingdom: Polity, 1993.",
+        "page_number": "Reproduced: p. 133, fig. 8",
+        "url": null
+      },
+      {
+        "citation": "Conisbee, Philip. <em>The Magdalene with the Smoking Flame.</em> Washington, D.C: Board of Trustees, National Gallery of Art, 1993.",
+        "page_number": "Mentioned: pp. 13–14",
+        "url": null
+      },
+      {
+        "citation": "Thuillier, Jacques. <em>Georges de La Tour</em>. Paris, France: Flammarion, 1993.",
+        "page_number": "Mentioned: pp. 200, 291–2; Reproduced: p. 201, 291, no. 58",
+        "url": null
+      },
+      {
+        "citation": "Russell, John. <em>London</em>. New York, NY: H.N. Abrams, 1994.",
+        "page_number": "Reproduced: p. 46",
+        "url": null
+      },
+      {
+        "citation": "Egri, Péter. <em>Érték és képzelet: Shelley, Turner, Field és Chopin</em>. Budapest: Akadémiai Kiadó, 1994.",
+        "page_number": "Reproduced: p. 12, no. 6",
+        "url": null
+      },
+      {
+        "citation": "Le Floch, Jean-Claude. <em>La Tour: le clair et l'obscur</em>. Paris, France: Herscher, 1995.",
+        "page_number": "Mentioned: p. 58; Reproduced: p. 59",
+        "url": null
+      },
+      {
+        "citation": "Le Floch, Jean-Claude. <em>Le signe de contradiction: essai sur Georges de La Tour et son œuvre</em>. Rennes, France: Presses universitaires de Rennes 2, 1995.",
+        "page_number": "Reproduced: p. 23, no. 9",
+        "url": null
+      },
+      {
+        "citation": "Quignard, Pascal. <em>La Nuit et le Silence: Georges de La Tour.</em> [France]: Flohic Editions, 1995.",
+        "page_number": "Reproduced: p. 58",
+        "url": null
+      },
+      {
+        "citation": "Conisbee, Philip. <em>Georges De La Tour and His World</em>. Washington, DC: National Gallery of Art, 1996.",
+        "page_number": "Mentioned: pp. 26, 112–114, 198, 216, 236, 240, 247–257, 272, 301; cat. 24",
+        "url": null
+      },
+      {
+        "citation": "Duro, Paul. <em>The Academy and the Limits of Painting in Seventeenth-Century France</em>. New York, NY: Cambridge University Press, 1997.",
+        "page_number": "Mentioned: pp. 15–17; Reproduced: p. 15, fig. 5",
+        "url": null
+      },
+      {
+        "citation": "Cuzin, Jean Pierre, and Dimitri Salmon. <em>Georges de La Tour: histoire d'une redécouverte</em>. Paris, France: Gallimard, 1997.",
+        "page_number": "Reproduced: p. 69",
+        "url": null
+      },
+      {
+        "citation": "Choné, Paulette. \"Itinéraire d'un Peintre Lorrain.\" <em>Connaissance des Arts</em>, supp. issue #112 (1997): 30–49.",
+        "page_number": "Mentioned and Reproduced: pp. 38–9",
+        "url": null
+      },
+      {
+        "citation": "Cuzin, Jean Pierre, Georges du Mesnil de La Tour, and Pierre Rosenberg. <em>Georges de La Tour: Paris, Galeries nationales du Grand Palais, 3 octobre 1997–26 janvier 1998</em>. Paris, France: Réunion des musées nationaux, 1997.",
+        "page_number": "Mentioned: pp. 224–5; Reproduced: pp. 225, 254",
+        "url": null
+      },
+      {
+        "citation": "Blunt, Anthony, and Richard Beresford. <em>Art and Architecture in France, 1500-1700</em>. New Haven, CT: Yale University Press, 1999.",
+        "page_number": "Reproduced: p. 178, no. 64",
+        "url": null
+      },
+      {
+        "citation": "Rosenberg, Pierre and Bruno Ferté. <em>Georges de la Tour</em>. Paris, France: Gallimard, 1999.",
+        "page_number": "Mentioned: pp. 104–05, 120, cat. 6.; Reproduced: pp. 104–05, 120",
+        "url": null
+      },
+      {
+        "citation": "Ferté, Bruno. “George de La Tour (Vic-sur-Seille 1593–Luneville 1652.” In <em>La luce del vero: Caravaggio, La Tour, Rembrandt, Zurbarán</em>, pp. 100–126. Cinisello Balsamo, Milan, Italy: Silvana, 2000.",
+        "page_number": "Mentioned: p. 118, cat. 10; Reproduced: p. 119",
+        "url": null
+      },
+      {
+        "citation": "Seidel, Max. <em>L'Europa e l'arte italiana</em>. Venezia, Italy: Marsilio, 2000.",
+        "page_number": "Reproduced: p. 354; Detail: pp. 352, 355, 356",
+        "url": null
+      },
+      {
+        "citation": "May, Sally Ruth, Jane Takac, and Barbara J. Bradley. <em>Knockouts: A Pocket Guide</em>. Cleveland, OH: Cleveland Museum of Art, 2001.",
+        "page_number": "Reproduced: p. 38; Mentioned: p. 117",
+        "url": null
+      },
+      {
+        "citation": "Chone, Paulette, Jean-Claude Boyer, Richard E. Spear, and Irving Lavin. <em>L'âge d'or du nocturne</em>. Paris, France: Gallimard, 2001.",
+        "page_number": "Reproduced: p. 186, fig. 108",
+        "url": null
+      },
+      {
+        "citation": "Rosenberg, Pierre, and Jean-Pierre Caillet. <em>La peinture française</em>. Paris, France: Mengès, 2001.",
+        "page_number": "Reproduced: p. 292",
+        "url": null
+      },
+      {
+        "citation": "Varese, Ranieri. \"Bilblioteca.\" <em>Critica d'Arte </em>64, no. 12 (December 2001): 11.",
+        "page_number": "Reproduced: p. 11",
+        "url": null
+      },
+      {
+        "citation": "McClintock, Stuart, and Georges du Mesnil de La Tour. <em>The Iconography and Iconology of Georges De La Tour's Religious Paintings, 1624–1650</em>. Lewiston, NY.: Edwin Mellen Press, 2003.",
+        "page_number": "Reproduced: fig. 18",
+        "url": null
+      },
+      {
+        "citation": "Takahashi, Akiya and Jean-Pierre Cuzin. <em>Georges de La Tour: [exposition : 8 mars-29 mai, 2005, Le Musée national d'art occidental, Tokyo</em>. Tokyo, Japan: National Museum of Western Art, 2005.",
+        "page_number": "Reproduced: p. 98–9, fig. 22",
+        "url": null
+      },
+      {
+        "citation": "Judovitz, Dalia. “Spiritual Passion and the Betrayal of Painting in Georges de la Tour.” In <em>Representing Emotions: New Connections in the Histories of Art, Music, and Medicine</em>, edited by Penelope Gouk and Helen Hills, pp. 109–22. Burlington: Ashgate Publishing Company, 2005.",
+        "page_number": "Reproduced: p. 114, fig. 6.3",
+        "url": ""
+      },
+      {
+        "citation": "Iacono, Margaret. <em>Masterpieces of European Painting from the Cleveland Museum of Art</em>. New York. New York: The Frick Collection, 2006.",
+        "page_number": "Mentioned and reproduced: pp. 56–9",
+        "url": null
+      },
+      {
+        "citation": "Cuzin, Jean-Pierre, Dominique Cordellier, Michel Laclotte, and Antoinette Le Normand-Romain. <em>Figures de la réalité caravagesques français, Georges de La Tour, les frères Le Nain</em>. Paris, France: Hazan, 2010.",
+        "page_number": "Reproduced: p. 217, fig. 218",
+        "url": null
+      },
+      {
+        "citation": "Reinbold, Anne. “Signatures and Attribution: the Question of the Workshop.” In <em>Georges De La Tour in Milan: The Adoration of the Shepherds, Christ with Saint Joseph in the Carpenter's Shop</em>, edited by Valeria Merlini, Dimitri Salmon, and Daniela Stori. Milan, Italy: Skira, 2011.",
+        "page_number": "Reproduced: p. 64, fig. 53",
+        "url": null
+      },
+      {
+        "citation": "Lavin, Irving. \"Georges de La Tour: les larmes de saint Pierre et la lumière «occulte» de la pénitence.\" In <em>L'Âge d'or du nocturne. </em>Paris: Gallimard, 2001.",
+        "page_number": "pp. 186, 189–90; figs. 108–113",
+        "url": null
+      },
+      {
+        "citation": "<em>Treasures of the Cleveland Museum of Art</em>. London, United Kingdom: Scala Books, 2012.",
+        "page_number": "Mentioned: p. 198–9",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and reproduced: p. 186",
+        "url": ""
+      },
+      {
+        "citation": "Salmon, Dimitri, and Andrés Ubeda de los Cobos, eds. <em>Georges De La Tour: 1593–1652.</em> Madrid: Museo Nacional del Prado, 2016.",
+        "page_number": "Reproduced: p.150–51, no. 27",
+        "url": null
+      },
+      {
+        "citation": "Cuzin, Jean-Pierre, et. al. <em>Le Saint Joseph Charpentier de Georges de la Tour: Un Don au Louvre de Percy Moore Turner. </em>[Gent]: Snoeck, 2017.",
+        "page_number": "Mentioned: p. 213, no. 2505",
+        "url": null
+      },
+      {
+        "citation": "Judovitz, Dalia. <em>Georges De La Tour and the Enigma of the Visible</em>. New York: Fordham University Press, 2018.",
+        "page_number": "Mentioned: p. 6–7; 10, 34–7; 43; Reproduced: Pl. 9",
+        "url": ""
+      },
+      {
+        "citation": "Neer, Richard. <em>Painting as a Way of Life : Philosophy and Practice in French Art, 1620–1640</em>. Chicago, IL: The University of Chicago Press, 2025.",
+        "page_number": "Mentioned and reproduced: pp. 208–09, fig. 83",
+        "url": ""
+      },
+      {
+        "citation": "<em>Georges de La Tour: Entre Ombre et Lumière. </em>Edited by Soline Massot and Anne-Claire Juramie. Paris, Vanves: Culturespaces; Éditions Hazan, 2025.",
+        "page_number": "Mentioned and reproduced: p. 120, 122, no. 19",
+        "url": ""
+      },
+      {
+        "citation": "Choné, Paulette. <em>Georges de La Tour Imprévu</em>. Paris: Fayard, 2025.",
+        "page_number": "Mentioned: p. 127–134; Reproduced: Color plates",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1951.454",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1951.454/1951.454_web.jpg",
+        "width": "727",
+        "height": "893",
+        "filesize": "404648",
+        "filename": "1951.454_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1951.454/1951.454_print.jpg",
+        "width": "2769",
+        "height": "3400",
+        "filesize": "6304117",
+        "filename": "1951.454_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1951.454/1951.454_full.tif",
+        "width": "4887",
+        "height": "6000",
+        "filesize": "87999412",
+        "filename": "1951.454_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1951.454/1951.454_alt0_web.jpg",
+          "width": "727",
+          "height": "893",
+          "filesize": "404648"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1951.454/1951.454_alt0_print.jpg",
+          "width": "2769",
+          "height": "3400",
+          "filesize": "6304117"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1951.454/1951.454_alt0_full.tif",
+          "width": "4887",
+          "height": "6000",
+          "filesize": "87999412"
+        },
+        "date_created": "2008-11-05T16:07:03",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1951.454/1951.454_alt1_web.jpg",
+          "width": "733",
+          "height": "893",
+          "filesize": "341062"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1951.454/1951.454_alt1_print.jpg",
+          "width": "2791",
+          "height": "3400",
+          "filesize": "5434150"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1951.454/1951.454_alt1_full.tif",
+          "width": "4104",
+          "height": "5000",
+          "filesize": "61582176"
+        },
+        "date_created": "2007-02-15T21:05:58",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Gift of the Hanna Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "Donna and James Reid Gallery",
+    "athena_id": 128842,
+    "creators": [
+      {
+        "id": 1910,
+        "description": "Georges de La Tour (French, 1593–1652)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1593",
+        "death_year": "1652",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1951-11-15T00:00:00",
+    "sortable_date": 1645,
+    "date_added_to_oa": null,
+    "date_text": "1645",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": true,
+    "impression": null,
+    "alternate_titles": [
+      "The Repentant St. Peter"
+    ],
+    "is_highlight": true,
+    "updated_at": "2026-12-10 21:32:10.028000"
+  }
+}

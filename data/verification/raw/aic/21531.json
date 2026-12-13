@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 21531,
+    "title": "Ovoid Jar with Vertical Ribs and Two-Loop Handles",
+    "main_reference_number": "1964.790",
+    "date_start": 1100,
+    "date_end": 1234,
+    "date_display": "Northern Song (960–1127) or Jin dynasty (1115–1234), 12th/13th century",
+    "artist_display": "China",
+    "place_of_origin": "China",
+    "description": null,
+    "medium_display": "Northern black ware; Cizhou type; glazed stoneware with trailed white slip",
+    "credit_line": "Bequest of Russell Tyson",
+    "is_public_domain": true,
+    "department_title": "Arts of Asia",
+    "classification_title": "stoneware",
+    "image_id": "668a95fa-b817-58c1-3bbc-8da1e8e4665a"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

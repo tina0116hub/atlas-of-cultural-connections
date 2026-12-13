@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 6382,
+    "title": "Spout Vessel Depicting Two Skeletal Figures in Erotic Scene Attached to Handle",
+    "main_reference_number": "1957.423",
+    "date_start": -100,
+    "date_end": 500,
+    "date_display": "100 BCE–500 CE",
+    "artist_display": "Moche\nChimbote, Santa Valley, north coast, Peru",
+    "place_of_origin": "Peru",
+    "description": null,
+    "medium_display": "Ceramic and pigment",
+    "credit_line": "Gift of Nathan Cummings",
+    "is_public_domain": true,
+    "department_title": "Arts of the Americas",
+    "classification_title": "earthenware",
+    "image_id": "a20dc86c-7dda-86cc-bb33-d21d11933f55"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

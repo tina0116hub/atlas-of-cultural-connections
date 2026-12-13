@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 269,
+    "title": "Kylix (Drinking Cup)",
+    "main_reference_number": "1889.111",
+    "date_start": -510,
+    "date_end": -500,
+    "date_display": "510-500 BCE",
+    "artist_display": "Manner of the Epeleios Painter\nGreek; Athens",
+    "place_of_origin": "Attica",
+    "description": "<p>On the interior of this drinking cup, within a line border, a satyr stands to the right, bending slightly at the knees, both arms outstretched in front of him (the fragment that might have shown what he was holding is lost).  In the field is written ho[pais]kalo[s] (retrograde). On one side of the exterior, Theseus hobbles the Bull of Marathon; there is a tree in the background.  This group is flanked on left and right by duels between naked warriors.  In the field is written h[o]pais.  On the other side of the exterior, there is, on the left, a duel between two naked warriors (shield device of the falling warrior is a snake; there is red blood under his armpit).  In the centre is a naked warrior with a horse to the right.  Beyond this, on the right, is a warrior with shield and spear facing to the right and a warrior (helmet up) to the left, stooping to take his shield out of its covering.  In the field is written h[o]pais [ka]los.</p>\n",
+    "medium_display": "terracotta, red-figure",
+    "credit_line": "Museum Purchase Fund",
+    "is_public_domain": true,
+    "department_title": "Arts of Greece, Rome, and Byzantium",
+    "classification_title": "drinking vessel",
+    "image_id": "9717c905-6223-5242-1784-9a33275573c9"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

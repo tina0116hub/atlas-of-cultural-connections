@@ -193,7 +193,6 @@ export const RELATION_UI: Readonly<
   SAME_CIVILIZATION: { zh: '同一文明', en: 'Same civilization', color: '#d3ad6a' },
   SAME_MUSEUM: { zh: '同一博物馆', en: 'Same museum', color: '#8fa8b4' },
   SAME_OBJECT_TYPE: { zh: '同一器物类型', en: 'Same object type', color: '#63b6a7' },
-  SAME_FUNCTION: { zh: '同一功能', en: 'Same function', color: '#c78b5d' },
 };
 
 interface LanguageState {

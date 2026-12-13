@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 48991,
+    "title": "Armored Guardian",
+    "main_reference_number": "1943.1139",
+    "date_start": 675,
+    "date_end": 725,
+    "date_display": "Tang dynasty (618–907), late 7th or early 8th century",
+    "artist_display": "China",
+    "place_of_origin": "China",
+    "description": "<p>Ceramic figures made for burial in the tombs of princes and officials vividly evoke aspects of the elite life of China's expansive and multicultural Tang dynasty (618-907). This armored guardian of haughty, impenetrable expression stands on a rocky plinth and was probably stationed close to the burial chamber to repel potential evil.  One hand turns down in a clenched fist and the other turns upward with an outstretched finger, suggesting that both hands once brandished a weapon, now lost.  His multilayered parade armor combines a helmet with upturned earflaps; neck and shoulder guards; scalloped breast and backplates secured by knotted ropes over a tunic with pleated hem; flared elbow cuffs over long, tight sleeves; and protective leggings under a sweeping skirt.  The elements of this elaborate uniform were meticulously modeled in clay before firing and richly embellished with colors and gold pigment afterward.</p>\n<p>Because these so-called &quot;cold pigments&quot; are more vulnerable to deterioration than fired glazes, only traces of the most detailed patterns survive.  These combine curled tendrils and scalloped floral scrolls on the armor, giving elegantly decorative flourishes to the armor of this impassive figure.</p>\n<p>Unlike most Tang figures that were formed in molds, this guardian appears to have been primarily hand-modeled, probably from coils of clay.  It has survived remarkably intact; examination by museum conservators revealed only minimal restoration.</p>\n",
+    "medium_display": "Buff earthenware with polychrome and gilding",
+    "credit_line": "Gift of Russell Tyson",
+    "is_public_domain": true,
+    "department_title": "Arts of Asia",
+    "classification_title": "earthenware",
+    "image_id": "dca595d5-1fce-2bfe-99c3-aa8f41657854"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

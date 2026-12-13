@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 65000,
+    "title": "Jar with Dragon Chasing Flaming Pearl",
+    "main_reference_number": "1986.997",
+    "date_start": 1601,
+    "date_end": 1700,
+    "date_display": "Joseon dynasty(1392–1910), 17th century",
+    "artist_display": "Korea",
+    "place_of_origin": "Korea",
+    "description": null,
+    "medium_display": "Stoneware painted in underglaze iron brown",
+    "credit_line": "Kate S. Buckingham Endowment",
+    "is_public_domain": true,
+    "department_title": "Arts of Asia",
+    "classification_title": "stoneware",
+    "image_id": "aebdd138-abca-2858-d917-2bfa9ea5b28d"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

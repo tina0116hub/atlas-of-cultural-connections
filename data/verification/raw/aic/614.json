@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 614,
+    "title": "Amphoriskos (Container for Oil)",
+    "main_reference_number": "1892.124",
+    "date_start": -600,
+    "date_end": -575,
+    "date_display": "600-575 BCE",
+    "artist_display": "Greek; Corinth",
+    "place_of_origin": "Corinth",
+    "description": "<p>Located on the narrow isthmus that joins the Greek mainland and the Peloponnese, with natural harbors facing east and west, Corinth was the major port of trade in Greece for most of the Archaic period (700–480 BCE). Producers exported scented oil around the Mediterranean in terracotta containers like this one known as an amphoriskos, literally a &quot;little amphora,&quot; that survive today in the thousands.</p>\n",
+    "medium_display": "terracotta, black-figure",
+    "credit_line": "Gift of Charles L. Hutchinson",
+    "is_public_domain": true,
+    "department_title": "Arts of Greece, Rome, and Byzantium",
+    "classification_title": "vessel",
+    "image_id": "36a3f0f7-9bda-2c93-fee8-7c264d5ce01f"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

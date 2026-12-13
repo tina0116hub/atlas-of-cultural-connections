@@ -1,0 +1,391 @@
+{
+  "data": {
+    "id": 130163,
+    "accession_number": "1952.542",
+    "share_license_status": "CC0",
+    "tombstone": "Young Woman with a Turban, c. 1780. Jacques-Louis David (French, 1748–1825). Oil on canvas; framed: 76 x 66 x 8 cm (29 15/16 x 26 x 3 1/8 in.); unframed: 55.2 x 46 cm (21 3/4 x 18 1/8 in.). The Cleveland Museum of Art, Gift of George S. Kendrick, 1952.542",
+    "current_location": "216B French and German",
+    "title": "Young Woman with a Turban",
+    "creation_date": "c. 1780",
+    "creation_date_earliest": 1775,
+    "creation_date_latest": 1785,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "France"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "European Painting and Sculpture",
+    "collection": "P - French 18th Century",
+    "type": "Painting",
+    "measurements": "Framed: 76 x 66 x 8 cm (29 15/16 x 26 x 3 1/8 in.); Unframed: 55.2 x 46 cm (21 3/4 x 18 1/8 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 0.76,
+        "height_inch": 29,
+        "height_inch_fraction": 0.9375,
+        "width": 0.66,
+        "width_inch": 26,
+        "width_inch_fraction": 0.0,
+        "depth": 0.08,
+        "depth_inch": 3,
+        "depth_inch_fraction": 0.125
+      },
+      "unframed": {
+        "height": 0.552,
+        "height_inch": 21,
+        "height_inch_fraction": 0.75,
+        "width": 0.46,
+        "width_inch": 18,
+        "width_inch_fraction": 0.125
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 300853,
+          "title": "Baron Gros, Painter of Battles: The First Romantic Painter",
+          "description": "<i>Baron Gros, Painter of Battles: The First Romantic Painter</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 8-April 15, 1956).",
+          "opening_date": "1956-03-08T05:00:00"
+        },
+        {
+          "id": 441416,
+          "title": "Jacques-Louis David",
+          "description": "<i>Jacques-Louis David</i>. Musée du Louvre, Paris, France (October 26, 1988-February 12, 1989); Musée National de Château de Versailles, 78 008 Versailles cedex, France (October 26, 1988-February 12, 1989).",
+          "opening_date": "1989-10-26T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>David et Ses Elèves</em>, Palais des Beaux-Arts de la Ville de Paris (Petit Palais), Paris, France (April 7-June 9, 1913).",
+          "opening_date": "1913-04-07T00:00:00"
+        },
+        {
+          "description": "<em>French Art since Eighteen Hundred, </em>The Cleveland Museum of Art, Cleveland, OH (November 8-December 8, 1929).",
+          "opening_date": "1929-11-08T00:00:00"
+        },
+        {
+          "description": "<em>Twentieth Anniversary Exhibition of the Cleveland Museum of Art</em>, Cleveland, OH (June 26 to October 4, 1936).",
+          "opening_date": "1936-06-26T00:00:00"
+        },
+        {
+          "description": "<em>Golden Gate International Exposition. Masterworks of Five Centuries, </em>San Francisco, CA (1939).",
+          "opening_date": "1939-01-01T00:00:00"
+        },
+        {
+          "description": "<em>Masterpieces of Art from the New York and San Francisco World's Fairs,</em> The Cleveland Museum of Art, Cleveland, OH (February 7-March 7, 1940).",
+          "opening_date": "1940-02-07T00:00:00"
+        },
+        {
+          "description": "<em>Sculpture by Houdon. Paintings and drawings by David. Loan exhibition</em>, Century Association, New York, NY (February 19 to April 10, 1947).",
+          "opening_date": "1947-02-19T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Sale?: Hôtel de Bullion, Didot Collection, Paris, France, 6 April 1825 (lot 114).",
+        "citations": [],
+        "footnotes": null,
+        "date": "6 April 1825",
+        "sortorder": null
+      },
+      {
+        "description": "Sale: Baron Gros, Paris, France, November-1 December 1835 (lot 127).",
+        "citations": [],
+        "footnotes": null,
+        "date": "November-1 December 1835",
+        "sortorder": 2
+      },
+      {
+        "description": "Augustin Alexandre Dumont (1801-1884), Paris, France",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": 3
+      },
+      {
+        "description": "Mme Audard",
+        "citations": [],
+        "footnotes": null,
+        "date": "by 1913",
+        "sortorder": 4
+      },
+      {
+        "description": "Henry G. Dalton (1862-1932), Cleveland, OH, left to his grandson, George S. Kendrick",
+        "citations": [],
+        "footnotes": null,
+        "date": "by 1929-1932",
+        "sortorder": 5
+      },
+      {
+        "description": "George S. Kendrick (1899-1979), Cleveland, OH, gifted to the Cleveland Museum of Art",
+        "citations": [],
+        "footnotes": null,
+        "date": "1932-1952",
+        "sortorder": 6
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "1952-",
+        "sortorder": 7
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [
+      "102.42",
+      "2426.29"
+    ],
+    "did_you_know": "The high quality of this painting was of such renown that David’s students requested permission to copy it.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Known as a <em>tête d'expression</em> or \"expressive head,\" this painting represents an essential part of the academic training of history painters who specialized in religious, mythological, or historical subjects. In 1760, such exercises became standard at the École des Beaux-Arts (School of Fine Arts) in Paris, then known as Académie royale de peinture et de sculpture. Focusing on the relationship between morality and beauty, the goal of a history painter is not only to create a pleasing image, but also to represent the emotions of the soul.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60516167"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1952.542-young-woman-with-a-t"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Lajer-Burcharth, Ewa, and Jacques Louis David. <em>Necklines: The Art of Jacques-Louis David After the Terror.</em> New Haven, Conn: Yale University Press, 1999.",
+        "page_number": "124",
+        "url": ""
+      },
+      {
+        "citation": "Didot, Lacoste, Gibé, and Henry. <em>Catalogue d'une précieuse collection de tableaux choisis dans toutes les écoles anciennes et modernes.</em> Paris: Se distribué ... chez M. Lacoste, commissaire-priseur, M. Gibé, commissaire-priseur, M. Henry, commissaire-expert des Musées royaux, 1825.",
+        "page_number": "lot 114",
+        "url": ""
+      },
+      {
+        "citation": "David, J. L. Jules. Le peintre Louis David, 1748-1825; souvenirs &amp; documents inédits. Paris: V. Havard, 1880.",
+        "page_number": "1:634",
+        "url": ""
+      },
+      {
+        "citation": "Musée du Petit Palais (Paris, France)<em>. Exposition David et ses élèves, 7 avril-9 juin, 1913, Palais des beaux-arts de la ville de Paris: catalogue</em>. 1913.",
+        "page_number": "no. 19",
+        "url": ""
+      },
+      {
+        "citation": "W. M. M. “French Art since Eighteen Hundred.” <em>The Bulletin of the Cleveland Museum of Art</em> 16, no. 9 (1929)",
+        "page_number": "p. 159",
+        "url": "https://www.jstor.org/stable/25137246"
+      },
+      {
+        "citation": "<em>Arts </em>16 (January 1930).",
+        "page_number": "pp. 322, 324",
+        "url": ""
+      },
+      {
+        "citation": "Cantinelli, R., Jacques Louis David, and R. Cantinelli. <em>Jacques-Louis David, 1748-1825</em>. 1930.",
+        "page_number": "No. 36",
+        "url": ""
+      },
+      {
+        "citation": "Cleveland Museum of Art. Catalogue of the Twentieth Anniversary <em>Exhibition of the Cleveland Museum of Art: The Official Art Exhibit of the Great Lakes Exposition : June Twenty-Sixth to October Fourth 1936.</em> [Cleveland, Ohio]: [Cleveland Museum of Art], 1936.",
+        "page_number": "no. 267",
+        "url": ""
+      },
+      {
+        "citation": "<em>Art News</em> (13 June 1936).",
+        "page_number": "13",
+        "url": ""
+      },
+      {
+        "citation": "San Francisco (Calif.).<em> Historical American Paintings; Official Catalog, Department of Fine Arts, Golden Gate International Exposition. </em>1939.",
+        "page_number": "no. 111",
+        "url": ""
+      },
+      {
+        "citation": "Cleveland Museum of Art, and William Mathewson Milliken. <em>Masterpieces of Art from the New York and San Francisco World's Fairs; The Cleveland Museum of Art, February 7 Through March 7, 1940.</em> 1940.",
+        "page_number": "no. 228",
+        "url": ""
+      },
+      {
+        "citation": "Cleveland Museum of Art, and William Mathewson Milliken.<em> Masterpieces of Art from the New York and San Francisco World's Fairs; The Cleveland Museum of Art, February 7 Through March 7, 1940.</em> 1940.",
+        "page_number": "no. 9",
+        "url": ""
+      },
+      {
+        "citation": "Holma, Klaus.<em> David, son evolution et son style.</em> Paris: [P. Lejay], 1940.",
+        "page_number": "126, no. 38",
+        "url": ""
+      },
+      {
+        "citation": "Century Association (New York, N.Y.), William Mathewson Milliken, and James Thrall Soby. <em>Sculpture by Houdon. Paintings and Drawings by David. Loan Exhibition, February 19 to April 10, 1947. </em>1947.",
+        "page_number": "no. 21",
+        "url": ""
+      },
+      {
+        "citation": "Florisoone, Michel<em>. David: exposition en l'honneur du deuxième centenaire de sa naissance [juin-septembre, 1948]</em>. [Paris]: Éditions des Musées Nationaux, 1948.",
+        "page_number": "41, 43",
+        "url": ""
+      },
+      {
+        "citation": "Coe, Nancy. <em>The History of the Collecting of European Paintings and Drawings in the City of Cleveland. </em>1955.",
+        "page_number": "2:45",
+        "url": ""
+      },
+      {
+        "citation": "Lindsay, Jack. <em>Death of the Hero; French Painting from David to Delacroix.</em> London: Studio, 1961.",
+        "page_number": "p. 40, fig. 5",
+        "url": ""
+      },
+      {
+        "citation": "Francis, Henry S. “Jean Auguste Dominique Ingres: Antiochus and Stratonice.” <em>The Bulletin of the Cleveland Museum of Art</em> 55, no. 4 (1968)",
+        "page_number": "p. 112, n.9",
+        "url": "https://www.jstor.org/stable/25152209"
+      },
+      {
+        "citation": "Sutton, Denys. <em>France in the Eighteenth Century.</em> London: Royal Academy of Arts, 1968.",
+        "page_number": "62, no. 177",
+        "url": ""
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 164",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n188"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 202",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n222"
+      },
+      {
+        "citation": "Sloane, Joseph C., and John Minor Wisdom.<em> French Nineteenth Century Oil Sketches, David to Degas: An Exhibition in Honor of the Retirement of Joseph Curtis Sloane ... : the William Hayes Ackland Memorial Art Center, the University of North Carolina at Chapel Hill, March 5 Through April 16, 1978</em>. Chapel Hill, N.C.: The University, 1978.",
+        "page_number": "p. 50",
+        "url": ""
+      },
+      {
+        "citation": "David, Jacques Louis, Antoine Schnapper, Arlette Sérullaz, and Elisabeth Agius-d'Yvoire. <em>Jacques-Louis David, 1748-1825</em>. Paris: Eds. de la Réunion des musées nationaux, 1989.",
+        "page_number": "no. 45",
+        "url": ""
+      },
+      {
+        "citation": "Bordes, Philippe \"Paris and Versailles: David.\" <em>Burlington Magazine</em> (February 1990).",
+        "page_number": "154",
+        "url": ""
+      },
+      {
+        "citation": "Scott, Barbara. \"Letter from Paris: David's Portraits.\" <em>Apollo</em> 131 (February 1990).",
+        "page_number": "115-6",
+        "url": ""
+      },
+      {
+        "citation": "Cleveland Museum of Art, and Alan Chong. <em>European &amp; American Painting in the Cleveland Museum of Art: A Summary Catalogue.</em> Cleveland, Ohio: Cleveland Museum of Art, 1993.",
+        "page_number": "54",
+        "url": ""
+      },
+      {
+        "citation": "Michel, Régis. <em>David contre David: actes du colloque organisé au Musée du Louvre par le Service culturel du 6 au 10 décembre 1989.</em> Paris: Documentation française, 1993.",
+        "page_number": "2: 899",
+        "url": ""
+      },
+      {
+        "citation": "Monneret, Sophie, and Jacques Louis David.<em> David and Neo-Classicism. </em>Paris: Terrail, 1999.",
+        "page_number": "66-67",
+        "url": ""
+      },
+      {
+        "citation": "Argencourt, Louise d', and Roger Diederen. <em>Catalogue of Paintings</em>. <em>Pt. 4. European Paintings of the 19th Century</em>. Cleveland: Cleveland Museum of Art, 1974.",
+        "page_number": "Mentioned and reproduced: P. 190-193, Vol. I, no. 71",
+        "url": ""
+      },
+      {
+        "citation": "Géricault, Théodore, and Bruno Chenique.<em> Géricault, au coeur de la création romantique: études pour Le radeau de la Méduse</em>. [Paris]: Chaudun, 2012.",
+        "page_number": "p. 34, fig 111.5",
+        "url": ""
+      },
+      {
+        "citation": "Christie, Manson &amp; Woods International Inc. \"Lot 11 : Jacques-Louis David.\" <em>Revolution</em>, April 13, 2016: [46]-[51].",
+        "page_number": "Reproduced: p. [48], fig. 2",
+        "url": null
+      },
+      {
+        "citation": "Arendsee, M., and M. Steinman-Arendsee. \"Take the CAN disability aesthetics tour, at the Cleveland Museum of art.\" CAN Journal (Winter 2019/20): 76-87.",
+        "page_number": "Mentioned: p. 77",
+        "url": null
+      }
+    ],
+    "url": "https://clevelandart.org/art/1952.542",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1952.542/1952.542_web.jpg",
+        "width": "747",
+        "height": "893",
+        "filesize": "448297",
+        "filename": "1952.542_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1952.542/1952.542_print.jpg",
+        "width": "2846",
+        "height": "3400",
+        "filesize": "6284260",
+        "filename": "1952.542_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1952.542/1952.542_full.tif",
+        "width": "3983",
+        "height": "4759",
+        "filesize": "56896308",
+        "filename": "1952.542_full.tif"
+      }
+    },
+    "alternate_images": [],
+    "creditline": "Gift of George S. Kendrick",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 130163,
+    "creators": [
+      {
+        "id": 1643,
+        "description": "Jacques-Louis David (French, 1748–1825)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": "The founder and leading painter of the neoclassical movement in France, Jacques-Louis David was born in Paris to a prosperous family of artists and archi-tects. In 1766 he entered the Académie Royale as the pupil of Joseph-Marie Vien (1716-1809). After several failed attempts, David won the Prix de Rome in 1774. The following year he left for Italy, where he studied antique art and envisioned replacing the frivolity of the rococo with an art of grandeur, simplicity, and moral virtue. After returning to Paris in 1780, he established his reputa-tion with three spectacular successes at the Salon: The Oath of the Horatii (1785, Musée du Louvre, Paris), The Death of Socrates (1787, Metropolitan Museum of Art, New York), and The Lictors Bring-ing Brutus the Bodies of His Sons (1789, Musée du Louvre, Paris). Widely interpreted as moral parables for contemporary political events, these archetypes of neoclassical aesthetics set the standard for academic painting of the next century. In the 1790s David joined the radical Jacobin Club and played an active role in the French Revolution. He allied himself with Robespierre, served a short term as president of the Convention, and voted for the execution of Louis XVI. He also placed his artistic talents at the service of the Revolution by creating paintings that glorified its martyrs and by organizing public festivals that celebrated the new political order. As the most prominent artist in the revolutionary ranks, he led the attack against the Académie Royale that culminated in its abolish-ment in 1793. When the excesses of the Reign of Terror precipitated the fall of Robespierre in 1794, David was imprison-ed but spared execution. Authorities released him the following year due to ill health. Around 1798 David developed a new alliance with the brilliant young general of the Directory, Napoléon Bonaparte. David's painting The Intervention of the Sabine Women (1799, Musée du Louvre, Paris) coalesced perfectly with Napoleonic propaganda urging national reconciliation. After the coup d'état of 1799, Napoléon was named first consul and began supplying David with important commissions. Upon Napoléon's coronation in 1804, David was appointed first painter to the emperor. David's monumental painting The Coronation of Napoléon, or Le Sacre (1805-7, Musée du Louvre, Paris), introduced a less spartan, more colorful and emotive style. However, as seen in his life-size portrait Napoléon in His Study (1812, National Gallery of Art, Washington, D.C.), David increasingly searched to balance this new heroic-romanticism with an exacting realism. In 1816, following Napoléon's defeat at Waterloo and the restoration of the monarchy, David went into exile in Belgium. He spent the last nine years of his life in Brussels, painting mostly mythological subjects and portraits. David died of a stroke in 1825 and was denied burial in France.",
+        "name_in_original_language": null,
+        "birth_year": "1748",
+        "death_year": "1825",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1952-12-26T00:00:00",
+    "sortable_date": 1775,
+    "date_added_to_oa": null,
+    "date_text": "c. 1780",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Madame Dugazon as Andromache"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-08-22 11:53:13.750000"
+  }
+}

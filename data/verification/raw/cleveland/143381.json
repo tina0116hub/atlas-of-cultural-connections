@@ -1,0 +1,535 @@
+{
+  "data": {
+    "id": 143381,
+    "accession_number": "1967.29",
+    "share_license_status": "CC0",
+    "tombstone": "Front Face of a Stela (Free-standing Stone with Relief), 692. Mesoamerica, Guatemala, Department of the Petén, El Perú (also known as Waka'), Maya (250-900), Classic period (200-1000). Limestone; overall: 274.4 x 182.3 cm (108 1/16 x 71 3/4 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1967.29",
+    "current_location": "233 Mesoamerican and Intermediate Region",
+    "title": "Front Face of a Stela (Free-standing Stone with Relief)",
+    "creation_date": "692",
+    "creation_date_earliest": 692,
+    "creation_date_latest": 692,
+    "artists_tags": [],
+    "culture": [
+      "Mesoamerica, Guatemala, Department of the Petén, El Perú (also known as Waka'), Maya (250-900), Classic period (200-1000)"
+    ],
+    "technique": "limestone",
+    "support_materials": [],
+    "department": "Art of the Americas",
+    "collection": "AA - Mesoamerica",
+    "type": "Sculpture",
+    "measurements": "Overall: 274.4 x 182.3 cm (108 1/16 x 71 3/4 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 2.744,
+        "height_inch": 108,
+        "height_inch_fraction": 0.0625,
+        "width": 1.823,
+        "width_inch": 71,
+        "width_inch_fraction": 0.75
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 301129,
+          "title": "Year in Review: 1967",
+          "description": "<i>Year in Review: 1967</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 29-December 31, 1967).",
+          "opening_date": "1967-11-29T05:00:00"
+        }
+      ],
+      "legacy": []
+    },
+    "provenance": [
+      {
+        "description": "(John A. Stokes, Jr., New York, NY, 1967, sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": 1
+      },
+      {
+        "description": "The Cleveland Museum of Art",
+        "citations": [],
+        "footnotes": [],
+        "date": "1967-",
+        "sortorder": 2
+      }
+    ],
+    "find_spot": "Guatemala, Department of the Petén, El Perú (also known as Waka')",
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "The powerful Maya queen shown on this stela is known as Lady K’abel.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "In stone sculpture, Maya rulers celebrated the milestones of their reigns with flamboyant portraits like this image of a royal woman, created to mark the passage of a twenty-year period known as the k’atun. She originally stood in a plaza next to a portrait of her spouse (see photo), with whom she ruled El Perú-Waka’, a provincial Maya town. A member of the powerful dynasty of a nearby Maya center, she seems to have held higher authority than her husband, serving as a military governor. Her costume reflects her status: the headdress has a fan of green quetzal feathers and her jewelry probably refers to jade-both among the most prized of ancient materials. Jade beads also may form the net over her garment, belted with the head of a fish-like creature. Completing the costume are the scepter and shield she grasps in her hands. The dwarf at her side may be a court attendant. The hieroglyphic text refers to important dynastic dates.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60781036"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1967.29-front-face-of-a-stel"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "\"Year in Review.\" <em>The Bulletin of the Cleveland Museum of Art</em> 54, no. 10 (1967)",
+        "page_number": "pp. 338, 342",
+        "url": "https://www.jstor.org/stable/25152183"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 293",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n317"
+      },
+      {
+        "citation": "Mesa Redonda de Palenque, and Merle Greene Robertson. <em>Primera, Mesa Redonda De Palenque</em>. Pebble Beach, Calif: Robert Louis Stevenson School, Pre Columbian Art Research, 1974.",
+        "page_number": "p. 151",
+        "url": null
+      },
+      {
+        "citation": "Robicsek, Francis. <em>A Study in Maya Art and History: The Mat Symbol</em>. New York: Museum of the American Indian, Heye Foundation, 1975.",
+        "page_number": "p. 227",
+        "url": null
+      },
+      {
+        "citation": "Marcus, Joyce. <em>Emblem and State in the Classic Maya Lowlands: An Epigraphic Approach to Territorial Organization</em>. Washington: Dumbarton Oaks, Trustees for Harvard University, 1976.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 396",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n416"
+      },
+      {
+        "citation": "Mayer, Karl Herbert. <em>Maya Monuments: Sculptures of Unknown Provenance in the United States</em>. Ramona, Calif: Acoma Books, 1980.",
+        "page_number": "Reproduced: p. 22, pl. 31",
+        "url": null
+      },
+      {
+        "citation": "Robicsek, Francis, Donald M. Hales, and Michael D. Coe. <em>The Maya Book of the Dead: The Ceramic Codex : the Corpus of Codex Style Ceramics of the Late Classic Period</em>. 1981.",
+        "page_number": "Reproduced: p. 231, fig. 72",
+        "url": null
+      },
+      {
+        "citation": "Palenque Round Table, Merle Greene Robertson, and Elizabeth P. Benson. <em>Fourth Palenque Round Table, 1980: Proceedings of the Cuarta Mesa Redonda De Palenque, June 8-14, 1980</em>. San Francisco: Pre-Columbian Art Research Institute, 1985.",
+        "page_number": "pp. 141–153, fig. 22",
+        "url": null
+      },
+      {
+        "citation": "\"Cleveland-Fort Worth: Zwei Maya-Stelen Identifiziert.\" <em>Mexicon: aktuelle Informationen und Studien zu Mesoamerika</em>. 7 (2) (March 1985).",
+        "page_number": "pp. 18–20, abb. 1-2",
+        "url": null
+      },
+      {
+        "citation": "Piña Chan, Román. <em>Cultura y ciudades mayas de Campeche: Calakmul, Edzná, Becán, Xpuhil, Jaina, Hochob, Chicanná, Dzibilnocac, Hormiguero, Río Bec, El Tigre</em>. [México, D.F.]: [Editora del Sureste], 1985.",
+        "page_number": "p. 34",
+        "url": null
+      },
+      {
+        "citation": "Hellmuth, Nicholas M. <em>Monster und Menschen in der Maya-Kunst: eine Ikonographie der alten Religionen Mexikos und Guatemalas</em>. Graz, Austria: Akademische Druck- u. Verlagsanstalt, 1987.",
+        "page_number": "p. 134",
+        "url": null
+      },
+      {
+        "citation": "Graham, Ian. 1988. \"Homeless hieroglyphs\". <em>Antiquity. </em>62 (234)",
+        "page_number": "pp. 122–126",
+        "url": null
+      },
+      {
+        "citation": "Dutting, Dieter and Matthias Schram. \"The Sidereal Period of the Moon in Maya Calendrical Astronomy.\" <em>Tribus </em>37 (1988).",
+        "page_number": "pp. 140–141",
+        "url": null
+      },
+      {
+        "citation": "Marcus, Joyce. Mesoamerican Writing Systems: <em>Propaganda, Myth, and History in Four Ancient Civilizations</em>. Princeton, NJ: Princeton University Press, 1992.",
+        "page_number": "pp. 250–255, fig. 8.24",
+        "url": null
+      },
+      {
+        "citation": "Perez, Juan Carlos, Griselda Perez, David Freidel and Olivia Navarro-Farr. \"Wakka', el Reino del Ciempies: La Reina K'abel y su Historia Recien Descubierta.\" <em>Anales del Museo de America</em> XXIII 1993.",
+        "page_number": "pp. 7-31, fig. 3b",
+        "url": null
+      },
+      {
+        "citation": "Joyce, Rosemary A., and Susan A. M. Shumaker.<em> Encounters with the Americas</em>. Cambridge, MA: Peabody Museum of Archaeology and Ethnology, 1995.",
+        "page_number": "p. 55",
+        "url": null
+      },
+      {
+        "citation": "Coggins, Clemency Chase. \"Man, Woman, and Dwarf.\" <em>Memorias del Primer Congreso Internacional de Mayistas</em>. México, D.F.: Universidad Nacional Autónoma de México, 1995.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Wanyerka, Phil. \"A Fresh Look at a Maya Masterpiece.\" <em>Cleveland Studies in the History of Art</em> 1 (1996), pp. 72–93.",
+        "page_number": "",
+        "url": "https://www.jstor.org/stable/20079682"
+      },
+      {
+        "citation": "Arellano, Alfonso. <em>The Mayas of the Classical Period</em>. Woodbridge: Jaca Books, 1999.",
+        "page_number": "p. 39",
+        "url": null
+      },
+      {
+        "citation": "Miller, Mary Ellen. <em>Maya Art and Architecture</em>. London: Thames &amp; Hudson, 1999.",
+        "page_number": "pp. 108–109",
+        "url": null
+      },
+      {
+        "citation": "May, Sally Ruth, Jane Takac, and Barbara J. Bradley. <em>Knockouts: A Pocket Guide</em>. Cleveland, OH: The Cleveland Museum of Art, 2001.",
+        "page_number": "Mentioned and Reproduced: pp. 95–96",
+        "url": null
+      },
+      {
+        "citation": "Laporte Molina, Juan Pedro, and Ana Claudia Monzón de Suasnávar. <em>XIV Simposio de Investigaciones Arqueológicas en Guatemala,</em> <em>2002</em>. Guatemala: Ministerio de Cultura y Deportes, 2003.",
+        "page_number": "Reproduced: fig. 7",
+        "url": null
+      },
+      {
+        "citation": "Escobedo, Héctor L., and David A. Freidel. <em>Proyecto arqueológico el Perú-waka'</em>: informe no. 2, temporada 2004. Guatemala: [publisher not identified], 2005.",
+        "page_number": "Reproduced: fig. 7",
+        "url": null
+      },
+      {
+        "citation": "Freidel, David, Héctor Escobedo, David Lee, Stanley Guenter y Juan Carlos Meléndez, <em>El Perú y la ruta terrestre de la Dinastía Kan hacia el Altiplano</em>. <em>En XX Simposio de Investigaciones Arqueológicas en Guatemala, 2006</em>, Museo Nacional de Arqueología y Etnología, Guatemala (versión digital) 2007.",
+        "page_number": "pp. 59–76",
+        "url": null
+      },
+      {
+        "citation": "Hardman, Chris. \"Woman Power in the Maya World\" <em>Archaeology </em>(June 2008).",
+        "page_number": "p. 57",
+        "url": null
+      },
+      {
+        "citation": "Reese-Taylor, Kathryn, Peter Mathews, Julia Guernsey, and Marlene Fritzler. “Warrior Queens among the Classic Maya,” in Heather Orr and Rex Koontz, eds., <em>Blood and Beauty: Organized Violence in the Art and Archaeology of Mesoamerica and Central America</em>, pp. 39–72. Los Angeles: Cotsen Institute of Archaeology Press, UCLA, 2009",
+        "page_number": "pp. 36–72, Figure 2.19",
+        "url": null
+      },
+      {
+        "citation": "Orr, Heather S., and Rex Koontz. <em>Blood and Beauty: Organized Violence in the Art and Archaeology of Mesoamerica and Central America</em>. [Los Angeles, CA]: Cotsen Institute of Archaeology Press, 2009.",
+        "page_number": "pp. 36–72, fig. 2.19",
+        "url": null
+      },
+      {
+        "citation": "Stone, Andrea Joyce, and Marc Zender. <em>Reading Maya art: a hieroglyphic guide to ancient maya painting and sculpture</em>. New York: Thames &amp; Hudson, 2011.",
+        "page_number": "Reproduced: p. 34, fig. 5",
+        "url": null
+      },
+      {
+        "citation": "Barrios, Ana García and Verónica Vázquez López ”The Weaving of Power: Women’s Clothing and Protocol in the Seventh-Century Kingdom of Kaanu’l.” <em>Latin American Indian Literatures Journal </em>27 (1) 50–95 (2011).",
+        "page_number": "Reproduced: fig. 15, p. 78 (drawing)",
+        "url": ""
+      },
+      {
+        "citation": "Stuart, David. \"The Queen's Tomb at El Peru.\" <em>Maya Decipherment </em>(October 4, 2012).",
+        "page_number": "Reproduced: fig. 2",
+        "url": "https://decipherment.wordpress.com/2012/10/04/the-queens-tomb-at-el-peru/"
+      },
+      {
+        "citation": "Mangels, John. \"College of Wooster Archaeologist Leads Discovery of Maya Queen's Tomb in Guatemala.\" <em>Cleveland Plain Dealer </em>(October 7, 2012).",
+        "page_number": null,
+        "url": "https://www.cleveland.com/science/2012/10/college_of_wooster_archeologis.html"
+      },
+      {
+        "citation": "Lazaro, Enrico de. \"Archaeologists Discover Tomb of Maya Queen Lady K'abel in Guatemala.\" <em>SciNews </em>(October 4, 2012).",
+        "page_number": null,
+        "url": "http://www.sci-news.com/archaeology/article00632.html"
+      },
+      {
+        "citation": "Barrios, Ana García and Veronica A. Vázquez López, \"Moda y protocolo femenino en el reino de Kanu’l (siglo VII d.C.)<em>\" Acta Mesoamericana </em>No. 24 (2012).",
+        "page_number": "Reproduced: fig. 20",
+        "url": null
+      },
+      {
+        "citation": "Ingalls, Victoria Ann. <em>The Quadripartite Badge: Narratives of Power and Resurrection in Maya Iconography</em>. Orlando, Fla: University of Central Florida, 2012.",
+        "page_number": "pp. 29, 45, 52, 93 (drawing)",
+        "url": null
+      },
+      {
+        "citation": "Zorich, Zach. \"Uncovering a Maya Warrior Queen.\" <em>Archaeology </em>66 (3) 2013.",
+        "page_number": "p. 35",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>Cleveland Art: The Cleveland Museum of Art Members Magazine</em>. Vol. 53 no. 03, May/June 2013.",
+        "page_number": "Mentioned and Reproduced: p. 10",
+        "url": "https://archive.org/details/CMAMM2013-03/page/10"
+      },
+      {
+        "citation": "Eichenseher, T. \"The Power and Glory of the Maya Queens.\" DISCOVER -NEW YORK- 35, no. 2 (2014): 52–57.",
+        "page_number": "Reproduced: p. 55",
+        "url": null
+      },
+      {
+        "citation": "Navarro-Farr, Olivia C., and Michelle E. Rich. <em>Archaeology at El Perú Waka': Ancient Maya Performances of Ritual, Memory, and Power</em>. Tucson: The University of Arizona Press, 2014.",
+        "page_number": "Reprodduced: figs. 3.3, 9.3",
+        "url": null
+      },
+      {
+        "citation": "“A Walking Tour: The entire new museum wing by wing, with curators calling out a few favorite works in the collection.” <em>Cleveland Art: Cleveland Museum of Art Members Magazine</em> 54, no. 1 (January/February 2014): 8–33.",
+        "page_number": "Reproduced and Mentioned: p. 26",
+        "url": "https://archive.org/details/CMAMM2014-01/page/n25/mode/2up"
+      },
+      {
+        "citation": "Springer, Samantha and Bergh, Susan E. \"Remounting a Maya Monument.\" <em>Cleveland Museum of Art Members Magazine </em>(July/August 2014): 22–23.",
+        "page_number": "Reproduced and Mentioned: pp. 22–23",
+        "url": "https://archive.org/details/CMAMM2014-04"
+      },
+      {
+        "citation": "Iannone, Gyles, Brett A. Houk, and Sonja A. Schwake. <em>Ritual, Violence, and the Fall of the Classic Maya Kings</em>. Gainesville: University Press of Florida, 2016.",
+        "page_number": "Reproduced: fig. 11.4",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>Museum Masters: 2016-17 Companion Guide.</em> [Cleveland, Ohio]: Cleveland Museum of Art, 2016.",
+        "page_number": "Mentioned and Reproduced: p. 28",
+        "url": ""
+      },
+      {
+        "citation": "Navarro-Farr, Olivia. <em>El Perú-Waka’ Burial 61 and the Front Face of a Stela, </em>video produced by the Cleveland Museum of Art, 2016.",
+        "page_number": null,
+        "url": "https://youtu.be/9S7N83sN1pQ"
+      },
+      {
+        "citation": "Vázquez López, Verónica Amellali. “Pact and Marriage: Sociopolitical Strategies of the Kanu’l Dynasty and its Allies during the Late Classic Period.” <em>Contributions in New World Archaeology </em>Vol. 11, 2017, pp. 9–48.",
+        "page_number": "Reproduced: fig. 1 (black-and-white photo), fig. 3d (drawing), fig. 5a (drawing)",
+        "url": null
+      },
+      {
+        "citation": "Vázquez López, Verónica A. and Felix Kupprat. “Pertenencia y transmisión de nombres entre los Kanu’l en el Clásico Tardío/Use and Transmission of Names among the Kanu’l during the Late Classic Period.” <em>Estudios de Cultura Maya </em>51 (2018), pp. 75–110.",
+        "page_number": "Reproduced: fig. 3 (drawing)",
+        "url": null
+      },
+      {
+        "citation": "López Oliva, Macarena Soledad, <em>Las Personificaciones (?ub’aahil ?a?n) de Seres Sobrenaturales entre los Mayas de Tierras Bajas del Clássico</em>. Ph.D. dissertation, Universidad Complutense de Madrid, 2018.",
+        "page_number": "pp. 150–158, fig. III.32",
+        "url": ""
+      },
+      {
+        "citation": "Navarro-Farr, Olivia C., Mary Kate Kelly, Michelle Rich, and Griselda Pérez Robles. \"Expanding the canon: Lady K’abel the <em>Ix Kaloomte’ </em>and the political narratives of classic Maya Queens.\" <em>Feminist Anthropology </em>1: (2020), pp. 38–55.",
+        "page_number": "Reproduced: fig. 3",
+        "url": null
+      },
+      {
+        "citation": "Navarro-Farr, Olivia C. “Forest of Queens: The Legacy of Royal Calakmul Women at El Perú-Waka’s Central Civic-Ceremonial Temple.” In Travis W. Stanton and M. Kathryn Brown, eds., <em>A Forest of History: The Maya after the Emergence of Divine Kingship”</em>, Denver: University of Colorado Press, 2020.",
+        "page_number": "pp. 67–87",
+        "url": ""
+      },
+      {
+        "citation": "Houston, Stephen D., Stephen D. Houston, and Michael D. Coe. <em>A Maya Universe in Stone. </em>Los Angeles: Getty Research Institute, 2021.",
+        "page_number": "Reproduced: p. 9, fig. 2B",
+        "url": ""
+      },
+      {
+        "citation": "Navarro-Farr, Olivia C., “Burial 61 at El Perú-Waka’s Structure M13-3.” <em>Latin American Antiquity </em>32 (1) (2021), pp. 188-200.",
+        "page_number": "Reproduced: fig. 2, p. 190",
+        "url": ""
+      },
+      {
+        "citation": "Alex, Bridget, \"Jungle Realm of the Snake Queens,\" <em>Archaeology</em> 76 (January/February 2023).",
+        "page_number": "Mentioned: pp. 51–52; Reproduced: p. 49",
+        "url": ""
+      },
+      {
+        "citation": "Bergh, Susan E. \"'The Art of Those Who Lived Here Before the White Man Came': Collecting the Ancient Americas at the Cleveland Museum of Art.\" In <em>Collecting the “Other Americas”: Ancient Americas Collections in American Art Museums, </em>edited by Victoria I. Lyall, and Ellen Hoobler, 67–82. Denver, Colorado: Mayer Center for Ancient and Latin American Art at the Denver Art Museum, 2025.",
+        "page_number": "Mentioned and Reproduced: pp. 75–76, fig. 13",
+        "url": ""
+      },
+      {
+        "citation": "Killgrove, Kristina. “Front Face of a Stela: A 1,300-year-old carving of a powerful Maya ‘Lady Supreme Warlord’ that weighs over 1 ton.” <em>LiveScience</em>, August 24, 2026.",
+        "page_number": "Mentioned and Reproduced",
+        "url": "https://www.yahoo.com/news/science/articles/front-face-stela-1-300-100000565.html"
+      }
+    ],
+    "url": "https://clevelandart.org/art/1967.29",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1967.29/1967.29_web.jpg",
+        "width": "616",
+        "height": "900",
+        "filesize": "277248",
+        "filename": "1967.29_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1967.29/1967.29_print.jpg",
+        "width": "2328",
+        "height": "3400",
+        "filesize": "2786476",
+        "filename": "1967.29_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1967.29/1967.29_full.tif",
+        "width": "10607",
+        "height": "15492",
+        "filesize": "493014868",
+        "filename": "1967.29_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1967.29/1967.29_alt0_web.jpg",
+          "width": "605",
+          "height": "900",
+          "filesize": "254689"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1967.29/1967.29_alt0_print.jpg",
+          "width": "2287",
+          "height": "3400",
+          "filesize": "2629486"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1967.29/1967.29_alt0_full.tif",
+          "width": "10764",
+          "height": "16000",
+          "filesize": "516713588"
+        },
+        "date_created": "2014-02-03T16:29:19",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1967.29/1967.29_alt1_web.jpg",
+          "width": "581",
+          "height": "900",
+          "filesize": "236481"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1967.29/1967.29_alt1_print.jpg",
+          "width": "2195",
+          "height": "3400",
+          "filesize": "2484392"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1967.29/1967.29_alt1_full.tif",
+          "width": "10329",
+          "height": "16000",
+          "filesize": "495833092"
+        },
+        "date_created": "2014-02-03T16:55:35",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1967.29/1967.29_alt2_web.jpg",
+          "width": "627",
+          "height": "900",
+          "filesize": "257645"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1967.29/1967.29_alt2_print.jpg",
+          "width": "2367",
+          "height": "3400",
+          "filesize": "2724895"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1967.29/1967.29_alt2_full.tif",
+          "width": "10839",
+          "height": "15569",
+          "filesize": "506296084"
+        },
+        "date_created": "2014-02-03T16:33:27",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1967.29/1967.29_alt3_web.jpg",
+          "width": "594",
+          "height": "900",
+          "filesize": "263347"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1967.29/1967.29_alt3_print.jpg",
+          "width": "2245",
+          "height": "3400",
+          "filesize": "2758126"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1967.29/1967.29_alt3_full.tif",
+          "width": "10360",
+          "height": "15691",
+          "filesize": "487714792"
+        },
+        "date_created": "2014-02-03T16:39:23",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1967.29/1967.29_alt4_web.jpg",
+          "width": "675",
+          "height": "900",
+          "filesize": "301234"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1967.29/1967.29_alt4_print.jpg",
+          "width": "2550",
+          "height": "3400",
+          "filesize": "3168150"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1967.29/1967.29_alt4_full.tif",
+          "width": "12000",
+          "height": "16000",
+          "filesize": "576039552"
+        },
+        "date_created": "2014-02-03T16:51:28",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1967.29/1967.29_alt5_web.jpg",
+          "width": "612",
+          "height": "893",
+          "filesize": "518971"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1967.29/1967.29_alt5_print.jpg",
+          "width": "2332",
+          "height": "3400",
+          "filesize": "7017504"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1967.29/1967.29_alt5_full.tif",
+          "width": "3034",
+          "height": "4424",
+          "filesize": "40295828"
+        },
+        "date_created": "2010-04-01T19:15:38",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Purchase from the J. H. Wade Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "Jon A. Lindseth and Virginia M. Lindseth, PhD, Galleries of the Ancient Americas",
+    "athena_id": 143381,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1967-01-30T00:00:00",
+    "sortable_date": 692,
+    "date_added_to_oa": null,
+    "date_text": "692",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": true,
+    "updated_at": "2026-08-27 11:29:13.630000"
+  }
+}

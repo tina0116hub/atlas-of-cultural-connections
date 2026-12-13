@@ -17,17 +17,21 @@ designed to be published openly and cited by researchers.
 
 | | |
 |---|---|
-| Phase | **Phase 03 — multi-source cultural pilot** |
+| Phase | **First-version three-source catalogue (rebuilt 2026-12-14)** |
 | Site | Cinematic dark-first front end; six module routes; responsive from 390 px |
-| Connection graph | **Multi-source pilot network** (264 entities, 376 relations) plus a separate demo mode |
-| Data model | Schema `1.2.0` · dataset `0.5.0` |
-| Pilot data | **264 entities / 376 relations** from Met, Cleveland Museum of Art and Rijksmuseum; human review pending |
-| Validation | Python 3.12 validator + 76 tests, wired into CI-able npm scripts |
+| Connection graph | **1,000-artifact network** with three common-attribute relation types |
+| Data model | Schema `1.2.0` · first-version dataset `1.0.0` |
+| Catalogue | **1,000 artifacts with at least two official substantive fields**, The Met 250, Cleveland 442, AIC 308; each has at least two official substantive fields |
+| Validation | `data/processed/validation_report.md`; 0 duplicate IDs/accessions; no deployment in this restore |
 
-This repository does not ship invented content. The published pilot is built only from Met Open
-Access object records (T1); every entity and relation carries its source, and the graph’s demo mode
-is kept separate from the published dataset. The homepage reads its counts from
-`public/data/manifest.json`.
+This repository does not ship invented content. The three allowed sources are The Metropolitan
+Museum of Art, Cleveland Museum of Art and Art Institute of Chicago. The formal catalogue contains
+1,000 artifacts (250 / 442 / 308), each with official identity and at least two substantive official
+fields. Chinese museums, the Palace Museum, Shanghai Museum and the V&A are not formal sources.
+Every object keeps its accession, official record URL, image URL, licence flag and retrieval date.
+The graph uses three common-attribute relation types only: same civilisation/culture, same museum
+and same object type. Function is removed; country, place and material are auxiliary metadata, not
+historical transmission claims. The homepage reads its counts from `public/data/manifest.json`.
 
 ![The published database](docs/assets/phase-03/01-database-desktop.png)
 
@@ -67,7 +71,7 @@ hashed, static bundle in `dist/`.
 | Graph | Cytoscape.js (lazy-loaded) | 3.35.0 |
 | Icons | Lucide React | 0.544.0 |
 | Styling | CSS Modules + design tokens | — |
-| Data | JSON under `public/data/`, no runtime backend | schema 1.1.0 |
+| Data | JSON under `public/data/`, no runtime backend | schema 1.2.0 |
 | Data tooling | Python (standard library only) | 3.12+ |
 
 Deliberately **not** used: Next.js, any server framework, any analytics or tracking script, any
@@ -88,6 +92,11 @@ chunk, fetched only when that route is opened.
 
 ```
 ATLAS-OF-CULTURAL-CONNECTIONS/
+├── data/
+│   ├── processed/             # first-version 1,000-record catalogue, nodes, edges, validation
+│   └── raw/                   # retained official source responses
+├── mappings/                  # museum-source and classification mappings
+├── data_dictionary.xlsx       # field dictionary and source scope
 ├── public/
 │   ├── data/                  # the published dataset (JSON, static, fetchable)
 │   │   ├── manifest.json      # versions, counts, file paths — the only entry point
@@ -124,8 +133,9 @@ Natural Earth data; do not edit it by hand.
 
 ## Data model in one page
 
-Eight entity kinds — `PERSON`, `PLACE`, `OBJECT`, `EVENT`, `WORK`, `CONCEPT`, `ORGANIZATION`, `SPECIES` — connected by typed,
-**evidence-graded** relations.
+The graph uses three common-attribute relation types: `SAME_CIVILIZATION`, `SAME_MUSEUM` and
+`SAME_OBJECT_TYPE`. Country, place, material and function are auxiliary metadata; `SAME_FUNCTION`
+is disabled because no source provides a reliable function/use field.
 
 Every relation carries `evidence_status`:
 
@@ -159,7 +169,6 @@ Full specifications: [entity schema](docs/data-dictionary/ENTITY_SCHEMA.md) ·
 | [RELATION_SCHEMA.md](docs/data-dictionary/RELATION_SCHEMA.md) | Every field of a relation record, relation vocabulary, evidence rules |
 | [DATA_SOURCE_REGISTER.md](docs/data-sources/DATA_SOURCE_REGISTER.md) | How external data is registered, licensed and credited — including the four sources tested in Phase 02A |
 | [API_PROBE_REPORT_2026-12.md](docs/data-sources/API_PROBE_REPORT_2026-12.md) | What Wikidata, the Met and Commons actually returned: fields, licences, rate limits |
-| [PILOT_TEA_CANDIDATES.md](docs/data-sources/PILOT_TEA_CANDIDATES.md) | 20 entities and 25 graded relations for "The Journey of Tea", with sources and open questions |
 | [METHODOLOGY.md](docs/research-methods/METHODOLOGY.md) | Collection, entity matching, relation judgement, evidence grading |
 | [CHANGELOG.md](docs/project-log/CHANGELOG.md) | What changed, phase by phase |
 | [DECISIONS.md](docs/project-log/DECISIONS.md) | Why the stack and data rules look like this |

@@ -1,0 +1,241 @@
+{
+  "data": {
+    "id": 156855,
+    "accession_number": "1992.70",
+    "share_license_status": "CC0",
+    "tombstone": "Tall Clock, c. 1880. Tiffany & Co. (America, New York, est. 1837). Mahogany, teak with dial faces of gilded and patinated metal, glass; overall: 247.3 x 66 x 36.5 cm (97 3/8 x 26 x 14 3/8 in.). The Cleveland Museum of Art, The Severance and Greta Millikin Purchase Fund, 1992.70",
+    "current_location": "208 American Gilded Age and Realism",
+    "title": "Tall Clock",
+    "creation_date": "c. 1880",
+    "creation_date_earliest": 1875,
+    "creation_date_latest": 1885,
+    "artists_tags": [
+      "gender unknown"
+    ],
+    "culture": [
+      "America, New York"
+    ],
+    "technique": "mahogany, teak with dial faces of gilded and patinated metal, glass",
+    "support_materials": [],
+    "department": "Decorative Art and Design",
+    "collection": "Furniture",
+    "type": "Furniture and woodwork",
+    "measurements": "Overall: 247.3 x 66 x 36.5 cm (97 3/8 x 26 x 14 3/8 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 2.473,
+        "height_inch": 97,
+        "height_inch_fraction": 0.375,
+        "width": 0.66,
+        "width_inch": 26,
+        "width_inch_fraction": 0.0,
+        "depth": 0.365,
+        "depth_inch": 14,
+        "depth_inch_fraction": 0.375
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "lower dial face inscribed:  Tiffany & Co., Makers.",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 311552,
+          "title": "Selected Acquisitions",
+          "description": "<i>Selected Acquisitions</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 9-April 11, 1993).",
+          "opening_date": "1993-02-09T05:00:00"
+        },
+        {
+          "id": 220613,
+          "title": "Passion for the Exotic: Lockwood de Forest, Frederic Church",
+          "description": "<i>Passion for the Exotic: Lockwood de Forest, Frederic Church</i>. Cooper Hewitt, Smithsonian Design Museum, New York, NY (organizer) (December 12, 2014-February 29, 2016).",
+          "opening_date": "2014-12-12T00:00:00"
+        },
+        {
+          "id": 220618,
+          "title": "Passion for the Exotic: Lockwood de Forest and Louis Comfort Tiffany",
+          "description": "<i>Passion for the Exotic: Lockwood de Forest and Louis Comfort Tiffany</i>. Cooper Hewitt, Smithsonian Design Museum, New York, NY (organizer) (March 4-September 25, 2016).",
+          "opening_date": "2016-03-04T00:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "CMA, 1993:  \"Selected Acquisitions,\" Bulltin 80 (Feb. 1993), p. 67, repr. p. 61.",
+          "opening_date": "1993-02-01T00:00:00"
+        },
+        {
+          "description": "Cooper-Hewitt National Design Museum, Smithsomian Institution, New York, NY (12/12/2014 - 9/1/2015):  \"Passion for the Exotic: Lockwood de Forest, Frederic Church\"",
+          "opening_date": "2014-12-12T00:00:00"
+        }
+      ]
+    },
+    "provenance": [],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Associated Artists assembled this clock using imported carved wood panels from India. For an American owner, the motifs suggested decorative styles from faraway places.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "In 1879, Louis Comfort Tiffany joined several other artisans to create an interior decoration firm called Associated Artists. The firm was very influential in advocating a rejection of historical styles in favor of the new fashion from more eclectic sources of inspiration, including the Islamic world and Japan. One of Tiffany's partners, Lockwood De Forest, traveled extensively in India to find carved wood and other decorative accessories that could be used in their designs. This clock's design was one result of this collaboration. The heavily carved panels on the clock were likely purchased in India during this time and assembled with a clock mechanism from Tiffany's father's shop, Tiffany and Co., whose name appears on the clock face.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60761033"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1992.70-tall-clock"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Turner, Evan H. \"The Year in Review for 1992.\" <em>The Bulletin of the Cleveland Museum of Art</em> 80, no. 2 (1993): 38-79.",
+        "page_number": "Reproduced: p. 61; Mentioned: p. 67",
+        "url": "https://www.jstor.org/stable/25161388"
+      },
+      {
+        "citation": "Hawley, Henry. \"An Indo-American Tall Clock.\" <em>The Bulletin of the Cleveland Museum of Art</em> 80, no. 4 (1993): 170-73.",
+        "page_number": "Reproduced: p. 171; Mentioned: p. 170-73",
+        "url": "https://www.jstor.org/stable/25161408"
+      }
+    ],
+    "url": "https://clevelandart.org/art/1992.70",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1992.70/1992.70_web.jpg",
+        "width": "474",
+        "height": "893",
+        "filesize": "231096",
+        "filename": "1992.70_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1992.70/1992.70_print.jpg",
+        "width": "1805",
+        "height": "3400",
+        "filesize": "3446071",
+        "filename": "1992.70_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1992.70/1992.70_full.tif",
+        "width": "3384",
+        "height": "6374",
+        "filesize": "64740920",
+        "filename": "1992.70_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1992.70/1992.70_alt0_web.jpg",
+          "width": "428",
+          "height": "893",
+          "filesize": "219777"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1992.70/1992.70_alt0_print.jpg",
+          "width": "1631",
+          "height": "3400",
+          "filesize": "3227958"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1992.70/1992.70_alt0_full.tif",
+          "width": "3016",
+          "height": "6286",
+          "filesize": "56907608"
+        },
+        "date_created": "2007-09-19T15:21:39",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1992.70/1992.70_alt1_web.jpg",
+          "width": "513",
+          "height": "893",
+          "filesize": "243547"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1992.70/1992.70_alt1_print.jpg",
+          "width": "1954",
+          "height": "3400",
+          "filesize": "3602630"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1992.70/1992.70_alt1_full.tif",
+          "width": "3664",
+          "height": "6374",
+          "filesize": "70095152"
+        },
+        "date_created": "2007-09-19T15:18:54",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1992.70/1992.70_alt2_web.jpg",
+          "width": "563",
+          "height": "893",
+          "filesize": "420344"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1992.70/1992.70_alt2_print.jpg",
+          "width": "2142",
+          "height": "3400",
+          "filesize": "5579398"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1992.70/1992.70_alt2_full.tif",
+          "width": "4152",
+          "height": "6589",
+          "filesize": "82111692"
+        },
+        "date_created": "2007-09-19T15:16:43",
+        "annotation": ""
+      }
+    ],
+    "creditline": "The Severance and Greta Millikin Purchase Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "The Cleveland Foundation Gallery",
+    "athena_id": 156855,
+    "creators": [
+      {
+        "id": 7431,
+        "description": "Tiffany & Co. (America, New York, est. 1837)",
+        "extent": "manufactured by",
+        "qualifier": null,
+        "role": "manufacturer",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1837",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1992-05-18T00:00:00",
+    "sortable_date": 1875,
+    "date_added_to_oa": null,
+    "date_text": "c. 1880",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-05-29 08:09:37.482000"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 254,
+    "title": "Amphora (Storage Jar)",
+    "main_reference_number": "1889.97",
+    "date_start": -490,
+    "date_end": -480,
+    "date_display": "490-480 BCE",
+    "artist_display": "Attributed to the Michigan Painter\nGreek; Athens",
+    "place_of_origin": "Greece",
+    "description": "<p>On one side of this vase, Dionysos is flanked by satyrs.  The god moves to the right but looks back to the left.  He holds up a kantharos (drinking cup) in his left hand.  Both satyrs move to the right; that on the left is ithyphallic and plays a kithara.  On the other side, a maenad wearing a sakkos (hat) and holding a krotala is flanked on either side by a satyr.</p>\n",
+    "medium_display": "terracotta, black-figure",
+    "credit_line": "Gift of Philip D. Armour and Charles L. Hutchinson",
+    "is_public_domain": true,
+    "department_title": "Arts of Greece, Rome, and Byzantium",
+    "classification_title": "vessel",
+    "image_id": "5e209161-6b7e-0783-f52d-1cc8677285c2"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 641,
+    "title": "Oinochoe (Pitcher)",
+    "main_reference_number": "1892.255",
+    "date_start": -640,
+    "date_end": -625,
+    "date_display": "640-625 BCE",
+    "artist_display": "Greek; Corinth",
+    "place_of_origin": "Corinth",
+    "description": "<p>This jug was probably used to serve wine at gatherings. The pinched mouth forms a narrow channel that controls the flow of its contents when poured.</p>\n<p>The seventh century marks the beginning of the Archaic period (700–480 BC). In Corinth, vase painters embellished their pottery with creatures, both real and imaginary, and sometimes humans and gods. These artisans also explored new methods of decoration, often painting their subjects in silhouette with black gloss and added details by incising through the black to reveal the lighter clay below.  Sometimes a reddish-purple or creamy white gloss was also added, as is the case here.</p>\n",
+    "medium_display": "terracotta, black-figure",
+    "credit_line": "Museum Purchase Fund",
+    "is_public_domain": true,
+    "department_title": "Arts of Greece, Rome, and Byzantium",
+    "classification_title": "pitcher (vessel)",
+    "image_id": "29406788-beb5-2cfd-0b1a-fa18f2aa0ded"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

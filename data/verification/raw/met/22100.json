@@ -1,0 +1,80 @@
+{
+  "objectID": 22100,
+  "isHighlight": false,
+  "accessionNumber": "07.71",
+  "accessionYear": "1907",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/aa/original/DP158300.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/aa/web-large/DP158300.jpg",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/aa/original/DP158301.jpg"
+  ],
+  "constituents": null,
+  "department": "Arms and Armor",
+  "objectName": "Priming flask",
+  "title": "Priming Flask",
+  "culture": "Indian, probably Deccan",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "mid-17th century",
+  "objectBeginDate": 1625,
+  "objectEndDate": 1675,
+  "medium": "Ivory, wood, pigment, resin",
+  "dimensions": "L. 9 1/4 in. (23.5 cm); Wt. 4 oz. (107 g)",
+  "measurements": [
+    {
+      "elementName": "Other",
+      "elementDescription": "Length",
+      "elementMeasurements": {
+        "Length": 23.5
+      }
+    }
+  ],
+  "creditLine": "Rogers Fund, 1907",
+  "geographyType": "Country of Origin",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "India",
+  "region": "probably Deccan",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Firearms Accessories-Flasks & Primers",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-03-06T04:54:30Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/22100",
+  "tags": [
+    {
+      "term": "Animals",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300249525",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q729"
+    },
+    {
+      "term": "Birds",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300266506",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q5113"
+    }
+  ],
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116327990",
+  "isTimelineWork": false,
+  "GalleryNumber": "379"
+}

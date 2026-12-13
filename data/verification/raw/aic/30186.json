@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 30186,
+    "title": "Bowl with Tree, Fishpond, and Animal Motifs",
+    "main_reference_number": "1939.212",
+    "date_start": 1250,
+    "date_end": 1350,
+    "date_display": "late 13th/early 14th century",
+    "artist_display": "Iran\nKashan",
+    "place_of_origin": "Iran",
+    "description": null,
+    "medium_display": "Lusterware, fritware with blue and turqouise underpainting and luster-painted overglaze",
+    "credit_line": "Gift of Emily Crane Chadbourne",
+    "is_public_domain": true,
+    "department_title": "Arts of Asia",
+    "classification_title": "bowl",
+    "image_id": "42d1db95-223e-7367-561c-d1f4e8fa1427"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

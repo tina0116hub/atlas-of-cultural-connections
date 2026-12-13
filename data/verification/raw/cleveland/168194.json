@@ -1,0 +1,409 @@
+{
+  "data": {
+    "id": 168194,
+    "accession_number": "2009.81",
+    "share_license_status": "CC0",
+    "tombstone": "Saint Peter of Alcántara, c. 1663–70. Pedro de Mena (Spanish, 1628–1688), and Workshop. Painted wood, with ivory and glass; overall: 72.2 x 32 x 32 cm (28 7/16 x 12 5/8 x 12 5/8 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 2009.81",
+    "current_location": "212 Baroque Painting and Sculpture",
+    "title": "Saint Peter of Alcántara",
+    "creation_date": "c. 1663–70",
+    "creation_date_earliest": 1628,
+    "creation_date_latest": 1675,
+    "artists_tags": [
+      "Latine and Hispanic Artists",
+      "gender unknown",
+      "male"
+    ],
+    "culture": [
+      "Spain"
+    ],
+    "technique": "painted wood, with ivory and glass",
+    "support_materials": [],
+    "department": "European Painting and Sculpture",
+    "collection": "Sculpture",
+    "type": "Sculpture",
+    "measurements": "Overall: 72.2 x 32 x 32 cm (28 7/16 x 12 5/8 x 12 5/8 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.722,
+        "height_inch": 28,
+        "height_inch_fraction": 0.4375,
+        "width": 0.32,
+        "width_inch": 12,
+        "width_inch_fraction": 0.625,
+        "depth": 0.32,
+        "depth_inch": 12,
+        "depth_inch_fraction": 0.625
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [],
+      "legacy": []
+    },
+    "provenance": [
+      {
+        "description": "By repute Alameda de Osuña Palace, Spain",
+        "citations": [],
+        "footnotes": [],
+        "date": "1800s",
+        "sortorder": 2
+      },
+      {
+        "description": "Bauer Collection, Spain",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 3
+      },
+      {
+        "description": "Ignacio Zuloaga (1870-1945), Madrid, Spain, sold or gifted to a Private Collector",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": 4
+      },
+      {
+        "description": "Spanish Private Collector, through inheritance passed down generations, sold to the Cleveland Museum of Art",
+        "citations": [],
+        "footnotes": [],
+        "date": "-2009",
+        "sortorder": 5
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "2009-",
+        "sortorder": 8
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Peter of Alcantara was so dedicated to his work he slept only 90 minutes a night--he's the patron saint of night watchmen!",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Painted wood sculpture from Spain in the 1600s involved a team of artisans working under a lead sculptor. The sculptor first carved numerous pieces of wood in complex forms. So the paint would stick properly, these fragments were delicately covered in gesso (a combination of white chalk and glue made from animal collagen), preserving the subtle woodcarving underneath. The rough surface of the saint's face—reflecting his age and hardships—came from texturing the gesso with a brush. The glass eyes, probably imported from Venice, were inserted from behind the face before the wood pieces were attached. Finally, the eyelashes were added for a further touch of realism. A painter created the appearance of coarse sackcloth in a distinctive style, with yellow strokes rising off the surface. Smoother brushstrokes form the flesh tones, even revealing the saint's five-o'clock shadow. Unlike other kinds of painting, sculpture from southern Spain at this time was usually not covered in varnish; sculptors prized the unvarnished paint for its realistic effect, although it makes the surface exceptionally delicate and susceptible to dust and dirt, which more easily sticks to the surface.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60746176"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-2009.81-saint-peter-of-alcan"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Mann, C. Griffith. “Acquisitions 2009.” <em>Cleveland Art: Cleveland Museum of Art Members Magazine</em> 50, no. 2 (March/April 2010): 12-27.",
+        "page_number": "Mentioned and reproduced: p. 19",
+        "url": "https://archive.org/details/CMAMM2010-02/page/n17/mode/2up"
+      },
+      {
+        "citation": "Cleveland Museum of Art, David Franklin, and C. Griffith Mann. <em>Treasures from the Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art, 2012.",
+        "page_number": "pp. 206-7",
+        "url": ""
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and reproduced: P. 190",
+        "url": ""
+      },
+      {
+        "citation": "“A Walking Tour: The entire new museum wing by wing, with curators calling out a few favorite works in the collection.” <em>Cleveland Art: Cleveland Museum of Art Members Magazine</em> 54, no. 1 (January/February 2014): 8-33.",
+        "page_number": "Reproduced and Mentioned: p. 17",
+        "url": "https://archive.org/details/CMAMM2014-01"
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>Museum Masters: 2016-17 Companion Guide.</em> [Cleveland, Ohio]: Cleveland Museum of Art, 2016.",
+        "page_number": "Mentioned and reproduced: P. 19",
+        "url": ""
+      },
+      {
+        "citation": "Bray, Xavier, José Luis Romero Torres and Michel Polfer. <em>Pedro De Mena: The Spanish Bernini</em>. Lichtervelde: Kannibaal bvba/ Hannibal, 2019.",
+        "page_number": "Mentioned & reproduced: p. 10, fig. 1; p. 224, fig.145",
+        "url": null
+      }
+    ],
+    "url": "https://clevelandart.org/art/2009.81",
+    "images": {
+      "annotation": "2009 Photography, Remastered 2026",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_web.jpg",
+        "width": "580",
+        "height": "900",
+        "filesize": "130771",
+        "filename": "2009.81_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_print.jpg",
+        "width": "2190",
+        "height": "3400",
+        "filesize": "1595383",
+        "filename": "2009.81_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_full.tif",
+        "width": "4080",
+        "height": "6334",
+        "filesize": "77553980",
+        "filename": "2009.81_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt0_web.jpg",
+          "width": "558",
+          "height": "893",
+          "filesize": "279533"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt0_print.jpg",
+          "width": "2126",
+          "height": "3400",
+          "filesize": "4306474"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt0_full.tif",
+          "width": "3758",
+          "height": "6009",
+          "filesize": "67777968"
+        },
+        "date_created": "2009-07-07T13:44:12",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt1_web.jpg",
+          "width": "559",
+          "height": "893",
+          "filesize": "276585"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt1_print.jpg",
+          "width": "2128",
+          "height": "3400",
+          "filesize": "4259205"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt1_full.tif",
+          "width": "3851",
+          "height": "6153",
+          "filesize": "71118200"
+        },
+        "date_created": "2009-07-07T13:55:07",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt2_web.jpg",
+          "width": "556",
+          "height": "893",
+          "filesize": "275602"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt2_print.jpg",
+          "width": "2118",
+          "height": "3400",
+          "filesize": "4213098"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt2_full.tif",
+          "width": "3768",
+          "height": "6050",
+          "filesize": "68421636"
+        },
+        "date_created": "2009-07-07T14:08:43",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt3_web.jpg",
+          "width": "556",
+          "height": "893",
+          "filesize": "268619"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt3_print.jpg",
+          "width": "2116",
+          "height": "3400",
+          "filesize": "4153087"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt3_full.tif",
+          "width": "3613",
+          "height": "5806",
+          "filesize": "62963260"
+        },
+        "date_created": "2009-07-07T14:16:10",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt4_web.jpg",
+          "width": "504",
+          "height": "893",
+          "filesize": "250472"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt4_print.jpg",
+          "width": "1919",
+          "height": "3400",
+          "filesize": "3814030"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt4_full.tif",
+          "width": "3383",
+          "height": "5994",
+          "filesize": "60864980"
+        },
+        "date_created": "2009-07-07T14:22:26",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt5_web.jpg",
+          "width": "529",
+          "height": "893",
+          "filesize": "287450"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt5_print.jpg",
+          "width": "2014",
+          "height": "3400",
+          "filesize": "4533526"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt5_full.tif",
+          "width": "3539",
+          "height": "5973",
+          "filesize": "63447356"
+        },
+        "date_created": "2009-07-07T14:29:44",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt6_web.jpg",
+          "width": "988",
+          "height": "893",
+          "filesize": "474873"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt6_print.jpg",
+          "width": "3400",
+          "height": "3073",
+          "filesize": "5063063"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt6_full.tif",
+          "width": "5524",
+          "height": "4992",
+          "filesize": "82761556"
+        },
+        "date_created": "2009-07-07T14:50:29",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt7_web.jpg",
+          "width": "805",
+          "height": "893",
+          "filesize": "398834"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt7_print.jpg",
+          "width": "3066",
+          "height": "3400",
+          "filesize": "5402730"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt7_full.tif",
+          "width": "4204",
+          "height": "4662",
+          "filesize": "58831108"
+        },
+        "date_created": "2009-07-07T14:57:59",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt8_web.jpg",
+          "width": "1030",
+          "height": "893",
+          "filesize": "419395"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt8_print.jpg",
+          "width": "3400",
+          "height": "2948",
+          "filesize": "4363752"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_alt8_full.tif",
+          "width": "5758",
+          "height": "4992",
+          "filesize": "86264732"
+        },
+        "date_created": "2009-07-07T15:07:19",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Leonard C. Hanna Jr. Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "Reinberger Gallery",
+    "athena_id": 168194,
+    "creators": [
+      {
+        "id": 58428,
+        "description": "Pedro de Mena (Spanish, 1628–1688)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1628",
+        "death_year": "1688",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      },
+      {
+        "id": 34768,
+        "description": "Workshop",
+        "extent": null,
+        "qualifier": "and",
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 2
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "2009-06-08T00:00:00",
+    "sortable_date": 1628,
+    "date_added_to_oa": null,
+    "date_text": "c. 1663–70",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-11-05 13:17:26.229000"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 5462,
+    "title": "Goat and Bee Cream Jug",
+    "main_reference_number": "1957.116",
+    "date_start": 1740,
+    "date_end": 1750,
+    "date_display": "c. 1745",
+    "artist_display": "Chelsea Porcelain Manufactory\nLondon, England, c. 1745–1784",
+    "place_of_origin": "Chelsea",
+    "description": null,
+    "medium_display": "Porcelain",
+    "credit_line": "Gift of Mrs. Fred A. Poor",
+    "is_public_domain": true,
+    "department_title": "Applied Arts of Europe",
+    "classification_title": "porcelain",
+    "image_id": "24853b28-97c5-5146-4fde-969559b40618"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

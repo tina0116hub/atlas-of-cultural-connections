@@ -1,0 +1,677 @@
+{
+  "data": {
+    "id": 164629,
+    "accession_number": "2006.138",
+    "share_license_status": "CC0",
+    "tombstone": "Prestige stool (Kuo fo), possibly 1800s. Africa, Central Africa, Cameroon, Bandjoun Kingdom, Bamileke makers. Wood, cotton, plant fiber, glass beads, and indigo; overall: 51 x 38 x 43 cm (20 1/16 x 14 15/16 x 16 15/16 in.). The Cleveland Museum of Art, Severance and Greta Millikin Purchase Fund, 2006.138",
+    "current_location": null,
+    "title": "Prestige stool (Kuo fo)",
+    "creation_date": "possibly 1800s",
+    "creation_date_earliest": 1800,
+    "creation_date_latest": 1899,
+    "artists_tags": [],
+    "culture": [
+      "Africa, Central Africa, Cameroon, Bandjoun Kingdom, Bamileke makers"
+    ],
+    "technique": "Wood, cotton, plant fiber, glass beads, and indigo",
+    "support_materials": [],
+    "department": "African Art",
+    "collection": "African Art",
+    "type": "Furniture and woodwork",
+    "measurements": "Overall: 51 x 38 x 43 cm (20 1/16 x 14 15/16 x 16 15/16 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.51,
+        "height_inch": 20,
+        "height_inch_fraction": 0.0625,
+        "width": 0.38,
+        "width_inch": 14,
+        "width_inch_fraction": 0.9375,
+        "depth": 0.43,
+        "depth_inch": 16,
+        "depth_inch_fraction": 0.9375
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 412365,
+          "title": "The Language of Beauty in African Art",
+          "description": "<i>The Language of Beauty in African Art</i>. Kimbell Art Museum, Fort Worth, TX (April 3-July 31, 2022) https://kimbellart.org/exhibition/language-beauty-african-art; The Art Institute of Chicago, Chicago, IL (organizer) (November 20, 2022-February 27, 2023) https://www.artic.edu/exhibitions/9344/the-language-of-beauty-in-african-art.",
+          "opening_date": "2022-04-03T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "Pierre Harter, Arts anciens du Cameroun (Arnouville: Arts d'Afrique Noire, 1986), p. 280 (reproduces the field-photograph Father Frank Christol made in 1925, the original of which is preserved in the archives of the Musée de l'Homme, Paris).",
+          "opening_date": "1925-01-01T00:00:00"
+        },
+        {
+          "description": "Pierre Harter, Les Rois sculpteurs, exh. cat. (Paris: RMN, 1993), p. 61.",
+          "opening_date": "1993-01-01T00:00:00"
+        },
+        {
+          "description": "Jean-Paul Notue &amp; Bianca Triaca, Bandjoun (Milan: 5 Continets, 2005), p. 54.",
+          "opening_date": "2005-01-01T00:00:00"
+        },
+        {
+          "description": "Bettina von Lintig, Cameroun, exh. cat. (Paris: Galerie Bernard Dulon, 2006), p. 125-26 (field photo), 127-29 (object as such).",
+          "opening_date": "2006-01-01T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Possibly Fo (King) Fotso I and Fo Fotso II, Bandjoun Kingdom, Cameroon",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->Harter Pierre. 1986. <em>Arts Ancien Du Cameroun</em>. Arnouville: Arts d'Afrique Noire, p. 282</div><div><!--block--><br></div><div><!--block--><br></div><div><!--block--><br></div>"
+        ],
+        "date": "19th century",
+        "sortorder": 1
+      },
+      {
+        "description": "Fo Kamga II Joseph (1902-1975; r. 1925-1975), Bandjoun Kingdom, Cameroon possibly by descent from the above",
+        "citations": [],
+        "footnotes": [],
+        "date": "by at least 1925-",
+        "sortorder": 2
+      },
+      {
+        "description": "possibly Rev. Frank Christol (1884–1979)",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->Pierre Harter (b. 1928) suggested this may have been amongst a group of objects that Christol sold to Ratton. Unpublished/undated text, curatorial file.</div>"
+        ],
+        "date": "1925",
+        "sortorder": 3
+      },
+      {
+        "description": "Charles Ratton (1895–1986), Paris, France",
+        "citations": [],
+        "footnotes": [],
+        "date": "before 1940 (perhaps earlier) to 1974",
+        "sortorder": 4
+      },
+      {
+        "description": "Charles-François Ratton (son of Charles), Paris by gift from the above",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->Nouveau Drouot auction house,&nbsp;<em>Arts Primitifs</em>, July 2, 1987. Lot 216, p 39. Note: though listed, this work did not sell at this auction.</div>"
+        ],
+        "date": "1974-?",
+        "sortorder": 5
+      },
+      {
+        "description": "Bernard Dulon, Paris, France",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->Email with Galerie Bernard Dulon, 2/23/2021; CMA Curatorial File.</div>"
+        ],
+        "date": null,
+        "sortorder": 6
+      },
+      {
+        "description": "Yves Develon",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->Email with Galerie Bernard Dulon, 2/23/2021; CMA Curatorial File.</div>"
+        ],
+        "date": null,
+        "sortorder": 7
+      },
+      {
+        "description": "Private collection, Paris by purchase from Yves Develon (sold on their behalf by Galerie Bernard Dulon, Paris, France, to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->Email with Galerie Bernard Dulon, 2/23/2021; CMA Curatorial File.</div>"
+        ],
+        "date": "-2006",
+        "sortorder": 8
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": "2006-",
+        "sortorder": 9
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "The beads on this stool were sewn on by hand. Look underneath the stool, however, and you can see commercially made printed fabric.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Bead-covered wooden stools and thrones are one of the most prevalent art forms among the various kingdoms and chiefdoms in the Cameroon Grassfields region. This example, once part of the royal treasury, belongs in the category of \"travel stools,\" usually used in conjunction with more private, minor ceremonies and rituals at the palace. The leopard imagery confirms the object’s royal status. It alludes to the belief that the king could temporarily transform himself into this feared predator.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60757358"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-2006.138-prestige-stool-kuo",
+        "https://archive.org/details/clevelandart-2006.138-prestige-stool-kuo-f"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Biro, Yaëlle. 2018. “The Canon and Its Consequences : The Reception of Bamileke Tsesah Crests.” <em>Tribal Art:</em> 22 (2) No. 87 Spring 2018 Pages 118-131. Fig. 17 (ca. 1925 photograph by Frank Christol)",
+        "page_number": "",
+        "url": ""
+      },
+      {
+        "citation": "Print: Windmuller-Luna, Kristen. \"Sitting Pretty.\" <em>Apollo Magazine</em>, July/August 2023, pp. 60–65<br><br>Online: Windmuller-Luna, Kristen. \"How a leopard stool from Cameroon got its spots.\" <em>Apollo Magazine</em>. July 3, 2023.",
+        "page_number": "",
+        "url": "https://www.apollo-magazine.com/cameroonian-leopard-stool-cleveland-museum-of-art/"
+      },
+      {
+        "citation": "Harter, Pierre.<em> Arts anciens du Cameroun</em>. Arnouville: Arts d'Afrique noire, 1986.",
+        "page_number": "p. 280",
+        "url": ""
+      },
+      {
+        "citation": "Hôtel Drouot.<em> Arts primitifs.</em> 1987.",
+        "page_number": "lot 216",
+        "url": ""
+      },
+      {
+        "citation": "Musée national des arts africains et océaniens, Louis Perrois, and Henri Marchal.<em> Les rois sculpteurs: art et pouvoir dans le grassland camerounais : legs Pierre Harter.</em> Paris: Réunion des musées nationaux, 1993.",
+        "page_number": "p. 61",
+        "url": ""
+      },
+      {
+        "citation": "Notué, Jean-Paul, and Bianca Triaca.<em> Bandjoun: trésors royaux au Cameroun : Bandjoun, tradition dynamique, création et vie : catalogue du Musée de Bandjoun</em>. Milan: 5 continents, 2005.",
+        "page_number": "p. 54",
+        "url": ""
+      },
+      {
+        "citation": "Lintig, Bettina von, and Hughes Dubois. <em>Cameroun</em>. [Montreuil]: [Gourcuff Gradenigo Paris], 2006.",
+        "page_number": "pp. 127-29, 168-69",
+        "url": ""
+      },
+      {
+        "citation": "<em>Annual Report, July 1, 2006--July 30, 2007.</em> Cleveland: Cleveland Museum of Art, 2007.",
+        "page_number": "pp. 30-31",
+        "url": ""
+      },
+      {
+        "citation": "Petridis, Constantine, \"King Kamga's Travel Stool\", Cleveland Museum of Art. <em>Cleveland Art: The Cleveland Museum of Art Members Magazine</em>. Vol. 47 no. 05, May/June 2007.",
+        "page_number": "Mentioned & reproduced: pp. 6-7",
+        "url": "https://archive.org/details/CMAMM2007-05/page/n5"
+      },
+      {
+        "citation": "Petridis, Constantine. “New Acquisitions of African Art at the Cleveland Museum of Art.” <em>African Arts</em> 44, no. 1 (2011).",
+        "page_number": "pp. 52-67, fig. 8, note 12",
+        "url": "https://www.jstor.org/stable/41330706"
+      },
+      {
+        "citation": "Franklin, David. <em>The Cleveland Museum of Art.</em> London: Scala Arts &amp; Heritage Publishers Ltd., 2012.",
+        "page_number": "Reproduced: p. 56 - 57",
+        "url": ""
+      },
+      {
+        "citation": "Cleveland Museum of Art, David Franklin, and C. Griffith Mann. <em>Treasures from the Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art, 2012.",
+        "page_number": "244-5",
+        "url": ""
+      },
+      {
+        "citation": "Lintig, Bettina von. 2014. \"A Grasslands Beaded Leopard Skin.\" <em>Tribal Art</em> vol. 18:3, no. 72 (summer).",
+        "page_number": "pp. 108-117, fig. 6",
+        "url": ""
+      },
+      {
+        "citation": "Rondeau, James, Constantijn Petridis, Yaëlle Biro, Herbert M. Cole, Kassim Kone, Babatunde Lawal, Wilfried Van Damme, and Susan Mullin Vogel. <em>The language of beauty in African art. </em>2022.",
+        "page_number": "cat. no. 22, pp. 52, 316",
+        "url": ""
+      },
+      {
+        "citation": "Petridis, Constantine. 2022. \"The Language of Beauty in African Art.\" <em>Tribal Art</em> vol. 26:4, no. 105 (autumn).",
+        "page_number": "pp. 70-79 [reproduced as Fig. 6 on p. 73",
+        "url": ""
+      },
+      {
+        "citation": "\"The Language of Beauty in African Art.\"<em> Kimbell Art Museum Members' Guide</em> (March–September 2022): 2-7.",
+        "page_number": "Reproduced:  P. 3.",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/2006.138",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_web.jpg",
+        "width": "768",
+        "height": "900",
+        "filesize": "241222",
+        "filename": "2006.138_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_print.jpg",
+        "width": "2902",
+        "height": "3400",
+        "filesize": "1981210",
+        "filename": "2006.138_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_full.tif",
+        "width": "10652",
+        "height": "12478",
+        "filesize": "398775668",
+        "filename": "2006.138_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt0_web.jpg",
+          "width": "712",
+          "height": "900",
+          "filesize": "226041"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt0_print.jpg",
+          "width": "2689",
+          "height": "3400",
+          "filesize": "1774285"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt0_full.tif",
+          "width": "9848",
+          "height": "12453",
+          "filesize": "367939856"
+        },
+        "date_created": "2023-05-25T15:32:29",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt1_web.jpg",
+          "width": "768",
+          "height": "900",
+          "filesize": "240369"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt1_print.jpg",
+          "width": "2900",
+          "height": "3400",
+          "filesize": "1986069"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt1_full.tif",
+          "width": "10652",
+          "height": "12489",
+          "filesize": "399127164"
+        },
+        "date_created": "2023-05-25T15:54:20",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt2_web.jpg",
+          "width": "770",
+          "height": "900",
+          "filesize": "257493"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt2_print.jpg",
+          "width": "2907",
+          "height": "3400",
+          "filesize": "2195887"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt2_full.tif",
+          "width": "10652",
+          "height": "12458",
+          "filesize": "398136836"
+        },
+        "date_created": "2023-05-25T16:33:47",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt3_web.jpg",
+          "width": "768",
+          "height": "900",
+          "filesize": "249542"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt3_print.jpg",
+          "width": "2902",
+          "height": "3400",
+          "filesize": "2100229"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt3_full.tif",
+          "width": "10652",
+          "height": "12482",
+          "filesize": "398903648"
+        },
+        "date_created": "2023-05-25T17:23:28",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt4_web.jpg",
+          "width": "771",
+          "height": "900",
+          "filesize": "224350"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt4_print.jpg",
+          "width": "2914",
+          "height": "3400",
+          "filesize": "1789489"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt4_full.tif",
+          "width": "10652",
+          "height": "12429",
+          "filesize": "397209468"
+        },
+        "date_created": "2023-05-25T17:17:32",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt5_web.jpg",
+          "width": "900",
+          "height": "787",
+          "filesize": "304136"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt5_print.jpg",
+          "width": "3400",
+          "height": "2973",
+          "filesize": "2414312"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt5_full.tif",
+          "width": "11927",
+          "height": "10430",
+          "filesize": "373224780"
+        },
+        "date_created": "2023-05-25T18:52:04",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt6_web.jpg",
+          "width": "898",
+          "height": "900",
+          "filesize": "268400"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt6_print.jpg",
+          "width": "3393",
+          "height": "3400",
+          "filesize": "2723323"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt6_full.tif",
+          "width": "10652",
+          "height": "10675",
+          "filesize": "341159516"
+        },
+        "date_created": "2023-05-25T18:23:28",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt7_web.jpg",
+          "width": "900",
+          "height": "677",
+          "filesize": "278477"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt7_print.jpg",
+          "width": "3400",
+          "height": "2559",
+          "filesize": "2529175"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt7_full.tif",
+          "width": "13355",
+          "height": "10051",
+          "filesize": "402722880"
+        },
+        "date_created": "2023-05-25T18:31:47",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt8_web.jpg",
+          "width": "824",
+          "height": "893",
+          "filesize": "444582"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt8_print.jpg",
+          "width": "3137",
+          "height": "3400",
+          "filesize": "6864911"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt8_full.tif",
+          "width": "4687",
+          "height": "5079",
+          "filesize": "71452912"
+        },
+        "date_created": "2011-08-11T15:07:22",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt9_web.jpg",
+          "width": "845",
+          "height": "893",
+          "filesize": "444604"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt9_print.jpg",
+          "width": "3219",
+          "height": "3400",
+          "filesize": "6724477"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt9_full.tif",
+          "width": "4771",
+          "height": "5039",
+          "filesize": "72157024"
+        },
+        "date_created": "2011-08-11T15:32:22",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt10_web.jpg",
+          "width": "825",
+          "height": "893",
+          "filesize": "455760"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt10_print.jpg",
+          "width": "3140",
+          "height": "3400",
+          "filesize": "6995205"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt10_full.tif",
+          "width": "4800",
+          "height": "5196",
+          "filesize": "74856276"
+        },
+        "date_created": "2011-08-11T15:47:18",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt11_web.jpg",
+          "width": "799",
+          "height": "893",
+          "filesize": "441964"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt11_print.jpg",
+          "width": "3042",
+          "height": "3400",
+          "filesize": "6768465"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt11_full.tif",
+          "width": "4624",
+          "height": "5167",
+          "filesize": "71706864"
+        },
+        "date_created": "2011-08-11T17:45:32",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt12_web.jpg",
+          "width": "864",
+          "height": "893",
+          "filesize": "431994"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt12_print.jpg",
+          "width": "3291",
+          "height": "3400",
+          "filesize": "6787045"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt12_full.tif",
+          "width": "4718",
+          "height": "4873",
+          "filesize": "69003092"
+        },
+        "date_created": "2011-08-11T18:02:27",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt13_web.jpg",
+          "width": "754",
+          "height": "893",
+          "filesize": "397624"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt13_print.jpg",
+          "width": "2871",
+          "height": "3400",
+          "filesize": "6152047"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt13_full.tif",
+          "width": "4124",
+          "height": "4883",
+          "filesize": "60447152"
+        },
+        "date_created": "2011-08-11T18:06:51",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt14_web.jpg",
+          "width": "722",
+          "height": "893",
+          "filesize": "432115"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt14_print.jpg",
+          "width": "2750",
+          "height": "3400",
+          "filesize": "5270622"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt14_full.tif",
+          "width": "3365",
+          "height": "4161",
+          "filesize": "42036880"
+        },
+        "date_created": "2006-09-18T17:58:23",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt15_web.jpg",
+          "width": "789",
+          "height": "893",
+          "filesize": "392747"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt15_print.jpg",
+          "width": "3003",
+          "height": "3400",
+          "filesize": "4971495"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt15_full.tif",
+          "width": "3653",
+          "height": "4136",
+          "filesize": "45357232"
+        },
+        "date_created": "2006-09-18T18:17:46",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt16_web.jpg",
+          "width": "766",
+          "height": "893",
+          "filesize": "375514"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt16_print.jpg",
+          "width": "2915",
+          "height": "3400",
+          "filesize": "4736772"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/2006.138/2006.138_alt16_full.tif",
+          "width": "3638",
+          "height": "4243",
+          "filesize": "46338648"
+        },
+        "date_created": "2006-09-18T18:43:40",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Severance and Greta Millikin Purchase Fund",
+    "image_credit": null,
+    "sketchfab_id": "5722f792fa484993bc06ca6f0c0244fb",
+    "sketchfab_url": "https://sketchfab.com/models/5722f792fa484993bc06ca6f0c0244fb",
+    "models": {
+      "mobile": {
+        "url": "https://3d.clevelandart.org/2006.138/mobile/2006.138.glb",
+        "sha256": "448c5a4345425be0359d464921091a12a1966786f8d6c660b5c949d242da9808",
+        "updated_at": "2026-11-18T21:40:49"
+      }
+    },
+    "gallery_donor_text": null,
+    "athena_id": 164629,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "2006-09-05T00:00:00",
+    "sortable_date": 1800,
+    "date_added_to_oa": null,
+    "date_text": "possibly 1800s",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Leopard Caryatid Stool (Kuo)"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-12-11 22:32:34.449000"
+  }
+}

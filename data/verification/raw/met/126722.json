@@ -1,0 +1,84 @@
+{
+  "objectID": 126722,
+  "isHighlight": false,
+  "accessionNumber": "1980.149",
+  "accessionYear": "1980",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/1980.149_F.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/1980.149_F.jpg",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/as/original/1980.149_B.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/LC-1980_149-001.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/LC-1980_149-002.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/LC-1980_149-003 .jpg"
+  ],
+  "constituents": null,
+  "department": "Asian Art",
+  "objectName": "Dress",
+  "title": "Dress",
+  "culture": "Tibet",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "1850–75",
+  "objectBeginDate": 1850,
+  "objectEndDate": 1875,
+  "medium": "silk, metal",
+  "dimensions": "50 3/4 × 28 3/4 in. (128.9 × 73 cm)",
+  "measurements": [
+    {
+      "elementName": "Image",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 128.90526,
+        "Width": 73.02515
+      }
+    }
+  ],
+  "creditLine": "Purchase, Irene Lewisohn Bequest, 1980",
+  "geographyType": "",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Main dress-Womenswear",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-03-06T04:54:30Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/126722",
+  "tags": [
+    {
+      "term": "Dresses",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300046159",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q200539"
+    },
+    {
+      "term": "Flowers",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+    }
+  ],
+  "objectWikidata_URL": "",
+  "isTimelineWork": false,
+  "GalleryNumber": ""
+}

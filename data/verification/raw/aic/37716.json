@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 37716,
+    "title": "Model of a Pigsty and Latrines",
+    "main_reference_number": "1971.867",
+    "date_start": -99,
+    "date_end": 99,
+    "date_display": "Han dynasty (206 BCE–220 CE), 100 BCE–100 CE",
+    "artist_display": "China; probably from Henan province",
+    "place_of_origin": "China",
+    "description": "<p>Han-dynasty grave goods documented even the most mundane aspects of rural life. As illustrated here, latrines—or toilets—were customarily built above a pigsty and connected by pipes to a cesspool. The ar-chitectural style of this well-constructed object resembles models excavated from tombs in Huixian, a city in northern China.</p>\n",
+    "medium_display": "Gray earthenware with stamped decoration",
+    "credit_line": "Gift of Bertha Palmer Thorne",
+    "is_public_domain": true,
+    "department_title": "Arts of Asia",
+    "classification_title": "earthenware",
+    "image_id": "fbdb932e-fbb7-0ce1-9046-79168202aa20"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

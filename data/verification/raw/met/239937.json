@@ -1,0 +1,82 @@
+{
+  "objectID": 239937,
+  "isHighlight": false,
+  "accessionNumber": "74.51.352",
+  "accessionYear": "1874",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/gr/original/DP153938.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/gr/web-large/DP153938.jpg",
+  "additionalImages": [],
+  "constituents": null,
+  "department": "Greek and Roman Art",
+  "objectName": "Krateriskos",
+  "title": "Glass krateriskos (unguent jar)",
+  "culture": "Egyptian or Cypriot",
+  "period": "Late Bronze Age",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "ca. 1400–1350 BCE",
+  "objectBeginDate": -1400,
+  "objectEndDate": -1300,
+  "medium": "Glass",
+  "dimensions": "3 11/16 × 2 3/16 in. (9.3 × 5.5 cm)\r\nDiam. of rim: 1 13/16 in. (4.6 cm)\r\nDiam. of foot: 1 7/16 in. (3.6 cm)",
+  "measurements": [
+    {
+      "elementName": "Overall",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Depth": 5.54,
+        "Height": 9.3
+      }
+    },
+    {
+      "elementName": "Diam. of foot",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Diameter": 3.64
+      }
+    },
+    {
+      "elementName": "Diam. of rim",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Diameter": 4.61
+      }
+    }
+  ],
+  "creditLine": "The Cesnola Collection, Purchased by subscription, 1874–76",
+  "geographyType": "",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Glass",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-03-26T04:52:46.47Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/239937",
+  "tags": null,
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116297463",
+  "isTimelineWork": false,
+  "GalleryNumber": ""
+}

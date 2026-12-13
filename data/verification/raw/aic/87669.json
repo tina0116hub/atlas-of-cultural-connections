@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 87669,
+    "title": "Lekythos (Oil Jar)",
+    "main_reference_number": "1907.19",
+    "date_start": -440,
+    "date_end": -440,
+    "date_display": "about 440 BCE",
+    "artist_display": "Greek; Athens",
+    "place_of_origin": "Athens",
+    "description": "<p>Athenian cemeteries housed a variety of monuments and offerings to the dead. This terracotta vessel, called a lekythos, is one example that held oil. From the middle until the end of the fifth century B.C., they were usually decorated in a distinctive technique known as white ground, so called after the light slip coating on the body and shoulder of the vase. Atop this, figures were usually drawn in outline and then painted in rich colors, many of which have since faded. Since most of these bottles were made for burial with the dead or to be left at their graves, the scenes on their surfaces typically represent tombs, visitors to tombs, and farewell scenes.</p>\n<p>A woman drawn in outline stands beside an empty chair. Presumably it references the absence of a loved one. A basket sits on the ground behind her. There are no remains of color. Unrelated to the scene but of interest in its own right is the inscription extending before the woman. It states that a youth by the name of Euaion is handsome. The subject of this praise is probably the son of the great Athenian dramatist Aeschylus (525–456 BC). Like his father, Euaion became a tragedian.</p>\n",
+    "medium_display": "terracotta, white-ground",
+    "credit_line": "Gift of Martin A. Ryerson through The Antiquarian Society",
+    "is_public_domain": true,
+    "department_title": "Arts of Greece, Rome, and Byzantium",
+    "classification_title": "vessel",
+    "image_id": "4d1a8e53-c9a9-2221-fb38-eb20f9d7b6b0"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

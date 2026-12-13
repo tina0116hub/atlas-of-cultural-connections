@@ -1,0 +1,333 @@
+{
+  "data": {
+    "id": 115163,
+    "accession_number": "1935.310",
+    "share_license_status": "CC0",
+    "tombstone": "Disk Pendant (akrafokɔnmu), 1800s, before 1896. Africa, West Africa, Ghana, Asante Empire/Kingdom, probably Kumasi, member of the goldsmiths’ guild. Gold; diameter: 9.8 cm (3 7/8 in.); overall: 1.3 cm (1/2 in.). The Cleveland Museum of Art, Dudley P. Allen Fund, 1935.310",
+    "current_location": "108C African Jewelry and Metalwork",
+    "title": "Disk Pendant (akrafokɔnmu)",
+    "creation_date": "1800s, before 1896",
+    "creation_date_earliest": 1800,
+    "creation_date_latest": 1895,
+    "artists_tags": [],
+    "culture": [
+      "Africa, West Africa, Ghana, Asante Empire/Kingdom, probably Kumasi, member of the goldsmiths’ guild"
+    ],
+    "technique": "Gold",
+    "support_materials": [],
+    "department": "African Art",
+    "collection": "African Art",
+    "type": "Jewelry",
+    "measurements": "Diameter: 9.8 cm (3 7/8 in.); Overall: 1.3 cm (1/2 in.)",
+    "dimensions": {
+      "diameter": {
+        "width": 0.098,
+        "width_inch": 3,
+        "width_inch_fraction": 0.875
+      },
+      "overall": {
+        "height": 0.013,
+        "height_inch": 0,
+        "height_inch_fraction": 0.5
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 301819,
+          "title": "African Textiles and Decorative Arts",
+          "description": "<i>African Textiles and Decorative Arts</i>. The Museum of Modern Art, New York, NY (organizer) (October 11, 1972-January 31, 1973); Los Angeles County Museum of Art, Los Angeles, CA (March 20-May 31, 1973); Fine Arts Museums of San Francisco, de Young Museum, San Francisco, CA (July 2-August 31, 1973); The Cleveland Museum of Art, Cleveland, OH (October 3-December 2, 1973).",
+          "opening_date": "1972-08-16T04:00:00"
+        },
+        {
+          "id": 444266,
+          "title": "The Arts of Ghana",
+          "description": "<i>The Arts of Ghana</i>. Frederick S. Wight Art Gallery, UCLA, Los Angeles, CA (organizer) (October 11-December 11, 1977); Walker Art Center, Minneapolis, MN (February 11-March 26, 1978); The Dallas Museum of Art, Dallas, TX (May 3-July 2, 1978).",
+          "opening_date": "1977-10-11T04:00:00"
+        },
+        {
+          "id": 207289,
+          "title": "Perfect Documents: Walker Evans and African Art",
+          "description": "<i>Perfect Documents: Walker Evans and African Art</i>. The Metropolitan Museum of Art, New York, NY (organizer) (February 1-September 3, 2000).",
+          "opening_date": "2000-02-01T00:00:00"
+        },
+        {
+          "id": 181802,
+          "title": "The Persistence of Geometry: Form, Content and Culture in the Collection of the Cleveland Museum of Art",
+          "description": "<i>The Persistence of Geometry: Form, Content and Culture in the Collection of the Cleveland Museum of Art</i>. Museum of Contemporary Art Cleveland (MOCA), Cleveland, OH (June 9-August 20, 2006).",
+          "opening_date": "2006-06-09T00:00:00"
+        },
+        {
+          "id": 297093,
+          "title": "The Power of Gold: Asante Royal Regalia from Ghana",
+          "description": "<i>The Power of Gold: Asante Royal Regalia from Ghana</i>. The Dallas Museum of Art, Dallas, TX (organizer) (April 15-August 12, 2018).",
+          "opening_date": "2018-04-15T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "NY, Museum of Modern Art, 1935: \"African Negro Art,\" cat. no. 162, (also to CMA 9/27 - 10/27, 1935).",
+          "opening_date": "1927-09-01T00:00:00"
+        },
+        {
+          "description": "NY: The Brooklyn Museum:  Masterpieces of African Art, cat. no. 34.",
+          "opening_date": null
+        },
+        {
+          "description": "NY: The Museum of Modern Art, 1972-1973:  African Textiles and Decorative Arts.  Also to Los Angeles County Museum of Art, 1973; M. H. de Young Memorial Museum, San Francisco, 1973; and the Cleveland Museum of Art, 1973, cat. no. 162.",
+          "opening_date": "1972-01-01T00:00:00"
+        },
+        {
+          "description": "Los Angeles, CA: University of California, Dickson Art Center, 1977-1978:  The Arts of Ghana, cat. no. 324, p. 153, repr. p. 155.  Also to the Walker Art Center, Minneapolis, February 11-March 26, 1978, and the Dallas Museum of Art, May 30-July 2, 1978.",
+          "opening_date": "1978-02-11T00:00:00"
+        },
+        {
+          "description": "Washington, DC:  National Museum of African Art, Smithsonian Institution, African Emblems of Status, October 21, 1982-April 30, 1983.",
+          "opening_date": "1982-10-21T00:00:00"
+        },
+        {
+          "description": "Washington, DC:  National Museum of African Art, Smithsonian Institution, African Art in the Cycle of Life, September 15, 1987-March 20, 1988.",
+          "opening_date": "1987-09-15T00:00:00"
+        },
+        {
+          "description": "Washington, DC:  National Museum of African Art, Smithsonian Institution, Elmina:  Art and Trade on the West African Coast, October 14, 1992-February 28, 1993.",
+          "opening_date": "1992-10-14T00:00:00"
+        },
+        {
+          "description": "NY: The Metropolitan Museum of Art. \"Perfect Documents: Walker Evans and African Art\" 2/1/00 - 9/3/00, exh. cat. no. 18, p. 68.",
+          "opening_date": "2000-02-01T00:00:00"
+        },
+        {
+          "description": "MOCA Cleveland (6/9/2006 - 8/20/2006):  \"The Persistence of Geometry: Form, Content and Culture in the Collection of the Cleveland Museum of Art\", no. 36, p. 117, color repr. p. 32.",
+          "opening_date": "2006-06-09T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Treasury of asantehene (King) Agyeman Prempeh I, Kumasi, Ghana",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->Exhibition Catalogue <em>African Negro Art</em> (1935), cat. no. 162; Original object card, 9/14/35 (CMA Curatorial File)</div>"
+        ],
+        "date": "?-1896",
+        "sortorder": 1
+      },
+      {
+        "description": "(Charles Ratton Gallery, Paris, France via Pierre Matisse, sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->Exhibition Catalogue <em>African Negro Art</em> (1935), cat. no. 162; Original object card, 9/14/35 (CMA Curatorial File)</div>"
+        ],
+        "date": "?–1935",
+        "sortorder": 2
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "1935–",
+        "sortorder": 3
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Akan goldsmiths were organized into guilds, a kind of specialized group of artisans.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Gold discs dangling on the chests of Akan state officials and elites showed their rank and duties. Worn by these <em>akrafo </em>(“soul people”) since the 1800s, they are often linked to <em>kradware, </em>officials who represent and purify (“wash”) the king’s soul. To make them, goldsmiths cast or flattened gold. Muslim North African gold coins likely inspired their form and material, while concentric water rings influenced their composition. This small disc is a typical pre-colonial example: <em>asantehene</em> (king) Prempeh I reportedly owned this disk. The British emptied his treasury after deposing and exiling him in 1896. Gold ornament making ceased until 1924; court officials now wear large discs.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q80008268"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1935.310-disk-pendant-akrafok"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Sieber, Roy. <em>African Textiles and Decorative Arts</em>. New York: Museum of Modern Art, 1972. P. 137.",
+        "page_number": "P. 137.",
+        "url": ""
+      },
+      {
+        "citation": "Cleveland Museum of Art. “African Textiles and Decorative Arts.” <em>The Bulletin of the Cleveland Museum of Art</em> 60, no. 9 (November 1973).",
+        "page_number": "Repr. back cover.",
+        "url": "https://www.jstor.org/stable/i25152495"
+      },
+      {
+        "citation": "Wixom, William D. “African Art in the Cleveland Museum of Art,” <em>African Arts</em> 10, no. 3 (April 1977): 16-24.",
+        "page_number": "Repr. p. 21.",
+        "url": ""
+      },
+      {
+        "citation": "Sieber, Roy, and Roslyn Adele Walker. <em>African Art in the Cycle of Life</em>. Washington, DC: National Museum of African Art, Smithsonian Institution Press, 1987. Exhibition catalog.",
+        "page_number": "p. 102, cat. no. 53, repr.",
+        "url": ""
+      },
+      {
+        "citation": "Geary, Christraud M. and Andrea Nicolls. <em>Elmina: Art and Trade on the West African Coast</em>. Washington, DC: National Museum of African Art, Smithsonian Institution Press, 1992. Exhibition catalogue.",
+        "page_number": "Repr. p. 8.",
+        "url": ""
+      },
+      {
+        "citation": "Hudon, François, Line Lamarre, and Michel Vervais. <em>Réalités : Histoire et éducation à La Citoyenneté. </em>Québec : ERP Inc., 2008.",
+        "page_number": "Fig. 5.18.",
+        "url": ""
+      },
+      {
+        "citation": "Milliken, William. \"Exhibition of Gold.\" <em>The Bulletin of the Cleveland Museum of Art </em>34, no. 9 (November 1947): 211-212.",
+        "page_number": "Mentioned: p. 211-212; Reproduced: p. 235",
+        "url": "https://www.jstor.org/stable/25141408"
+      },
+      {
+        "citation": "Petridis, Constantijn. <em>South of the Sahara: selected works of African art. </em>Cleveland: Cleveland Museum of Art, 2003.",
+        "page_number": "Reproduced: cat. 19, p. 68 - 69",
+        "url": ""
+      },
+      {
+        "citation": "Sims, Lowery Stokes. <em>The Persistence of Geometry: Form, Content, and Culture in the Collection of the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2006.",
+        "page_number": "Mentioned and reproduced: P. 32, no. 35",
+        "url": ""
+      },
+      {
+        "citation": "Museum of Modern Art (New York, N.Y.), and James Johnson Sweeney. <em>African Negro Art.</em> New York: Museum of Modern Art, 1935.",
+        "page_number": "Mentioned: p. 39, no. 162",
+        "url": null
+      },
+      {
+        "citation": "Webb, Virginia-Lee, and Walker Evans. <em>Perfect Documents: Walker Evans and African Art, 1935</em>. New York: Metropolitan Museum of Art, 2000.",
+        "page_number": "Mentioned: p. 22; reproduced: p. 23, fig. 13, p. 68, no. 18.",
+        "url": null
+      },
+      {
+        "citation": "Petridis, Constantine. \"A World of Great Art for Everyone.\" In <em>Representing Africa in American Art Museums: A Century of Collecting and Display. </em>Kathleen Bickford Berzock and Christa Clarke, 104-121. Seattle: University of Washington Press, 2011.",
+        "page_number": "Mentioned: p. 112",
+        "url": null
+      },
+      {
+        "citation": "Brooklyn Museum. <em>Masterpieces of African Art. Exhibition Dates: October 21, 1954-January 2, 1955.</em> [Brooklyn]: Brooklyn Museum, 1954.",
+        "page_number": "Mentioned: p. 40",
+        "url": null
+      },
+      {
+        "citation": "Cole, Herbert M., and Doran H. Ross. <em>The Arts of Ghana</em>. Los Angeles: Museum of Cultural History, University of California, 1977.",
+        "page_number": "Mentioned: p. 153; reproduced: p. 155, fig. 324",
+        "url": null
+      },
+      {
+        "citation": "Robbins, Warren M., and Nancy Ingram Nooter. <em>African Art in American Collections, Survey 1989.</em> Washington: Smithsonian Institution Press, 1989.",
+        "page_number": "Reproduced and mentioned: pp. 202-203, fig. 515",
+        "url": null
+      },
+      {
+        "citation": "Walker, Roslyn A., Martha J. Ehrlich, Christraud M. Geary, M. D. McLeod, and Doran H. Ross. <em>The Power of Gold: Asante Royal Regalia from Ghana. </em>Yale University Press, New Haven and London. Dallas : Dallas Museum of Art, 2018.",
+        "page_number": "Reproduced: p. 101, cat. 58",
+        "url": null
+      }
+    ],
+    "url": "https://clevelandart.org/art/1935.310",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1935.310/1935.310_web.jpg",
+        "width": "808",
+        "height": "900",
+        "filesize": "186512",
+        "filename": "1935.310_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1935.310/1935.310_print.jpg",
+        "width": "3051",
+        "height": "3400",
+        "filesize": "2282990",
+        "filename": "1935.310_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1935.310/1935.310_full.tif",
+        "width": "9556",
+        "height": "10650",
+        "filesize": "305343528",
+        "filename": "1935.310_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1935.310/1935.310_alt0_web.jpg",
+          "width": "804",
+          "height": "900",
+          "filesize": "183651"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1935.310/1935.310_alt0_print.jpg",
+          "width": "3036",
+          "height": "3400",
+          "filesize": "2204322"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1935.310/1935.310_alt0_full.tif",
+          "width": "9509",
+          "height": "10650",
+          "filesize": "303841696"
+        },
+        "date_created": "2025-10-02T22:29:04",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1935.310/1935.310_alt1_web.jpg",
+          "width": "939",
+          "height": "893",
+          "filesize": "519695"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1935.310/1935.310_alt1_print.jpg",
+          "width": "3400",
+          "height": "3234",
+          "filesize": "5962830"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1935.310/1935.310_alt1_full.tif",
+          "width": "4082",
+          "height": "3883",
+          "filesize": "47572344"
+        },
+        "date_created": "2009-06-10T16:13:14",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Dudley P. Allen Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 115163,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1935-10-24T00:00:00",
+    "sortable_date": 1800,
+    "date_added_to_oa": null,
+    "date_text": "1800s, before 1896",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Soul Disk Pendant (krakonmu)"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-05-29 06:01:39.057000"
+  }
+}

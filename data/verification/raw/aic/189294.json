@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 189294,
+    "title": "Vessel with Black-and-White Motifs",
+    "main_reference_number": "2006.750",
+    "date_start": 1890,
+    "date_end": 1899,
+    "date_display": "1890s",
+    "artist_display": "Ceramist unknown (Acoma)\nPueblo of Acoma, New Mexico",
+    "place_of_origin": "Pueblo of Acoma",
+    "description": "<p>In the American Southwest, there is an Indian ceramic tradition that began to take form in the early centuries A.D. and has continued unbroken to the present time. Characterized by its many superbly varied styles, the art has been sustained by diverse Pueblo peoples and some of their neighbors, whose ancient and more recent settlements have long been established in the arid regions of Arizona and New Mexico. Ceramic artist of the Ácoma Pueblo, west of Albuquerque, produced an especially distinguished series of vessels during the late nineteenth and early twentieth centuries.</p>\n<p>This large olla is shaped with a truncated neck that slopes in a gentle curve to the high, rounded shoulder; the full, swelling body tapers smoothly down to the rounded bottom. A finely painted pattern of black-and white abstract designs covers the surface. The dominant decorative features are three medallions, each rimmed by black petals. Within each medallion, and divided by a central vertical strip adorned with zigzag triangles, are twin semicircular, double-ended bands filled with fine hatch marks; these, in turn, enclose inner designs of curving, triangular elements. The medallions themselves are separated by diamonds that frame hatched checkerboards, while complex triangular elements step down from the rim and up from the red-painted bottom. The austere color and multiple abstract motifs stem from past centuries of Anasazi (Ancestral Pueblo) ceramic styles. As is often seen in early works, the artist presents playful visual ambiguities between positive and negative space.</p>\n",
+    "medium_display": "Earthenware and slip",
+    "credit_line": "Robert Allerton Fund; Gladys N. Anderson Endowment; Mary and Leigh Block Endowment Fund",
+    "is_public_domain": true,
+    "department_title": "Arts of the Americas",
+    "classification_title": "vessel",
+    "image_id": "33102f83-7408-ae99-63f3-09a331d186e0"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

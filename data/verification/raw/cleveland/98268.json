@@ -1,0 +1,303 @@
+{
+  "data": {
+    "id": 98268,
+    "accession_number": "1917.946",
+    "share_license_status": "CC0",
+    "tombstone": "George Washington at Princeton, c. 1779. Charles Willson Peale (American, born the thirteen colonies, 1741–1827), and Workshop. Oil on canvas; framed: 153 x 144 x 7 cm (60 1/4 x 56 11/16 x 2 3/4 in.); unframed: 131 x 121.6 cm (51 9/16 x 47 7/8 in.). The Cleveland Museum of Art, Membership Income Fund, 1917.946",
+    "current_location": "204 Colonial American",
+    "title": "George Washington at Princeton",
+    "creation_date": "c. 1779",
+    "creation_date_earliest": 1774,
+    "creation_date_latest": 1784,
+    "artists_tags": [
+      "gender unknown",
+      "male"
+    ],
+    "culture": [
+      "United States"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "American Painting and Sculpture",
+    "collection": "American - Painting",
+    "type": "Painting",
+    "measurements": "Framed: 153 x 144 x 7 cm (60 1/4 x 56 11/16 x 2 3/4 in.); Unframed: 131 x 121.6 cm (51 9/16 x 47 7/8 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 1.53,
+        "height_inch": 60,
+        "height_inch_fraction": 0.25,
+        "width": 1.44,
+        "width_inch": 56,
+        "width_inch_fraction": 0.6875,
+        "depth": 0.07,
+        "depth_inch": 2,
+        "depth_inch_fraction": 0.75
+      },
+      "unframed": {
+        "height": 1.31,
+        "height_inch": 51,
+        "height_inch_fraction": 0.5625,
+        "width": 1.216,
+        "width_inch": 47,
+        "width_inch_fraction": 0.875
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 312517,
+          "title": "The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition",
+          "description": "<i>The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 26-October 4, 1936).",
+          "opening_date": "1936-06-26T04:00:00"
+        },
+        {
+          "id": 311898,
+          "title": "35th Anniversary Exhibition",
+          "description": "<i>35th Anniversary Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 20-September 30, 1951).",
+          "opening_date": "1951-06-20T04:00:00"
+        },
+        {
+          "id": 300857,
+          "title": "Art: The International Language",
+          "description": "<i>Art: The International Language</i>. The Cleveland Museum of Art (October 2-November 4, 1956).",
+          "opening_date": "1956-10-02T04:00:00"
+        },
+        {
+          "id": 302330,
+          "title": "Heritage and Horizon: American Painting 1776 - 1976",
+          "description": "<i>Heritage and Horizon: American Painting 1776 - 1976</i>. Buffalo AKG Art Museum, Buffalo, NY (organizer) (March 7-April 11, 1976); The Detroit Institute of Arts, Detroit, MI (May 2-June 13, 1976); The Toledo Museum of Art, Toledo, OH (July 4-August 15, 1976); The Cleveland Museum of Art, Cleveland, OH (September 8-October 10, 1976).",
+          "opening_date": "1976-03-07T05:00:00"
+        },
+        {
+          "id": 311444,
+          "title": "Object Lessons: Cleveland Creates an Art Museum",
+          "description": "<i>Object Lessons: Cleveland Creates an Art Museum</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 7-September 8, 1991).",
+          "opening_date": "1991-06-07T04:00:00"
+        },
+        {
+          "id": 443702,
+          "title": "Currents and Constellations: Black Art in Focus",
+          "description": "<i>Currents and Constellations: Black Art in Focus</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 20-June 26, 2022).",
+          "opening_date": "2022-02-20T05:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "Cleveland, The Cleveland Museum of Art, The Twentieth Anniversary Exhibition of The Cleveland Museum of Art; The Official Art Exhibit of the Great Lakes Exposition (26 June-4 October 1936), cat. no. 38.",
+          "opening_date": "1936-06-26T00:00:00"
+        },
+        {
+          "description": "Cleveland, The Cleveland Museum of Art, Art: The International Language (2 October-4 November 1956)",
+          "opening_date": "1956-10-02T00:00:00"
+        },
+        {
+          "description": "Greensburg, PA, The Westmoreland County Museum of Art, Two Hundred and Fifty Years of Art in Pennsylvania (1959), cat. no. 87, illus. plate 8.",
+          "opening_date": "1959-01-01T00:00:00"
+        },
+        {
+          "description": "Detroit, The Detroit Institute of Arts, The Peale Family: Three Generations of American Artists (18 January-5 March 1967); traveled to Utica, NY, Munson-Williams-Proctor Institute (19 March-30 April 1967), cat. no. 52, illus. p. 13, listed p. 66-67.",
+          "opening_date": "1967-01-18T00:00:00"
+        },
+        {
+          "description": "Buffalo, Albright-Knox Art Gallery, Heritage and Horizon: American Painting, 1776-1976 (6 March-11 April 1976); traveled to Detroit, The Detroit Institute of Arts (5 May-13 June 1976); Toledo, The Toledo Museum of Art (4 July-15 August 1976); Cleveland, The Cleveland Museum of Art (8 September-10 October 1976), illus. cat. no. 1.",
+          "opening_date": "1976-03-06T00:00:00"
+        },
+        {
+          "description": "Cleveland, The Cleveland Museum of Art, Object Lessons: Cleveland Creates an Art Museum (6 June-8 September 1991)",
+          "opening_date": "1991-06-06T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Colonel Frisby Tilghman [1773–1847], Talbot County, Maryland, by descent to his son-in-law, Thomas Jefferson McKaig",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->The information provided by Macbeth Gallery mentions Tilghman’s “home in Rockland [MD] where the portrait hung for many years, never going out of the family until its recent sale to Macbeth Gallery.” The painting’s ownership prior to Tilghman is uncertain.&nbsp; In his <em>Portraits and Miniatures by Charles Willson Peale </em>(1952), Charles Coleman Sellers suggests that because the painting had been owned by Frisby Tilghman, it was probably painted for his father, Judge James Tilghman (1743-1809), who was well acquainted with the artist.&nbsp; This is purely conjecture, however, as there is no documentation confirming James Tilghman’s ownership of the painting.</div>"
+        ],
+        "date": "Probably until 1847",
+        "sortorder": 2
+      },
+      {
+        "description": "General Thomas Jefferson McKaig [1804–1882], Cumberland, Maryland, by descent to his son, Dr. Frisby Tilghman McKaig",
+        "citations": [],
+        "footnotes": null,
+        "date": "Probably 1847–probably 1882",
+        "sortorder": 3
+      },
+      {
+        "description": "Dr. Frisby Tilghman McKaig [1859–1921], Andrews, North Carolina, consigned to Jonce I. McGurk through Macbeth Gallery",
+        "citations": [],
+        "footnotes": null,
+        "date": "Probably 1882–1915",
+        "sortorder": 4
+      },
+      {
+        "description": "(Jonce I. McGurk through Macbeth Gallery, New York, NY, sold to the Cleveland Museum of Art)1",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->1McKaig authorized McGurk to sell the painting on his behalf upon agreement of a price.&nbsp;</div>"
+        ],
+        "date": "1915–1917",
+        "sortorder": 5
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, Ohio",
+        "citations": [],
+        "footnotes": null,
+        "date": "1917–",
+        "sortorder": 6
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Artist and scientist Peale directed the first dig of a mastodon skeleton in the US.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Because Peale served under General Washington and befriended him during the Revolutionary War, he was an ideal candidate to commemorate Washington's important early victory at Princeton, NJ. Here, in the quiet aftermath of battle, the general is accompanied by his horse and a groomsman, identified by some scholars as William Lee, a mixed-race enslaved man Washington forced to work as his personal assistant. Also present is a line of captured British redcoat soldiers that animates the background at left. <br><br>Peale produced several versions of this composition amid a rally of enthusiasm for the American cause. Whereas some were commissioned by American colonists—as in the case here—others were ordered by Washington's admirers in France, Spain, Holland, Cuba, and even England.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60503039"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1917.946-george-washington-at"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Scharf, J. Thomas. <em>History of Western Maryland: Being a History of Frederick, Montgomery, Carroll, Washington, Allegany, and Garrett Counties from the Earliest Period to the Present Day ; Including Biographical Sketches of Their Representative Men</em>. Philadelphia: L.H. Everts, 1882.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Stock Disposition Cards, Sold Paintings, Macbeth Gallery records, 1838-1968, bulk, 1892-1953, Archives of American Art, Washington, DC.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Photographs of Artwork and Records of Paintings Sold, Box 156, Macbeth Gallery records, 1838-1968, bulk, 1892-1953, Archives of American Art, Washington, DC.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "DePrizio, Jennifer.  \"Finding Connections: Comparison as an interpretive learning tool.” <em>Cleveland Art: Cleveland Museum of Art Members Magazine  </em>62, no. 1: 16-17.",
+        "page_number": "Reproduced and Mentioned: P. 16.",
+        "url": ""
+      },
+      {
+        "citation": "\"Special Exhibition Cabinet.\" <em>The Bulletin of the Cleveland Museum of Art</em> 5, no. 1 (1918).",
+        "page_number": "Reproduced: p. 2; Mentioned: p. 3",
+        "url": "www.jstor.org/stable/25136158"
+      },
+      {
+        "citation": "\"Washington at the Battle of Princeton by Charles Wilson Peale.\" <em>The Bulletin of the Cleveland Museum of Art</em> 5, no. 2/3 (1918): 19-20.",
+        "page_number": "Reproduced: Front Matter; Mentioned: p. 19-20",
+        "url": "www.jstor.org/stable/25136170"
+      },
+      {
+        "citation": "\"Report of the Museum's Second Year.\" <em>The Bulletin of the Cleveland Museum of Art</em> 5, no. 6/7 (1918): 69-79.",
+        "page_number": "Mentioned: pp. 70, 71",
+        "url": "www.jstor.org/stable/25136208"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+        "page_number": "Mentioned: cat. no. 527",
+        "url": "https://archive.org/details/CMAHandbook1958/page/n97"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 199",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n219"
+      },
+      {
+        "citation": "Adams, Henry. <em>What's American about American art?: a gallery tour in the Cleveland Museum of Art. </em>Cleveland: Cleveland Museum of Art, 2008.",
+        "page_number": "Reproduced: p. 44 - 45",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1917.946",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1917.946/1917.946_web.jpg",
+        "width": "823",
+        "height": "893",
+        "filesize": "463886",
+        "filename": "1917.946_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1917.946/1917.946_print.jpg",
+        "width": "3135",
+        "height": "3400",
+        "filesize": "7462233",
+        "filename": "1917.946_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1917.946/1917.946_full.tif",
+        "width": "7592",
+        "height": "8232",
+        "filesize": "187529100",
+        "filename": "1917.946_full.tif"
+      }
+    },
+    "alternate_images": [],
+    "creditline": "Membership Income Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "Leigh and Mary Carter Gallery",
+    "athena_id": 98268,
+    "creators": [
+      {
+        "id": 2523,
+        "description": "Charles Willson Peale (American, born the thirteen colonies, 1741–1827)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1741",
+        "death_year": "1827",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      },
+      {
+        "id": 34768,
+        "description": "Workshop",
+        "extent": null,
+        "qualifier": "and",
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 2
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1917-12-21T00:00:00",
+    "sortable_date": 1774,
+    "date_added_to_oa": null,
+    "date_text": "c. 1779",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-12-08 16:47:48.412000"
+  }
+}

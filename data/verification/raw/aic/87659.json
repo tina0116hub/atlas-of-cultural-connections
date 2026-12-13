@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 87659,
+    "title": "Chous (Toy Pitcher)",
+    "main_reference_number": "1907.15",
+    "date_start": -400,
+    "date_end": -380,
+    "date_display": "400-380 BCE",
+    "artist_display": "Greek; Athens",
+    "place_of_origin": "Athens",
+    "description": "<p>Toward the end of the 5th century BCE, Athenian potters and painters created a large number of miniature oinochoai (sing. oinochoe), or pitchers, decorated with children at play or imitating adults. It is thought that they were given to the youngest members of the family during the Anthesteria, a three-day celebration of the new vintage of wine and the arrival of spring. These little vessels are called choes (sing. chous), which means libations, after the name of the second day of the festival. Children took part in the festival but did not imbibe wine. On this example, a small white water bird has captured the unwanted attention of two naked toddlers. The boy on the left extends his toy pitcher toward it, while his companion bends over to touch it.</p>\n",
+    "medium_display": "Terracotta, red-figure",
+    "credit_line": "Gift of Martin A. Ryerson through The Antiquarian Society",
+    "is_public_domain": true,
+    "department_title": "Arts of Greece, Rome, and Byzantium",
+    "classification_title": "earthenware",
+    "image_id": "b5c515f3-0431-e473-36c5-ce0e19d0795d"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

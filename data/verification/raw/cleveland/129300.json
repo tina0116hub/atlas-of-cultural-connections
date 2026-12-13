@@ -1,0 +1,387 @@
+{
+  "data": {
+    "id": 129300,
+    "accession_number": "1952.17",
+    "share_license_status": "CC0",
+    "tombstone": "George III, 1783. Benjamin West (American, born the thirteen colonies, 1738–1820). Oil on canvas; framed: 152 x 127 x 9.5 cm (59 13/16 x 50 x 3 3/4 in.); unframed: 126.5 x 101 cm (49 13/16 x 39 3/4 in.). The Cleveland Museum of Art, Gift of Mr. and Mrs. Lawrence S. Robbins, 1952.17",
+    "current_location": "204 Colonial American",
+    "title": "George III",
+    "creation_date": "1783",
+    "creation_date_earliest": 1783,
+    "creation_date_latest": 1783,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "United States"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "American Painting and Sculpture",
+    "collection": "American - Painting",
+    "type": "Painting",
+    "measurements": "Framed: 152 x 127 x 9.5 cm (59 13/16 x 50 x 3 3/4 in.); Unframed: 126.5 x 101 cm (49 13/16 x 39 3/4 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 1.52,
+        "height_inch": 59,
+        "height_inch_fraction": 0.8125,
+        "width": 1.27,
+        "width_inch": 50,
+        "width_inch_fraction": 0.0,
+        "depth": 0.095,
+        "depth_inch": 3,
+        "depth_inch_fraction": 0.75
+      },
+      "unframed": {
+        "height": 1.265,
+        "height_inch": 49,
+        "height_inch_fraction": 0.8125,
+        "width": 1.01,
+        "width_inch": 39,
+        "width_inch_fraction": 0.75
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "Signed lower right: \"B. West. 17[?]3\"",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 445018,
+          "title": "Heritage Kingston",
+          "description": "<i>Heritage Kingston</i>. Agnes Etherington Art Center/ Queen's University, Kingston, Ontario, Canada (organizer) (June 3-October 27, 1973).",
+          "opening_date": "1973-06-03T04:00:00"
+        },
+        {
+          "id": 444306,
+          "title": "The Dye is Now Cast, 1774 - 1776",
+          "description": "<i>The Dye is Now Cast, 1774 - 1776</i>. National Portrait Gallery, Washington, DC, Washington, DC (organizer) (April 19-November 16, 1975).",
+          "opening_date": "1975-04-19T04:00:00"
+        },
+        {
+          "id": 311444,
+          "title": "Object Lessons: Cleveland Creates an Art Museum",
+          "description": "<i>Object Lessons: Cleveland Creates an Art Museum</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 7-September 8, 1991).",
+          "opening_date": "1991-06-07T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "London, The Royal Academy of Arts, (1783 (73?)). see Algernon Graves, The Royal Academy of Arts: A Complete Dictionary of Contributors and Their Work from its Foundation in 1769 to 1904; see von Erffa and Staley's entry on painting for citation; if 1783, no. 73, p. 214.",
+          "opening_date": "1904-01-01T00:00:00"
+        },
+        {
+          "description": "<em>The Inaugural Exhibition</em>, The Cleveland Museum of Art, Cleveland, OH (6 June - 20 September 1916). listed p. 44, cat. no. 163, mistitled Portrait of the Duke of York.",
+          "opening_date": "1916-06-06T00:00:00"
+        },
+        {
+          "description": "<em>Heritage Kingston</em>, Agnes Etherington Art Centre, Queen's University at Kingston, Ontario (3 June - 28 October 1973). cat. no. 26, pp. 34-35, illus. p. 34.",
+          "opening_date": "1973-06-03T00:00:00"
+        },
+        {
+          "description": "<em> \"The Dye is Now Cast\" The Road to American Independence, 1774-1776,</em> The National Portrait Gallery, Washington, D.C. (19 April - 16 November 1975). cat. no. 92, illus. p. 146.",
+          "opening_date": "1975-04-19T00:00:00"
+        },
+        {
+          "description": "<em>The World Turned Upside Down</em>, Yorktown Victory Center, Yorktown, VA (9 May - 31 December 1981).",
+          "opening_date": "1981-05-09T00:00:00"
+        },
+        {
+          "description": "<em>British New York 1664-1783</em>, Museum of the City of New York, New York (15 April - 27 November 1983). illus. inside pamphlet in color.",
+          "opening_date": "1983-04-15T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Dr. T. Fisher, Sidcup, Kent, England",
+        "citations": [],
+        "footnotes": [],
+        "date": "1910",
+        "sortorder": null
+      },
+      {
+        "description": "(S.T. Smith & Son, London, England)",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 2
+      },
+      {
+        "description": "(Vose Gallery, Boston, MA)",
+        "citations": [],
+        "footnotes": [],
+        "date": "1914",
+        "sortorder": 3
+      },
+      {
+        "description": "Otto Miller, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": "1919",
+        "sortorder": 4
+      },
+      {
+        "description": "Elsa Woolworth Miller, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 5
+      },
+      {
+        "description": "(Sale: Kende Galleries at Gimbel Brothers, New York, October 14, 1944)",
+        "citations": [],
+        "footnotes": [],
+        "date": "October 14, 1944",
+        "sortorder": 6
+      },
+      {
+        "description": "Mr. and Mrs. Lawrence S. Robbins, Shaker Heights, OH, gifted to the Cleveland Museum of Art",
+        "citations": [],
+        "footnotes": [],
+        "date": "-1952",
+        "sortorder": 7
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": "1952-",
+        "sortorder": 8
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Over the king's shoulder is a cape trimmed with ermine, a fur associated with royalty.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "King George III commissioned more than 80 paintings from West, including this portrait that celebrates his military leadership by presenting him in a suit of armor. Such an image likely was intended to bolster George III's reputation, which had been tarnished the previous year when he was forced to formally recognize American independence.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60515945"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1952.17-george-iii"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "\"A Check List: American Paintings and Watercolors of the Eighteenth, Nineteenth, and Early Twentieth Centuries in the Cleveland Museum of Art.\" <em>The Bulletin of the Cleveland Museum of Art</em> 60, no.1 (January 1973).",
+        "page_number": "Reproduced: p.35, no.186",
+        "url": "www-jstor-org.ingallslibrary.idm.oclc.org/stable/25152465?seq=15#metadata_info_contents"
+      },
+      {
+        "citation": "<em> \"The Dye is Now Cast\" The Road to American Independence, 1774-1776,</em> The National Portrait Gallery, Washington, D.C. (19 April - 16 November 1975). cat. no. 92, illus. p. 146.",
+        "page_number": "",
+        "url": ""
+      },
+      {
+        "citation": "\"Kende Sales.\" <em>The Art Digest</em> (October 1, 1944).",
+        "page_number": "Mentioned and reproduced: p.20 (misidentified as \"Duke of York\")",
+        "url": null
+      },
+      {
+        "citation": "Freed, Kenneth J. \"How George III Helped the U.S.\" <em>The Bridgeport Connecticut Post</em> (August 17, 1975).",
+        "page_number": "Reproduced (unpaginated)",
+        "url": null
+      },
+      {
+        "citation": "Lafayette, Marie Joseph Paul Yves Roch Gilbert du Motier, Marquis de. <em>Lafayette in the Age of the American Revolution: Selected Letters and Papers 1776-1790</em>. Edited by Stanley J. Idzerda. Ithaca, NY: Cornell University Press, 1977.",
+        "page_number": "Reproduced: p.336",
+        "url": null
+      },
+      {
+        "citation": "Sotheby's, London. <em>British Paintings</em>. July 10 and July 17, 1985.",
+        "page_number": "Mentioned under Lot 54",
+        "url": null
+      },
+      {
+        "citation": "Erffa, Helmut von, and Allen Staley. <em>The Paintings of Benjamin West</em>. New Haven, CT: Yale University Press, 1986.",
+        "page_number": "Mentioned and reproduced: p.466",
+        "url": null
+      },
+      {
+        "citation": "Robertson, Bruce. \"Frederic A. Whiting: Founding the Museum with Art and Craft.\" In <em>Object Lessons: Cleveland Creates an Art Museum</em>. Edited by Evan H. Turner. Cleveland, OH: Cleveland Museum of Art, 1991.",
+        "page_number": "Mentioned and reproduced: p.46",
+        "url": null
+      },
+      {
+        "citation": "Bailyn, Bernard. <em>The Great Republic: A History of the American People</em>. Vol 1. Lexington, MA: D.C. Heath and Company, 1992.",
+        "page_number": "Reproduced: p.224",
+        "url": null
+      },
+      {
+        "citation": "Chong, Alan. <em>European &amp; American Painting in the Cleveland Museum of Art: A Summary Catalogue</em>. Cleveland, OH: Cleveland Museum of Art, 1993.",
+        "page_number": "Reproduced: p.258",
+        "url": null
+      },
+      {
+        "citation": "Hedberg, Gregory.<em> Yanks Paint Brits: From Benjamin West to Nelson Shanks, from King George III to the Princess of Wales. </em>Exh. Cat. New York, N.Y.: Hirschl &amp; Adler Galleries, 1996.",
+        "page_number": "Mentioned and reproduced: p.8",
+        "url": null
+      },
+      {
+        "citation": "Denver Art Museum. <em>600 Years of British Painting: The Berger Collection</em>. Exh. Cat. Denver, CO: Denver Art Museum, 1998.",
+        "page_number": "Mentioned: p.140",
+        "url": ""
+      },
+      {
+        "citation": "Griffin, Patrick. <em>America's Revolution</em>. New York, NY: Oxford University Press, 2013.",
+        "page_number": "Reproduced: p.44",
+        "url": null
+      },
+      {
+        "citation": "Ilchman, Frederick, Thomas S. Michie, C. D. Dickerson, and Esther Bell. <em>Casanova: The Seduction of Europe</em>. Boston, MA: MFA Publications, Museum of Fine Arts, Boston, 2017.",
+        "page_number": "Reproduced: P. 195, fig. 99",
+        "url": null
+      },
+      {
+        "citation": "Gengler, Matthew. \"You Ask, We Answer.\" <em>Cleveland Art: Cleveland Museum of Art Members Magazine</em> 59, no.5 (September/October 2019), 20.",
+        "page_number": "Mentioned and Reproduced: P. 20.",
+        "url": "archive.org/details/CMAMM2019-05/page/n9/mode/2up"
+      }
+    ],
+    "url": "https://clevelandart.org/art/1952.17",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1952.17/1952.17_web.jpg",
+        "width": "720",
+        "height": "900",
+        "filesize": "186452",
+        "filename": "1952.17_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1952.17/1952.17_print.jpg",
+        "width": "2720",
+        "height": "3400",
+        "filesize": "2497673",
+        "filename": "1952.17_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1952.17/1952.17_full.tif",
+        "width": "10021",
+        "height": "12526",
+        "filesize": "376597996",
+        "filename": "1952.17_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.17/1952.17_alt0_web.jpg",
+          "width": "720",
+          "height": "900",
+          "filesize": "193339"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.17/1952.17_alt0_print.jpg",
+          "width": "2720",
+          "height": "3400",
+          "filesize": "3195416"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.17/1952.17_alt0_full.tif",
+          "width": "10338",
+          "height": "12921",
+          "filesize": "400760748"
+        },
+        "date_created": "2024-06-06T10:06:26",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.17/1952.17_alt1_web.jpg",
+          "width": "732",
+          "height": "900",
+          "filesize": "234005"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.17/1952.17_alt1_print.jpg",
+          "width": "2765",
+          "height": "3400",
+          "filesize": "2816852"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.17/1952.17_alt1_full.tif",
+          "width": "9413",
+          "height": "11573",
+          "filesize": "326840264"
+        },
+        "date_created": "2024-06-06T09:32:20",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.17/1952.17_alt2_web.jpg",
+          "width": "710",
+          "height": "893",
+          "filesize": "445000"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.17/1952.17_alt2_print.jpg",
+          "width": "2703",
+          "height": "3400",
+          "filesize": "5775389"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.17/1952.17_alt2_full.tif",
+          "width": "3840",
+          "height": "4831",
+          "filesize": "55680244"
+        },
+        "annotation": ""
+      }
+    ],
+    "creditline": "Gift of Mr. and Mrs. Lawrence S. Robbins",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "Leigh and Mary Carter Gallery",
+    "athena_id": 129300,
+    "creators": [
+      {
+        "id": 2553,
+        "description": "Benjamin West (American, born the thirteen colonies, 1738–1820)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1738",
+        "death_year": "1820",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1952-01-18T00:00:00",
+    "sortable_date": 1783,
+    "date_added_to_oa": null,
+    "date_text": "1783",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-12-07 22:33:32.805000"
+  }
+}

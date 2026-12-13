@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 3476,
+    "title": "Hydria (Water Jar)",
+    "main_reference_number": "1929.698",
+    "date_start": -350,
+    "date_end": -330,
+    "date_display": "350-330 BCE",
+    "artist_display": "Greek; Campania, Italy",
+    "place_of_origin": "Apulia",
+    "description": "<p>The ribbed body of this vase was formed in a mold, then attached to the separately made feet, handles, neck, and mouth and coated with black gloss before being fired. Certain parts were left in the natural color which, along with the egg-and-dart pattern on the lower edge of the rim, provides decorative contrast. The pattern and the necklace represented on the neck were made from tiny pieces of clay which were gilded.</p>\n",
+    "medium_display": "terracotta, black-glaze with gilded raised clay and ribbing",
+    "credit_line": "Gift of Mrs. Charles L. Hutchinson",
+    "is_public_domain": true,
+    "department_title": "Arts of Greece, Rome, and Byzantium",
+    "classification_title": "vessel",
+    "image_id": "7e0a3981-1ed6-28e6-76d5-c32873238cbf"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

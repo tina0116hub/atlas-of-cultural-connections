@@ -1,0 +1,376 @@
+{
+  "data": {
+    "id": 142734,
+    "accession_number": "1966.443",
+    "share_license_status": "CC0",
+    "tombstone": "Flower Study of a Lily of the Valley, c. 1885–1915. House of Fabergé (Russian, 1842–1918). Pearls, diamonds, jade, rock crystal, silver, gold; overall: 12.1 x 3.1 cm (4 3/4 x 1 1/4 in.). The Cleveland Museum of Art, The India Early Minshall Collection, 1966.443",
+    "current_location": "211 Fabergé",
+    "title": "Flower Study of a Lily of the Valley",
+    "creation_date": "c. 1885–1915",
+    "creation_date_earliest": 1885,
+    "creation_date_latest": 1915,
+    "artists_tags": [
+      "gender unknown"
+    ],
+    "culture": [
+      "Russia, St. Petersburg"
+    ],
+    "technique": "pearls, diamonds, jade, rock crystal, silver, gold",
+    "support_materials": [],
+    "department": "Decorative Art and Design",
+    "collection": "Decorative Arts",
+    "type": "Miscellaneous",
+    "measurements": "Overall: 12.1 x 3.1 cm (4 3/4 x 1 1/4 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.121,
+        "height_inch": 4,
+        "height_inch_fraction": 0.75,
+        "width": 0.031,
+        "width_inch": 1,
+        "width_inch_fraction": 0.25
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 301086,
+          "title": "The India Early Minshall Collection: Faberge and his Contemporaries",
+          "description": "<i>The India Early Minshall Collection: Faberge and his Contemporaries</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 15, 1967-January 21, 1968).",
+          "opening_date": "1967-03-15T05:00:00"
+        },
+        {
+          "id": 301129,
+          "title": "Year in Review: 1967",
+          "description": "<i>Year in Review: 1967</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 29-December 31, 1967).",
+          "opening_date": "1967-11-29T05:00:00"
+        },
+        {
+          "id": 310012,
+          "title": "The Magic of Still Life",
+          "description": "<i>The Magic of Still Life</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 4, 1986-February 1, 1987).",
+          "opening_date": "1986-11-04T05:00:00"
+        },
+        {
+          "id": 208794,
+          "title": "Fabergé in America",
+          "description": "<i>Fabergé in America</i>. The Metropolitan Museum of Art (February 12-May 5, 1996); Fine Arts Museums of San Francisco (organizer) (May 25-July 28, 1996); Virginia Museum of Fine Arts (August 24-November 2, 1996); New Orleans Museum of Art (December 7, 1996-February 8, 1997); The Cleveland Museum of Art, Cleveland, OH (March 12-May 11, 1997).",
+          "opening_date": "1996-02-12T00:00:00"
+        },
+        {
+          "id": 194450,
+          "title": "Artistic Luxury: Fabergé Tiffany Lalique ",
+          "description": "<i>Artistic Luxury: Fabergé Tiffany Lalique </i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 19, 2008-January 18, 2009); Fine Arts Museums of San Francisco, San Francisco, CA (February 7-May 31, 2009).",
+          "opening_date": "2008-10-19T04:00:00"
+        },
+        {
+          "id": 202597,
+          "title": "Imagining the Garden",
+          "description": "<i>Imagining the Garden</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 24, 2015-March 6, 2016).",
+          "opening_date": "2015-10-24T00:00:00"
+        }
+      ],
+      "legacy": []
+    },
+    "provenance": [
+      {
+        "description": "India Early Minshall [1885–1965], Cleveland, OH, bequest to the Cleveland Museum of Art",
+        "citations": [],
+        "footnotes": null,
+        "date": "?-1966",
+        "sortorder": null
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "1966-",
+        "sortorder": 2
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "The stems of Fabergé’s flower studies are set into little basins carved from rock crystal to resemble pots of water.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "This flower study resembles a stem of lily-of-the-valley. Fabergé’s inspiration for his flower studies is said to have come from the floral brooches of precious stones that were made in the 1700s for Catherine the Great as well as from the Japanese art of flower arranging, known as ikebana. Small and delicate, Fabergé’s flower studies were given as intimate gifts to friends by the tsarina and others in the court. She also liked to take them around to wherever the imperial family was residing as a reminder of spring during the harsh Russian winters.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60760986"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1966.443-flower-study-of-a-li"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Hawley, Henry H. <em>Fabergé and His Contemporaries: The India Early Minshall Collection of the Cleveland Museum of Art.</em> Cleveland, OH: Cleveland Museum of Art, 1967.",
+        "page_number": "Reproduced: p. 77; Mentioned: p. 79, cat. 36",
+        "url": "https://ingallslibrary.on.worldcat.org/oclc/836254532"
+      },
+      {
+        "citation": "Habsburg, Géza von, and David Park Curry. <em>Fabergé in America</em>. New York: Thames and Hudson, 1996.",
+        "page_number": "Mentioned and reproduced: pp. 110-111, cat. 91.",
+        "url": "https://ingallslibrary.on.worldcat.org/oclc/34433639"
+      },
+      {
+        "citation": "Swezey, Marilyn Pfeifer, Caroline de Guitaut, and Joyce Lasky Reed. <em>Fabergé Flowers</em>. New York: Harry N. Abrams, Publishers, 2004.",
+        "page_number": "Mentioned and reproduced: pp. 74-75.",
+        "url": "https://ingallslibrary.on.worldcat.org/oclc/54046274"
+      },
+      {
+        "citation": "Harrison, Stephen, Emmanuel Ducamp, and Jeannine J. Falino. <em>Artistic Luxury: Fabergé Tiffany Lalique.</em> Cleveland, OH: Cleveland Museum of Art in association with New Haven, CT: Yale University Press, 2008.",
+        "page_number": "Mentioned and reproduced: pp. 180-181, cat 72.",
+        "url": "https://ingallslibrary.on.worldcat.org/oclc/230187932"
+      }
+    ],
+    "url": "https://clevelandart.org/art/1966.443",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_web.jpg",
+        "width": "680",
+        "height": "900",
+        "filesize": "147610",
+        "filename": "1966.443_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_print.jpg",
+        "width": "2567",
+        "height": "3400",
+        "filesize": "1104974",
+        "filename": "1966.443_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_full.tif",
+        "width": "4460",
+        "height": "5907",
+        "filesize": "79059800",
+        "filename": "1966.443_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt0_web.jpg",
+          "width": "738",
+          "height": "900",
+          "filesize": "143819"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt0_print.jpg",
+          "width": "2788",
+          "height": "3400",
+          "filesize": "1076137"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt0_full.tif",
+          "width": "4830",
+          "height": "5890",
+          "filesize": "85370096"
+        },
+        "date_created": "2021-02-24T14:55:46",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt1_web.jpg",
+          "width": "668",
+          "height": "900",
+          "filesize": "146509"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt1_print.jpg",
+          "width": "2524",
+          "height": "3400",
+          "filesize": "1100481"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt1_full.tif",
+          "width": "4277",
+          "height": "5762",
+          "filesize": "73956240"
+        },
+        "date_created": "2021-02-24T15:00:33",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt2_web.jpg",
+          "width": "737",
+          "height": "900",
+          "filesize": "145287"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt2_print.jpg",
+          "width": "2786",
+          "height": "3400",
+          "filesize": "1098008"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt2_full.tif",
+          "width": "4849",
+          "height": "5917",
+          "filesize": "86098612"
+        },
+        "date_created": "2021-02-24T15:06:03",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt3_web.jpg",
+          "width": "785",
+          "height": "900",
+          "filesize": "208463"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt3_print.jpg",
+          "width": "2637",
+          "height": "3023",
+          "filesize": "1576187"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt3_full.tif",
+          "width": "2637",
+          "height": "3023",
+          "filesize": "23939664"
+        },
+        "date_created": "2021-02-23T17:08:05",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt4_web.jpg",
+          "width": "900",
+          "height": "780",
+          "filesize": "228774"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt4_print.jpg",
+          "width": "3233",
+          "height": "2801",
+          "filesize": "2208268"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt4_full.tif",
+          "width": "3233",
+          "height": "2801",
+          "filesize": "27192400"
+        },
+        "date_created": "2021-02-23T21:03:08",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt5_web.jpg",
+          "width": "690",
+          "height": "893",
+          "filesize": "213620"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt5_print.jpg",
+          "width": "2627",
+          "height": "3400",
+          "filesize": "3432241"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt5_full.tif",
+          "width": "4250",
+          "height": "5500",
+          "filesize": "70155396"
+        },
+        "date_created": "2008-05-28T18:18:38",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt6_web.jpg",
+          "width": "1263",
+          "height": "778",
+          "filesize": "363959"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt6_print.jpg",
+          "width": "3400",
+          "height": "2094",
+          "filesize": "2497263"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt6_full.tif",
+          "width": "6000",
+          "height": "3696",
+          "filesize": "66559628"
+        },
+        "date_created": "2007-08-28T16:29:53",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt7_web.jpg",
+          "width": "1116",
+          "height": "893",
+          "filesize": "419732"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt7_print.jpg",
+          "width": "3400",
+          "height": "2720",
+          "filesize": "3564953"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1966.443/1966.443_alt7_full.tif",
+          "width": "4614",
+          "height": "3691",
+          "filesize": "51113940"
+        },
+        "date_created": "2007-08-10T18:21:47",
+        "annotation": ""
+      }
+    ],
+    "creditline": "The India Early Minshall Collection",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 142734,
+    "creators": [
+      {
+        "id": 55332,
+        "description": "House of Fabergé (Russian, 1842–1918)",
+        "extent": null,
+        "qualifier": null,
+        "role": "maker",
+        "biography": "Peter Carl Faberge (1846-1920) took over the House of Faberge in 1870 from his father Carl Gustav Faberge who had founded the firm in 1842. Until 1881, the firm manufactured primarily jewelry for Saint Petersburg's aristocrats and wealthy elite. In 1885 the firm was awarded the coveted imperial warrant as goldsmith to the tsar and began to produce elaborate presentation Easter eggs as a gift for the tsarina from her husband every year. They also produced luxurious accessories, jewelry, and hardstone sculptures. At one point, Faberge employed over 300 workers including 22 workmasters who oversaw the production of the firm's jewelry and precious objects. A branch of the firm opened in Moscow in 1887, specializing in neo-Russian and pan-Slavic motifs in jewelry, silver, and enamel. Other branches followed in Kiev, London, and Odessa as well as new premises in Saint Petersburg. At the onset of the Russian Revolution, Peter Carl Faberge fled the country to Paris then Switzerland, where he died in 1920. His firm was nationalized by the Bolsheviks in 1918.",
+        "name_in_original_language": null,
+        "birth_year": "1842",
+        "death_year": "1918",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1966-11-05T00:00:00",
+    "sortable_date": 1885,
+    "date_added_to_oa": null,
+    "date_text": "c. 1885–1915",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-05-29 07:20:00.233000"
+  }
+}

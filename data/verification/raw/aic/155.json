@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 155,
+    "title": "Mastoid (Drinking Cup)",
+    "main_reference_number": "1889.10",
+    "date_start": -500,
+    "date_end": -480,
+    "date_display": "500-480 BCE",
+    "artist_display": "Attributed to the Leafless Group\nGreek; Athens",
+    "place_of_origin": "Italy",
+    "description": "<p>This cup was shaped to fit easily in the drinkers hand, and was likely used as part of the Greek symposium. Much like modern academic symposiums, in which people discuss a topic of common interest, debunking old theories and putting forth new hypotheses; the men of ancient Athens regularly got together in private homes to exchange ideas. Afterward the participants might continue the conversation, discussing their impressions in greater detail or simply socializing over a drink. As the evening progressed, participants engaged in other pleasures, including games, performances, and sex. Wine played a major role in fueling these evenings, and as such the myriad vessels used in the symposium often paid homage to drink.</p>\n<p>Here, the god of wine Dionysos rides astride a donkey. Before and behind him satyrs - the gods half man half goat companions - are visually aroused by the scene; while a Maenad - their female counterpart - leads the procession while strumming a lyre. The background of this scene is decorated with winding vines, enforcing the themes of wine, revelry and music.</p>\n",
+    "medium_display": "terracotta, black-figure",
+    "credit_line": "Gift of Philip D. Armour and Charles L. Hutchinson",
+    "is_public_domain": true,
+    "department_title": "Arts of Greece, Rome, and Byzantium",
+    "classification_title": "drinking vessel",
+    "image_id": "4b94ea8b-0bb7-e063-1535-969c0373ccce"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

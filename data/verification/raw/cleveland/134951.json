@@ -1,0 +1,616 @@
+{
+  "data": {
+    "id": 134951,
+    "accession_number": "1957.498",
+    "share_license_status": "CC0",
+    "tombstone": "Farmhouse on the Slope of a Hill, c. 1508. Fra Bartolommeo (Italian, 1472–1517). Pen and brown ink; sheet: 22.3 x 29.4 cm (8 3/4 x 11 9/16 in.); secondary support: 27.5 x 41.2 cm (10 13/16 x 16 1/4 in.). The Cleveland Museum of Art, Gift of the Hanna Fund, Purchase, Dudley P. Allen Fund, Delia E. Holden Fund and L. E. Holden Fund, 1957.498",
+    "current_location": null,
+    "title": "Farmhouse on the Slope of a Hill",
+    "creation_date": "c. 1508",
+    "creation_date_earliest": 1503,
+    "creation_date_latest": 1513,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "Italy, Florence"
+    ],
+    "technique": "pen and brown ink",
+    "support_materials": [
+      {
+        "description": "cream(3) laid paper, perimeter mounted to cream(2) laid paper (F.M.N.Gabburri's mount)",
+        "watermarks": []
+      }
+    ],
+    "department": "Drawings",
+    "collection": "DR - Italian",
+    "type": "Drawing",
+    "measurements": "Sheet: 22.3 x 29.4 cm (8 3/4 x 11 9/16 in.); Secondary Support: 27.5 x 41.2 cm (10 13/16 x 16 1/4 in.)",
+    "dimensions": {
+      "sheet": {
+        "height": 0.223,
+        "height_inch": 8,
+        "height_inch_fraction": 0.75,
+        "width": 0.294,
+        "width_inch": 11,
+        "width_inch_fraction": 0.5625
+      },
+      "secondary support": {
+        "height": 0.275,
+        "height_inch": 10,
+        "height_inch_fraction": 0.8125,
+        "width": 0.412,
+        "width_inch": 16,
+        "width_inch_fraction": 0.25
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "a bird in ink lower left recto",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 301184,
+          "title": "Department of Prints and Drawings Opening Exhibition",
+          "description": "<i>Department of Prints and Drawings Opening Exhibition</i>. The Cleveland Museum of Art (organizer) (March 3, 1958-October 11, 1959).",
+          "opening_date": "1958-03-03T05:00:00"
+        },
+        {
+          "id": 301689,
+          "title": "Drawings from the Museum Collection: 15th-17th Centuries",
+          "description": "<i>Drawings from the Museum Collection: 15th-17th Centuries</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (May 18-October 11, 1960).",
+          "opening_date": "1960-05-18T04:00:00"
+        },
+        {
+          "id": 302205,
+          "title": "Art and Humanism in the Renaissance",
+          "description": "<i>Art and Humanism in the Renaissance</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 23-February 25, 1962).",
+          "opening_date": "1962-01-23T05:00:00"
+        },
+        {
+          "id": 304645,
+          "title": "Drawings",
+          "description": "<i>Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 11-September 10, 1963).",
+          "opening_date": "1963-01-11T05:00:00"
+        },
+        {
+          "id": 350002,
+          "title": "Old Master Drawings",
+          "description": "<i>Old Master Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 10-31, 1964).",
+          "opening_date": "1964-03-10T05:00:00"
+        },
+        {
+          "id": 350931,
+          "title": "Drawings: France, Italy, Netherlands",
+          "description": "<i>Drawings: France, Italy, Netherlands</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 1-March 24, 1965).",
+          "opening_date": "1965-01-01T05:00:00"
+        },
+        {
+          "id": 350269,
+          "title": "Prints and Drawings from the Cleveland Museum of Art Collection",
+          "description": "<i>Prints and Drawings from the Cleveland Museum of Art Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (May 6-September 9, 1965).",
+          "opening_date": "1965-05-06T04:00:00"
+        },
+        {
+          "id": 350752,
+          "title": "Old Master Prints and Drawings",
+          "description": "<i>Old Master Prints and Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 29, 1966-February 28, 1967).",
+          "opening_date": "1966-07-29T04:00:00"
+        },
+        {
+          "id": 351065,
+          "title": "Drawings from the Museum Collection",
+          "description": "<i>Drawings from the Museum Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 9, 1967-January 1, 1968).",
+          "opening_date": "1967-06-09T04:00:00"
+        },
+        {
+          "id": 351103,
+          "title": "Italian Prints and Drawings",
+          "description": "<i>Italian Prints and Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 30-March 26, 1968).",
+          "opening_date": "1968-01-30T05:00:00"
+        },
+        {
+          "id": 301412,
+          "title": "Florence and the Arts: Five Centuries of Patronage",
+          "description": "<i>Florence and the Arts: Five Centuries of Patronage</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 13-September 19, 1971).",
+          "opening_date": "1971-07-13T04:00:00"
+        },
+        {
+          "id": 361441,
+          "title": "Italian Drawings Selected From Mid-Western Collections",
+          "description": "<i>Italian Drawings Selected From Mid-Western Collections</i>. Saint Louis Art Museum, St. Louis, MO (organizer) (February 25-April 16, 1972).",
+          "opening_date": "1972-02-25T05:00:00"
+        },
+        {
+          "id": 304283,
+          "title": "Italian Drawings with von Hirsh Acquisitions",
+          "description": "<i>Italian Drawings with von Hirsh Acquisitions</i>. The Cleveland Museum of Art (organizer) (September 15-December 4, 1978).",
+          "opening_date": "1978-09-15T04:00:00"
+        },
+        {
+          "id": 304379,
+          "title": "The Draftsman's Eye: Late Italian Renaissance Schools and Styles",
+          "description": "<i>The Draftsman's Eye: Late Italian Renaissance Schools and Styles</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 6-April 22, 1979).",
+          "opening_date": "1979-03-06T05:00:00"
+        },
+        {
+          "id": 304414,
+          "title": "Idea to Image: Preparatory Studies from the Renaissance to Impressionism",
+          "description": "<i>Idea to Image: Preparatory Studies from the Renaissance to Impressionism</i>. The Cleveland Museum of Art (organizer) (February 19-March 23, 1980).",
+          "opening_date": "1980-02-19T05:00:00"
+        },
+        {
+          "id": 309655,
+          "title": "National Schools of Style",
+          "description": "<i>National Schools of Style</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 14-September 18, 1983).",
+          "opening_date": "1983-06-14T04:00:00"
+        },
+        {
+          "id": 310010,
+          "title": "Italian Drawings from the Permanent Collection",
+          "description": "<i>Italian Drawings from the Permanent Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 16, 1986-March 1, 1987).",
+          "opening_date": "1986-12-16T05:00:00"
+        },
+        {
+          "id": 361440,
+          "title": "Drawings by Fra Bartolommeo",
+          "description": "<i>Drawings by Fra Bartolommeo</i>. Museum of Fine Arts, Boston, Boston, MA; Kimbell Art Museum, Fort Worth, TX; The Morgan Library & Museum, New York, NY; Museum Boijmans Van Beuningen, Rotterdam, Netherlands (organizer) (December 15, 1990-February 17, 1991).",
+          "opening_date": "1990-12-15T05:00:00"
+        },
+        {
+          "id": 192019,
+          "title": "Master Drawings from the Cleveland Museum of Art",
+          "description": "<i>Master Drawings from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 27-October 17, 2000); The Morgan Library & Museum, New York, NY (May 23-August 19, 2001); Museum of Fine Arts, Houston, Houston, TX (October 14, 2001-January 6, 2002).",
+          "opening_date": "2000-08-27T00:00:00"
+        },
+        {
+          "id": 204986,
+          "title": "Treasures on Paper from the Collection of the Cleveland Museum of Art",
+          "description": "<i>Treasures on Paper from the Collection of the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 9-June 8, 2014).",
+          "opening_date": "2014-03-09T00:00:00"
+        },
+        {
+          "id": 220323,
+          "title": "Fra Bartolommeo: The Divine Renaissance",
+          "description": "<i>Fra Bartolommeo: The Divine Renaissance</i>. Museum Boijmans Van Beuningen, Rotterdam, Netherlands (organizer) (October 15, 2016-January 15, 2017).",
+          "opening_date": "2016-10-15T00:00:00"
+        },
+        {
+          "id": 437915,
+          "title": "Love Gardens / Forbidden Fruit",
+          "description": "<i>Love Gardens / Forbidden Fruit</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 2-October 29, 2023).",
+          "opening_date": "2023-07-02T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "cma 1958-59; New York 1959a, 16-18, pl. ix, no. 13; cma 1960b; cma 1962a; cma 1964; cma 1965b; cma 1966-67a; cma 1968b; Cleveland 1971, no. 57; Saint Louis 1972, no. 2; cma 1978b; Cleveland 1979a, 13, 16, 21, 25, 27-28, no. 3; Cleveland 1980, 39-42, no. 42; cma 1983f; cma 1986-87b; Rotterdam et al. 1990-92, 107, 375-77, 379, 393-94, no. 111.",
+          "opening_date": "1958-01-01T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Probably by descent to studio assistant Paolo del Signoraccio (died 1547), called Fra. Paolino da Pistoia, monastery of San Marco, Florence",
+        "citations": [],
+        "footnotes": null,
+        "date": "1517-1547?",
+        "sortorder": 1
+      },
+      {
+        "description": "Possibly bequeathed to his pupil, Sister Plautilla Nelli [1523-1588], convent of Santa Caterina, Florence",
+        "citations": [],
+        "footnotes": [],
+        "date": "1547-1588?",
+        "sortorder": 2
+      },
+      {
+        "description": "Possibly to the Convent of Santa Caterina da Siena, Florence, to 1725",
+        "citations": [],
+        "footnotes": null,
+        "date": "1588?-1725?",
+        "sortorder": 3
+      },
+      {
+        "description": "Cavaliere Francesco Maria Nicolò Gabburri (d. 1742), Florence (his mount), Lugt 2818 and Lugt suppl. 2992b",
+        "citations": [],
+        "footnotes": null,
+        "date": "1725-1742?",
+        "sortorder": 4
+      },
+      {
+        "description": "By descent to his heirs",
+        "citations": [],
+        "footnotes": null,
+        "date": "1742",
+        "sortorder": 5
+      },
+      {
+        "description": "William Kent (1685-1748), London and Rome.",
+        "citations": [],
+        "footnotes": null,
+        "date": "1742?-1748?",
+        "sortorder": 6
+      },
+      {
+        "description": "his sale, London.",
+        "citations": [],
+        "footnotes": null,
+        "date": "ca. 1748",
+        "sortorder": 7
+      },
+      {
+        "description": "Private collection, southern Ireland",
+        "citations": [],
+        "footnotes": null,
+        "date": "?-1925",
+        "sortorder": 8
+      },
+      {
+        "description": "Private collection, England",
+        "citations": [],
+        "footnotes": [],
+        "date": "?-1957",
+        "sortorder": 9
+      },
+      {
+        "description": "with Sotheby’s, London, 20 November 1957, “Drawings of Landscapes and Trees by Fra. Bartolommeo,\" no. 3.",
+        "citations": [],
+        "footnotes": [],
+        "date": "1957",
+        "sortorder": 10
+      },
+      {
+        "description": "with F. Kleinberger, New York",
+        "citations": [],
+        "footnotes": [],
+        "date": "1957",
+        "sortorder": 11
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH.",
+        "citations": [],
+        "footnotes": null,
+        "date": "1957-",
+        "sortorder": 12
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "The artist who made this drawing, Fra (brother) Bartolommeo, left his successful Florentine artistic studio in 1500 and renounced painting in order to join the Dominican Order.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "This is a significant early example of pure landscape drawing in Europe, as it is dedicated completely to the depiction of nature for its own sake, without suggestion of a biblical or historical narrative. The rapidity and regularity of strokes used for the evergreen and deciduous trees and the sweeping lines in the foreground suggest that the landscape in <em>Farmhouse on the Slope of a Hill </em>was made directly from nature. The sheet comes from an album of 41 landscape studies by Fra Bartolommeo assembled by an eighteenth-century collector and disbound for sale in the mid-20th century. A member of the Dominican Order, Fra Bartolomeo likely produced these drawings during his travels in and around Florence, often to Dominican establishments.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60760025"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1957.498-farmhouse-on-the-slo"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Joachim, Harold, and Suzanne Folds McCullagh.<em> Italian Drawings in the Art Institute of Chicago</em>. Chicago: University of Chicago Press, 1979.",
+        "page_number": "Mentioned: p. 24",
+        "url": null
+      },
+      {
+        "citation": "Jeudwine, W. R. \"Fine Works on the Market: A Volume of Landscape Drawings by Fra Bartolommeo.\" <em>Apollo </em>66 (November 1957): 132-135.",
+        "page_number": "Mentioned: pp. 132-135; reproduced: p. 132, n. I",
+        "url": null
+      },
+      {
+        "citation": "Sotheby &amp; Co. \"Catalogue of Drawings of Landscapes and Trees by Fra Bartolommeo.\" (November 1957).",
+        "page_number": "Mentioned: p. vii, under n. 3",
+        "url": null
+      },
+      {
+        "citation": "Frankfurther, Alfred M. \"Cleveland: Model Museum for a Modern Cosmopolis.\" <em>Art News </em>57 (March 1958): 24-37.",
+        "page_number": "Reproduced: p. 30, n. 18",
+        "url": null
+      },
+      {
+        "citation": "Fleming, John. \"Mr. Kent, Art Dealer, and the Fra Bartolommeo Drawings.\" <em>Connoisseur </em>141 (May 1958): 227.",
+        "page_number": "P. 227",
+        "url": null
+      },
+      {
+        "citation": "\"International Salesroom.\" <em>Connoisseur </em>141 (February 1958): 44.",
+        "page_number": "Reproduced: p. 44, n. 17",
+        "url": null
+      },
+      {
+        "citation": "Columbia University, and M. Knoedler &amp; Co. <em>Great Master Drawings of Seven Centuries</em>. New York: The Trustees of Columbia University, 1959.",
+        "page_number": "Mentioned: pp. 17-18, under n. 13; reproduced: plate IX",
+        "url": null
+      },
+      {
+        "citation": "Kennedy, Ruth Wedgwood. \"A Landscape Drawing by Fra Bartolommeo.\" <em>Bulletin of the Smith College Museum of Art</em> (1959): 1-12.",
+        "page_number": "Mentioned: p. 11, note 30",
+        "url": null
+      },
+      {
+        "citation": "Berenson, Bernard. <em>I disegni dei pittori fiorentini</em>, vol. 2. Milan: Electa editrice, 1961.",
+        "page_number": "Mentioned: p. 72",
+        "url": null
+      },
+      {
+        "citation": "Richards, Louise S. \"Three Early Italian Drawings.\" <em>The Bulletin of the Cleveland Museum of Art</em> 49, no. 7 (September 1962): 167-174.",
+        "page_number": "Mentioned: p. 172; reproduced: p. 173, n. 5",
+        "url": "https://www.jstor.org/stable/25151904"
+      },
+      {
+        "citation": "Jaffé, Michael. \"Italian Drawings from Dutch Collections.\" <em>The Burlington Magazine</em> 104, no. 711 (June 1962): 230-238.",
+        "page_number": "Pp. 232-233",
+        "url": "https://www.jstor.org/stable/873690"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. “Two Italian Drawings.” August 20, 1962. The Cleveland Museum of Art Archives.",
+        "page_number": null,
+        "url": "https://archive.org/details/cmapr0993"
+      },
+      {
+        "citation": "Harkonen, Helen Bernice. <em>Farms and Farmers in Art</em>. Minneapolis: Lerner Publications Co, 1965.",
+        "page_number": "Mentioned: p. 26",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 86",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n110"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Selected Works: The Cleveland Museum of Art</em>. Cleveland, OH: The Cleveland Museum of Art, 1967.",
+        "page_number": "Reproduced: n. 139",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 86",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n110"
+      },
+      {
+        "citation": "Baer, Curtis O. <em>Landscape Drawings</em>. New York: H.N. Abrams, 1969.",
+        "page_number": "Mentioned: pp. 15 and 50, under n. 8; reproduced: p. 51, n. 8",
+        "url": null
+      },
+      {
+        "citation": "Pillsbury, Edmund P.<em> Florence and the Arts Five Centuries of Patronage. </em>Cleveland, OH: The Cleveland Museum of Art. 1971.",
+        "page_number": "Mentioned and reproduced: n. 57",
+        "url": null
+      },
+      {
+        "citation": "Von Holst, Christian. \"Florentiner Gemälde und Zeichnungen aus der Zeit von 1480 bis 1580. Kleine Beobachtungen und Ergänzungen.\" <em>Mitteilungen des Kunsthistorischen Institutes in Florenz </em>15 (May 1971): 1-64.",
+        "page_number": "Mentioned: p. 18, note 34",
+        "url": "https://www.jstor.org/stable/27652261"
+      },
+      {
+        "citation": "Neilson, Nancy Ward. <em>Italian Drawings Selected from Mid-Western Collections.</em> St. Louis: The Saint Louis Art Museum, 1972.",
+        "page_number": "Mentioned and reproduced: n. 2",
+        "url": null
+      },
+      {
+        "citation": "Avery, Catherine B, ed. <em>The New Century Italian Renaissance Encyclopedia</em>. New York: Appleton-Century-Crofts, 1972.",
+        "page_number": "Mentioned: p. 98; reproduced: p.97",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 99",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n119"
+      },
+      {
+        "citation": "Johnson, Mark M. <em>Idea to Image: Preparatory Studies from the Renaissance to Impressionism. </em>Cleveland, OH: The Cleveland Museum of Art, 1980.",
+        "page_number": "Mentioned: pp. 39-40; reproduced: p. 41, n. 42",
+        "url": null
+      },
+      {
+        "citation": "Olszewski, Edward J., and Jane Glaubinger. T<em>he Draftsman's Eye: Late Italian Renaissance Schools and Styles</em>. Cleveland, OH: The Cleveland Museum of Art, 1981.",
+        "page_number": "Mentioned: pp. 13, 16, 21, 25, 27-28; reproduced: p. 27, n. 3",
+        "url": null
+      },
+      {
+        "citation": "Denison, Cara D., and Helen B. Mules, eds. <em>European Drawings, 1375-1825</em>. New York: Pierpont Morgan Library, 1981.",
+        "page_number": "Mentioned: p. 39",
+        "url": null
+      },
+      {
+        "citation": "Olszewski, Edward J. \"Italian Drawings in Cleveland.\" <em>The Connoisseur</em> 206 (April 1981): 284-288.",
+        "page_number": "Mentioned: pp. 285 and 287; reproduced: p. 285, n. 6",
+        "url": null
+      },
+      {
+        "citation": "Shaw, James Byam. <em>The Italian Drawings of the Frits Lugt Collection</em>, vol. 1. Paris: Institut Néerlandais, 1983.",
+        "page_number": "Mentioned: p. 23",
+        "url": null
+      },
+      {
+        "citation": "Gordley, Barbara Pike. \"The Drawings of Beccafumi.\" Ph.D. diss., Princeton University 1988.",
+        "page_number": "Mentioned: pp. 38-39 and note 77 and pp. 365-366, under n. 32",
+        "url": null
+      },
+      {
+        "citation": "Fischer, Chris.<em> Fra Bartolommeo: Master Draughtsman of the High Renaissance: a Selection from the Rotterdam Albums and Landscape Drawings from Various Collections.</em> Rotterdam: Museum Boymans-van Beuningen Rotterdam, 1990.",
+        "page_number": "Mentioned: pp. 375-377 and 393-394, under n. 111; reproduced: p. 392",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art</em>. Cleveland, OH: The Cleveland Museum of Art, 1991.",
+        "page_number": "Reproduced: p. 75",
+        "url": null
+      },
+      {
+        "citation": "Monbeig-Goguel, Catherine. \"Book Reviews.\" <em>The Burlington Magazine</em> 133 (July 1991): 453-454.",
+        "page_number": "Mentioned: pp. 453-454",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Masterpieces from East and West</em>. New York: Rizzoli International, 1992.",
+        "page_number": "Mentioned and reproduced: p. 10",
+        "url": null
+      },
+      {
+        "citation": "Olszewski, Edward J. \"Central and Landscapes in Italian Renaissance Paintings.\" <em>Source: Notes in the History of Art</em> 17, no. 3 (Spring 1998): 29-35.",
+        "page_number": "Mentioned: p. 29; reproduced: p. 31, n. 2",
+        "url": "https://www.jstor.org/stable/23205135"
+      },
+      {
+        "citation": "Torriti, Piero, ed. <em>Beccafumi</em>. Milan: Electa, 1998.",
+        "page_number": "Mentioned: p. 240, under n. D1",
+        "url": null
+      },
+      {
+        "citation": "DeGrazia, Diane, and Carter E. Foster. <em>Master Drawings from the Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art in association with Rizzoli International Publications: New York, 2000.",
+        "page_number": "Mentioned: pp. 8, 26-27, and 283; reproduced: p. 27",
+        "url": null
+      },
+      {
+        "citation": "Olszewski, Edward J., ed. <em>A Corpus of Drawings in Midwestern Collections: Sixteenth-Century Italian Drawings</em>, vol. 1. Turnhout, Belgium: Brepos Publishers, 2008.",
+        "page_number": "Mentioned: pp. 38-39, under n. 33; reproduced: p. 38, n. 33",
+        "url": null
+      },
+      {
+        "citation": "Alsteens, Stijn, Carmen C. Bambach, George Goldner, Colta Ives, Perrin Stein, and Nathalie Stresser, eds. <em>Raphael to Renoir: Drawings from the Collection of Jean Bonna</em>. New York: Metropolitan Museum of Art, 2009.",
+        "page_number": "Mentioned: p. 9; reproduced: p. 8, n. 5",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and reproduced: P. 152-154",
+        "url": ""
+      },
+      {
+        "citation": "Ackerman, James S. <em>Origins, Invention, Revision: Studying the History of Art and Architecture.</em> New Haven: Yale University Press, 2016.",
+        "page_number": "Reproduced: p. 12, pl. 10",
+        "url": null
+      },
+      {
+        "citation": "Elen, Albert J., and Chris Fischer.<em> Fra Bartolommeo: The Divine Renaissance. </em>Rotterdam: Museum Boijmans van Beuningen, 2016.",
+        "page_number": "Mentioned: p. 119; reproduced: p. 121, 216, no. 6.10",
+        "url": null
+      }
+    ],
+    "url": "https://clevelandart.org/art/1957.498",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1957.498/1957.498_web.jpg",
+        "width": "1142",
+        "height": "893",
+        "filesize": "869521",
+        "filename": "1957.498_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1957.498/1957.498_print.jpg",
+        "width": "3400",
+        "height": "2659",
+        "filesize": "8276025",
+        "filename": "1957.498_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1957.498/1957.498_full.tif",
+        "width": "5087",
+        "height": "3979",
+        "filesize": "60751884",
+        "filename": "1957.498_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1957.498/1957.498_alt0_web.jpg",
+          "width": "1263",
+          "height": "858",
+          "filesize": "211074"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1957.498/1957.498_alt0_print.jpg",
+          "width": "3400",
+          "height": "2309",
+          "filesize": "1891284"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1957.498/1957.498_alt0_full.tif",
+          "width": "7586",
+          "height": "5153",
+          "filesize": "117294024"
+        },
+        "date_created": "2012-11-20T16:53:00",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1957.498/1957.498_alt1_web.jpg",
+          "width": "1191",
+          "height": "893",
+          "filesize": "958238"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1957.498/1957.498_alt1_print.jpg",
+          "width": "2048",
+          "height": "1535",
+          "filesize": "2847922"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1957.498/1957.498_alt1_full.tif",
+          "width": "2048",
+          "height": "1535",
+          "filesize": "9434292"
+        },
+        "annotation": ""
+      }
+    ],
+    "creditline": "Gift of the Hanna Fund, Purchase, Dudley P. Allen Fund, Delia E. Holden Fund and L. E. Holden Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 134951,
+    "creators": [
+      {
+        "id": 11603,
+        "description": "Fra Bartolommeo (Italian, 1472–1517)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1472",
+        "death_year": "1517",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1957-12-18T00:00:00",
+    "sortable_date": 1503,
+    "date_added_to_oa": null,
+    "date_text": "c. 1508",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": true,
+    "impression": null,
+    "alternate_titles": [
+      "Farm on the Slope of a Hill"
+    ],
+    "is_highlight": true,
+    "updated_at": "2026-12-08 16:47:50.057000"
+  }
+}

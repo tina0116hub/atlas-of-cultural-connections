@@ -1,0 +1,244 @@
+{
+  "data": {
+    "id": 148301,
+    "accession_number": "1975.3",
+    "share_license_status": "CC0",
+    "tombstone": "The Birth and Naming of John the Baptist, 1496–99. Juan de Flandes (Netherlandish, c. 1460–1519). Oil on wood; framed: 99 x 60 x 7.5 cm (39 x 23 5/8 x 2 15/16 in.); unframed: 88.4 x 49.9 cm (34 13/16 x 19 5/8 in.). The Cleveland Museum of Art, John L. Severance Fund, 1975.3",
+    "current_location": "110B Late Gothic",
+    "title": "The Birth and Naming of John the Baptist",
+    "creation_date": "1496–99",
+    "creation_date_earliest": 1496,
+    "creation_date_latest": 1499,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "Flanders, early 16th Century"
+    ],
+    "technique": "oil on wood",
+    "support_materials": [],
+    "department": "Medieval Art",
+    "collection": "MED - Renaissance",
+    "type": "Painting",
+    "measurements": "Framed: 99 x 60 x 7.5 cm (39 x 23 5/8 x 2 15/16 in.); Unframed: 88.4 x 49.9 cm (34 13/16 x 19 5/8 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 0.99,
+        "height_inch": 39,
+        "height_inch_fraction": 0.0,
+        "width": 0.6,
+        "width_inch": 23,
+        "width_inch_fraction": 0.625,
+        "depth": 0.075,
+        "depth_inch": 2,
+        "depth_inch_fraction": 0.9375
+      },
+      "unframed": {
+        "height": 0.884,
+        "height_inch": 34,
+        "height_inch_fraction": 0.8125,
+        "width": 0.499,
+        "width_inch": 19,
+        "width_inch_fraction": 0.625
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 227326,
+          "title": "Jan van Eyck, Early Netherlandish Painting and the South of Europe",
+          "description": "<i>Jan van Eyck, Early Netherlandish Painting and the South of Europe</i>. Groeningemuseum, Stedelijke Musea, Brugge, Belgium (March 15-June 30, 2002).",
+          "opening_date": "2002-03-15T00:00:00"
+        },
+        {
+          "id": 228447,
+          "title": "Juan de Flandes: The Miraflores Triptych",
+          "description": "<i>Juan de Flandes: The Miraflores Triptych</i>. Museum Mayer Van den Bergh, Antwerp, Belgium (organizer) (September 11-November 7, 2010).",
+          "opening_date": "2010-09-11T00:00:00"
+        },
+        {
+          "id": 668609,
+          "title": "Creation, Birth, and Rebirth",
+          "description": "<i>Creation, Birth, and Rebirth</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 17, 2024-July 16, 2025).",
+          "opening_date": "2024-08-17T04:00:00"
+        }
+      ],
+      "legacy": []
+    },
+    "provenance": [
+      {
+        "description": "Monastery of Miraflores, Spain",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": 1
+      },
+      {
+        "description": "(Frederick Mont, New York, sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": null,
+        "date": "?-1975",
+        "sortorder": 2
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "1975-",
+        "sortorder": 3
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Flemish artists are famed for their attention to minute detail. Here the artist paints a domestic setting from his own time period, complete with details like a brazier for heating in the lower right corner and concave mirror above the bed.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Typical of Flemish art of the period, this scene suggests a comfortable home of the late 1400s in the Netherlands to frame the story of a biblical birth. Elizabeth, mother of Saint John the Baptist, rests after her labor, while her cousin, the Virgin Mary, presents the newborn to his father, Zacharias. Having lost his ability to speak when he doubted an angel’s prophecy of the child’s birth, Zacharias writes down his son’s name. At this moment, his speech is restored. This painting was once part of an altarpiece commissioned by Queen Isabella I of Castile, known as the Catholic (1451–1504), for a monastery near Burgos.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60472845"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1975.3-the-birth-and-naming"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Lee, Sherman E. “The Year in Review for 1975.” <em>The Bulletin of the Cleveland Museum of Art</em> 63, no. 2 (February 1976): 31–71.",
+        "page_number": "Reproduced: p. 36; Mentioned: p. 67, no. 59",
+        "url": "http://www.jstor.org/stable/25152624"
+      },
+      {
+        "citation": "Lurie, Ann Tzeutschler. “Birth and Naming of St. John the Baptist Attributed to Juan de Flandes: A Newly Discovered Panel from a Hypothetical Altarpiece.” <em>The Bulletin of the Cleveland Museum of Art</em> 63, no. 5 (May 1976): 119–135.",
+        "page_number": "Mentioned and reproduced: p. 119-135, figs. 1,5,6,14, 27 and Cover",
+        "url": "http://www.jstor.org/stable/25152638"
+      },
+      {
+        "citation": "Merrill, Ross M. “A Technical Study: Birth and Naming of St. John the Baptist.” <em>The Bulletin of the Cleveland Museum of Art</em> 63, no. 5 (May 1976): 136–145.",
+        "page_number": "Mentioned and reproduced: p. 136-145",
+        "url": "http://www.jstor.org/stable/25152639"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 83",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n103"
+      },
+      {
+        "citation": "Roberts-Jones, Philippe. <em>The History of Painting in Belgium: From the 14th Century Tot [Sic] the Present Day : from the Earliest Masters of the Old Southern Netherlands and the Principality of Liège to Our Contemporary Artists</em>. Brussels: Renaissance du Livre, 1995.",
+        "page_number": "p. 99",
+        "url": null
+      },
+      {
+        "citation": "Borchert, Till, and Andreas Beyer. <em>Age of Van Eyck: The Mediterranean World and Early Netherlandish Painting</em>, 1430-1530. New York, N.Y.: Thames &amp; Hudson, 2002.",
+        "page_number": "cat. 116, fig. 245, p. 217",
+        "url": null
+      },
+      {
+        "citation": "Elsig, Frédéric.<em> La naissance des genres: la peinture des anciens Pays-Bas (avant 1620) au Musée d'art et d'histoire de Genève</em>. Paris: Somogy, 2005.",
+        "page_number": "p. 53, fig. 3",
+        "url": null
+      },
+      {
+        "citation": "Silva Maroto, Pilar. <em>Juan de Flandes. </em>Salamanca: Caja Duero (Salamanca). Obra Social y Cultural, 2006.",
+        "page_number": "p. 149",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art, David Franklin, and C. Griffith Mann. <em>Treasures from the Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art, 2012.",
+        "page_number": "pp. 148-9",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and reproduced: P. 280",
+        "url": ""
+      },
+      {
+        "citation": "Harrison, Aidan. \"Posts, Rails, Ropes and Bed Bolts: The Early Development of the English Bed.\" <em>Regional Furniture: The Journal of the Regional Furniture Society</em> 38 (2024): p. 1-30.",
+        "page_number": "Mentioned: p. 3; Reproduced: p. 4, fig. 1-2",
+        "url": ""
+      },
+      {
+        "citation": "Haines, Claudia, Rebekkah Hart, and Emma Lazerson. “Birth.” In <em>Creation and (Re)birth, </em>edited by Gerhard Lutz, and Elina Gertsman, 8-12. Cleveland: Cleveland Museum of Art, 2024.",
+        "page_number": "Mentioned and reproduced: p. 9, fig. 8",
+        "url": ""
+      },
+      {
+        "citation": "Rojewski, Oskar J. <em>Painter to the Queen: Michel Sittow, Courtier to Isabella of Castile and the Habsburg Dynasty.</em> Turnhout, Belgium: Brepols, 2025.",
+        "page_number": "Mentioned and reproduced: p. 170-173, fig. 5.45",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1975.3",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1975.3/1975.3_web.jpg",
+        "width": "489",
+        "height": "893",
+        "filesize": "312887",
+        "filename": "1975.3_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1975.3/1975.3_print.jpg",
+        "width": "1862",
+        "height": "3400",
+        "filesize": "4245655",
+        "filename": "1975.3_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1975.3/1975.3_full.tif",
+        "width": "3285",
+        "height": "6000",
+        "filesize": "59161624",
+        "filename": "1975.3_full.tif"
+      }
+    },
+    "alternate_images": [],
+    "creditline": "John L. Severance Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 148301,
+    "creators": [
+      {
+        "id": 2371,
+        "description": "Juan de Flandes (Netherlandish, c. 1460–1519)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1460",
+        "death_year": "1519",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1975-02-07T00:00:00",
+    "sortable_date": 1496,
+    "date_added_to_oa": null,
+    "date_text": "1496–99",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": true,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": true,
+    "updated_at": "2026-05-29 07:37:23.077000"
+  }
+}

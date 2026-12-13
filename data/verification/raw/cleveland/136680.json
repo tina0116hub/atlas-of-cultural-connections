@@ -1,0 +1,395 @@
+{
+  "data": {
+    "id": 136680,
+    "accession_number": "1961.219",
+    "share_license_status": "CC0",
+    "tombstone": "Saint Jerome, c. 1638–40. Jusepe de Ribera (Spanish, 1591–1652). Oil on canvas; framed: 150 x 121.5 x 9 cm (59 1/16 x 47 13/16 x 3 9/16 in.); unframed: 129 x 100.3 cm (50 13/16 x 39 1/2 in.). The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund, 1961.219",
+    "current_location": "212 Baroque Painting and Sculpture",
+    "title": "Saint Jerome",
+    "creation_date": "c. 1638–40",
+    "creation_date_earliest": 1638,
+    "creation_date_latest": 1640,
+    "artists_tags": [
+      "Latine and Hispanic Artists",
+      "male"
+    ],
+    "culture": [
+      "Spain"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "European Painting and Sculpture",
+    "collection": "P - Spanish before 1800",
+    "type": "Painting",
+    "measurements": "Framed: 150 x 121.5 x 9 cm (59 1/16 x 47 13/16 x 3 9/16 in.); Unframed: 129 x 100.3 cm (50 13/16 x 39 1/2 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 1.5,
+        "height_inch": 59,
+        "height_inch_fraction": 0.0625,
+        "width": 1.215,
+        "width_inch": 47,
+        "width_inch_fraction": 0.8125,
+        "depth": 0.09,
+        "depth_inch": 3,
+        "depth_inch_fraction": 0.5625
+      },
+      "unframed": {
+        "height": 1.29,
+        "height_inch": 50,
+        "height_inch_fraction": 0.8125,
+        "width": 1.003,
+        "width_inch": 39,
+        "width_inch_fraction": 0.5
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "Signed lower right: \"Jusepe de Ribera espa[ñol]. F.\"",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 302039,
+          "title": "Year in Review (1961)",
+          "description": "<i>Year in Review (1961)</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 1-26, 1961).",
+          "opening_date": "1961-11-01T05:00:00"
+        },
+        {
+          "id": 519416,
+          "title": "El Greco to Goya, A Loan Exhibition of Spanish Paintings of the Seventeenth and Eighteenth Centuries",
+          "description": "<i>El Greco to Goya, A Loan Exhibition of Spanish Paintings of the Seventeenth and Eighteenth Centuries</i>. Indianapolis Museum of Art at Newfields, Indianapolis, IN (organizer) (February 10-March 24, 1963); Rhode Island School of Design, Providence, RI (February 10-March 24, 1963).",
+          "opening_date": "1963-02-10T05:00:00"
+        },
+        {
+          "id": 515799,
+          "title": "700 Years of Spanish Art",
+          "description": "<i>700 Years of Spanish Art</i>. Cummer Museum of Art, Jacksonville, FL (organizer) (October 28-November 30, 1965).",
+          "opening_date": "1965-10-28T04:00:00"
+        },
+        {
+          "id": 309864,
+          "title": "Baroque Imagery",
+          "description": "<i>Baroque Imagery</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 6, 1984-January 6, 1985).",
+          "opening_date": "1984-11-06T05:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>Caravaggio and His Followers</em>, Cleveland Museum of Art, Cleveland, Ohio (October 29, 1971–January 2, 1972).",
+          "opening_date": "1971-10-29T04:00:00Z"
+        },
+        {
+          "description": "Fort Worth, Texas, The Kimbell Art Museum, 1982–83: \"The Tangible World of the Spirit: The Paintings of Jusepe de Ribers,\" repr. p. 128, no. 29, p. 199.",
+          "opening_date": "1982-01-01T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, Ohio.",
+        "citations": [],
+        "footnotes": null,
+        "date": "1961–present",
+        "sortorder": 1
+      },
+      {
+        "description": "(F. Kleinberger & Co., New York, sold to the Cleveland Museum of Art).",
+        "citations": [],
+        "footnotes": null,
+        "date": "1960–1961",
+        "sortorder": 2
+      },
+      {
+        "description": "(Alessandro Morandotti, Zurich, sold to F. Kleinberger in 1960).",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->In Richard Spear’s <em>Caravaggio and his Followers, </em>as well as in the museum’s files, the owner of the painting prior to F. Kleinberger was cited as a private collector in Italy.&nbsp; The Kleinberger stock card for this painting reveals that the gallery purchased the painting from “Morandotti,” presumably Alessandro Morandotti, a dealer based in Zurich.&nbsp; A letter from Harry G. Sperling, the president of F. Kleinberger, to former CMA curator Henry S. Francis suggests that Morandotti sold the painting to Kleinberger on behalf of this unnamed private collector: “The Ribera was purchased by me officially in Zurich, Switzerland.&nbsp; I had seen it for the first time in Italy and agreed to buy it if it was offered to me in Zurich…The painting came directly from private hands, where supposedly it was in the family for generations. I was not given the name of the family.”&nbsp; When Morandotti died in 1979, his archives were dismantled. &nbsp;</div>"
+        ],
+        "date": "until 1960",
+        "sortorder": 3
+      },
+      {
+        "description": "Private collection, Italy, probably consigned to Alessandro Morandotti.",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->According to Harry G. Sperling, the president of F. Kleinberger, &amp; Co., the painting had been in an unknown private collection in Italy for generations.</div>"
+        ],
+        "date": "until c. 1960?",
+        "sortorder": 4
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Ribera signed the painting on the spine of the book in which Jerome will write.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Saint Jerome (about ad 347–420) translated biblical texts into Latin. Although he sometimes appears as a scholar in his study, Ribera represents him here as a penitent who withdrew to the desert, beating his chest with a stone to emulate Christ’s suffering and contemplating a skull symbolizing human vanity. Working in Naples, Ribera enthusiastically adapted Caravaggio’s characteristic use of light and dark and naturalistic models.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60465928"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1961.219-saint-jerome"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Harry G. Sperling, letter to Henry S. Francis, Oct. 6, 1961, in CMA curatorial file.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Stock cards, 1897–1973, and clipping file, F. Kleinberger, &amp; Co., European Paintings, the Metropolitan Museum of Art, New York, NY.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>European Paintings of the 16th, 17th, and 18th Centuries</em>. Cleveland: Cleveland Museum of Art, 1982.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Cummer Gallery of Art. <em>700 Years of Spanish Art : Commemorating the St. Augustine Quadricentennial.</em> Jacksonville, Fla.: Cummer Gallery of Art, 1965.",
+        "page_number": "cat. no. 31",
+        "url": ""
+      },
+      {
+        "citation": "Fort Worth, Texas, The Kimbell Art Museum. \"The Tangible World of the Spirit: The Paintings of Jusepe de Ribera,\" 1982–83.",
+        "page_number": "Mentioned: p. 199; Reproduced: p. 128, no. 29",
+        "url": ""
+      },
+      {
+        "citation": "Lee, Sherman E. “Year in Review 1961.” <em>The Bulletin of the Cleveland Museum of Art</em> 48, no. 9 (1961): 219–51.",
+        "page_number": "Mentioned: p. 250; Reproduced: p. 218",
+        "url": "http://www.jstor.org/stable/25142473"
+      },
+      {
+        "citation": "Lee, Sherman E. “Year in Review 1961.” <em>The Bulletin of the Cleveland Museum of Art</em> 48, no. 9 (1961): 219–51.",
+        "page_number": "",
+        "url": "http://www.jstor.org/stable/25142473"
+      },
+      {
+        "citation": "John Herron Art Institute, and Rhode Island School of Design Museum. El Greco to Goya; a Loan Exhibition of Spanish Painting of the Seventeenth and Eighteenth Centuries, under the High Patronage of His Excellency Señor Don Antonio Garrigues. [Indianapolis], 1963.",
+        "page_number": "cat. no. 68, pl. 68",
+        "url": ""
+      },
+      {
+        "citation": "John Herron Art Institute, and Rhode Island School of Design Museum. <em>El Greco to Goya; a Loan Exhibition of Spanish Painting of the Seventeenth and Eighteenth Centuries, under the High Patronage of His Excellency Señor Don Antonio Garrigues</em>. [Indianapolis], 1963.",
+        "page_number": "cat. no. 68, pl. 68",
+        "url": ""
+      },
+      {
+        "citation": "Cummer Gallery of Art. <em>700 Years of Spanish Art : Commemorating the St. Augustine Quadricentennial.</em> Jacksonville, Fla.: Cummer Gallery of Art, 1965.",
+        "page_number": "",
+        "url": ""
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 131",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n155"
+      },
+      {
+        "citation": "Francis, Henry S. “Jusepe de Ribera: The Death of Adonis.” <em>The Bulletin of the Cleveland Museum of Art</em> 53, no. 9 (November 1966): 339–347.",
+        "page_number": "Mentioned and Reproduced: p. 339–40, fig. 2",
+        "url": "http://www.jstor.org/stable/25152120"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 131",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n155"
+      },
+      {
+        "citation": "Spear, Richard E. <em>Caravaggio and His Followers</em>. New York: Harper &amp; Row, 1975.",
+        "page_number": "p. 154, no. 57",
+        "url": null
+      },
+      {
+        "citation": "Spear, Richard E. <em>Caravaggio and His Followers</em>. Rev. ed. New York: Harper &amp; Row, 1975.",
+        "page_number": "Reproduced: p. 155",
+        "url": ""
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 151",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n171"
+      },
+      {
+        "citation": "The Cleveland Museum of Art<em>. The Cleveland Museum of Art Catalogue of Paintings, Part 3: European Paintings of the 16th, 17th, and 18th Centuries</em>. Cleveland, OH: The Cleveland Museum of Art, 1982.",
+        "page_number": "Mentioned: pp. 504–06; Reproduced: p. 505",
+        "url": null
+      },
+      {
+        "citation": "Schloder, John E., and Cleveland Museum of Art.<em> Baroque Imagery.</em> [Cleveland]: Cleveland Museum of Art, 1984.",
+        "page_number": "Mentioned: p. 23–4; Reproduced: p. 24",
+        "url": ""
+      },
+      {
+        "citation": "Schloder, John E., and Cleveland Museum of Art. <em>Baroque Imagery.</em> [Cleveland]: Cleveland Museum of Art, 1984.",
+        "page_number": "Mentioned: pp. 23–4; Reproduced p. 24",
+        "url": ""
+      },
+      {
+        "citation": "Spinosa, Nicola, and Jusepe de Ribera. <em>Ribera</em>. Napoli: Electa Napoli, 2003.",
+        "page_number": "p. 164, cat. A265",
+        "url": ""
+      },
+      {
+        "citation": "Portús Pérez, Javier. <em>Ribera</em>. Barcelona: Polígrafa, 2011.",
+        "page_number": "Reproduced: p. 44, fig. 28",
+        "url": ""
+      },
+      {
+        "citation": "Ximo Company and María Antonia Argelich, <em>José de Ribera, San Jerónimo estudiando</em>. Lleida: Centre d'Art d'Època Moderna, Universitat de Lleida, 2013.",
+        "page_number": "Reproduced: p. 25, fig. 40",
+        "url": null
+      },
+      {
+        "citation": "Marshall, Christopher R. <em>Baroque Naples and the Industry of Painting: The World in the Workbench</em>. New Haven, CT: Yale University Press, 2016.",
+        "page_number": "Mentioned and Reproduced: p. 56, fig. 41",
+        "url": null
+      }
+    ],
+    "url": "https://clevelandart.org/art/1961.219",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1961.219/1961.219_web.jpg",
+        "width": "693",
+        "height": "893",
+        "filesize": "339844",
+        "filename": "1961.219_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1961.219/1961.219_print.jpg",
+        "width": "2640",
+        "height": "3400",
+        "filesize": "4996100",
+        "filename": "1961.219_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1961.219/1961.219_full.tif",
+        "width": "4270",
+        "height": "5500",
+        "filesize": "70486056",
+        "filename": "1961.219_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.219/1961.219_alt0_web.jpg",
+          "width": "731",
+          "height": "893",
+          "filesize": "84426"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.219/1961.219_alt0_print.jpg",
+          "width": "2784",
+          "height": "3400",
+          "filesize": "1751931"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.219/1961.219_alt0_full.tif",
+          "width": "5244",
+          "height": "6404",
+          "filesize": "100771656"
+        },
+        "date_created": "2013-07-24T08:10:49",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.219/1961.219_alt1_web.jpg",
+          "width": "743",
+          "height": "893",
+          "filesize": "87806"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.219/1961.219_alt1_print.jpg",
+          "width": "2829",
+          "height": "3400",
+          "filesize": "1098453"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.219/1961.219_alt1_full.tif",
+          "width": "5467",
+          "height": "6570",
+          "filesize": "143703804"
+        },
+        "date_created": "2013-07-24T09:04:53",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.219/1961.219_alt2_web.jpg",
+          "width": "730",
+          "height": "893",
+          "filesize": "67022"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.219/1961.219_alt2_print.jpg",
+          "width": "2780",
+          "height": "3400",
+          "filesize": "1086899"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.219/1961.219_alt2_full.tif",
+          "width": "5197",
+          "height": "6355",
+          "filesize": "99104852"
+        },
+        "date_created": "2013-07-23T15:51:45",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Mr. and Mrs. William H. Marlatt Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "Reinberger Gallery",
+    "athena_id": 136680,
+    "creators": [
+      {
+        "id": 2403,
+        "description": "Jusepe de Ribera (Spanish, 1591–1652)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1591",
+        "death_year": "1652",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1961-10-07T00:00:00",
+    "sortable_date": 1638,
+    "date_added_to_oa": null,
+    "date_text": "c. 1638–40",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": true,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-07-24 11:49:02.005000"
+  }
+}

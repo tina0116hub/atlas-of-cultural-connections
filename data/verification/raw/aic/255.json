@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 255,
+    "title": "Fish Plate",
+    "main_reference_number": "1889.98",
+    "date_start": -400,
+    "date_end": -370,
+    "date_display": "400-370 BCE",
+    "artist_display": "Greek; Athens",
+    "place_of_origin": "Athens",
+    "description": "<p>This footed plate was made to serve succulent morsels of grilled seafood, like the fish, mollusks, and other marine creatures that are painted on its surface. Greece and Italy are peninsulas projecting into seas brimming with marine life. A primary source of protein, seafood was a basic staple of the ancient Mediterranean diet; it remains so today.</p>\n<p>Keen observers of their subjects, ancient vase painters so accurately captured the shapes and markings of the fish they depicted that it is possible to identify most of them by species. This example is decorated with two pairs of large fish. A scallop attached to an outer band of a decorative pattern in the center separates a gilt head, on the left, from a fish known as king of the mullets, on the right. Opposite them is a lettered perch confronting a scorpion fish. Details of their anatomy were drawn with dilute glaze. Around them are shells, a small fish, and other creatures. A running wave pattern around the central concavity, with a gently sloped floor for collecting juices or serving sauces, recalls the sea, the source of the bounty.</p>\n",
+    "medium_display": "terracotta, red-figure",
+    "credit_line": "Gift of Philip D. Armour and Charles L. Hutchinson",
+    "is_public_domain": true,
+    "department_title": "Arts of Greece, Rome, and Byzantium",
+    "classification_title": "plate (general, dish)",
+    "image_id": "41e76dfc-8322-cc90-121b-0cab281051d4"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "data": {
+    "id": 144277,
+    "accession_number": "1969.115",
+    "share_license_status": "CC0",
+    "tombstone": "Fragment of a Floor Mosaic: Adam and Eve, late 400s–early 500s CE. Early Byzantium, Northern Syria, Byzantine period, late 5th-early 6th century. Marble and stone tesserae; overall: 142.9 x 107.3 x 5.7 cm (56 1/4 x 42 1/4 x 2 1/4 in.); mounted: 142.9 x 107.3 x 7 cm (56 1/4 x 42 1/4 x 2 3/4 in.). The Cleveland Museum of Art, John L. Severance Fund, 1969.115",
+    "current_location": "106A Migration Period & Coptic",
+    "title": "Fragment of a Floor Mosaic: Adam and Eve",
+    "creation_date": "late 400s–early 500s CE",
+    "creation_date_earliest": 475,
+    "creation_date_latest": 525,
+    "artists_tags": [],
+    "culture": [
+      "early Byzantium, Northern Syria, Byzantine period, late 5th-early 6th century"
+    ],
+    "technique": "marble and stone tesserae",
+    "support_materials": [],
+    "department": "Medieval Art",
+    "collection": "MED - Byzantine",
+    "type": "Mosaic",
+    "measurements": "Overall: 142.9 x 107.3 x 5.7 cm (56 1/4 x 42 1/4 x 2 1/4 in.); Mounted: 142.9 x 107.3 x 7 cm (56 1/4 x 42 1/4 x 2 3/4 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 1.429,
+        "height_inch": 56,
+        "height_inch_fraction": 0.25,
+        "width": 1.073,
+        "width_inch": 42,
+        "width_inch_fraction": 0.25,
+        "depth": 0.057,
+        "depth_inch": 2,
+        "depth_inch_fraction": 0.25
+      },
+      "mounted": {
+        "height": 1.429,
+        "height_inch": 56,
+        "height_inch_fraction": 0.25,
+        "width": 1.073,
+        "width_inch": 42,
+        "width_inch_fraction": 0.25,
+        "depth": 0.07,
+        "depth_inch": 2,
+        "depth_inch_fraction": 0.75
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "ΚΕΘΑΓΟΝΕΓΥΜΝΟΘΗ (Κ’ΕΘΑΓΟΝ ΕΓΥΜΝΟΘΗ[ΣΑΝ] = κ[αι] ἔφαγον ἐγυμνώθη[σαν])",
+        "inscription_translation": "\"And they ate, [and they] were made naked.\"",
+        "inscription_remark": null,
+        "sortorder": 0
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 301313,
+          "title": "Year in Review: 1969",
+          "description": "<i>Year in Review: 1969</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 27-February 22, 1970).",
+          "opening_date": "1970-01-27T05:00:00"
+        },
+        {
+          "id": 180667,
+          "title": "Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art",
+          "description": "<i>Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art</i>. National Museum of Bavaria, Munich, Germany (May 10-September 16, 2007); J. Paul Getty Museum, Los Angeles, CA (October 30, 2007-January 20, 2008); Frist Art Museum, Nashville, TN (February 13-June 7, 2009).",
+          "opening_date": "2007-05-10T00:00:00"
+        },
+        {
+          "id": 441481,
+          "title": "Gallery One 2012",
+          "description": "<i>Gallery One 2012</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 12, 2012-March 5, 2017).",
+          "opening_date": "2012-12-12T05:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "CMA 1970:\"Year in Review 1969,\" CMA Bulletin, 1970 (January, 1970), p.47",
+          "opening_date": "1970-01-01T00:00:00"
+        },
+        {
+          "description": "Bavarian Nationalmuseum, Munich (5/10/2007 - 9/16/2007), the J. Paul Getty Musuem, Los Angeles (10/30/2007 - 1/20/2008) and Frist Center for the Visual Arts, Nashville, TN (2/13/2009 - 6/7/2009): \"Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art\"",
+          "opening_date": "2007-05-10T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "(J. J. Klejman, New York).",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": null
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "In the Syrian village where this mosaic was created, few people could read and even fewer had access to books. The images within the church educated the community, leading 5th-century Pope Gregory the Great to describe religious images as \"books for the illiterate.\"",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "This mosaic panel representing the Fall of Adam and Eve once formed part of a much larger mosaic decorating the floor of an early Byzantine church in northern Syria. Here, Adam and Eve are portrayed sharing the forbidden fruit while covering themselves with large leaves. At the top of the panel, a Greek inscription reads, \"And they ate and they were made naked,\" recalling the biblical text (Gen. 3:7) and highlighting the two moments in the biblical narrative of the Fall that are depicted here.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60756275"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1969.115-fragment-of-a-floor"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "\"The Year in Review for 1969.\" <em>The Bulletin of the Cleveland Museum of Art </em>57, no. 1 (January 1970): 2-50",
+        "page_number": "Mentioned: p. 47 no. 120",
+        "url": ""
+      },
+      {
+        "citation": "Donceel-Voûte, Pauline. <em>Les Pavements des Eglises Byzantines de Syrie et du Liban: Décor, Archéologie et Liturgie</em>. Louvain-la-Neuve: Département d'Archéologie et d'Histoire de l'Art, 1988.",
+        "page_number": "Mentioned and reproduced: p. 487-489 fig. 456, t. 1",
+        "url": ""
+      },
+      {
+        "citation": "Cleveland Museum of Art, and Holger A. Klein<em>. Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art.</em> Cleveland, Ohio: Cleveland Museum of Art, 2007.",
+        "page_number": "Mentioned and reproduced: P. 50-51, no. 8",
+        "url": ""
+      },
+      {
+        "citation": "Gertsman, Elina and Barbara H. Rosenwein. <em>The Middle Ages in 50 Objects</em>. Cambridge: Cambridge University Press, 2018.",
+        "page_number": "Mentioned: p. 56-59; Reproduced: p. 57",
+        "url": null
+      },
+      {
+        "citation": "Belis, Alexis. <em>Roman Mosaics in the J. Paul Getty Museum.</em> Los Angeles: J. Paul Getty Museum, 2016. p. 65",
+        "page_number": "Mention: P. 65, n. 6",
+        "url": null
+      }
+    ],
+    "url": "https://clevelandart.org/art/1969.115",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1969.115/1969.115_web.jpg",
+        "width": "676",
+        "height": "893",
+        "filesize": "616230",
+        "filename": "1969.115_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1969.115/1969.115_print.jpg",
+        "width": "2573",
+        "height": "3400",
+        "filesize": "8331458",
+        "filename": "1969.115_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1969.115/1969.115_full.tif",
+        "width": "4337",
+        "height": "5731",
+        "filesize": "74603560",
+        "filename": "1969.115_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1969.115/1969.115_alt0_web.jpg",
+          "width": "677",
+          "height": "893",
+          "filesize": "615875"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1969.115/1969.115_alt0_print.jpg",
+          "width": "2579",
+          "height": "3400",
+          "filesize": "6982074"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1969.115/1969.115_alt0_full.tif",
+          "width": "3792",
+          "height": "5000",
+          "filesize": "56900520"
+        },
+        "date_created": "2005-10-26T18:50:48",
+        "annotation": ""
+      }
+    ],
+    "creditline": "John L. Severance Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 144277,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1969-07-12T00:00:00",
+    "sortable_date": 475,
+    "date_added_to_oa": null,
+    "date_text": "late 400s–early 500s CE",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-05-29 07:24:18.267000"
+  }
+}

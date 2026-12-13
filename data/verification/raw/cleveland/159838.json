@@ -1,0 +1,334 @@
+{
+  "data": {
+    "id": 159838,
+    "accession_number": "1997.15",
+    "share_license_status": "CC0",
+    "tombstone": "The Sleeping Faun, modeled 1864, carved c. 1870. Harriet Goodhue Hosmer (American, 1830–1908). Marble; overall: 127 cm (50 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1997.15",
+    "current_location": "206 American Landscape",
+    "title": "The Sleeping Faun",
+    "creation_date": "modeled 1864, carved c. 1870",
+    "creation_date_earliest": 1864,
+    "creation_date_latest": 1870,
+    "artists_tags": [
+      "LGBTQ+ (after 1900)",
+      "female"
+    ],
+    "culture": [
+      "United States"
+    ],
+    "technique": "marble",
+    "support_materials": [],
+    "department": "American Painting and Sculpture",
+    "collection": "American - Sculpture",
+    "type": "Sculpture",
+    "measurements": "Overall: 127 cm (50 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 1.27,
+        "height_inch": 50,
+        "height_inch_fraction": 0.0,
+        "length": 1.524,
+        "length_inch": 60,
+        "length_inch_fraction": 0.0
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "Signed and inscribed on base: \"H HOSMER Fecit -- Romae\"; titled on base: \"THE SLEEPING FAUN\"",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 228305,
+          "title": "Maestá di Roma, da Napoleon all'Unita d'Italia: Universale ed Eterna",
+          "description": "<i>Maestá di Roma, da Napoleon all'Unita d'Italia: Universale ed Eterna</i>. Scuderie del Quirinale, Rome, Italy (organizer) (March 5-June 29, 2003).",
+          "opening_date": "2003-03-05T00:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "The Art Museum, Princeton University, Princeton, NJ, 1989-1996.",
+          "opening_date": "1989-01-01T00:00:00"
+        },
+        {
+          "description": "Scudiere del Quirinale (3/5/2003 - 6/29/2003): \"Maestá di Roma, da Napoleon all'Unita d'Italia: Il Mito Classico e Christiano\", figure XII.10, p. 275.",
+          "opening_date": "2003-03-05T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Prince of Wales",
+        "citations": [],
+        "footnotes": null,
+        "date": "1870s   ",
+        "sortorder": null
+      },
+      {
+        "description": "Jacob Wakefield",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": null
+      },
+      {
+        "description": "Kendal Museum, Kendal, Cumbria, England",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": null
+      },
+      {
+        "description": "Sotheby's, London, sale, March 16, 1977",
+        "citations": [],
+        "footnotes": null,
+        "date": "1977    ",
+        "sortorder": null
+      },
+      {
+        "description": "Christopher Forbes, New York",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": null
+      },
+      {
+        "description": "[Hirschl & Adler Galleries, Inc., New York]",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": null
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Hosmer said, \"I honor every woman who has strength enough to step out of the beaten path. . . .\"",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Hosmer is the best known female member of a large group of American artists working in Italy during the mid-1800s. <em>The Sleeping Faun</em>, a depiction of a pointed-eared woodland spirit, demonstrates her mastery of the neoclassical style, which was inspired by the art of ancient Greece and Rome. Hosmer’s playful sense of humor infuses the composition: a half-human, half-goat satyr mischievously ties the unwitting faun’s animal skin garment to a tree stump.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60762325"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1997.15-the-sleeping-faun"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Ausherman, Maria, <em>Masters of Shape: The Lives and Art of American Women Sculptors. </em>(Novato, CA: Goff Books, 2022).",
+        "page_number": "Mentioned and reproduced p. 65.",
+        "url": ""
+      },
+      {
+        "citation": "Cleveland Museum of Art, “Major Neoclassical Marble, Rare Korean Sculpture, Other Recent CMA Acquisitions Now on View,” April 16, 1997, Cleveland Museum of Art Archives.",
+        "page_number": null,
+        "url": "https://archive.org/details/cmapr4117"
+      },
+      {
+        "citation": "Hawley, Henry H. \"Hosmer's Marble Faun.\" <em>Cleveland Art: Cleveland Museum of Art Members Magazine</em> 37, no. 10 (December 1997): 4-6.",
+        "page_number": "Mentioned and reproduced: p. 4-6",
+        "url": "https://archive.org/details/CMAMM1997-10/page/4/mode/2up"
+      },
+      {
+        "citation": "<em>Maestá di Roma: Universale ed Eterna,Capitale delle Arte</em>. Electa: Rome, 2003.",
+        "page_number": "Fig. XII.10, p. 275.",
+        "url": null
+      },
+      {
+        "citation": "Whiteley, Jon and Linda Whiteley. \"Majesty of Rome.\" <em>The Burlington Magazine </em>1205 (Aug. 2003), fig. 83, p. 610, repr. p. 610.",
+        "page_number": "610",
+        "url": null
+      },
+      {
+        "citation": "Adams, Henry. <em>What's American about American Art? A Gallery Tour in the Cleveland Museum of Art.</em> Cleveland, Cleveland Museum of Art, 2008. pg. 84-86.",
+        "page_number": "84-86",
+        "url": null
+      },
+      {
+        "citation": "Cole, Mark. \"New Spaces in the Cleveland Museum of Art,\" <em>American Art</em> 24, no. 2 (Summer 2010).illus. p. 16.",
+        "page_number": "16",
+        "url": null
+      },
+      {
+        "citation": "Cole, Mark. \"The Sleeping Faun.\" In <em>Treasures from the Cleveland Museum of Art, </em>edited by David Franklin and C. Griffith Mann. Cleveland: The Cleveland Museum of Art; London: Scala, 2012. p. 264; illus. p. 265.",
+        "page_number": "264, illus. 265",
+        "url": null
+      },
+      {
+        "citation": "Dabakis, Melissa. <em>A Sisterhood of Sculptors: American Artists in Nineteenth-Century Rome</em>. University Park: Pennsylvania State University Press, 2014. p. 237, note 76.",
+        "page_number": "237",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>Museum Masters: 2016-17 Companion Guide.</em> [Cleveland, Ohio]: Cleveland Museum of Art, 2016.",
+        "page_number": "Reproduced: P. 20",
+        "url": ""
+      },
+      {
+        "citation": "Skovmoller, Amalie. \"From Periphery to Center Stage.\" In <em>Portraying the Individual in the Roman East: Local-Imperial Entanglements in Sculpture, Mosaics, and Paintings (1st-4th Centuries AD)., </em>Rubina Raja, ed., 303-334. Turnhout, Belgium: Brepols, 2026.",
+        "page_number": "Mentioned and reproduced: p. 315, fig. 12.7",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1997.15",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1997.15/1997.15_web.jpg",
+        "width": "1100",
+        "height": "893",
+        "filesize": "339572",
+        "filename": "1997.15_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1997.15/1997.15_print.jpg",
+        "width": "3400",
+        "height": "2759",
+        "filesize": "3346003",
+        "filename": "1997.15_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1997.15/1997.15_full.tif",
+        "width": "5000",
+        "height": "4057",
+        "filesize": "60887636",
+        "filename": "1997.15_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1997.15/1997.15_alt0_web.jpg",
+          "width": "1263",
+          "height": "887",
+          "filesize": "356179"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1997.15/1997.15_alt0_print.jpg",
+          "width": "3400",
+          "height": "2389",
+          "filesize": "2519784"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1997.15/1997.15_alt0_full.tif",
+          "width": "5000",
+          "height": "3513",
+          "filesize": "52723284"
+        },
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1997.15/1997.15_alt1_web.jpg",
+          "width": "724",
+          "height": "893",
+          "filesize": "374527"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1997.15/1997.15_alt1_print.jpg",
+          "width": "2755",
+          "height": "3400",
+          "filesize": "4793699"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1997.15/1997.15_alt1_full.tif",
+          "width": "4052",
+          "height": "5000",
+          "filesize": "60800180"
+        },
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1997.15/1997.15_alt2_web.jpg",
+          "width": "1097",
+          "height": "893",
+          "filesize": "244923"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1997.15/1997.15_alt2_print.jpg",
+          "width": "3400",
+          "height": "2768",
+          "filesize": "2318352"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1997.15/1997.15_alt2_full.tif",
+          "width": "5000",
+          "height": "4071",
+          "filesize": "61097748"
+        },
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1997.15/1997.15_alt3_web.jpg",
+          "width": "719",
+          "height": "893",
+          "filesize": "212495"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1997.15/1997.15_alt3_print.jpg",
+          "width": "2738",
+          "height": "3400",
+          "filesize": "2765730"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1997.15/1997.15_alt3_full.tif",
+          "width": "4027",
+          "height": "5000",
+          "filesize": "60425180"
+        },
+        "annotation": ""
+      }
+    ],
+    "creditline": "Leonard C. Hanna Jr. Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "Baker & Hostetler LLP Gallery",
+    "athena_id": 159838,
+    "creators": [
+      {
+        "id": 6683,
+        "description": "Harriet Goodhue Hosmer (American, 1830–1908)",
+        "extent": null,
+        "qualifier": null,
+        "role": "sculptor",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1830",
+        "death_year": "1908",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1997-03-04T00:00:00",
+    "sortable_date": 1864,
+    "date_added_to_oa": null,
+    "date_text": "modeled 1864, carved c. 1870",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-10-07 12:13:22.918000"
+  }
+}

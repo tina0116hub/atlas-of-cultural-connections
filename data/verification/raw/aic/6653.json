@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 6653,
+    "title": "Plate",
+    "main_reference_number": "1930.959",
+    "date_start": 1745,
+    "date_end": 1755,
+    "date_display": "c. 1750",
+    "artist_display": "France, Rouen",
+    "place_of_origin": "Rouen",
+    "description": null,
+    "medium_display": "Tin-glazed earthenware (faience)",
+    "credit_line": "Gift of Mr. and Mrs. Martin A. Ryerson",
+    "is_public_domain": true,
+    "department_title": "Applied Arts of Europe",
+    "classification_title": "plate (general, dish)",
+    "image_id": "60aa9106-810e-c939-fbd4-4a779ac9843f"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

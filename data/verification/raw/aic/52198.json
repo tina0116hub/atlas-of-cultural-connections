@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 52198,
+    "title": "Belly-Amphora (Storage Jar)",
+    "main_reference_number": "1978.114",
+    "date_start": -550,
+    "date_end": -540,
+    "date_display": "550-540 BCE",
+    "artist_display": "Attributed to the Painter of Berlin 1686 or the Painter of Tarquinia RC 3984\nGreek; Athens",
+    "place_of_origin": "Athens",
+    "description": "<p>Ancient artists frequently depicted events from the life of the demigod Herakles, especially the Twelve Labors he had to complete to attain immortality. On this amphora (storage jar) the great hero completes his first assignment—to kill a lion with an invincible hide that was terrorizing the village of Nemea. Here the contest has been decided; Herakles strangles the lion, whose jaws he has pried open with his bare hands. To the right stand Athena and Hermes; on the other stand a nymph and Iolaos, Herakles’s nephew and companion. In subsequent episodes, Herakles often wears the lion’s pelt, either as a headdress or over his arm, as a protective cloak.</p>\n<p>These vases were used for the transport and storage of items such as wine and olives, and they were given as prizes in athletic competitions. Many vases have been damaged, either in antiquity or in modern times, and repaired. However, this amphora remains intact, with only a few losses, such as the chips on the rim, and some surface abrasion. The vivid white gloss that highlights the women’s skin and the shield is especially well preserved.</p>\n",
+    "medium_display": "terracotta, black-figure",
+    "credit_line": "Katherine K. Adler Memorial Fund",
+    "is_public_domain": true,
+    "department_title": "Arts of Greece, Rome, and Byzantium",
+    "classification_title": "amphora",
+    "image_id": "890944df-3646-9db0-f1ce-b8321fd40e89"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

@@ -1,0 +1,343 @@
+{
+  "data": {
+    "id": 136482,
+    "accession_number": "1960.56",
+    "share_license_status": "CC0",
+    "tombstone": "Statue of Amenemhat III, c. 1859–1814 BCE. Egypt, Middle Kingdom (2040–1648 BCE), Dynasty 12, reign of Amenemhat III (1860–1814 BCE). Granodiorite; overall: 51.2 x 19.8 x 18.4 cm (20 3/16 x 7 13/16 x 7 1/4 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1960.56",
+    "current_location": "107 Egyptian",
+    "title": "Statue of Amenemhat III",
+    "creation_date": "c. 1859–1814 BCE",
+    "creation_date_earliest": -1859,
+    "creation_date_latest": -1814,
+    "artists_tags": [],
+    "culture": [
+      "Egypt, Middle Kingdom (2040–1648 BCE), Dynasty 12, reign of Amenemhat III (1860–1814 BCE)"
+    ],
+    "technique": "granodiorite",
+    "support_materials": [],
+    "department": "Egyptian and Ancient Near Eastern Art",
+    "collection": "Egypt - Middle Kingdom",
+    "type": "Sculpture",
+    "measurements": "Overall: 51.2 x 19.8 x 18.4 cm (20 3/16 x 7 13/16 x 7 1/4 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.512,
+        "height_inch": 20,
+        "height_inch_fraction": 0.1875,
+        "width": 0.198,
+        "width_inch": 7,
+        "width_inch_fraction": 0.8125,
+        "depth": 0.184,
+        "depth_inch": 7,
+        "depth_inch_fraction": 0.25
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 302015,
+          "title": "Year in Review - Nineteen Hundred Sixty",
+          "description": "<i>Year in Review - Nineteen Hundred Sixty</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 30, 1960-January 1, 1961).",
+          "opening_date": "1960-11-30T05:00:00"
+        },
+        {
+          "id": 520227,
+          "title": "Supplementary Exhibition to Tutankhamun Treasures",
+          "description": "<i>Supplementary Exhibition to Tutankhamun Treasures</i>. The Detroit Institute of Arts, Detroit, MI (organizer) (July 9-September 1, 1963).",
+          "opening_date": "1963-07-09T04:00:00"
+        },
+        {
+          "id": 220907,
+          "title": "Senusret III",
+          "description": "<i>Senusret III</i>. Palais des Beaux Arts de Lille, Lille, France (organizer) (October 9, 2014-January 26, 2015).",
+          "opening_date": "2014-10-09T00:00:00"
+        },
+        {
+          "id": 207467,
+          "title": "Ancient Egypt Transformed: The Middle Kingdom",
+          "description": "<i>Ancient Egypt Transformed: The Middle Kingdom</i>. The Metropolitan Museum of Art, New York, NY (organizer) (October 12, 2015-January 24, 2016).",
+          "opening_date": "2015-10-12T00:00:00"
+        },
+        {
+          "id": 281475,
+          "title": "Pharaoh: King of Ancient Egypt",
+          "description": "<i>Pharaoh: King of Ancient Egypt</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 13-June 12, 2016).",
+          "opening_date": "2016-03-13T05:00:00"
+        },
+        {
+          "id": 521173,
+          "title": "Egyptomania: Fashion’s Conflicted Obsession",
+          "description": "<i>Egyptomania: Fashion’s Conflicted Obsession</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (April 1, 2023-January 28, 2024).",
+          "opening_date": "2023-04-01T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>Life and Art in Ancient Egypt. </em>Detroit Institute of Arts, (9 July-1 September 1963).",
+          "opening_date": "1963-07-09T00:00:00"
+        },
+        {
+          "description": "<em>Pharaohs: Treasures of Egyptian Art from the Louvre. </em>TheCleveland Museum of Art, Cleveland, Oh (11 February 1996 - 14 April 1996)",
+          "opening_date": "1996-02-11T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Mrs. Paul Mallon, Paris, France, Sold to the Cleveland Museum of Art",
+        "citations": [],
+        "footnotes": null,
+        "date": "-1960",
+        "sortorder": 1
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, Oh",
+        "citations": [],
+        "footnotes": [],
+        "date": "1960-",
+        "sortorder": 2
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "The first pyramid Amenemhat III attempted to build, the so-called Black Pyramid, had major construction flaws and had to be abandoned when it started to collapse.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Even though this statue of a king is uninscribed, its distinctive features identify it without any doubt as a portrait of Amenemhat III. The heavy brows, prominent cheekbones, hollow cheeks, jutting lower jaw, and tightly bunched muscles at the corners of the mouth make a strikingly realistic impression. Not realistic, however, are the king’s supersized ears. Instead, they symbolize the ruler’s willingness to hear the prayers of his people. If this image had been carved in relief, the king’s hands would have been uplifted in worship. Here, however, to prevent the breakage of projecting limbs, the ruler’s hands are pressed flat against the front his kilt, a portion of which is looped over his belt.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60740824"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1960.56-statue-of-amenemhat"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Lee, Sherman E. \"Amenemhat III.\" <em>The Bulletin of the Cleveland Museum of Art</em> 47, no. 9 (1960)",
+        "page_number": "p. 205-11",
+        "url": "https://www.jstor.org/stable/25142416"
+      },
+      {
+        "citation": "<em>The Art Quarterly</em>. 23 (Autumn 1960)",
+        "page_number": "p. 301",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art, “Recent Acquisition Press Release,” October 29, 1960, Cleveland Museum of Art Archives.",
+        "page_number": null,
+        "url": "https://archive.org/details/cmapr0632"
+      },
+      {
+        "citation": "Peck, William, and Francis W. Robinson. Life and Art in Ancient Egypt Detroit Institute of Arts: 9.7.-1.9.1963. 1963.",
+        "page_number": "p. 8, cat. no. 10",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art, and Martha L. Carter. <em>Egyptian Art, the Cleveland Museum of Art</em>. Cleveland, Ohio: The Museum, 1963.",
+        "page_number": "p. 6, pl. 6",
+        "url": "https://archive.org/details/EgyptianArt_80670/page/n7"
+      },
+      {
+        "citation": "Lee, Sherman E. \"The Art Museum and Antiquity\" <em>Apollo </em>11, no. 22 (December 1963)",
+        "page_number": "p. 436, fig. 2",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 2",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n26"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 2",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n24"
+      },
+      {
+        "citation": "Porter, Bertha, Rosalind L. B. Moss, Ethel W. Burney, Jaromir Malék, Diana Magee, Elizabeth Miles, Elizabeth Fleming, and Alison Hobby. <em>Topographical Bibliography of Ancient Egyptian Hieroglyphic Texts, Reliefs, and Paintings</em>. Vol. II. Theban Temples 1972.",
+        "page_number": "p. 286",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 13",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n33"
+      },
+      {
+        "citation": "Kozloff, Arielle P. \"Guessing the Unseen from the Seen.\" <em>The Bulletin of the Cleveland Museum of Art</em> 66, no. 9 (1979)",
+        "page_number": "p. 345, fig. 23",
+        "url": "https://www.jstor.org/stable/25159651"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art</em>. Cleveland, OH: The Cleveland Museum of Art, 1991.",
+        "page_number": "Reproduced: p. 2",
+        "url": "https://archive.org/details/CMAHandbook1991/page/n18"
+      },
+      {
+        "citation": "Cleveland Museum of Art, and Arielle P. Kozloff. <em>An Introduction to the Art of Egypt in the Cleveland Museum of Art.</em> [Cleveland]: [The Museum], 1983.",
+        "page_number": "p. 7",
+        "url": null
+      },
+      {
+        "citation": "Málek, Jaromír.<em> Egypt: Ancient Culture, Modern Land</em>. 1993.",
+        "page_number": "p. 102",
+        "url": null
+      },
+      {
+        "citation": "Berman, Lawrence M. \"La Collection Egyptienne du Cleveland Museum of Art\" <em>Bulletin de la Société française d'égyptologie (BSFE) </em>134 (October 1995)",
+        "page_number": "p. 24, fig. 5",
+        "url": null
+      },
+      {
+        "citation": "Berman, Lawrence M., and Kenneth J. Bohač.<em> Catalogue of Egyptian Art: The Cleveland Museum of Art.</em> Cleveland, OH: Cleveland Museum of Art, 1999",
+        "page_number": "Mentioned: p. 155-157; Reproduced: p. 155-157, color p. 48",
+        "url": null
+      },
+      {
+        "citation": "Berman, Lawrence M., \"New Look at Ancient Egypt\", Cleveland Museum of Art. <em>Cleveland Art: The Cleveland Museum of Art Members Magazine</em>. Vol. 39 no. 01, January 1999",
+        "page_number": "Mentioned & reproduced: p. 6",
+        "url": "https://archive.org/details/CMAMM1999-01/page/6"
+      },
+      {
+        "citation": "May, Sally Ruth, Jane Takac, and Barbara J. Bradley. <em>Knockouts: A Pocket Guide</em>. Cleveland: Cleveland Museum of Art, 2001.",
+        "page_number": "no. 4, p. 9, 116",
+        "url": null
+      },
+      {
+        "citation": "Vandenbeusch, Marie, Aude Semat, and Margaret Maitland. <em>Pharaoh: King of Ancient Egypt</em>. Cleveland: The Cleveland Museum of Art ; London : The British Museum, 2016.",
+        "page_number": "Mentioned:  p. 77, 158; Reproduced: p. 76, fig. 39",
+        "url": null
+      },
+      {
+        "citation": "Lisby, Darnell-Jamal. “Egyptomania: Fashion and the funeral.” <em>Cleveland Art: Cleveland Museum of Art Members Magazine </em>63, no. 2 (2023): 4-7.",
+        "page_number": "Reproduced and Mentioned: P. 7",
+        "url": "https://archive.org/details/CMAMM2023-02/page/6/mode/2up"
+      }
+    ],
+    "url": "https://clevelandart.org/art/1960.56",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1960.56/1960.56_web.jpg",
+        "width": "470",
+        "height": "893",
+        "filesize": "200739",
+        "filename": "1960.56_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1960.56/1960.56_print.jpg",
+        "width": "1790",
+        "height": "3400",
+        "filesize": "3362316",
+        "filename": "1960.56_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1960.56/1960.56_full.tif",
+        "width": "2864",
+        "height": "5440",
+        "filesize": "46770524",
+        "filename": "1960.56_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1960.56/1960.56_alt0_web.jpg",
+          "width": "583",
+          "height": "893",
+          "filesize": "212228"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1960.56/1960.56_alt0_print.jpg",
+          "width": "2221",
+          "height": "3400",
+          "filesize": "3741345"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1960.56/1960.56_alt0_full.tif",
+          "width": "3554",
+          "height": "5440",
+          "filesize": "58031020"
+        },
+        "date_created": "2007-07-19T18:35:50",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1960.56/1960.56_alt1_web.jpg",
+          "width": "608",
+          "height": "893",
+          "filesize": "233247"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1960.56/1960.56_alt1_print.jpg",
+          "width": "2315",
+          "height": "3400",
+          "filesize": "4115123"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1960.56/1960.56_alt1_full.tif",
+          "width": "3636",
+          "height": "5340",
+          "filesize": "58278664"
+        },
+        "date_created": "2007-07-19T18:47:20",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1960.56/1960.56_alt2_web.jpg",
+          "width": "596",
+          "height": "893",
+          "filesize": "221762"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1960.56/1960.56_alt2_print.jpg",
+          "width": "2268",
+          "height": "3400",
+          "filesize": "3850593"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1960.56/1960.56_alt2_full.tif",
+          "width": "3577",
+          "height": "5362",
+          "filesize": "57569500"
+        },
+        "date_created": "2007-07-19T19:06:43",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Purchase from the J. H. Wade Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 136482,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1960-03-19T00:00:00",
+    "sortable_date": -1859,
+    "date_added_to_oa": null,
+    "date_text": "c. 1859–1814 BCE",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Amenemhet III"
+    ],
+    "is_highlight": true,
+    "updated_at": "2026-05-29 06:58:05.106000"
+  }
+}

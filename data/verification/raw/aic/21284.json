@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 21284,
+    "title": "Dish with Dragons Writhing amid Floral Scrolls",
+    "main_reference_number": "1964.673",
+    "date_start": 1506,
+    "date_end": 1521,
+    "date_display": "Ming dynasty (1368–1644), Zhengde reign mark and period (1506–1521)",
+    "artist_display": "China",
+    "place_of_origin": "China",
+    "description": null,
+    "medium_display": "Porcelain painted in underglaze blue",
+    "credit_line": "Bequest of Russell Tyson",
+    "is_public_domain": true,
+    "department_title": "Arts of Asia",
+    "classification_title": "dish (vessel)",
+    "image_id": "7e306f22-0f91-5e6c-b08c-26d4042f36da"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

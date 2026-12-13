@@ -1,0 +1,334 @@
+{
+  "data": {
+    "id": 146148,
+    "accession_number": "1971.47",
+    "share_license_status": "CC0",
+    "tombstone": "Basket of Plums, 1769. Anne Vallayer-Coster (French, 1744–1818). Oil on canvas; unframed: 38 x 46.2 cm (14 15/16 x 18 3/16 in.). The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund, 1971.47",
+    "current_location": "216B French and German",
+    "title": "Basket of Plums",
+    "creation_date": "1769",
+    "creation_date_earliest": 1769,
+    "creation_date_latest": 1769,
+    "artists_tags": [
+      "female"
+    ],
+    "culture": [
+      "France"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "European Painting and Sculpture",
+    "collection": "P - French 18th Century",
+    "type": "Painting",
+    "measurements": "Unframed: 38 x 46.2 cm (14 15/16 x 18 3/16 in.)",
+    "dimensions": {
+      "unframed": {
+        "height": 0.38,
+        "height_inch": 14,
+        "height_inch_fraction": 0.9375,
+        "width": 0.462,
+        "width_inch": 18,
+        "width_inch_fraction": 0.1875
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "Signed lower right: \"M.elle Vallayer / 1769\"",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 301427,
+          "title": "Year in Review: 1971",
+          "description": "<i>Year in Review: 1971</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 28, 1971-February 6, 1972).",
+          "opening_date": "1971-12-28T05:00:00"
+        },
+        {
+          "id": 304393,
+          "title": "Chardin and the Still Life Tradition in France",
+          "description": "<i>Chardin and the Still Life Tradition in France</i>. The Cleveland Museum of Art, Cleveland, OH (June 6-August 12, 1979).",
+          "opening_date": "1979-06-06T04:00:00"
+        },
+        {
+          "id": 311503,
+          "title": "Intimate Images: Portrait Miniatures from Europe and America",
+          "description": "<i>Intimate Images: Portrait Miniatures from Europe and America</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 26-October 17, 1993).",
+          "opening_date": "1993-03-26T04:00:00"
+        },
+        {
+          "id": 213405,
+          "title": "Anne Vallayer-Coster: Still-Life Painting in the Age of Marie Antoinette",
+          "description": "<i>Anne Vallayer-Coster: Still-Life Painting in the Age of Marie Antoinette</i>. National Gallery of Art, Landover, MD (June 30-September 22, 2002); The Dallas Museum of Art, Dallas, TX (organizer) (October 13, 2002-January 5, 2003); Frick Collection, New York, NY (January 21-March 23, 2003); Centre de la Vieille Charité, Marseille, France (April 9-June 23, 2003).",
+          "opening_date": "2002-06-30T00:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>Salon, </em>Paris, France (1771).",
+          "opening_date": null
+        },
+        {
+          "description": "<em>English, French, Italian, Netherlandish, Spanish, and German Art</em>, National museum, Stockholm, Sweden (1918).",
+          "opening_date": "1918-01-01T00:00:00"
+        },
+        {
+          "description": "<em>Three Centuries of Still Life</em>, Göteborg Art Museum, Sweden, (April 28-May 17, 1938).",
+          "opening_date": "1938-04-28T00:00:00"
+        },
+        {
+          "description": "<em>Five Centuries of French Art</em>, National Museum, Stockholm, Sweden (15 August-9 November).",
+          "opening_date": null
+        },
+        {
+          "description": "<em>Luis Melendez: Bodegones</em>, Museo Nacional del Prado. Madrid, Spain (Feb. 17 - May 16, 2004).",
+          "opening_date": "2004-02-17T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Baron Herzog, Budapest, Hungary",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": 1
+      },
+      {
+        "description": "Axel Ryden, Stockholm, Sweden",
+        "citations": [],
+        "footnotes": null,
+        "date": "1918",
+        "sortorder": 2
+      },
+      {
+        "description": "Osborn Kling, Stockholm, Sweden",
+        "citations": [],
+        "footnotes": null,
+        "date": "1934",
+        "sortorder": 3
+      },
+      {
+        "description": "(Sale: H. Bukowski, Stockholm, Sweden, September 25-26, 1934, no. 323)",
+        "citations": [],
+        "footnotes": null,
+        "date": "September 25-26, 1934",
+        "sortorder": 4
+      },
+      {
+        "description": "Thorsten Laurin, Stockholm, Sweden, and his daughter Mrs. B. Stjernsward, Sakanor, Sweden",
+        "citations": [],
+        "footnotes": null,
+        "date": "1938",
+        "sortorder": 5
+      },
+      {
+        "description": "(Sale: Sotheby's, London, June 24, 1970, no. 4)",
+        "citations": [],
+        "footnotes": null,
+        "date": "June 24, 1970",
+        "sortorder": 6
+      },
+      {
+        "description": "[Old Masters Gallery, London, England]",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": 7
+      },
+      {
+        "description": "[H. Shickman Gallery, New York, NY, sold to the Cleveland Museum of Art",
+        "citations": [],
+        "footnotes": null,
+        "date": "-1971",
+        "sortorder": 8
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "1971-",
+        "sortorder": 9
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "The artist painted a companion to this work—a plate of peaches and branch of cherries.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "During the later part of the 1700s, fruit still lifes were extremely popular, and a basket of plums was a common motif. In Vallayer's painting the details, especially the plums and the basket, emerge from deep shadows. The colors are vivid reds and violets and a sense of immediacy is invoked by the growing moss, the cakes in their crisp papers, and the glass of water with its sparkling highlights and reflections.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60471904"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1971.47-basket-of-plums"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Paris, Salon, 1771.",
+        "page_number": "cat. no. 147",
+        "url": ""
+      },
+      {
+        "citation": "<em>Collection des livrets des anciennes expositions depuis 1673 jusqu'en 1800.</em> Paris: Liepmannssohn et Dufour, 1869. .",
+        "page_number": "p. 29, no. 147;",
+        "url": ""
+      },
+      {
+        "citation": "<em>Engelska, franska, italienska, nederländska, spanka och tyska konstverk: Utst. Nationalmuseum 1918.</em> 1918.",
+        "page_number": "cat. no. 40",
+        "url": ""
+      },
+      {
+        "citation": "Bukowskis (Firm). <em>Möbler, bronser, skulptur. mattor ... silver, keramik, oljemålningar. </em>1934.",
+        "page_number": "no. 323, illus. pl. 37",
+        "url": ""
+      },
+      {
+        "citation": "Laurin, Thorsten, and Ragnar Hoppe. <em>Katalog över Thorsten Laurins samling av mäleri och skulptur.</em> Stockholm: [P.A. Norstedt], 1936.",
+        "page_number": "no. 399, pl. 218",
+        "url": ""
+      },
+      {
+        "citation": "Matthiesen konsthandel A.-B. <em>Stilleben fran tre århundraden</em>. [Göteborg]: [Isacsons], 1938.",
+        "page_number": "cat. no. 52.",
+        "url": ""
+      },
+      {
+        "citation": "Nationalmuseum (Stockholm). <em>Fem sekler Fransk konst: bilder från utställningen i Nationalmuseum</em> [Stockholm. 15 augusti-9 november 1958]. Stockholm: Nationalmuseum, 1958.",
+        "page_number": "cat. no. 102",
+        "url": ""
+      },
+      {
+        "citation": "Sotheby's (Firm). <em>Important Old Master Paintings</em>. 1970.",
+        "page_number": "no. 4",
+        "url": ""
+      },
+      {
+        "citation": "Roland Michel, Marianne. <em>Anne Vallayer-Coster, 1744-1818</em>. Paris (5e): C.I.L. [Comptoir international du livre, 24, rue des Carmes], 1970.",
+        "page_number": "no. 183, p. 155",
+        "url": ""
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Catalogue of Paintings, Part 3: European Paintings of the 16th, 17th, and 18th Centuries</em>. Cleveland, OH: The Cleveland Museum of Art, 1982.",
+        "page_number": "Reproduced: p. 152; Mentioned: p. 151",
+        "url": null
+      },
+      {
+        "citation": "Lee, Sherman E. “The Year in Review for 1971.” <em>The Bulletin of the Cleveland Museum of Art</em> 59, no. 1 (1972).",
+        "page_number": "cat. no. 56",
+        "url": "https://www.jstor.org/stable/25152412"
+      },
+      {
+        "citation": "Michel, Marianne Roland, and Ursula Korneitchouk. “A Basket of Plums.” <em>The Bulletin of the Cleveland Museum of Art</em> 60, no. 2 (1973).",
+        "page_number": "pp. 52-59, figs. 4, 5, 6, 10",
+        "url": "https://www.jstor.org/stable/25152471"
+      },
+      {
+        "citation": "Clark, Carol C. “Jean-Baptiste Siméon Chardin: Still Life with Herring.” <em>The Bulletin of the Cleveland Museum of Art</em> 61, no. 9 (1974).",
+        "page_number": "309, 314, n. 2, fig. 2",
+        "url": "https://www.jstor.org/stable/25152549"
+      },
+      {
+        "citation": "Faré, Michel, and Fabrice Faré. <em>La vie silencieuse en France: la nature morte au XVIIIe siècle.</em> Fribourg: Office du Livre, 1976.",
+        "page_number": "p. 217, fig. 332",
+        "url": ""
+      },
+      {
+        "citation": "Weisberg, Gabriel P., and William S. Talbot. <em>Chardin and the Still-Life Tradition in France</em>. Cleveland: Cleveland Museum of Art, 1979.",
+        "page_number": "cat. no. 7",
+        "url": ""
+      },
+      {
+        "citation": "Kahng, Eik, Anne Vallayer-Coster, Marianne Roland Michel, and Colin B. Bailey. <em>Anne Vallayer-Coster, Painter to the Court of Marie-Antoinette</em>. [Dallas, TX]: Dallas Museum of Art, 2002.",
+        "page_number": "cat. 2, fig. 7, p. 197;",
+        "url": ""
+      },
+      {
+        "citation": "Cherry, Peter, Juan J. Luna, Natacha Seseña, and Luis Meléndez. <em>Luis Meléndez: bodegones.</em> [Madrid]: Museo Nacional del Prado, 2004.",
+        "page_number": "cat., fig. 42, p. 95",
+        "url": ""
+      },
+      {
+        "citation": "Luna, Juan J. \"Meléndez and the Development of Spanish and European Still Life Painting in the Eighteenth Century.\" In <em>Meléndez: Still Lifes. </em>Peter Cherry, and Juan J. Luna, 44-79. [Dublin]: National Gallery of Ireland, 2004.",
+        "page_number": "Reproduction: P. 65-66, fig. 46",
+        "url": null
+      }
+    ],
+    "url": "https://clevelandart.org/art/1971.47",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1971.47/1971.47_web.jpg",
+        "width": "1076",
+        "height": "893",
+        "filesize": "613361",
+        "filename": "1971.47_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1971.47/1971.47_print.jpg",
+        "width": "3400",
+        "height": "2823",
+        "filesize": "6026441",
+        "filename": "1971.47_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1971.47/1971.47_full.tif",
+        "width": "5500",
+        "height": "4566",
+        "filesize": "75369940",
+        "filename": "1971.47_full.tif"
+      }
+    },
+    "alternate_images": [],
+    "creditline": "Mr. and Mrs. William H. Marlatt Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 146148,
+    "creators": [
+      {
+        "id": 1978,
+        "description": "Anne Vallayer-Coster (French, 1744–1818)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1744",
+        "death_year": "1818",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1971-05-13T00:00:00",
+    "sortable_date": 1769,
+    "date_added_to_oa": null,
+    "date_text": "1769",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-08-22 11:53:15.646000"
+  }
+}

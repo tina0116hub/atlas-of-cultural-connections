@@ -1,0 +1,593 @@
+{
+  "data": {
+    "id": 141644,
+    "accession_number": "1965.238",
+    "share_license_status": "CC0",
+    "tombstone": "Jonah Cast Up, 280–90 CE. Anatolia, late Roman-early Christian. Marble; overall: 41.5 x 36 x 18.5 cm (16 5/16 x 14 3/16 x 7 5/16 in.). The Cleveland Museum of Art, John L. Severance Fund, 1965.238",
+    "current_location": "104 Late Antiquity",
+    "title": "Jonah Cast Up",
+    "creation_date": "280–90 CE",
+    "creation_date_earliest": 280,
+    "creation_date_latest": 290,
+    "artists_tags": [],
+    "culture": [
+      "Anatolia, late Roman-early Christian"
+    ],
+    "technique": "marble",
+    "support_materials": [],
+    "department": "Medieval Art",
+    "collection": "MED - Early Christian",
+    "type": "Sculpture",
+    "measurements": "Overall: 41.5 x 36 x 18.5 cm (16 5/16 x 14 3/16 x 7 5/16 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.415,
+        "height_inch": 16,
+        "height_inch_fraction": 0.3125,
+        "width": 0.36,
+        "width_inch": 14,
+        "width_inch_fraction": 0.1875,
+        "depth": 0.185,
+        "depth_inch": 7,
+        "depth_inch_fraction": 0.3125
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 300917,
+          "title": "Golden Anniversary of Acquisitions",
+          "description": "<i>Golden Anniversary of Acquisitions</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 10-October 16, 1966).",
+          "opening_date": "1966-09-10T04:00:00"
+        },
+        {
+          "id": 180667,
+          "title": "Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art",
+          "description": "<i>Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art</i>. National Museum of Bavaria, Munich, Germany (May 10-September 16, 2007); J. Paul Getty Museum, Los Angeles, CA (October 30, 2007-January 20, 2008).",
+          "opening_date": "2007-05-10T00:00:00"
+        },
+        {
+          "id": 222537,
+          "title": "Byzantium, 330-1453",
+          "description": "<i>Byzantium, 330-1453</i>. Royal Academy of Arts, London, United Kingdom of Great Britain and Northern Ireland (organizer) (October 25, 2008-March 22, 2009).",
+          "opening_date": "2008-10-25T00:00:00"
+        },
+        {
+          "id": 309634,
+          "title": "Medieval Monsters: Terrors, Aliens, Wonders",
+          "description": "<i>Medieval Monsters: Terrors, Aliens, Wonders</i>. The Cleveland Museum of Art, Cleveland, OH (July 7-October 6, 2019).",
+          "opening_date": "2019-07-07T04:00:00"
+        }
+      ],
+      "legacy": []
+    },
+    "provenance": [
+      {
+        "description": "According to William Wixom, one unconfirmed report tells us that the entire group (1965.237-1965.247) was found in a single, huge pithos or jar.",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 1
+      },
+      {
+        "description": "(J. J. Klejman, New York, NY, sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": [],
+        "date": "?-1965",
+        "sortorder": 2
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": "1965-",
+        "sortorder": 3
+      }
+    ],
+    "find_spot": null,
+    "related_works": [
+      {
+        "id": 141651,
+        "description": "The Good Shepherd, 280–90 CE. Anatolia, late Roman-early Christian. Marble; overall: 49.5 x 26 x 16.2 cm (19 1/2 x 10 1/4 x 6 3/8 in.). The Cleveland Museum of Art, John L. Severance Fund, 1965.241",
+        "relationship": null
+      },
+      {
+        "id": 141650,
+        "description": "Jonah Praying, 280–90 CE. Anatolia, late Roman-early Christian. Marble; overall: 47.5 x 14.8 x 20.3 cm (18 11/16 x 5 13/16 x 8 in.). The Cleveland Museum of Art, John L. Severance Fund, 1965.240",
+        "relationship": null
+      },
+      {
+        "id": 141645,
+        "description": "Jonah Under the Gourd Vine, 280–90 CE. Anatolia, late Roman-early Christian. Marble; overall: 32.3 x 46.3 x 18 cm (12 11/16 x 18 1/4 x 7 1/16 in.). The Cleveland Museum of Art, John L. Severance Fund, 1965.239",
+        "relationship": null
+      },
+      {
+        "id": 141643,
+        "description": "Jonah Swallowed, 280–90 CE. Anatolia, late Roman-early Christian. Marble; overall: 50.4 x 15.5 x 26.9 cm (19 13/16 x 6 1/8 x 10 9/16 in.). The Cleveland Museum of Art, John L. Severance Fund, 1965.237",
+        "relationship": null
+      }
+    ],
+    "former_accession_numbers": [],
+    "did_you_know": "The fearsome creature spitting Jonah out of its mouth is a creation of the artist's imagination derived from the ancient Greek <em>cetos</em>, a sea monster. Like other mythical beasts, such as the griffin and the sphinx, this monster combines elements of several different animals. Which ones do you see when looking at this fantastical creature?",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "After disobeying the Lord’s command to proclaim judgment on the city of Nineveh, the Old Testament prophet Jonah was cast into the sea and swallowed by a sea monster. He spent three days praying inside the beast before being cast ashore. Here, the beast spits Jonah out of its mouth.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60759371"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1965.238-jonah-cast-up"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "",
+        "page_number": "",
+        "url": ""
+      },
+      {
+        "citation": "\"Sculpture-Jonah and the Shepherd\" <em>Time</em> (September 21, 1966).",
+        "page_number": "p. 56-7",
+        "url": null
+      },
+      {
+        "citation": "Burton, Richard \"Fifty Years of the Cleveland Museum of Art: Some Golden Anniversary Acquisitions,\" <em>The Connoisseur</em> (October 1966).",
+        "page_number": "p. 129",
+        "url": null
+      },
+      {
+        "citation": "\"'Golden Anniversary' Acquisitions by the Cleveland Museum of Art.\" <em>The Burlington Magazine</em> 108, no. 764 (1966).",
+        "page_number": "p. 579, fig. 53",
+        "url": "https://www.jstor.org/stable/875138"
+      },
+      {
+        "citation": "\"Accessions of American and Canadian Museums, January-March, 1966\" <em>The Art Quarterly</em> XXIX, no. 2 (1966).",
+        "page_number": "p. 173, no. 2",
+        "url": null
+      },
+      {
+        "citation": "Stechow, Wolfgang. \"Cleveland's Golden Anniversary Acquisitions.\" <em>Artnews</em> 65, no. 5 (September 1966): 30-64.",
+        "page_number": "Reproduced: cover, p. 5; Mentioned p. 32",
+        "url": null
+      },
+      {
+        "citation": "\"Ancient Art - Byzantine, Accessions of American and Canadian Museums, October - December, 1966\" <em>The Art Quarterly</em> XXX (Spring 1967).",
+        "page_number": "pp. 63 & 67",
+        "url": null
+      },
+      {
+        "citation": "\"Early Christian Sculptures at Cleveland.\" <em>The Bulletin of the Cleveland Museum of Art</em> 54, no. 3 (1967).",
+        "page_number": "pp. 67-88",
+        "url": "https://www.jstor.org/stable/25152146"
+      },
+      {
+        "citation": "MacKendrick, Paul Lachlan, and William L. Langer. <em>Western Civilization</em>. New York: American Heritage Pub. Co, 1968.",
+        "page_number": "p. 314",
+        "url": null
+      },
+      {
+        "citation": "Du Bourguet, Pierre.<em> Early Christian art.</em> New York: Reynal, 1971.",
+        "page_number": "p. 106",
+        "url": null
+      },
+      {
+        "citation": "Cooper, Barbara, and Maureen Matheson<em>. The World Museums Guide.</em> London: Threshold, 1973.",
+        "page_number": "p. 78",
+        "url": null
+      },
+      {
+        "citation": "Gough, Michael. <em>The Origins of Christian Art</em>. London: Thames and Hudson, 1973.",
+        "page_number": "p. 38, pl 37",
+        "url": null
+      },
+      {
+        "citation": "Weitzmann, Kurt, and Margaret English Frazer. A<em>ge of Spirituality: Late Antique and Early Christian Art Third to Seventh Century</em> ; Based on the Catalogue to the Exhibition \"Age of Spirituality\", Metropolitan Museum New York, 1977. [New York, NY]: Metropolitan Museum of Art, 1977.",
+        "page_number": "pp. 406-411",
+        "url": "https://books.google.com/books?id=efLuB7QPDm8C&printsec=frontcover#v=onepage&q=cleveland&f=false"
+      },
+      {
+        "citation": "Kitzinger, Ernst.<em> Byzantine Art in the Making: Main Lines of Stylistic Development in Mediterranean Art, 3rd-7th Century. </em>Cambridge, Mass: Harvard University Press, 1977.",
+        "page_number": "pp. 20-1, pls. 30, 32, 48",
+        "url": null
+      },
+      {
+        "citation": "Kitzinger, Ernst, \"The Cleveland Marbles\".<em> I Monumenti Cristiani Preconstantiniani </em>(1978).",
+        "page_number": "pp. 653-678",
+        "url": null
+      },
+      {
+        "citation": "Vyverberg, Henry. <em>The Living Tradition: Art, Music, and Ideas in the Western World.</em> New York: Harcourt Brace Jovanovich, 1978.",
+        "page_number": "p. 30",
+        "url": null
+      },
+      {
+        "citation": "Metropolitan Museum of Art (New York, N.Y.), Margaret English Frazer, and Kurt Weitzmann.<em> Age of Spirituality: Late Antique and Early Christian Art Third to Seventh Century.</em> New York: The Museum, 1977.",
+        "page_number": "pp. 407-411",
+        "url": null
+      },
+      {
+        "citation": "Huxley, Francis. <em>The Dragon: Nature of Spirit, Spirit of Nature</em>. London: Thames and Hudson, 1979.",
+        "page_number": "p. 46",
+        "url": null
+      },
+      {
+        "citation": "Vermeule, Cornelius C.<em> Greek and Roman Sculpture in America: Masterpieces in Public Collections in the United States and Canada.</em> Malibu, Calif: The J. Paul Getty Museum, 1981.",
+        "page_number": "pp. 224-29, cat. no. 189, pl. 18",
+        "url": null
+      },
+      {
+        "citation": "Domolka-Fuchs, Gudrun, \"Eine Beinschnitzerei mit Joanasdarstellung aus dem Limeskastell Iatrus bei Krivina (Nordbulgarien).\" <em>Forshungen und Berichte</em> no. 22 (1982 ).",
+        "page_number": "p. 201",
+        "url": null
+      },
+      {
+        "citation": "Myers, Bernard S. <em>Encyclopedia of World Art.</em> New York: McGraw-Hill, 1959.",
+        "page_number": "fig. 105",
+        "url": null
+      },
+      {
+        "citation": "Demisch, Heinz. <em>Erhobene Hände: Geschichte einer Gebärde in der bildenden Kunst. </em>Stuttgart: Urachhaus, 1984.",
+        "page_number": "p. 289, fig. 407",
+        "url": null
+      },
+      {
+        "citation": "Illinois Medieval Association. <em>Essays in Medieval Studies: Proceedings of the Illinois Medieval Association</em>. Chicago: Illinois Medieval Association, 1987.",
+        "page_number": "p. 88, fig. 3",
+        "url": null
+      },
+      {
+        "citation": "Porada, Edith, Ann E. Farkas, Prudence Oliver Harper, and Evelyn B. Harrison. <em>Monsters and Demons in the Ancient and Medieval Worlds: Papers Presented in Honor of Edith Porada</em>. Mainz on Rhine: P. von Zabern, 1987.",
+        "page_number": "plate xxi, fig. 1",
+        "url": null
+      },
+      {
+        "citation": "Time-Life Books. <em>Empires Besieged: Time Frame--AD 200-600.</em> Alexandria, Va: Time-Life Books, 1988. .",
+        "page_number": "p. 55",
+        "url": null
+      },
+      {
+        "citation": "Meurger, Michel, and Claude Gagnon.<em> Lake Monster Traditions: A Cross-Cultural Analysis. L</em>ondon: Fortean Tomes, 1988.",
+        "page_number": "p. 259",
+        "url": null
+      },
+      {
+        "citation": "Milburn, R. L. P. <em>Early Christian Art and Architecture. </em>Aldershot: Scolar, 1988.",
+        "page_number": "pp. 80-2, fig. 50",
+        "url": null
+      },
+      {
+        "citation": "Snyder, James. <em>Medieval Art: Painting-Sculpture-Architecture, 4-14th Century</em>. New York: H.N. Abrams, 1989.",
+        "page_number": "pp. 22-3, fig. 12",
+        "url": null
+      },
+      {
+        "citation": "Vyverberg, Henry. <em>The Living Tradition: Art, Music, and Ideas in the Western World. </em>New York: Harcourt Brace Jovanovich, 1988.",
+        "page_number": "pp. 117-8, fig. 5-4",
+        "url": null
+      },
+      {
+        "citation": "McColl, Donald Alexander. <em>Early Christian Sculptures at Cleveland in Their Eastern Mediterranean Context</em>. 1991.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art</em>. Cleveland, OH: The Cleveland Museum of Art, 1991.",
+        "page_number": "Reproduced: p. 14",
+        "url": "https://archive.org/details/CMAHandbook1991/page/n29"
+      },
+      {
+        "citation": "Dresken-Weiland, Jutta. <em>Reliefierte Tischplatten aus theodosianischer Zeit.</em> Città del Vaticano: Pontificio Istituto di archeologia cristiana, 1991.",
+        "page_number": "pp. 156, 158",
+        "url": null
+      },
+      {
+        "citation": "Jordan-Ruwe, Martina, and U. Real.<em> Bild- und Formensprache der spätantiken Kunst: Hugo Brandenburg zum 65. Geburtstag. </em>Münster: [éditeur non identifié], 1994.",
+        "page_number": "pp. 187-201",
+        "url": null
+      },
+      {
+        "citation": "Thiele, Carmela. <em>Skulptur</em>. Köln: DuMont, 1995.",
+        "page_number": "p. 43, fig. 78",
+        "url": null
+      },
+      {
+        "citation": "Burt, J. R. F. <em>Ancestral Voices: Proceedings from the Conferences of the Pictish Arts Society, 1993-4</em>. Edinburgh: The Society, 1996.",
+        "page_number": "p. 22, fig. 4, 5, plate 2",
+        "url": null
+      },
+      {
+        "citation": "Cormack, Robin.<em> Oxford History of Art.</em> Oxford: Oxford University Press, 2000.",
+        "page_number": "p. 15, fig. 7",
+        "url": null
+      },
+      {
+        "citation": "Dyrness, William A.<em> Visual Faith: Art, Theology, and Worship in Dialogue.</em> Grand Rapids, Mich: Baker Academic, 2001.",
+        "page_number": "p. 28, fig. 2",
+        "url": null
+      },
+      {
+        "citation": "Lehman, Karen M. \"Sacred and Profane Hellenizing Marbles of the Late Third Century Roman Empire: Secular Portraits and Religious Narrative Sculptures in the Cleveland Museum of Art Reviewed in the Cultural Context.\" M.A. thesis, Kent State University, 2004.",
+        "page_number": "Mentioned: p. v; Reproduced: p.107, fig. 24",
+        "url": null
+      },
+      {
+        "citation": "Johnston, Sarah Iles. <em>Religions of the Ancient World: A Guide</em>. 2004.",
+        "page_number": "p. 595",
+        "url": null
+      },
+      {
+        "citation": "Stokstad, Marilyn. <em>Medieval Art</em>. Boulder, Colo: Westview Press, 2004.",
+        "page_number": "p. 19, fig. 2.8",
+        "url": null
+      },
+      {
+        "citation": "Stokstad, Marilyn, David Cateforis, and Stephen Addiss. A<em>rt History. Volume One Volume One</em>. Upper Saddle River, NJ: Pearson/Prentice Hall, 2005.",
+        "page_number": "fig. 7-7",
+        "url": null
+      },
+      {
+        "citation": "\"Phrygia.\" <em>Biblical Archaeology Review</em> (Nov/Dec 2006).",
+        "page_number": "p. 3,88",
+        "url": null
+      },
+      {
+        "citation": "Boardman, John.<em> The World of Ancient Art. </em>London: Thames &amp; Hudson, 2006.",
+        "page_number": "p. 258, fig. 449",
+        "url": null
+      },
+      {
+        "citation": "Snyder, James, Henry Luttikhuizen, Dorothy Verkerk, and James Snyder. <em>Snyder's Medieval Art.</em> Upper Saddle River, NJ: Prentice Hall, 2006.",
+        "page_number": "p. 4, fig. 1.4",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art, and Holger A. Klein. <em>Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art</em>. Cleveland, Ohio: Cleveland Museum of Art, 2007.",
+        "page_number": "Mentioned and reproduced: P. 34-37, no. 1",
+        "url": null
+      },
+      {
+        "citation": "Spier, Jeffrey. <em>Picturing the Bible: The Earliest Christian Art. </em>New Haven: Yale University Press, 2007.",
+        "page_number": "p. 191, fig. 2",
+        "url": null
+      },
+      {
+        "citation": "Eikelmann, Renate, Holger A. Klein, Stephen N. Fliegel, and Virginia Brilliant. <em>The Cleveland Museum of Art: Meisterwerke von 300 bis 1550. </em>München: Hirmer, 2007.",
+        "page_number": "pp. 28, 31, no. 1",
+        "url": null
+      },
+      {
+        "citation": "Cormack, Robin, \"Byzantium at the Royal Academy\" <em>Minerva; the International Review of Ancient Art &amp; Archaeology</em> vol. 19, no. 6, (Dec. 2008).",
+        "page_number": "p. 32, fig. 8",
+        "url": null
+      },
+      {
+        "citation": "Cormack, Robin, and Maria Vasilakē. <em>Byzantium, 330-1453.</em> London: Royal Academy of Arts, 2008.",
+        "page_number": "p. 52, cat. no. 1",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art, David Franklin, and C. Griffith Mann. <em>Treasures from the Cleveland Museum of Art. </em>Cleveland, OH: Cleveland Museum of Art, 2012.",
+        "page_number": "pp. 52-3",
+        "url": null
+      },
+      {
+        "citation": "Fliegel, Stephen N., and Stephen N. Fliegel.<em> A Higher Contemplation: Sacred Meaning in the Christian Art of the Middle Ages</em>. Kent, Ohio: Kent State University Press, 2012.",
+        "page_number": "p. 20, fig. 14",
+        "url": null
+      },
+      {
+        "citation": "Eastmond, Antony. <em>The Glory of Byzantium and Early Christendom.</em> 2013.",
+        "page_number": "p. 16, fig. 3 & 4",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and reproduced: P. 260",
+        "url": ""
+      },
+      {
+        "citation": "Fliegel, Stephen. “A Walking Tour: The entire new museum wing by wing, with curators calling out a few favorite works in the collection.” <em>Cleveland Art: Cleveland Museum of Art Members Magazine</em> 54, no. 1 (January/February 2014): 8-33.",
+        "page_number": "Reproduced and Mentioned: p. 13",
+        "url": "https://archive.org/details/CMAMM2014-01"
+      },
+      {
+        "citation": "Meyer, Mati. <em>Omanut yeme ha-benayim be-Eropah uba-biznaṭyon</em>. Raʻananah: ha-Universiṭah ha-petuḥah, 2017.",
+        "page_number": "Reproduced: p. 69, #26",
+        "url": null
+      },
+      {
+        "citation": "Hornik, Heidi J. \"Freestanding Sculpture.\" In <em>The Routledge Handbook of Early Christian Art.</em>Jensen, Robin Margaret Jensen and Mark D. Ellison, editors. Abingdon Oxon; New York, NY: Routledge, 2018.",
+        "page_number": "Reproduced: p. 75, fig. 5.3",
+        "url": null
+      },
+      {
+        "citation": "Gertsman, Elina and Barbara H. Rosenwein. <em>The Middle Ages in 50 Objects</em>.Cambridge: Cambridge University Press, 2018.",
+        "page_number": "Mentioned: p.2-5; Reproduced: p. 3",
+        "url": null
+      },
+      {
+        "citation": "Rumscheid, Frank, Sabine Schrenk and Kornelia Kressirer. <em>Göttliche Ungerechtigkeit?: Strafen und Glaubensprüfungen als Themen antiker und Frühchristlicher Kunst</em>. Petersberg: Dr. M. Imhof,2018.",
+        "page_number": "Reproduced: p. [292], IV.2.3, Kat. 4; p. 301, IV.2.3, Abb. 7-8a; Kat. 4",
+        "url": null
+      },
+      {
+        "citation": "Boardman, John. \"The Age of Heroes: Greeks and Phoenicians on the Wine-Dark Sea.\" In<em> Assyria to Iberia: Art and Culture in the Iron Age. </em>Joan Aruz, and Michael Seymour, editors, 206-215. New York: The Metropolitan Museum of Art, 2016.",
+        "page_number": "Reproduced: p. 212",
+        "url": null
+      },
+      {
+        "citation": "Cormack, Robin. <em>Byzantine Art.</em> Oxford: Oxford University Press, 2018.",
+        "page_number": "Reproduction: P. 13, fig. 7",
+        "url": null
+      },
+      {
+        "citation": "Mikolic, Amanda. <em>A Field Guide to Medieval Monsters</em>.Cleveland: The Cleveland Museum of Art, 2019.",
+        "page_number": "Reproduced: p. 6",
+        "url": null
+      },
+      {
+        "citation": "Bol, Peter, Carola Reinsberg, Renate Bol, D. Kreikenbom, Hans-Ulrich Cain, Heike Richter, and Britta Özen-Kleine. Plastik der römischen Kaiserzeit vom Regierungsantritt des Antoninus Pius bis zum Ende der Antike. Worms : Wernersche Verlagsgesellschaft mbh, 2019.",
+        "page_number": "Mentioned: p. 191, 193, 194; Reproduced: textabb. 101, p. 194",
+        "url": ""
+      },
+      {
+        "citation": "Armstrong, Karen. Porque me has visto has creído: el Nuevo Testamento en el arte. 2020.",
+        "page_number": "Reproduced: p. II of color plate section.",
+        "url": ""
+      },
+      {
+        "citation": "Béthune, Sarah, and Paolo Tomassini. Fantastic beasts in antiquity: looking for the monster, discovering the human. 2021.",
+        "page_number": "Reproduced and mentioned; pp. 155-156, fig. 2",
+        "url": ""
+      },
+      {
+        "citation": "Hornik, Heidi J. \"Interpreting Select Early Sculptures Using Art-Historical Methodology.\" In <em>Early Christians and Their Art</em>, edited by Mikeal C. Parsons and Robin M. Jensen, 1-247. Atlanta: SBL Press, 2023.",
+        "page_number": "Mentioned: p. 9; Reproduced: p. 12, fig. 1.9",
+        "url": ""
+      },
+      {
+        "citation": "Collareta, Marco. Le Radici Dell’arte Medievale : Dal Paleocristiano Al Romanico. Torino: Giulio Einaudi editore, 2024.",
+        "page_number": "Mentioned and reproduced: pp. 103-104, Schede 3",
+        "url": ""
+      },
+      {
+        "citation": "Chatterjee, Paroma. <em>The Bucolic Mode in Byzantine Art : Sound, Weather, Imperium</em>. Leeds, U.K.: ARC Humanities Press, 2025.",
+        "page_number": "Mentioned and reproduced: p. 34-36, fig. 7",
+        "url": ""
+      },
+      {
+        "citation": "Denson, Ryan. <em>A Zoobiography of the Ancient Sea Monster.</em> London: Bloomsbury Academic, 2026.",
+        "page_number": "Mentioned and reproduced: p. 107, fig. 11",
+        "url": ""
+      },
+      {
+        "citation": "Denson, Ryan. <em>A Zoobiography of the Ancient Sea Monster.</em> London: Bloomsbury Academic, 2026.",
+        "page_number": "Mentioned: p. 107; Reproduced: p. 107, fig. 11",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1965.238",
+    "images": {
+      "annotation": "2008 Photography, Remastered 2026",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1965.238/1965.238_web.jpg",
+        "width": "746",
+        "height": "900",
+        "filesize": "123551",
+        "filename": "1965.238_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1965.238/1965.238_print.jpg",
+        "width": "2818",
+        "height": "3400",
+        "filesize": "1367766",
+        "filename": "1965.238_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1965.238/1965.238_full.tif",
+        "width": "4992",
+        "height": "6024",
+        "filesize": "90241428",
+        "filename": "1965.238_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1965.238/1965.238_alt0_web.jpg",
+          "width": "690",
+          "height": "893",
+          "filesize": "262341"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1965.238/1965.238_alt0_print.jpg",
+          "width": "2627",
+          "height": "3400",
+          "filesize": "4460786"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1965.238/1965.238_alt0_full.tif",
+          "width": "4250",
+          "height": "5500",
+          "filesize": "70156824"
+        },
+        "date_created": "2008-04-16T15:40:46",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1965.238/1965.238_alt1_web.jpg",
+          "width": "690",
+          "height": "893",
+          "filesize": "277529"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1965.238/1965.238_alt1_print.jpg",
+          "width": "2628",
+          "height": "3400",
+          "filesize": "4558358"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1965.238/1965.238_alt1_full.tif",
+          "width": "4157",
+          "height": "5379",
+          "filesize": "67113584"
+        },
+        "date_created": "2008-04-16T15:57:44",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1965.238/1965.238_alt2_web.jpg",
+          "width": "634",
+          "height": "893",
+          "filesize": "348215"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1965.238/1965.238_alt2_print.jpg",
+          "width": "2413",
+          "height": "3400",
+          "filesize": "5254445"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1965.238/1965.238_alt2_full.tif",
+          "width": "3549",
+          "height": "5000",
+          "filesize": "53250908"
+        },
+        "date_created": "2005-10-26T17:57:00",
+        "annotation": ""
+      }
+    ],
+    "creditline": "John L. Severance Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 141644,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1965-09-11T00:00:00",
+    "sortable_date": 280,
+    "date_added_to_oa": null,
+    "date_text": "280–90 CE",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-11-05 13:17:24.933000"
+  }
+}

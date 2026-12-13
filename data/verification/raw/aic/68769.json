@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 68769,
+    "title": "Vase (Vase étrusque à rouleau)",
+    "main_reference_number": "1987.1",
+    "date_start": 1813,
+    "date_end": 1813,
+    "date_display": "1813",
+    "artist_display": "Sèvres Porcelain Manufactory (1756–present)\nModel designed by Charles Percier (born France, 1764–1838)\nDecoration designed by Alexandre-Theodore Brogniart (born France, 1739–1813)\nFlowers and ornament painted by Gilbert Drouet (active France, 1785–1825)\nBirds painted by Christophe-Ferdinand Caron (active France, 1792–1815)\nSèvres, France",
+    "place_of_origin": "Sèvres",
+    "description": "<p>The design for this monumental vase was begun around 1810 during the reign of Napoleon I, but it was not completed and released from the Sèvres Porcelain Manufactory until 1814, after the emperor’s defeat and the restoration of the Bourbon monarchy. Recognizing the diplomatic potential of such a magnificent vase, King Louis XVIII presented it to the British foreign secretary, Viscount Castlereagh, 2nd Marquess of Londonderry. The gift was likely a strategic attempt by the French to gain British favor, as Castlereagh played a key role in rebalancing power in Europe during the Congress of Vienna following Napoleon’s defeat.</p>\n",
+    "medium_display": "Enameled and gilded hard-paste porcelain and\ngilded bronze",
+    "credit_line": "Harold L. Stewart and Harry and Maribel G. Blum endowment funds",
+    "is_public_domain": true,
+    "department_title": "Applied Arts of Europe",
+    "classification_title": "vase",
+    "image_id": "b6a9355f-aca4-b264-772f-a86ec22731e5"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

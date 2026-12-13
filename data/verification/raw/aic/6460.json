@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 6460,
+    "title": "Monk Carrying Woman",
+    "main_reference_number": "1957.449",
+    "date_start": 1600,
+    "date_end": 1620,
+    "date_display": "1600–20",
+    "artist_display": "Probably after a model by Guillaume Dupré (French, about 1574–1642)\nPossibly the workshop of Claude Bertélemy (French, 1525–1626)\nFontainebleau or Avon, France",
+    "place_of_origin": "Avon",
+    "description": null,
+    "medium_display": "Lead-glazed earthenware",
+    "credit_line": "Purchased through the Annett Maltby Chapin Fund, given in memory of Mr. and Mrs. Charles Henry Chapin.",
+    "is_public_domain": true,
+    "department_title": "Applied Arts of Europe",
+    "classification_title": "earthenware",
+    "image_id": "ff458214-8e24-c306-8128-321408efeef8"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

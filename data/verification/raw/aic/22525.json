@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 22525,
+    "title": "Duck-Shaped Ewer with Daoist Priest",
+    "main_reference_number": "1964.1213",
+    "date_start": 1100,
+    "date_end": 1199,
+    "date_display": "Goryeo dynasty (918–1392), 12th century",
+    "artist_display": "Korea",
+    "place_of_origin": "Korea",
+    "description": "<p>One of the notable artistic accomplishments of the Goryeo period was the production of sculptural celadon ceramics, such as this ingenious duck-shaped vessel. The duck’s extended tail is swept upwards to form a handle, which supports a human figure holding a bowl that wine would have been poured into, and its beak is fashioned into a spout. The human figure wears a headdress and a flowing robe, indicating that he is a Daoist immortal and suggesting that this ewer was used for ritual or ceremonial purposes. In its carefully rendered details and beautifully translucent color, this vessel is both a technical tour de force and a playfully charming object for admiration and delight.</p>\n",
+    "medium_display": "Stoneware with celadon glaze and underglaze incised decoration",
+    "credit_line": "Bequest of Russell Tyson",
+    "is_public_domain": true,
+    "department_title": "Arts of Asia",
+    "classification_title": "ewer (vessel)",
+    "image_id": "97cc0bab-666f-dcee-02e9-0d2e1d3e0d7b"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

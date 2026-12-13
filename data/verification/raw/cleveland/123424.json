@@ -1,0 +1,226 @@
+{
+  "data": {
+    "id": 123424,
+    "accession_number": "1943.654",
+    "share_license_status": "CC0",
+    "tombstone": "Overmantel Decoration, c. 1675–77. Grinling Gibbons (British, 1648–1721). Lindenwood; part 1: 69.3 x 178.4 cm (27 5/16 x 70 1/4 in.); part 2: 164.5 x 27.3 cm (64 3/4 x 10 3/4 in.); part 3: 177.8 x 26.7 cm (70 x 10 1/2 in.). The Cleveland Museum of Art, Grace Rainey Rogers Fund, 1943.654",
+    "current_location": "203A British Painting and Decorative Arts",
+    "title": "Overmantel Decoration",
+    "creation_date": "c. 1675–77",
+    "creation_date_earliest": 1675,
+    "creation_date_latest": 1677,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "England, 17th century (Charles II)"
+    ],
+    "technique": "lindenwood",
+    "support_materials": [],
+    "department": "European Painting and Sculpture",
+    "collection": "Sculpture",
+    "type": "Sculpture",
+    "measurements": "Part 1: 69.3 x 178.4 cm (27 5/16 x 70 1/4 in.); Part 2: 164.5 x 27.3 cm (64 3/4 x 10 3/4 in.); Part 3: 177.8 x 26.7 cm (70 x 10 1/2 in.)",
+    "dimensions": {
+      "part 1": {
+        "height": 0.693,
+        "height_inch": 27,
+        "height_inch_fraction": 0.3125,
+        "width": 1.784,
+        "width_inch": 70,
+        "width_inch_fraction": 0.25
+      },
+      "part 2": {
+        "height": 1.645,
+        "height_inch": 64,
+        "height_inch_fraction": 0.75,
+        "width": 0.273,
+        "width_inch": 10,
+        "width_inch_fraction": 0.75
+      },
+      "part 3": {
+        "height": 1.778,
+        "height_inch": 70,
+        "height_inch_fraction": 0.0,
+        "width": 0.267,
+        "width_inch": 10,
+        "width_inch_fraction": 0.5
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 309664,
+          "title": "Consuming Passions: The Art of Food and Drink",
+          "description": "<i>Consuming Passions: The Art of Food and Drink</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 26-October 9, 1983).",
+          "opening_date": "1983-07-26T04:00:00"
+        },
+        {
+          "id": 306699,
+          "title": "British Gallery Reinstallation  (June 2020)",
+          "description": "<i>British Gallery Reinstallation  (June 2020)</i>. The Cleveland Museum of Art (organizer).",
+          "opening_date": "2020-06-30T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "No legacy exhibitions.",
+          "opening_date": null
+        }
+      ]
+    },
+    "provenance": [],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "The swags of fruit and foliage featured in this wooden overmantel decoration evoke the bounty of the English countryside.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "The arrangement of architectural elements within grand interior spaces in the late 1600s and early 1700s emphasized symmetry and height. Decorative elements such as elaborately carved mantels, mirrors, paintings, and applied wall decorations were often stacked to achieve a visual focal point at one or both ends of the room. This particular overmantel decoration once hung above the fireplace in the Green Drawing Room of the Earl of Essex at Cassiobury in Watford, near London. In 1823, the British painter William Henry Hunt (1790–1864) produced a watercolor of the drawing room which featured this overmantel decoration.<br><br>Grinling Gibbons was born in Rotterdam, the Netherlands, of English parents. After training there as an artist, he came to England in the 1660s and soon began to work as a sculptor of interior ornament, particularly in wood. One of his first large-scale decorative projects was the series of interiors at Cassiobury House.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q79900620"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1943.654-overmantel-decoratio"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Esterly, David. <em>Grinling Gibbons and the Art of Carving</em>. London: V&amp;A Publishing, 1998.",
+        "page_number": "Mentioned P 183, cat. no. 115",
+        "url": "http://library.clevelandart.org/opac/?func=find-b&find_code=OCL&submit=Search&request=862221831"
+      },
+      {
+        "citation": "Wilcop, Mary, Karen Bishop, Beth M. Edelstein, Colleen Snyder, and Marcus Brathwaite. \"Tilia and Tilt-A-Jet: Abrasive Jet-machining Towards the Treatment and Re-mounting of a Grinling Gibbons Overmantel. <em>Wooden Artifacts Group Postprints (</em>2018).",
+        "page_number": "pp. 51-65",
+        "url": null
+      },
+      {
+        "citation": "\"Conservation. 17th Century Meets 21st: To restore a 17th-century wood carving and simplify its installation in the new British gallery. conservators collaborated with CWRU Sears think[box].” <em>Cleveland Art: Cleveland Museum of Art Members Magazine </em>60, no. 2 (March/April 2020): 38-39.",
+        "page_number": "Reproduced: P. 38; Mentioned: P. 38-39.",
+        "url": ""
+      },
+      {
+        "citation": "Grinling Gibbons Society, <em>Grinling Gibbons Online, </em>accessed 7/2022.",
+        "page_number": "",
+        "url": "https://grinling-gibbons.org/artworks/overmantel-decoration/"
+      }
+    ],
+    "url": "https://clevelandart.org/art/1943.654",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1943.654/1943.654_web.jpg",
+        "width": "900",
+        "height": "813",
+        "filesize": "",
+        "filename": "1943.654_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1943.654/1943.654_print.jpg",
+        "width": "3400",
+        "height": "3072",
+        "filesize": "",
+        "filename": "1943.654_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1943.654/1943.654_full.tif",
+        "width": "10457",
+        "height": "9447",
+        "filesize": "",
+        "filename": "1943.654_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1943.654/1943.654_alt0_web.jpg",
+          "width": "900",
+          "height": "740",
+          "filesize": ""
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1943.654/1943.654_alt0_print.jpg",
+          "width": "3400",
+          "height": "2794",
+          "filesize": ""
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1943.654/1943.654_alt0_full.tif",
+          "width": "11314",
+          "height": "9296",
+          "filesize": ""
+        },
+        "date_created": "2020-03-12T08:22:40",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1943.654/1943.654_alt1_web.jpg",
+          "width": "900",
+          "height": "798",
+          "filesize": "203282"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1943.654/1943.654_alt1_print.jpg",
+          "width": "3400",
+          "height": "3013",
+          "filesize": "2964880"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1943.654/1943.654_alt1_full.tif",
+          "width": "4402",
+          "height": "3901",
+          "filesize": "51542824"
+        },
+        "date_created": "2017-07-13T17:48:59",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Grace Rainey Rogers Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "Paul J. and Edith Ingalls Vignos Gallery",
+    "athena_id": 123424,
+    "creators": [
+      {
+        "id": 8579,
+        "description": "Grinling Gibbons (British, 1648–1721)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1648",
+        "death_year": "1721",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1943-12-29T00:00:00",
+    "sortable_date": 1675,
+    "date_added_to_oa": null,
+    "date_text": "c. 1675–77",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "cover",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-05-29 06:21:01.201000"
+  }
+}

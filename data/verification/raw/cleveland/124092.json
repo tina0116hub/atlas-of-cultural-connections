@@ -1,0 +1,479 @@
+{
+  "data": {
+    "id": 124092,
+    "accession_number": "1944.93",
+    "share_license_status": "CC0",
+    "tombstone": "Portrait of a Woman, c. 1665. Gerard ter Borch (Dutch, 1617–1681). Oil on canvas; framed: 87.5 x 77 x 7 cm (34 7/16 x 30 5/16 x 2 3/4 in.); unframed: 63.3 x 52.7 cm (24 15/16 x 20 3/4 in.). The Cleveland Museum of Art, The Elisabeth Severance Prentiss Collection, 1944.93",
+    "current_location": "215 French, German, and Dutch",
+    "title": "Portrait of a Woman",
+    "creation_date": "c. 1665",
+    "creation_date_earliest": 1650,
+    "creation_date_latest": 1670,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "Netherlands"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "European Painting and Sculpture",
+    "collection": "P - Netherlandish-Dutch",
+    "type": "Painting",
+    "measurements": "Framed: 87.5 x 77 x 7 cm (34 7/16 x 30 5/16 x 2 3/4 in.); Unframed: 63.3 x 52.7 cm (24 15/16 x 20 3/4 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 0.875,
+        "height_inch": 34,
+        "height_inch_fraction": 0.4375,
+        "width": 0.77,
+        "width_inch": 30,
+        "width_inch_fraction": 0.3125,
+        "depth": 0.07,
+        "depth_inch": 2,
+        "depth_inch_fraction": 0.75
+      },
+      "unframed": {
+        "height": 0.633,
+        "height_inch": 24,
+        "height_inch_fraction": 0.9375,
+        "width": 0.527,
+        "width_inch": 20,
+        "width_inch_fraction": 0.75
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 312517,
+          "title": "The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition",
+          "description": "<i>The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 26-October 4, 1936).",
+          "opening_date": "1936-06-26T04:00:00"
+        },
+        {
+          "id": 311898,
+          "title": "35th Anniversary Exhibition",
+          "description": "<i>35th Anniversary Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 20-September 30, 1951).",
+          "opening_date": "1951-06-20T04:00:00"
+        },
+        {
+          "id": 335881,
+          "title": "Great Portraits by Famous Painters",
+          "description": "<i>Great Portraits by Famous Painters</i>. Minneapolis Institute of Art, Minneapolis, MN (organizer) (November 11-December 23, 1952).",
+          "opening_date": "1952-11-11T05:00:00"
+        },
+        {
+          "id": 335889,
+          "title": "Seventeenth Century Dutch Paintings and Drawings",
+          "description": "<i>Seventeenth Century Dutch Paintings and Drawings</i>. Akron Art Museum (organizer) (October 10-November 11, 1956).",
+          "opening_date": "1956-10-10T04:00:00"
+        },
+        {
+          "id": 519242,
+          "title": "Masters of Seven Centuries",
+          "description": "<i>Masters of Seven Centuries</i>. Wildenstein & Co., New York, NY (February 27-March 31, 1962).",
+          "opening_date": "1962-02-27T05:00:00"
+        },
+        {
+          "id": 300779,
+          "title": "Juxtapositions",
+          "description": "<i>Juxtapositions</i>. The Cleveland Museum of Art, Cleveland, OH (September 11-October 10, 1965).",
+          "opening_date": "1965-09-11T04:00:00"
+        },
+        {
+          "id": 301805,
+          "title": "Dutch Art and Life in the Seventeenth Century",
+          "description": "<i>Dutch Art and Life in the Seventeenth Century</i>. The Cleveland Museum of Art, Cleveland, OH (July 10-September 2, 1973).",
+          "opening_date": "1973-07-10T04:00:00"
+        },
+        {
+          "id": 335858,
+          "title": "Dutch Seventeenth-Century Portraiture, the Golden Age",
+          "description": "<i>Dutch Seventeenth-Century Portraiture, the Golden Age</i>. John and Mable Ringling Museum of Art, Sarasota, FL (organizer) (December 4, 1980-February 8, 1981).",
+          "opening_date": "1980-12-04T05:00:00"
+        },
+        {
+          "id": 218296,
+          "title": "Gerard ter Borch",
+          "description": "<i>Gerard ter Borch</i>. National Gallery of Art, Landover, MD (November 7, 2004-January 30, 2005); The Detroit Institute of Arts, Detroit, MI (February 28-May 22, 2005).",
+          "opening_date": "2004-11-07T00:00:00"
+        },
+        {
+          "id": 223369,
+          "title": "Rembrandt exhibition - Reciprocal Loan",
+          "description": "<i>Rembrandt exhibition - Reciprocal Loan</i>. The Nelson-Atkins Museum of Art, Kansas City, MO (organizer) (October 30, 2011-September 16, 2012).",
+          "opening_date": "2011-10-30T00:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>Exhibition of Works by the Old Masters and Deceased Masters of the British School. </em>London: Royal Academy of Arts, 1877, cat. no. 277.",
+          "opening_date": null
+        },
+        {
+          "description": "<em>The Prentiss Bequest. </em>Cleveland Museum of Art, 1944, cat. no. 15.",
+          "opening_date": "1944-01-01T00:00:00"
+        },
+        {
+          "description": "<em>Old Masters from Midwestern Museums</em>. Grand Rapids (Michigan) Art Gallery, December 1, 1948-January 2, 1949.",
+          "opening_date": "1948-12-01T00:00:00"
+        },
+        {
+          "description": "<em>Dutch Painting: The Golden Age</em>. Metropolitan Museum of Art (October 28-December 15, 1954); Toledo (Ohio) Museum of Art (January 2-February 12, 1955); Art Gallery of Toronto (Canada) (February 19-March 25, 1955), cat. no. 11.",
+          "opening_date": "1954-10-28T00:00:00"
+        },
+        {
+          "description": "<em>Masters of Seven Centuries</em>. Wildenstein &amp; Co, New York. (February 27-March 31, 1962), cat. no. 21.",
+          "opening_date": "1962-02-27T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "(presumably) Jan Jacob [Jean-Jacques de] Faesch [1755-1831], Amsterdam)",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->Previous provenance erroneously identified the seller with the renowned collector Cardinal Joseph Fesch (1763–1839). Jan Jacob Faesch was one of the richest Amsterdammers of his day. His wealth was derived principally from the sugar and coffee trade; he owned multiple estates in Surinam. He is included in a list compiled of the wealthiest Dutch citizens in c. 1812, with an income of 50,000 frcs. (see: Eduard de Biema, “Amsterdamsche Fortuinen onder het Fransche Keizerrijk,” <em>De Navorscher</em> 54 [1904], p. 318).&nbsp; Faesch sold his business in 1827 and his country retreat, Westermeer, in 1828.&nbsp; The 1833 auction sale catalogue refers to the seller as “Jean-Jacques de Jean-Jacques de Faesch”—probably an indication that the seller was a similarly-named son of Faesch, who had died two years earlier</div>"
+        ],
+        "date": null,
+        "sortorder": 1
+      },
+      {
+        "description": "(de Vries … Roos, Amsterdam, sale Jean-Jacques de Jean-Jacques de Faesch, July 3, 1833, no. 56 [“Een prachtig gekleed Dame, staande bij een tafel en stoel, beide met rood bekleedsel”, canvas, 6p 3d x 5p 1d; fl. 90, to Chaplin or Chaplen or Chapplaen])",
+        "citations": [],
+        "footnotes": [
+          ""
+        ],
+        "date": "1833",
+        "sortorder": 2
+      },
+      {
+        "description": "F. Austen, London",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->Possibly [John] Francis Austen (1817–1893) of Capel Manor, Horsmonden, Kent. No painting of this description was included in the sale of the late J. F. Austen, London (Christie’s), March 18, 1921.&nbsp;</div>"
+        ],
+        "date": "1877",
+        "sortorder": 3
+      },
+      {
+        "description": "[M. Knoedler & Co., New York];",
+        "citations": [],
+        "footnotes": null,
+        "date": null,
+        "sortorder": 4
+      },
+      {
+        "description": "Elisabeth Severance Prentiss, Cleveland, 1923, by bequest to the Cleveland Museum of Art, 1944.",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->The art dealer René Gimpel mentions seeing the painting on a visit to the Prentiss home on May 31, 1923; see: René Gimpel, <em>Diary of an Art Dealer</em> (New York: Farrar, Straus, Giroux, 1966), p. 227.</div>"
+        ],
+        "date": "by 1923",
+        "sortorder": 5
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "The pair to this painting (in the National Gallery, London), depicts a man in equally fashionable dress.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Every detail of his subject’s elaborate costume is skillfully recorded: glittering jewels, filmy lace, knots of ribbons, heavy black silk, and shimmering white satin. The ability to recreate satin’s luster was Gerard ter Borch’s particular trademark: he used fine flicks and sweeps of the brush, occasionally adding and wiping away tiny bits of paint to make the white fabric appear to shine. Ter Borch offset the profusion of costume detail by deliberately isolating the figure within a spare setting, allowing us to appreciate the woman’s cool composure. Although her identity is not known, she was undoubtedly a member of the wealthy Dutch elite.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q48804408"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1944.93-portrait-of-a-woman"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Graves, Algernon.<em> Century of Loan Exhibitions 1813-1912</em>. London: Graves, 1913.",
+        "page_number": "Mentioned: vol. 3, p. 1301",
+        "url": null
+      },
+      {
+        "citation": "Hofstede de Groot, C. P. <em>A Catalogue Raisonné of the Works of the Most Eminent Dutch Painters of the Seventeenth Century.</em> 8 vols London: Macmillan and Co, 1908-.",
+        "page_number": "Mentioned: vol. 5, p. 78, no. 220; p. 128, no. 416f.",
+        "url": null
+      },
+      {
+        "citation": "<em>Catalogue of the Twentieth Anniversary Exhibition of the Cleveland Museum of Art: The Official Art Exhibit of the Great Lakes Exposition : June Twenty-Sixth to October Fourth 1936</em>. [Cleveland, Ohio]: [Cleveland Museum of Art], 1936.",
+        "page_number": "Mentioned and Reproduced: p. 97, pl. LIII, cat. no. 245",
+        "url": null
+      },
+      {
+        "citation": "Hannema, Frans. <em>Gerard Terborch</em>. Amsterdam: \"De Gulden ster\", 1943.",
+        "page_number": "Mentioned: p. 101; Reproduced: p. 163",
+        "url": null
+      },
+      {
+        "citation": "<em>Catalogue of the Elisabeth Severance Prentiss Collection : Bequest of Elisabeth Severance Prentiss, 1944.</em> [Cleveland]: The Cleveland Museum of Art, 1944.",
+        "page_number": "Reproduced: p. [19], Plate VII, cat. no. 15; Mentioned: p. 28, cat. no. 15",
+        "url": "https://archive.org/details/Prentiss/page/n32"
+      },
+      {
+        "citation": "Francis, Henry A. \"Paintings in the Prentiss Bequest,\" T<em>he Bulletin of the Cleveland Museum of Art </em>31, no. 6 (June, 1944): 88-89.",
+        "page_number": "Reproduced: p. 86",
+        "url": null
+      },
+      {
+        "citation": "<em>Paintings in the Cleveland Museum of Art. </em>Cleveland: Cleveland Museum of Art, 1945.",
+        "page_number": "Reproduced: p. 23",
+        "url": null
+      },
+      {
+        "citation": "<em>Great Portraits by Famous Painters</em>. Exh. cat. Minneapolis, Minn.: Minneapolis Institute of Arts, 1952.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Coe, Nancy. <em>The History of the Collecting of European Paintings and Drawings in the City of Cleveland</em>. Thesis M.A. Oberlin College, 1955.",
+        "page_number": "Mentioned: v. 2, p. 217, no. 22; Reproduced pl. XLIII",
+        "url": null
+      },
+      {
+        "citation": "<em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+        "page_number": "Mentioned and Reproduced: cat. no. 441",
+        "url": "https://archive.org/details/CMAHandbook1958/page/n81"
+      },
+      {
+        "citation": "Gudlaugsson, S. J. <em>Geraert ter Borch</em>. 2 vols The Hague: M. Nijhoff, 1959-60.",
+        "page_number": "Mentioned: vol. 1, p. 140, 337, vol. 2, p. 190; Reproduced: vol. 2 fig. 194",
+        "url": null
+      },
+      {
+        "citation": "<em>Masters of Seven Centuries: Paintings and Drawings from the 14th to 20th Century; Loan Exhibition for the Benefit of the Wellesley College Faculty Salary Advancement Fund, March 1 to 31, 1962</em>. Exh. cat. New York: Wildenstein, 1962.",
+        "page_number": "Mentioned: cat. no. 21",
+        "url": null
+      },
+      {
+        "citation": "Gimpel, René. <em>Journal d'un Collectionneur, Marchand de Tableaux.</em> [Paris]: Calmann-Lévy, 1963.",
+        "page_number": "Mentioned: p. 236",
+        "url": null
+      },
+      {
+        "citation": "Payne, Blanche. <em>History of Costume: From the Ancient Egyptians to the Twentieth Century.</em> New York, NY: Harper &amp; Row, 1965.",
+        "page_number": "Reproduced: p. 398",
+        "url": null
+      },
+      {
+        "citation": "<em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 126",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n150"
+      },
+      {
+        "citation": "<em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 126",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n150"
+      },
+      {
+        "citation": "<em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 162",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n182"
+      },
+      {
+        "citation": "Wilson, William Harry. <em>Dutch Seventeenth Century Portraiture, the Golden Age</em>. Exh. cat. Sarasota, FL: The John and Mable Ringling Museum of Art, 1980.",
+        "page_number": "Mentioned and Reproduced: p. 23, cat. no. 10",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art.<em> The Cleveland Museum of Art Catalogue of Paintings, Part 3: European Paintings of the 16th, 17th, and 18th Centuries</em>. Cleveland, OH: The Cleveland Museum of Art, 1982.",
+        "page_number": "Mentioned: p. 222; Reproduced: p. 223",
+        "url": null
+      },
+      {
+        "citation": "Tortora, Phyllis G., and Keith Eubank. <em>A Survey of Historic Costume</em>. New York, NY: Fairchild Publications, 1989.",
+        "page_number": "Reproduced: p. 157, fig. 10.10",
+        "url": null
+      },
+      {
+        "citation": "MacLaren, Neil, and Christopher Brown. T<em>he Dutch School, 1600-1900. </em>2 vols. London: National Gallery Publications, 1991.",
+        "page_number": "Mentioned: vol. 1, p. 39-40",
+        "url": null
+      },
+      {
+        "citation": "Chong, Alan.<em> European &amp; American Painting in the Cleveland Museum of Art: A Summary Catalogue.</em> Cleveland, OH: Cleveland Museum of Art, 1993.",
+        "page_number": "Reproduced: p. 18",
+        "url": null
+      },
+      {
+        "citation": "Kettering, Alison McNeil. \"Gerard Ter Borch's Portraits for the Deventer Elite.\" <em>Simiolus: Netherlands Quarterly for the History of Art</em> 27, no. 1/2 (1999): 46-69.",
+        "page_number": "Mentioned: p. 51, no. 9",
+        "url": null
+      },
+      {
+        "citation": "Wheelock, Arthur K.. <em>Gerard Ter Borch.</em> Washington, D.C.: National Gallery of Art, 2004.",
+        "page_number": "Reproduced: p. 148",
+        "url": null
+      },
+      {
+        "citation": "<em>Exhibition of Works by the Old Masters and Deceased Masters of the British School. </em>Exh. Cat. London: Royal Academy of Arts, in association with William Clowes and Sons, 1877.<em><br></em>",
+        "page_number": "Mentioned: p. 49, no. 277",
+        "url": "https://www.royalacademy.org.uk/art-artists/exhibition-catalogue/1877-old-masters-and-deceased-masters-of-the-british-school"
+      }
+    ],
+    "url": "https://clevelandart.org/art/1944.93",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1944.93/1944.93_web.jpg",
+        "width": "739",
+        "height": "893",
+        "filesize": "419762",
+        "filename": "1944.93_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1944.93/1944.93_print.jpg",
+        "width": "2814",
+        "height": "3400",
+        "filesize": "6953994",
+        "filename": "1944.93_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1944.93/1944.93_full.tif",
+        "width": "4417",
+        "height": "5335",
+        "filesize": "70722024",
+        "filename": "1944.93_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1944.93/1944.93_alt0_web.jpg",
+          "width": "736",
+          "height": "893",
+          "filesize": "397436"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1944.93/1944.93_alt0_print.jpg",
+          "width": "2802",
+          "height": "3400",
+          "filesize": "6311752"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1944.93/1944.93_alt0_full.tif",
+          "width": "4619",
+          "height": "5605",
+          "filesize": "77700796"
+        },
+        "date_created": "2009-05-12T13:16:06",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1944.93/1944.93_alt1_web.jpg",
+          "width": "732",
+          "height": "893",
+          "filesize": "479237"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1944.93/1944.93_alt1_print.jpg",
+          "width": "2786",
+          "height": "3400",
+          "filesize": "7724472"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1944.93/1944.93_alt1_full.tif",
+          "width": "4786",
+          "height": "5841",
+          "filesize": "83898472"
+        },
+        "date_created": "2009-05-12T13:23:24",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1944.93/1944.93_alt2_web.jpg",
+          "width": "785",
+          "height": "893",
+          "filesize": "463359"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1944.93/1944.93_alt2_print.jpg",
+          "width": "2987",
+          "height": "3400",
+          "filesize": "6938625"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1944.93/1944.93_alt2_full.tif",
+          "width": "4631",
+          "height": "5271",
+          "filesize": "73263760"
+        },
+        "date_created": "2009-05-11T18:28:30",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1944.93/1944.93_alt3_web.jpg",
+          "width": "739",
+          "height": "893",
+          "filesize": "409609"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1944.93/1944.93_alt3_print.jpg",
+          "width": "2813",
+          "height": "3400",
+          "filesize": "6048904"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1944.93/1944.93_alt3_full.tif",
+          "width": "3778",
+          "height": "4567",
+          "filesize": "51784672"
+        },
+        "annotation": ""
+      }
+    ],
+    "creditline": "The Elisabeth Severance Prentiss Collection",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "Samuel Rosenthal Family Gallery",
+    "athena_id": 124092,
+    "creators": [
+      {
+        "id": 2590,
+        "description": "Gerard ter Borch (Dutch, 1617–1681)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1617",
+        "death_year": "1681",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1944-03-17T00:00:00",
+    "sortable_date": 1650,
+    "date_added_to_oa": null,
+    "date_text": "c. 1665",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Portrait of a Lady Standing"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-05-29 06:23:56.446000"
+  }
+}

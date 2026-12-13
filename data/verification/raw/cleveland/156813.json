@@ -1,0 +1,292 @@
+{
+  "data": {
+    "id": 156813,
+    "accession_number": "1992.398",
+    "share_license_status": "CC0",
+    "tombstone": "On Bos'n's Hill, 1901. Edmund C. Tarbell (American, 1862–1938). Oil on canvas; framed: 126 x 100.3 x 5.8 cm (49 5/8 x 39 1/2 x 2 5/16 in.); unframed: 106 x 78 cm (41 3/4 x 30 11/16 in.); former: 127.6 x 101.6 x 8.9 cm (50 1/4 x 40 x 3 1/2 in.). The Cleveland Museum of Art, Gift of Mr. and Mrs. Thomas A. Mann and Robert A. Mann, 1992.398",
+    "current_location": "208 American Gilded Age and Realism",
+    "title": "On Bos'n's Hill",
+    "creation_date": "1901",
+    "creation_date_earliest": 1901,
+    "creation_date_latest": 1901,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "United States"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "American Painting and Sculpture",
+    "collection": "American - Painting",
+    "type": "Painting",
+    "measurements": "Framed: 126 x 100.3 x 5.8 cm (49 5/8 x 39 1/2 x 2 5/16 in.); Unframed: 106 x 78 cm (41 3/4 x 30 11/16 in.); Former: 127.6 x 101.6 x 8.9 cm (50 1/4 x 40 x 3 1/2 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 1.26,
+        "height_inch": 49,
+        "height_inch_fraction": 0.625,
+        "width": 1.003,
+        "width_inch": 39,
+        "width_inch_fraction": 0.5,
+        "depth": 0.058,
+        "depth_inch": 2,
+        "depth_inch_fraction": 0.3125
+      },
+      "unframed": {
+        "height": 1.06,
+        "height_inch": 41,
+        "height_inch_fraction": 0.75,
+        "width": 0.78,
+        "width_inch": 30,
+        "width_inch_fraction": 0.6875
+      },
+      "former": {
+        "height": 1.276,
+        "height_inch": 50,
+        "height_inch_fraction": 0.25,
+        "width": 1.016,
+        "width_inch": 40,
+        "width_inch_fraction": 0.0,
+        "depth": 0.089,
+        "depth_inch": 3,
+        "depth_inch_fraction": 0.5
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 226326,
+          "title": "Impressionism Transformed: The Paintings of Edmund C. Tarbell",
+          "description": "<i>Impressionism Transformed: The Paintings of Edmund C. Tarbell</i>. Currier Museum of Art, Manchester, NH (organizer) (October 13, 2001-January 13, 2002); Delaware Art Museum, Wilmington, DE (February 15-April 28, 2002); Terra Museum of American Art (May 11-July 21, 2002).",
+          "opening_date": "2001-10-13T00:00:00"
+        },
+        {
+          "id": 184052,
+          "title": "Cleveland Collects American Art of the Gilded Age",
+          "description": "<i>Cleveland Collects American Art of the Gilded Age</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 23-May 18, 2003).",
+          "opening_date": "2003-02-23T00:00:00"
+        },
+        {
+          "id": 211073,
+          "title": "Jewel City:  Art of the Panama-Pacific International Exposition",
+          "description": "<i>Jewel City:  Art of the Panama-Pacific International Exposition</i>. Fine Arts Museums of San Francisco, de Young Museum (October 17, 2015-January 10, 2016).",
+          "opening_date": "2015-10-17T00:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "Pittsburgh, Carnegie Institute, Sixth Annual Exhibition ( 7 November 1901-1 January 1902), cat. no. 94.",
+          "opening_date": "1901-11-07T00:00:00"
+        },
+        {
+          "description": "New York, Durand-Ruel Galleries (31 March-14 April 1902), cat. no. 27; (see References: Ten American Painters).",
+          "opening_date": "1902-03-31T00:00:00"
+        },
+        {
+          "description": "Boston, St. Boltoph Club (21 April-10 May 1902), cat. no. 23; (see References: Ten American Painters; painting misspelled in this).",
+          "opening_date": "1902-04-21T00:00:00"
+        },
+        {
+          "description": "Cincinnati, Cincinnati Art Museum, Ninth Annual Exhibition (1902).",
+          "opening_date": "1902-01-01T00:00:00"
+        },
+        {
+          "description": "Worcester, MA, Worcester Art Museum, A Collection of Paintings by Edmund C. Tarbell of Boston (1905), cat. no. 10, lent by S.D. Bush.",
+          "opening_date": "1905-01-01T00:00:00"
+        },
+        {
+          "description": "New York, Montross Gallery, One-Man Exhibition [not official title], (1-14 February 1907).",
+          "opening_date": "1907-02-01T00:00:00"
+        },
+        {
+          "description": "Cincinnati, Cincinnati Art Museum, Fourteenth Annual Exhibition of American Art (1907), cat. no. 19.",
+          "opening_date": "1907-01-01T00:00:00"
+        },
+        {
+          "description": "Philadelphia, Pennsylvania Academy of Fine Arts, Retrospective Exhibition of The Ten American Painters (11 April-3 May 1908), cat. no. 78 as lent by L.D. Bush.",
+          "opening_date": "1908-04-11T00:00:00"
+        },
+        {
+          "description": "Boston, Copley Hall, Exhibition of Paintings by Edmund C. Tarbell (May, 1912), cat. no. 27.",
+          "opening_date": "1912-05-01T00:00:00"
+        },
+        {
+          "description": "Philadelphia, Pennsylvania Academy of Fine Arts, Exhibition of Contemporary Art (1912), cat. no. 27.",
+          "opening_date": "1912-01-01T00:00:00"
+        },
+        {
+          "description": "San Francisco, Palace of Fine Arts, Panama-Pacific International Exposition (1915), cat. no. 3958.",
+          "opening_date": "1915-01-01T00:00:00"
+        },
+        {
+          "description": "New York, Knoedler &amp; Co. (February, 1918), cat. no. 1.",
+          "opening_date": "1918-02-01T00:00:00"
+        },
+        {
+          "description": "Boston, Museum of Fine Arts, Frank W. Benson, Edmund C. Tarbell: Exhibition of Paintings, Drawings, and Prints (16 November-15 December 1938), cat. no. 174, as lent by Mrs. Dacre Bush.",
+          "opening_date": "1938-11-16T00:00:00"
+        },
+        {
+          "description": "New York, Wickersham Gallery, American Paintings, Drawings, Watercolors (1968)",
+          "opening_date": "1968-01-01T00:00:00"
+        },
+        {
+          "description": "Washington, D.C., The White House, Extended loan from Mr. and Mrs. Thomas Mann (1976-1992); for the Carter Collection.",
+          "opening_date": "1976-01-01T00:00:00"
+        }
+      ]
+    },
+    "provenance": [],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "The artist was a popular art professor in Boston, and his followers were nicknamed \"Tarbellites.\"",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Located in New Castle, New Hampshire, Bos’n’s Hill was a favored leisure spot for Tarbell’s family, which included four children. It provides the luminous setting for this depiction of the artist’s wife, Emeline, who strolls through the landscape with a parasol to protect her from the sun, while a beloved pet dog accompanies her. Four years later, the couple purchased a summer house nearby.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60476933"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1992.398-on-bos-n-s-hill"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Strickler, Susan E., Linda Jones Docherty, Erica E. Hirshler, and Edmund Charles Tarbell. <em>Impressionism Transformed: The Paintings of Edmund C. Tarbell</em>. Manchester, N.H.: Currier Gallery of Art, 2001.",
+        "page_number": "illus. plate 12, p. 50; pp. 23, 51, 146",
+        "url": null
+      },
+      {
+        "citation": "Pierce, Patricia Jobe, and John Douglas Ingraham. <em>Edmund C. Tarbell and the Boston School of Painting, 1889-1980</em>. Hingham, MA: Pierce Galleries, 1980.",
+        "page_number": "Mentioned: p. 85-93; Reproduced: pl. 26",
+        "url": null
+      },
+      {
+        "citation": "Gerdts, William H. <em>Ten American Painters</em>. New York, NY: Spanierman Gallery, 1990.",
+        "page_number": "Reproduced: p. 21; Mentioned: 22-23, 126, 184",
+        "url": null
+      },
+      {
+        "citation": "“1993 Annual Report.” <em>The Bulletin of the Cleveland Museum of Art</em> 81, no. 6 (July 1994): 143–218.",
+        "page_number": "Mentioned: p. 160",
+        "url": "http://www.jstor.org/stable/25161457"
+      },
+      {
+        "citation": "Buckley, Laurene. <em>Joseph DeCamp: Master Painter of the Boston School</em>. Munich, Germany; New York, NY: Prestel, 1995.",
+        "page_number": "Mentioned: p. 63-68; Reproduced: p. 78",
+        "url": null
+      },
+      {
+        "citation": "Buckley, Laurene, and Edmund Charles Tarbell. <em>Edmund C. Tarbell: Poet of Domesticity</em>. New York, NY: Hudson Hills Press, 2001.",
+        "page_number": "Mentioned p. 51-59, 107-120; Reproduced: pl. 22",
+        "url": null
+      },
+      {
+        "citation": "Strickler, Susan E., Linda Jones Docherty, and Erica E. Hirshler. <em>Impressionism Transformed: The Paintings of Edmund C. Tarbell</em>. Manchester, NH.: Currier Gallery of Art, 2001.",
+        "page_number": "Reproduced: p. 50; Mentioned: p. 23, 51, 146",
+        "url": null
+      },
+      {
+        "citation": "Ganz, James A.ed. Jewel City: Art from San Francisco's Panama-Pacific International Exhibition. San Francisco, CA: Fine Arts Museums of San Francisco; Oakland, CA: University of California Press, 2015.",
+        "page_number": "P. 134; reproduced: p. 186, figure 60",
+        "url": null
+      }
+    ],
+    "url": "https://clevelandart.org/art/1992.398",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1992.398/1992.398_web.jpg",
+        "width": "659",
+        "height": "893",
+        "filesize": "545614",
+        "filename": "1992.398_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1992.398/1992.398_print.jpg",
+        "width": "2510",
+        "height": "3400",
+        "filesize": "7442333",
+        "filename": "1992.398_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1992.398/1992.398_full.tif",
+        "width": "3601",
+        "height": "4877",
+        "filesize": "52718140",
+        "filename": "1992.398_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1992.398/1992.398_alt0_web.jpg",
+          "width": "716",
+          "height": "893",
+          "filesize": "586954"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1992.398/1992.398_alt0_print.jpg",
+          "width": "2726",
+          "height": "3400",
+          "filesize": "7435286"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1992.398/1992.398_alt0_full.tif",
+          "width": "2958",
+          "height": "3690",
+          "filesize": "32790116"
+        },
+        "date_created": "2008-06-23T14:40:40",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Gift of Mr. and Mrs. Thomas A. Mann and Robert A. Mann",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "The Cleveland Foundation Gallery",
+    "athena_id": 156813,
+    "creators": [
+      {
+        "id": 3303,
+        "description": "Edmund C. Tarbell (American, 1862–1938)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1862",
+        "death_year": "1938",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1993-02-17T00:00:00",
+    "sortable_date": 1901,
+    "date_added_to_oa": 20261117,
+    "date_text": "1901",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-11-17 12:58:04.340000"
+  }
+}

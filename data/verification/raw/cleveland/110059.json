@@ -1,0 +1,300 @@
+{
+  "data": {
+    "id": 110059,
+    "accession_number": "1928.660",
+    "share_license_status": "CC0",
+    "tombstone": "Red-Figure Lekythos (Oil Vessel): Warrior Cutting Hair, c. 480–470 BCE. Attributed to Oionokles Painter (Greek, Attic, active c. 480–460 BCE). Ceramic; overall: 43.5 x 16.5 cm (17 1/8 x 6 1/2 in.). The Cleveland Museum of Art, The Charles W. Harkness Endowment Fund, 1928.660",
+    "current_location": "102B Greek",
+    "title": "Red-Figure Lekythos (Oil Vessel): Warrior Cutting Hair",
+    "creation_date": "c. 480–470 BCE",
+    "creation_date_earliest": -485,
+    "creation_date_latest": -465,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "Greek, Attic"
+    ],
+    "technique": "ceramic",
+    "support_materials": [],
+    "department": "Greek and Roman Art",
+    "collection": "GR - Greek",
+    "type": "Ceramic",
+    "measurements": "Overall: 43.5 x 16.5 cm (17 1/8 x 6 1/2 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.435,
+        "height_inch": 17,
+        "height_inch_fraction": 0.125,
+        "width": 0.165,
+        "width_inch": 6,
+        "width_inch_fraction": 0.5
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 442390,
+          "title": "Greek Vase-Painting in Midwestern Collections",
+          "description": "<i>Greek Vase-Painting in Midwestern Collections</i>. The Art Institute of Chicago, Chicago, IL (December 22, 1979-February 24, 1980).",
+          "opening_date": "1979-12-22T05:00:00"
+        }
+      ],
+      "legacy": []
+    },
+    "provenance": [
+      {
+        "description": "Mario de Ciccio, Naples, Italy, sold to the Cleveland Museum of Art",
+        "citations": [],
+        "footnotes": [],
+        "date": "?-1928",
+        "sortorder": 1
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": "1928-",
+        "sortorder": 2
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "The painter lavished great detail on this warrior’s armor, even including a lion on his helmet’s cheekpiece!",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Whether cutting his hair or combing it, this solitary warrior seems to be contemplating his fate. If mythological, he may be Parthenopaios or another of the ill-fated Seven Against Thebes, a band of warriors tasked with overthrowing that central Greek city. The Seven left mementos for their loved ones before departing, and he may be cutting a lock of hair for this reason. The same motive might apply to historical soldiers as well, and he may represent one of the many Greeks who battled the Persians around the time this vase was made. Unfortunately, the inscriptions painted on either side of the figure seem to be nonsense—actual Greek letters that do not spell out recognizable names or words.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60755092"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1928.660-red-figure-lekythos"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Beazley Archive. n.d. <em>Beazley Archive Pottery Database</em>. Oxford: Beazley Archive.",
+        "page_number": "BAPD 207549",
+        "url": "http://www.beazley.ox.ac.uk/record/CF966993-0D10-4B37-BF99-97D69FEED3BB"
+      },
+      {
+        "citation": "Carter, Martha L. <em>Classical Art</em>. Cleveland: Cleveland Museum of Art, 1961.",
+        "page_number": "Reproduced: cover",
+        "url": "https://archive.org/details/ClassicalArt/page/n3"
+      },
+      {
+        "citation": "Beazley, J. D. <em>Attic Red-Figure Vase-Painters.</em> Oxford: Clarendon Press, 1963.",
+        "page_number": "p. 648, No. 37",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 20",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n44"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 20",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n42"
+      },
+      {
+        "citation": "Thompson, Dorothy Burr. <em>An Ancient Shopping Center: The Athenian Agora</em>. <em>(Excavations of the Athenian Agora, Picture Book No. 12). </em>Princeton, N.J.: American School of Classical Studies at Athens, 1971.",
+        "page_number": "p. 19, fig. 35.",
+        "url": null
+      },
+      {
+        "citation": "Boulter, C. G., Jenifer Neils, and Gisela Walberg. <em>Corpus Vasorum Antiquorum. Princeton, N.J.: Princeton University Press, 1971. </em>",
+        "page_number": "p. 20, plate 31",
+        "url": "http://www.beazley.ox.ac.uk/XDB/ASP/browseCVARecord.asp?id={CF966993-0D10-4B37-BF99-97D69FEED3BB}&startRef="
+      },
+      {
+        "citation": "Boardman, John. \"Heroic Haircuts.\" <em>The Classical Quarterly</em> 23, no. 2 (1973): 196-97.",
+        "page_number": "Mentioned in n. 5.",
+        "url": "www.jstor.org/stable/638172"
+      },
+      {
+        "citation": "Kunisch, Norbert. \"Parthenopaios.\" <em>Antike Kunst</em> 17, no. 1 (1974): 39-41.",
+        "page_number": "Taf. 8,1.",
+        "url": "www.jstor.org/stable/41318586"
+      },
+      {
+        "citation": "Boardman, John. <em>Athenian Red Figure Vases, the Archaic Period: A Handbook. </em>London: Thames and Hudson, 1975.",
+        "page_number": "P. 195, fig. 361.",
+        "url": null
+      },
+      {
+        "citation": "Dusenbery, Elsbeth B. \"Two Attic Red-Figured Kraters in Samothrace,\" <em>Hesperia: The Journal of the American School of Classical Studies at Athens,</em> Vol.47, No. 3 (Jul. - Sep., 1978), pp. 211-243.",
+        "page_number": "Mentioned at p. 228, n. 55.",
+        "url": "https://www.jstor.org/stable/147794"
+      },
+      {
+        "citation": "Moon, Warren G. and Louise Berge. <em>Greek Vase-Painting in Midwestern Collections</em>. Chicago: The Art Institute of Chicago, 1979.",
+        "page_number": "Reproduced & mentioned: pp. 164-165, cat. 94",
+        "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0045%3Aentry%3D94"
+      },
+      {
+        "citation": "Burn, Lucilla, Ruth Glynn, and J. D. Beazley. <em>Beazley Addenda: Additional References to ABV, ARV² &amp; Paralipomena. </em>Oxford [Oxfordshire]: Published for the British Academy by Oxford University Press, 1982.",
+        "page_number": "p. 134",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art, and Jenifer Neils. <em>The World of Ceramics: Masterpieces from the Cleveland Museum of Art</em>. Cleveland: Museum in cooperation with Indiana University Press, 1982.",
+        "page_number": "Mentioned and reproduced: P. 17, no. 19",
+        "url": ""
+      },
+      {
+        "citation": "Elfriede R. Knauer, \"<em>Ou gar en amis</em>: A Chous by the Oionokles Painter,\" <em>Greek Vases in the J. Paul Getty Museum</em>, vol. 3.",
+        "page_number": "Pp. 91-100 (CMA vase mentioned in nn. on pp. 99-100).",
+        "url": null
+      },
+      {
+        "citation": "Carpenter, Thomas H., J. D. Beazley, Thomas Mannack, Melanie Mendonça, and Lucilla Burn. <em>Beazley Addenda: Additional References to ABV, ARV² &amp; Paralipomena. </em>Oxford: Published for the British Academy by Oxford University Press, 1989.",
+        "page_number": "p. 275",
+        "url": null
+      },
+      {
+        "citation": "Serbeti, Eleftheria D. \"The Oionokles Painter,\" <em>Boreas: Münstersche Beiträge zur Archäologie </em>12 (1989), pp. 17-46.",
+        "page_number": "See esp. pp. 17-22, 40-46.",
+        "url": null
+      },
+      {
+        "citation": "Jarva, Eero. \"Archaiologia on Archaic Greek Body Armour\". Studi Archaeologica Septentrionalia 3 Rovaniemi: Pohjois-Suomen historiallinen yhdisys, 1995.",
+        "page_number": "p. 31, Fig. 8",
+        "url": null
+      },
+      {
+        "citation": "Fliegel, Stephen N.<em> Arms and Armor: The Cleveland Museum of Art.</em> [Cleveland, Ohio]: The Museum, 1998.",
+        "page_number": "p. 22",
+        "url": null
+      },
+      {
+        "citation": "Immerwahr, Henry R. <em>A Corpus of Attic Vase Inscriptions (CAVI)</em>. [Place of publication not identified]: [publisher not identified], 1998.",
+        "page_number": "p. 791, no. 3202",
+        "url": null
+      },
+      {
+        "citation": "Herodotus, Aubrey De Sélincourt, and John Marincola. <em>The histories.</em> London: Folio Society, 2006.",
+        "page_number": "p. 380",
+        "url": null
+      },
+      {
+        "citation": "Fliegel, Stephen N. <em>Arms &amp; Armor: The Cleveland Museum of Art. </em>[Cleveland, Ohio]: Cleveland Museum of Art, 2007.",
+        "page_number": "Mentioned and reproduced: P. 32",
+        "url": null
+      },
+      {
+        "citation": "Girard, Thibaut. <em>L'oblique dans le monde grec: concept et imagerie.</em> 2015.",
+        "page_number": "p. 147, Fig.139",
+        "url": null
+      },
+      {
+        "citation": "Arrington, Nathan T. <em>Ashes, Images, and Memories: The Presence of the War Dead in Fifth-Century Athens</em>. Oxford Univ. Press, 2015.",
+        "page_number": "p. 37, n. 77.",
+        "url": null
+      },
+      {
+        "citation": "Osborne, Robin. <em>The Transformation of Athens: Painted Pottery and the Creation of Classical Greece.</em> Princeton: Princeton University Press, 2018.",
+        "page_number": "p. 234, Fig. 10.6",
+        "url": null
+      },
+      {
+        "citation": "Oakley, John Howard. <em>A Guide to Scenes of Daily Life on Athenian Vases.</em> Madison, Wisconsin: The University of Wisconsin Press, 2020.",
+        "page_number": "Mentioned and reproduced: P. 173-174, fig. 8.8",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1928.660",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1928.660/1928.660_web.jpg",
+        "width": "536",
+        "height": "893",
+        "filesize": "236609",
+        "filename": "1928.660_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1928.660/1928.660_print.jpg",
+        "width": "2042",
+        "height": "3400",
+        "filesize": "3383688",
+        "filename": "1928.660_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1928.660/1928.660_full.tif",
+        "width": "3662",
+        "height": "6096",
+        "filesize": "66992644",
+        "filename": "1928.660_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1928.660/1928.660_alt0_web.jpg",
+          "width": "546",
+          "height": "893",
+          "filesize": "208192"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1928.660/1928.660_alt0_print.jpg",
+          "width": "2078",
+          "height": "3400",
+          "filesize": "3106858"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1928.660/1928.660_alt0_full.tif",
+          "width": "3726",
+          "height": "6096",
+          "filesize": "68163268"
+        },
+        "date_created": "2009-11-12T18:46:01",
+        "annotation": ""
+      }
+    ],
+    "creditline": "The Charles W. Harkness Endowment Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 110059,
+    "creators": [
+      {
+        "id": 11009,
+        "description": "Oionokles Painter (Greek, Attic, active c. 480–460 BCE)",
+        "extent": null,
+        "qualifier": "attributed to",
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1928-11-16T00:00:00",
+    "sortable_date": -485,
+    "date_added_to_oa": null,
+    "date_text": "c. 480–470 BCE",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-05-29 05:51:39.269000"
+  }
+}

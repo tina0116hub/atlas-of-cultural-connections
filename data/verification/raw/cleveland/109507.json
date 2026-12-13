@@ -1,0 +1,457 @@
+{
+  "data": {
+    "id": 109507,
+    "accession_number": "1928.16",
+    "share_license_status": "CC0",
+    "tombstone": "Portrait of Agostino Barbarigo, after c. 1571. Paolo Veronese (Italian, 1528–1588). Oil on canvas; framed: 136.2 x 136.2 x 12.1 cm (53 5/8 x 53 5/8 x 4 3/4 in.); unframed: 102.2 x 104.2 cm (40 1/4 x 41 in.). The Cleveland Museum of Art, Gift of Mrs. L. E. Holden, Mr. and Mrs. Guerdon S. Holden, and the L. E. Holden Fund, 1928.16",
+    "current_location": "118 Italian Renaissance",
+    "title": "Portrait of Agostino Barbarigo",
+    "creation_date": "after c. 1571",
+    "creation_date_earliest": 1571,
+    "creation_date_latest": 1581,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "Italy, Venice"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "European Painting and Sculpture",
+    "collection": "P - Italian 16th & 17th Century",
+    "type": "Painting",
+    "measurements": "Framed: 136.2 x 136.2 x 12.1 cm (53 5/8 x 53 5/8 x 4 3/4 in.); Unframed: 102.2 x 104.2 cm (40 1/4 x 41 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 1.362,
+        "height_inch": 53,
+        "height_inch_fraction": 0.625,
+        "width": 1.362,
+        "width_inch": 53,
+        "width_inch_fraction": 0.625,
+        "depth": 0.121,
+        "depth_inch": 4,
+        "depth_inch_fraction": 0.75
+      },
+      "unframed": {
+        "height": 1.022,
+        "height_inch": 40,
+        "height_inch_fraction": 0.25,
+        "width": 1.042,
+        "width_inch": 41,
+        "width_inch_fraction": 0.0
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 312517,
+          "title": "The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition",
+          "description": "<i>The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 26-October 4, 1936).",
+          "opening_date": "1936-06-26T04:00:00"
+        },
+        {
+          "id": 300859,
+          "title": "The Venetian Tradition",
+          "description": "<i>The Venetian Tradition</i>. The Cleveland Museum of Art, Cleveland, OH (November 8, 1956-January 1, 1957).",
+          "opening_date": "1956-11-08T05:00:00"
+        },
+        {
+          "id": 443312,
+          "title": "The Golden Century of Venetian Painting",
+          "description": "<i>The Golden Century of Venetian Painting</i>. Los Angeles County Museum of Art, Los Angeles, CA (organizer) (October 23, 1978-January 28, 1979).",
+          "opening_date": "1978-10-28T04:00:00"
+        },
+        {
+          "id": 442077,
+          "title": "Venezia e la difea del Levante: da Lepanto a Candia 1570-1690",
+          "description": "<i>Venezia e la difea del Levante: da Lepanto a Candia 1570-1690</i>. Palazzo Ducale, Venice, Venice, Italy (organizer) (March 15-July 20, 1986).",
+          "opening_date": "1986-03-15T05:00:00"
+        },
+        {
+          "id": 228005,
+          "title": "The Secular Veronese",
+          "description": "<i>The Secular Veronese</i>. Musée du Luxembourg, Paris, France (organizer) (September 22, 2004-September 30, 2005); Museo Correr (February 11-May 29, 2005).",
+          "opening_date": "2004-09-22T00:00:00"
+        },
+        {
+          "id": 177335,
+          "title": "Titian, Tintoretto, Veronese: Rivals in Renaissance Venice",
+          "description": "<i>Titian, Tintoretto, Veronese: Rivals in Renaissance Venice</i>. Museum of Fine Arts, Boston, Boston, MA (organizer) (March 15-August 16, 2009); Musée du Louvre, Paris, France (September 14, 2009-January 4, 2010).",
+          "opening_date": "2009-03-09T00:00:00"
+        },
+        {
+          "id": 220974,
+          "title": "Paolo Veronese: Versatile Master of Renaissance Venice",
+          "description": "<i>Paolo Veronese: Versatile Master of Renaissance Venice</i>. John and Mable Ringling Museum of Art, Sarasota, FL (organizer) (December 6, 2012-April 14, 2013).",
+          "opening_date": "2012-12-06T00:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "CMA, 1956: \"The Venetian Tradition,\" cat. no. 61, pl. XXXVIII (Catalogue by Henry S. Francis).",
+          "opening_date": "1956-01-01T00:00:00"
+        },
+        {
+          "description": "CMA, 1963: \"The Twentieth Anniversary Exhibition of CMA,\" cat. no. 110.",
+          "opening_date": "1963-01-01T00:00:00"
+        },
+        {
+          "description": "Venice, Palazzo Justinian April 25-Nov. 4, 1939: \"Mostra di Paolo Veronese,\" cat. no. 52 (catalogue by Rodolfo Pallucchini).",
+          "opening_date": "1939-04-25T00:00:00"
+        },
+        {
+          "description": "Los Angeles County Museum, 1979/80: \"The Golden Century of Venetian Painting,\" cat. no. 44, repr. color. (Cataloge by Terisio Pignatti).",
+          "opening_date": "1980-09-01T00:00:00"
+        },
+        {
+          "description": "Palazzo Ducale, Venice, Italy; March 5-May 18, 1986: Venezia e la difesa del Levante: da Lepanto a Candia 1570-1670. cat. no. 13, p. 28, repr.",
+          "opening_date": "1986-03-05T00:00:00"
+        },
+        {
+          "description": "Washington D.C., National Gallery of Art, November 13, 1988-February 20, 1989: \"Veronese: Painter and Draftsman,\" cat. #.",
+          "opening_date": "1988-11-13T00:00:00"
+        },
+        {
+          "description": "Musée du Luxembourg, Paris (9/22/2004 - 1/30/2004) and Museo Correr, Venice (2/11/2005 - 5/29/2005): \"The Secular Veronese\", ex. cat. no.22, p.124-125.",
+          "opening_date": "2004-01-30T00:00:00"
+        },
+        {
+          "description": "Museum of Fine Arts, Boston (3/15/2009 - 8/16/2009) and Musée du Louvre, Paris (9/14/2009 - 1/4/2010): \"Titian, Tintoretto, Veronese: Rivals in Renaissance Venice\", ex. cat. no. 10, p.161.",
+          "opening_date": "2009-03-15T00:00:00"
+        },
+        {
+          "description": "John and Mable Ringling Museum of Art, Sarasota, FL (12/6/2012 - 4/14/2013): \"Paolo Veronese: Versatile Master of Renaissance Venice\", fig. 18, p. 130.",
+          "opening_date": "2012-12-06T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Possibly Giorgio Bergonzi (Venice, Italy),",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 1
+      },
+      {
+        "description": "Possibly Manfrin, Venice, 1856]",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 2
+      },
+      {
+        "description": "H. O. Miethke (Vienna, 1927])",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 3
+      },
+      {
+        "description": "Italico Brass, 1870-1943 (Venice, Italy), sold to the Cleveland Museum of Art, 1928.",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 4
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "The arrow symbolically indicates that this portrait was painted after the sitter died in battle.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Barbarigo served as second in command of the Venetian naval forces during the Battle of Lepanto, fighting against the Ottoman Empire on October 7, 1571. During the skirmish, Barbarigo was slain by a Turkish arrow, which he holds in the portrait.<br><br>Barbarigo’s identity is defined by his military prowess. In the 1500s, Venetian military portraits often portrayed the sitter in armor in a pose typical of a Roman emperor, creating a link to the valor and might of ancient armies.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q3937452"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1928.16-portrait-of-agostino"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "\"The Portrait of Ammiraglio Manfrin by Paolo Veronese: A New Accession for the Holden Collection.\" <em>The Bulletin of the Cleveland Museum of Art</em>15, no.3 (March 1928): 63-65",
+        "page_number": "Reproduced: p. 62; Mentioned: p. 64",
+        "url": "https://www.jstor.org/stable/25137112"
+      },
+      {
+        "citation": "Francis, Henry. \"Loans to Important Exhibitions.\" <em>The Bulletin of the Cleveland Museum of Art </em>26, no. 7 (July 1939): 123",
+        "page_number": "Mentioned: p. 123; Reproduced: p. 127",
+        "url": "https://www.jstor.org/stable/25138029"
+      },
+      {
+        "citation": "Francis, Henry Sayles. <em>Venetian Tradition: Catalogue of the Exhibition.</em> [Cleveland, Ohio]: The Cleveland Museum of Art, 1956.",
+        "page_number": "Mentioned: p. 37, no. 61; Reproduced: pl. XXXVIII",
+        "url": ""
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 97",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n121"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 97",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n121"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 112",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n132"
+      },
+      {
+        "citation": "The Cleveland Museum of Art<em>. The Cleveland Museum of Art Catalogue of Paintings, Part 3: European Paintings of the 16th, 17th, and 18th Centuries</em>. Cleveland, OH: The Cleveland Museum of Art, 1982.",
+        "page_number": "Reproduced: p.448; Mentioned: p. 449",
+        "url": null
+      },
+      {
+        "citation": "Brucher, Günter. <em>Geschichte der Venezianischen Malerei</em>. Wien: Böhlau, 2007.",
+        "page_number": "Reproduced: p. 232, Abb. 125",
+        "url": null
+      },
+      {
+        "citation": "Zamperini, Alessandra. <em>Paolo Veronese</em>. San Giovanni Lupatoto (Verona): Arsenale, 2013.",
+        "page_number": "Reproduced: p. 322",
+        "url": null
+      },
+      {
+        "citation": "Gentili, Augusto. \"Veronesiana com Figuris Almanacco 2000-2015 Parte Secunda.\" <em>Venezia cinquecento</em> 24, no. 47 (2014): 5-73.",
+        "page_number": "Mentioned: p. 7; Reproduced: fig. 2",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>Masterworks on Loan: Celebrating the 100th Anniversary of the Cleveland Museum of Art: First Quarter 2016</em>. [Cleveland]: Cleveland Museum of Art, 2016.",
+        "page_number": "Reproduced p. 7",
+        "url": null
+      },
+      {
+        "citation": "Neerman, Maja. Titian's Hidden Double Portrait: Unveiled After 500 Years. Lichtervelde : Hannibal, 2019, 76.",
+        "page_number": "Mentioned and reproduced: p. 76, fig. 74",
+        "url": ""
+      },
+      {
+        "citation": "Korthals Altes, Gerrit. De zwarte dood in Venetië: pest, politiek en kunst in de dogenstad. 2020, 26.",
+        "page_number": "Reproduced: p. 26.",
+        "url": ""
+      },
+      {
+        "citation": "Lisby, Darnell-Jamal, William Griswold, Matteo Augello, Alessandra Arezzi Boza, Massimiliano Capella, Luke Meagher, Stefania Ricci, and Cleveland Museum of Art. <em>Renaissance to Runway: The Enduring Italian Houses</em>. Cleveland, OH: Cleveland Museum of Art, 2025.",
+        "page_number": "Mentioned and reproduced: p. 2-3, fig. 3",
+        "url": ""
+      },
+      {
+        "citation": "Stobbe, Caroline. “A European Bulwark? The Myth of <em>Antemurale </em>in 16th- and 17th-Century Venetian Art.” Studiolo : revue d'histoire de l'art de l'Académie de France à Rome, n. 21 (2026): 20-35.",
+        "page_number": "Mentioned: p. 25; Reproduced: p. 26, fig. 5",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1928.16",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_web.jpg",
+        "width": "900",
+        "height": "882",
+        "filesize": "337615",
+        "filename": "1928.16_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_print.jpg",
+        "width": "3400",
+        "height": "3331",
+        "filesize": "4528248",
+        "filename": "1928.16_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_full.tif",
+        "width": "5759",
+        "height": "5642",
+        "filesize": "97507720",
+        "filename": "1928.16_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_alt0_web.jpg",
+          "width": "839",
+          "height": "900",
+          "filesize": ""
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_alt0_print.jpg",
+          "width": "3171",
+          "height": "3400",
+          "filesize": ""
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_alt0_full.tif",
+          "width": "5850",
+          "height": "6273",
+          "filesize": ""
+        },
+        "date_created": "2019-04-25T12:05:23",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_alt1_web.jpg",
+          "width": "885",
+          "height": "893",
+          "filesize": "181156"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_alt1_print.jpg",
+          "width": "3369",
+          "height": "3400",
+          "filesize": "2162213"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_alt1_full.tif",
+          "width": "5809",
+          "height": "5862",
+          "filesize": "102200888"
+        },
+        "date_created": "2013-05-07T19:52:08",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_alt2_web.jpg",
+          "width": "886",
+          "height": "893",
+          "filesize": "80476"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_alt2_print.jpg",
+          "width": "3372",
+          "height": "3400",
+          "filesize": "1003550"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_alt2_full.tif",
+          "width": "5945",
+          "height": "5993",
+          "filesize": "106907068"
+        },
+        "date_created": "2013-05-07T19:14:57",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_alt3_web.jpg",
+          "width": "881",
+          "height": "893",
+          "filesize": "125104"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_alt3_print.jpg",
+          "width": "3354",
+          "height": "3400",
+          "filesize": "1849757"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_alt3_full.tif",
+          "width": "5940",
+          "height": "6021",
+          "filesize": "107316132"
+        },
+        "date_created": "2013-05-07T19:24:11",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_alt4_web.jpg",
+          "width": "915",
+          "height": "893",
+          "filesize": "559195"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_alt4_print.jpg",
+          "width": "3400",
+          "height": "3320",
+          "filesize": "8264210"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_alt4_full.tif",
+          "width": "5500",
+          "height": "5370",
+          "filesize": "88637244"
+        },
+        "date_created": "2007-06-11T13:58:51",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_alt5_web.jpg",
+          "width": "908",
+          "height": "893",
+          "filesize": "546699"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_alt5_print.jpg",
+          "width": "3400",
+          "height": "3342",
+          "filesize": "6150512"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1928.16/1928.16_alt5_full.tif",
+          "width": "3782",
+          "height": "3718",
+          "filesize": "42210544"
+        },
+        "annotation": ""
+      }
+    ],
+    "creditline": "Gift of Mrs. L. E. Holden, Mr. and Mrs. Guerdon S. Holden, and the L. E. Holden Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 109507,
+    "creators": [
+      {
+        "id": 2362,
+        "description": "Paolo Veronese (Italian, 1528–1588)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1528",
+        "death_year": "1588",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1928-01-06T00:00:00",
+    "sortable_date": 1571,
+    "date_added_to_oa": null,
+    "date_text": "after c. 1571",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Agostino Barbarigo",
+      "Ammiraglio Manfrin"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-08-14 16:01:01.631000"
+  }
+}

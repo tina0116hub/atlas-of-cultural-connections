@@ -1,0 +1,659 @@
+{
+  "data": {
+    "id": 110565,
+    "accession_number": "1929.13",
+    "share_license_status": "CC0",
+    "tombstone": "Fighting Horses, c. 1820. Théodore Géricault (French, 1791–1824). Watercolor over graphite; sheet: 21.7 x 29.4 cm (8 9/16 x 11 9/16 in.). The Cleveland Museum of Art, Charles W. Harkness Endowment Fund, 1929.13",
+    "current_location": null,
+    "title": "Fighting Horses",
+    "creation_date": "c. 1820",
+    "creation_date_earliest": 1815,
+    "creation_date_latest": 1825,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "France"
+    ],
+    "technique": "watercolor over graphite",
+    "support_materials": [
+      {
+        "description": "ivory wove paper",
+        "watermarks": []
+      }
+    ],
+    "department": "Drawings",
+    "collection": "DR - French",
+    "type": "Drawing",
+    "measurements": "Sheet: 21.7 x 29.4 cm (8 9/16 x 11 9/16 in.)",
+    "dimensions": {
+      "sheet": {
+        "height": 0.217,
+        "height_inch": 8,
+        "height_inch_fraction": 0.5625,
+        "width": 0.294,
+        "width_inch": 11,
+        "width_inch_fraction": 0.5625
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "on old label (now removed), in brown ink: This drawing by Géricault was / the property of The Marquis of / Hertford & left to Sir Richard / Wallace, who in time bequethed / it to Sir John Murray Scott / Bart: / Purchased by Leggatt Bros at / the sale of Sir John Murray / Scott's Drawings etc, at 5 / Connaught Place Marble Arch. / Feb: 9th 1914.; on old label (now removed): across top, in graphite: 41 [circled] Dr. Bellingham Smith; down center, in brown ink: J. L. A. T. Géricault / Horses Fighting / Colles Marquess of Hertford / Sir Richard Wallace and / Sir John Murray Scott / Exhib. Burlington Fine Arts Club / 1922 . No 52. / Pictures drawings & Sculptures of French School / of the last 100 years.\r\n",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 338065,
+          "title": "French Art Since Eighteen Hundred",
+          "description": "<i>French Art Since Eighteen Hundred</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 8-December 8, 1929).",
+          "opening_date": "1929-11-08T05:00:00"
+        },
+        {
+          "id": 350090,
+          "title": "Drawings in the Classic and Romantic Tradition before 1830",
+          "description": "<i>Drawings in the Classic and Romantic Tradition before 1830</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 7, 1932-January 8, 1933).",
+          "opening_date": "1932-12-07T05:00:00"
+        },
+        {
+          "id": 361204,
+          "title": "Exhibition of Drawings from the Museum Collection Supplemented by Loans from Local Collections",
+          "description": "<i>Exhibition of Drawings from the Museum Collection Supplemented by Loans from Local Collections</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 12-September 15, 1935).",
+          "opening_date": "1935-07-12T04:00:00"
+        },
+        {
+          "id": 312498,
+          "title": "The Work of Théodore Géricault and Honoré Daumier",
+          "description": "<i>The Work of Théodore Géricault and Honoré Daumier</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 10-March 7, 1937).",
+          "opening_date": "1937-02-10T05:00:00"
+        },
+        {
+          "id": 356272,
+          "title": "Drawings from the Museum Collection",
+          "description": "<i>Drawings from the Museum Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (May 28-December 9, 1937).",
+          "opening_date": "1937-05-28T04:00:00"
+        },
+        {
+          "id": 346109,
+          "title": "Old Master Drawings from the Museum Collection",
+          "description": "<i>Old Master Drawings from the Museum Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 4-March 26, 1939).",
+          "opening_date": "1939-01-04T05:00:00"
+        },
+        {
+          "id": 347233,
+          "title": "Drawings from the Museum Collection",
+          "description": "<i>Drawings from the Museum Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 11-October 3, 1940).",
+          "opening_date": "1940-07-11T04:00:00"
+        },
+        {
+          "id": 312333,
+          "title": "French Drawings and Watercolors from French Public and Private Collections",
+          "description": "<i>French Drawings and Watercolors from French Public and Private Collections</i>. The Cleveland Museum of Art, Cleveland, OH (January 6-February 15, 1942).",
+          "opening_date": "1942-01-06T05:00:00"
+        },
+        {
+          "id": 347490,
+          "title": "Drawings from the Museum Collection",
+          "description": "<i>Drawings from the Museum Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 17-August 24, 1942).",
+          "opening_date": "1942-06-17T04:00:00"
+        },
+        {
+          "id": 312176,
+          "title": "19th and 20th Century French Art and Leonard C. Hanna, Jr. Loans",
+          "description": "<i>19th and 20th Century French Art and Leonard C. Hanna, Jr. Loans</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 22-September 1, 1943).",
+          "opening_date": "1943-06-22T04:00:00"
+        },
+        {
+          "id": 361104,
+          "title": "19th-Century French Drawings",
+          "description": "<i>19th-Century French Drawings</i>. Fine Arts Museum of San Francisco, Legion of Honor, San Francisco, CA (organizer) (March 8-April 6, 1947).",
+          "opening_date": "1947-03-08T05:00:00"
+        },
+        {
+          "id": 361205,
+          "title": "Watercolors by the Masters: Dürer to Cézanne",
+          "description": "<i>Watercolors by the Masters: Dürer to Cézanne</i>. Minneapolis Institute of Art, Minneapolis, MN (organizer) (May 1-June 15, 1952).",
+          "opening_date": "1952-05-01T04:00:00"
+        },
+        {
+          "id": 300853,
+          "title": "Baron Gros, Painter of Battles: The First Romantic Painter",
+          "description": "<i>Baron Gros, Painter of Battles: The First Romantic Painter</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 8-April 15, 1956).",
+          "opening_date": "1956-03-08T05:00:00"
+        },
+        {
+          "id": 301184,
+          "title": "Department of Prints and Drawings Opening Exhibition",
+          "description": "<i>Department of Prints and Drawings Opening Exhibition</i>. The Cleveland Museum of Art (organizer) (March 3, 1958-October 11, 1959).",
+          "opening_date": "1958-03-03T05:00:00"
+        },
+        {
+          "id": 301678,
+          "title": "Italian and French Drawings",
+          "description": "<i>Italian and French Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 13, 1959-February 2, 1960).",
+          "opening_date": "1959-10-13T04:00:00"
+        },
+        {
+          "id": 361211,
+          "title": "The Nineteenth Century: One Hundred Twenty-Five Master Drawings",
+          "description": "<i>The Nineteenth Century: One Hundred Twenty-Five Master Drawings</i>. Solomon R. Guggenheim Museum, New York, NY (March 26-April 23, 1962).",
+          "opening_date": "1962-03-26T05:00:00"
+        },
+        {
+          "id": 519373,
+          "title": "Nineteenth Century: 125 Master Drawings",
+          "description": "<i>Nineteenth Century: 125 Master Drawings</i>. Frederick R. Weisman Art Museum, Minneapolis, MN (organizer) (March 26-April 23, 1962); Solomon R. Guggenheim Museum, New York, NY (May 10-June 30, 1962).",
+          "opening_date": "1962-03-26T05:00:00"
+        },
+        {
+          "id": 361211,
+          "title": "The Nineteenth Century: One Hundred Twenty-Five Master Drawings",
+          "description": "<i>The Nineteenth Century: One Hundred Twenty-Five Master Drawings</i>. Frederick R. Weisman Art Museum, Minneapolis, MN (organizer) (May 15-July 1, 1962).",
+          "opening_date": "1962-03-26T05:00:00"
+        },
+        {
+          "id": 304645,
+          "title": "Drawings",
+          "description": "<i>Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 11-September 10, 1963).",
+          "opening_date": "1963-01-11T05:00:00"
+        },
+        {
+          "id": 304714,
+          "title": "European Watercolors Through the 18th Century",
+          "description": "<i>European Watercolors Through the 18th Century</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 14-March 22, 1964).",
+          "opening_date": "1964-01-14T05:00:00"
+        },
+        {
+          "id": 350931,
+          "title": "Drawings: France, Italy, Netherlands",
+          "description": "<i>Drawings: France, Italy, Netherlands</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 1-March 24, 1965).",
+          "opening_date": "1965-01-01T05:00:00"
+        },
+        {
+          "id": 304726,
+          "title": "French Drawings",
+          "description": "<i>French Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 16, 1965-February 16, 1966).",
+          "opening_date": "1965-11-16T05:00:00"
+        },
+        {
+          "id": 361212,
+          "title": "The Artist and the Animal: A Loan Exhibition for the Benefit of the Animal Medical Center",
+          "description": "<i>The Artist and the Animal: A Loan Exhibition for the Benefit of the Animal Medical Center</i>. M. Knoedler & Co., Inc., New York, NY (organizer) (May 7-24, 1968).",
+          "opening_date": "1968-05-07T04:00:00"
+        },
+        {
+          "id": 361213,
+          "title": "Géricault",
+          "description": "<i>Géricault</i>. Los Angeles County Museum of Art, Los Angeles, CA (organizer) (October 12-December 12, 1971); The Detroit Institute of Arts, Detroit, MI (January 23-March 7, 1972); Philadelphia Museum of Art, Philadelphia, PA (March 30-May 14, 1972).",
+          "opening_date": "1971-10-12T04:00:00"
+        },
+        {
+          "id": 304539,
+          "title": "Brush Drawings",
+          "description": "<i>Brush Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (March 3-May 10, 1981).",
+          "opening_date": "1981-03-03T05:00:00"
+        },
+        {
+          "id": 309649,
+          "title": "Goya, Gericault and Delacroix",
+          "description": "<i>Goya, Gericault and Delacroix</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 25-April 24, 1983).",
+          "opening_date": "1983-01-25T05:00:00"
+        },
+        {
+          "id": 361214,
+          "title": "Master Drawings by Géricault",
+          "description": "<i>Master Drawings by Géricault</i>. The Morgan Library & Museum, New York, NY (organizer) (June 7-July 31, 1985); San Diego Museum of Art, San Diego, CA (August 31-October 20, 1985); Museum of Fine Arts, Houston, Houston, TX (November 9, 1985-January 5, 1986).",
+          "opening_date": "1985-06-07T04:00:00"
+        },
+        {
+          "id": 311734,
+          "title": "Treasures on Paper",
+          "description": "<i>Treasures on Paper</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (May 10-July 24, 1988).",
+          "opening_date": "1988-05-10T04:00:00"
+        },
+        {
+          "id": 361215,
+          "title": "Gericault: Romantic Paintings and Drawings",
+          "description": "<i>Gericault: Romantic Paintings and Drawings</i>. Fine Arts Museums of San Francisco, San Francisco, CA (organizer) (January 28-March 26, 1989).",
+          "opening_date": "1989-01-28T05:00:00"
+        },
+        {
+          "id": 441794,
+          "title": "Géricault",
+          "description": "<i>Géricault</i>. Musée du Louvre, Paris, France (September 26, 1991-January 6, 1992).",
+          "opening_date": "1991-09-26T04:00:00"
+        },
+        {
+          "id": 311635,
+          "title": "French Drawings from the Collection",
+          "description": "<i>French Drawings from the Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 13, 1994-March 12, 1995).",
+          "opening_date": "1994-12-13T05:00:00"
+        },
+        {
+          "id": 192019,
+          "title": "Master Drawings from the Cleveland Museum of Art",
+          "description": "<i>Master Drawings from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 27-October 17, 2000); The Morgan Library & Museum, New York, NY (May 23-August 19, 2001); Museum of Fine Arts, Houston, Houston, TX (October 14, 2001-January 6, 2002).",
+          "opening_date": "2000-08-27T00:00:00"
+        },
+        {
+          "id": 204986,
+          "title": "Treasures on Paper from the Collection of the Cleveland Museum of Art",
+          "description": "<i>Treasures on Paper from the Collection of the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 9-June 8, 2014).",
+          "opening_date": "2014-03-09T00:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>Paintings, Drawings, and Sculpture of the French School of the Last 100 Years</em>. Burlington Fine Arts Club, London (1922).",
+          "opening_date": "1922-01-01T00:00:00"
+        },
+        {
+          "description": "<em>Collection of Paintings, Porcelain, Bronzes, Decorative Furniture, and Other Works of Art Lent for Exhibition</em>. Bethnal Green Branch of the South Kensington Museum (June 1872).",
+          "opening_date": null
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Possibly Anatole Demidoff [1812-1870], Paris",
+        "citations": [],
+        "footnotes": null,
+        "date": "?-1863",
+        "sortorder": 1
+      },
+      {
+        "description": "(Hotel Drouot, Paris, Tableaux des premiers maitres..., January 13-16, 1863, no. 58, probably sold to Richard Seymour-Conway, 4th Marquess of Hertford)",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->As&nbsp; \"Un Marché aux chevaux. Aquarelle.\"</div>"
+        ],
+        "date": "1863",
+        "sortorder": 2
+      },
+      {
+        "description": "Richard Seymour-Conway, 4th Marquess of Hertford [1800-1870], by descent to his son Sir Richard Wallace",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->Inscribed on an old label.</div>"
+        ],
+        "date": "probably 1863-1870",
+        "sortorder": 3
+      },
+      {
+        "description": "Sir Richard Wallace [1818-1890], Paris, by descent to his wife Julie-Amélie-Charlotte Castelnau, Lady Wallace",
+        "citations": [],
+        "footnotes": null,
+        "date": "1870-1890",
+        "sortorder": 4
+      },
+      {
+        "description": "Julie-Amélie-Charlotte Castelnau, Lady Wallace [1819-1897], London, by descent to her advisor Sir John Murray Scott",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->According to Hertford House inventory of 1890.</div>"
+        ],
+        "date": "1890-1897",
+        "sortorder": 5
+      },
+      {
+        "description": "Sir John Murray Scott [1847-1912], London",
+        "citations": [],
+        "footnotes": null,
+        "date": "1897-1912",
+        "sortorder": 6
+      },
+      {
+        "description": "(Phillips, Son & Neale, Contents of the Residence...of Sir John E.A. Murray Scott, February 9, 1914, no. 446)",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->As \"Wild Horses; and Horses in a Stable (a pair).\"</div>"
+        ],
+        "date": "1914",
+        "sortorder": 7
+      },
+      {
+        "description": "(Ernest Leggatt [1853-1922; Lugt 1664e], London, sold to Guy Bellingham Smith)",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->According to a letter from Guy Bellingham Smith, CMA files.</div>"
+        ],
+        "date": "after 1914-?",
+        "sortorder": 8
+      },
+      {
+        "description": "Guy Bellingham Smith, London",
+        "citations": [],
+        "footnotes": null,
+        "date": "after 1914-1927",
+        "sortorder": 9
+      },
+      {
+        "description": "(Frederik Muller & Cie, Amsterdam, Dessins anciens...Collection Bellingham-Smith, July 5-6, 1927, no. 38, probably sold to Gustav Nebehay)",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->As \"Combat de chevaux. Au centre, un grand cheval blanc; à gauche et à droite, des chevaux bruns et autres aux fond. Aquarelle.-Haut. 21,5, larg. 29,5 cent.\"</div>"
+        ],
+        "date": "1927",
+        "sortorder": 10
+      },
+      {
+        "description": "(Gustav Nebehay [1881-1935], Vienna, sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": null,
+        "date": "1927",
+        "sortorder": 11
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "1929-",
+        "sortorder": 12
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Théodore Géricault began this work with sketches from life, which became a graphite underdrawing beneath the watercolors.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Théodore Géricault turned away from traditional subjects such as mythology and the Bible in favor of modernity, emotion, and drama. He was fascinated by the power and physical beauty of horses and depicted them often. Géricault himself was an avid rider and his paintings and drawings on this theme are characterized by vigor and movement. In this watercolor, he focused on a conflict, in which a groom struggles to separate a pair of fighting horses—a scene that appeared only a few times throughout his many interpretations of similar subjects. A sketchbook, now in the collection of the Art Institute of Chicago, shows that the artist carefully studied the animals, including the kicking white stallion at center, in graphite before beginning this finished work.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60757041"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1929.13-fighting-horses"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Black, C.C. <em>Catalogue of the Collection of Paintings, Porcelain, Bronzes, Decorative Furniture, and Other Works of Art, Lent for the Exhibition in the Bethnal Green Branch of the South Kensington Museum, by Sir Richard Wallace</em>. Exh. Cat. London: Bethnal Green Branch Museum, 1874.",
+        "page_number": "Mentioned: no. 735",
+        "url": null
+      },
+      {
+        "citation": "<em>Catalogue of Pictures, Drawings, and Sculpture of the French School of the Last 100 Years</em>. Exh. Cat. London: Burlington Fine Arts Club, 1922.",
+        "page_number": "Mentioned: no. 52",
+        "url": null
+      },
+      {
+        "citation": "“Lists of Objects in the Exhibition.” <em>The Bulletin of the Cleveland Museum of Art</em> 16, no. 9 (1929): 159–75.",
+        "page_number": "Mentioned: p. 159",
+        "url": "http://www.jstor.org/stable/25137248."
+      },
+      {
+        "citation": "Francis, Henry S. \"A Drawing by Théodore Géricault.\" <em>Bulletin of the Cleveland Museum of Art</em> 20, no. 7 (July 1933): 111-113",
+        "page_number": "Mentioned: 111-113; Reproduced: p. 119",
+        "url": null
+      },
+      {
+        "citation": "Francis, Henry. \"Exhibition of the Work of Géricault.\" <em>Bulletin of the Cleveland Museum of Art</em> 24 (1937): 24-26.",
+        "page_number": "Mentioned: p. 24",
+        "url": null
+      },
+      {
+        "citation": "Berger, Klaus. <em>Gericault: Drawings &amp; Watercoolrs</em>. New York: H. Bittner, 1946.",
+        "page_number": "Mentioned and reproduced: no. 24",
+        "url": null
+      },
+      {
+        "citation": "<em>19th-Century French Drawings</em>. Exh. Cat. San Francisco: California Palace of the Legion of Honor, 1947.",
+        "page_number": "Mentioned: no. 22",
+        "url": null
+      },
+      {
+        "citation": "<em>Watercolors by the Masters: Dürer to Cézanne</em>. Exh. Cat. Minneapolis: Minneapolis Institute of Arts, 1952.",
+        "page_number": "Mentioned: no. 35",
+        "url": null
+      },
+      {
+        "citation": "<em>Théodore Géricault, 1791-1824</em>. Exh. Cat. Winterthur: Kunstmuseum Winterthur, 1953.",
+        "page_number": "Mentioned: no. 47",
+        "url": null
+      },
+      {
+        "citation": "Either, Lorenz. \"Géricault at Winterthur.\" <em>Burlington Magazine</em> 96, no. 617 (August 1954): 254-259.",
+        "page_number": "Mentioned: p. 259",
+        "url": null
+      },
+      {
+        "citation": "<em>De David à Toulouse-Lautrec; chefs-d'œuvres des collections américaines</em>. Exh. Cat. Paris: Musée de l'Orangerie, 1955.",
+        "page_number": "Mentioned: no. 75; Reproduced: plate 12",
+        "url": null
+      },
+      {
+        "citation": "Roger-Marx, Claude. \"Les Chefs-d'oeuvre des musées des États-Unis: De David à Toulouse-Lautrec.\" <em>Le Jardin des arts</em> (May 1955): 385-400.",
+        "page_number": "Mentioned: pp. 396, 400",
+        "url": null
+      },
+      {
+        "citation": "Veronesi, Giulia. \"Saluto alla Francia.\" <em>Emporium</em> 122 (September 1955).",
+        "page_number": "Reproduced: p. 118",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+        "page_number": "Mentioned and Reproduced: cat. no. 598",
+        "url": "https://archive.org/details/CMAHandbook1958/page/n112"
+      },
+      {
+        "citation": "Hüttinger, Eduard. <em>Sammlung Emil G. Bührle</em>. Exh. Cat. Zürich: Kunsthaus Zürich, 1958.",
+        "page_number": "Mentioned: p. 84, under no. 107",
+        "url": null
+      },
+      {
+        "citation": "Eitner, Lorenz. <em>Géricault: An Album of Drawings in the Art Institute of Chicago</em>. Chicago: University of Chicago Press, 1960.",
+        "page_number": "Mentioned: p. 27, under nos. 20 and 21",
+        "url": null
+      },
+      {
+        "citation": "Eitner, Lorenz. <em>The Nineteenth Century: One Hundred Twenty-Five Master Drawings</em>. Exh. Cat. New York: Guggenheim Museum, 1962.",
+        "page_number": "Mentioned: no. 48; Reproduced: plate 18",
+        "url": null
+      },
+      {
+        "citation": "Mongan, Agnes. <em>Great Drawings of All Time</em>. Vol. 3. New York: Shorewood Press, 1962.",
+        "page_number": "Mentioned and reproduced: no. 727",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 168",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n192"
+      },
+      {
+        "citation": "Virch, Claus. <em>The Artist and the Animal.</em> Exh. Cat. New York: Knoedler, 1968.",
+        "page_number": "Mentioned and reproduced: p. 56, no. 72",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 168",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n192"
+      },
+      {
+        "citation": "Eitner, Lorenz. <em>Géricault</em>. Exh. Cat. Los Angeles: Los Angeles County Museum of Art, 1971.",
+        "page_number": "Mentioned: pp. 107, 180-181, no. 65; Reproduced: p. 107",
+        "url": null
+      },
+      {
+        "citation": "Reidemeister, Leopold, Brigitte Zehmisch, Rolf Kultzen, et al. <em>Fondation Collection Emil G. Bührle</em>. Munich: Artemis, 1973.",
+        "page_number": "Mentioned: p. 58, under no. 10",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 206",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n226"
+      },
+      {
+        "citation": "Thuillier, Jacques and Grunchec, Philippe. <em>L'opera completa di Gericault</em>. Milan: Rizzoli, 1978.",
+        "page_number": "Mentioned: p. 101, under no. 98",
+        "url": null
+      },
+      {
+        "citation": "Eitner, Lorenz. \"Review: Tout l'oeuvre peint de Géricault.\" <em>Burlington Magazine </em>122, no. 924 (March 1980): 206-210.",
+        "page_number": "Mentioned: p. 206",
+        "url": null
+      },
+      {
+        "citation": "Grunchec, Phlippe. <em>Gericault: Dessins et Aquarelles de Chevaux</em>. Lausanne: Edita, 1982.",
+        "page_number": "Mentioned: p. 94; Reproduced: p. 95",
+        "url": null
+      },
+      {
+        "citation": "Grunchec, Philippe. <em>Master Drawings by Gericault</em>. Exh. Cat. Washington, DC: International Exhibitions Foundation, 1985.",
+        "page_number": "Mentioned and reproduced: no. 59",
+        "url": null
+      },
+      {
+        "citation": "Ingamells, John. <em>The Wallace Collection Catalogue of Pictures: French Nineteenth Century</em>. London: Wallace Collection, 1986.",
+        "page_number": "Mentioned: p. 301, no. 139",
+        "url": null
+      },
+      {
+        "citation": "Eitner, Lorenz E.A. and Steven A. Nash. <em>Gericault, 1791-1824</em>. Exh. Cat. San Francisco: Fine Arts Museums of San Francisco, 1989.",
+        "page_number": "Mentioned: no. 48",
+        "url": null
+      },
+      {
+        "citation": "Laveissière, Sylvain and Régis Michel. <em>Gericault</em>. Exh. Cat. Pairs: Galeries nationales du Grand Palais, 1991.",
+        "page_number": "Mentioned and reproduced: no. 353",
+        "url": null
+      },
+      {
+        "citation": "Noel, Bernard. <em>Géricault</em>. Paris: Flammarion, 1991.",
+        "page_number": "Reproduced: p. 66",
+        "url": null
+      },
+      {
+        "citation": "Bazin, Germain. <em>Théodore Géricault: étude critique, documents et catalogue raisonné</em>. Paris: Wildenstein, 1992.",
+        "page_number": "Mentioned: pp. 69, 214, no. 1657; Reproduced: p. 214",
+        "url": null
+      },
+      {
+        "citation": "\"Drawings on Exhibition.\" <em>Drawing</em> 16, no. 6 (March - April 1995): 131-133.",
+        "page_number": "Reproduced: p. 131",
+        "url": null
+      },
+      {
+        "citation": "Brugerolles, Emmanuelle. <em>Géricault: Dessins &amp; estampes des collections de l'École des Beaux-Arts</em>. Exh. Cat. Paris: École nationale supéreure des Beaux-Arts, 1997.",
+        "page_number": "Mentioned: p. 221, under no. E.9",
+        "url": null
+      },
+      {
+        "citation": "DeGrazia, Diane, and Carter E. Foster. <em>Master Drawings from the Cleveland Museum of Art</em>. Exh. Cat. Cleveland: Cleveland Museum of Art, 2000.",
+        "page_number": "Mentioned: pp. 126-127, p. 290, no. 49; Reproduced: p. 127",
+        "url": null
+      },
+      {
+        "citation": "Chenique, Bruno. <em>Les Chevaux de Géricault</em>. Paris: Bibliotheque de l'Image, 2002.",
+        "page_number": "Mentioned and reproduced: p. 38, no. 36",
+        "url": null
+      },
+      {
+        "citation": "Alsteens, Stijn, Carmen C. Bambach, George Goldner, et al, eds. <em>Raphael to Renoir: Drawings from the Collection of Jean Bonna</em>. Exh. Cat. New York: Metropolitan Museum of Art, 2009.",
+        "page_number": "Mentioned and reproduced: p. 220, under no. 97",
+        "url": null
+      }
+    ],
+    "catalogue_raisonne": "Bazin 1657",
+    "url": "https://clevelandart.org/art/1929.13",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1929.13/1929.13_web.jpg",
+        "width": "1212",
+        "height": "893",
+        "filesize": "832471",
+        "filename": "1929.13_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1929.13/1929.13_print.jpg",
+        "width": "3400",
+        "height": "2505",
+        "filesize": "7802308",
+        "filename": "1929.13_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1929.13/1929.13_full.tif",
+        "width": "6210",
+        "height": "4577",
+        "filesize": "85299632",
+        "filename": "1929.13_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1929.13/1929.13_alt0_web.jpg",
+          "width": "1217",
+          "height": "893",
+          "filesize": "933723"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1929.13/1929.13_alt0_print.jpg",
+          "width": "2048",
+          "height": "1503",
+          "filesize": "2694107"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1929.13/1929.13_alt0_full.tif",
+          "width": "2048",
+          "height": "1503",
+          "filesize": "9237620"
+        },
+        "annotation": ""
+      }
+    ],
+    "creditline": "Charles W. Harkness Endowment Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 110565,
+    "creators": [
+      {
+        "id": 11643,
+        "description": "Théodore Géricault (French, 1791–1824)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1791",
+        "death_year": "1824",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1929-01-09T00:00:00",
+    "sortable_date": 1815,
+    "date_added_to_oa": null,
+    "date_text": "c. 1820",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Horses Battling in a Corral"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-11-07 15:29:17.811000"
+  }
+}

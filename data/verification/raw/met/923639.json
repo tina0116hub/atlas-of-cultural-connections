@@ -1,0 +1,99 @@
+{
+  "objectID": 923639,
+  "isHighlight": false,
+  "accessionNumber": "2025.347a–j",
+  "accessionYear": "2025",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/cl/original/DP-41678-001.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/cl/web-large/DP-41678-001.jpg",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/cl/original/DP-41678-002.jpg",
+    "https://images.metmuseum.org/CRDImages/cl/original/DP-41678-014.jpg",
+    "https://images.metmuseum.org/CRDImages/cl/original/DP-41678-013.jpg",
+    "https://images.metmuseum.org/CRDImages/cl/original/DP-41678-012.jpg",
+    "https://images.metmuseum.org/CRDImages/cl/original/DP-41678-011.jpg",
+    "https://images.metmuseum.org/CRDImages/cl/original/DP-41678-010.jpg",
+    "https://images.metmuseum.org/CRDImages/cl/original/DP-41678-009.jpg",
+    "https://images.metmuseum.org/CRDImages/cl/original/DP-41678-008.jpg",
+    "https://images.metmuseum.org/CRDImages/cl/original/DP-41678-007.jpg",
+    "https://images.metmuseum.org/CRDImages/cl/original/DP-41678-006.jpg",
+    "https://images.metmuseum.org/CRDImages/cl/original/DP-41678-005 .jpg",
+    "https://images.metmuseum.org/CRDImages/cl/original/DP-41678-004.jpg",
+    "https://images.metmuseum.org/CRDImages/cl/original/DP-41678-003.jpg"
+  ],
+  "constituents": [
+    {
+      "constituentID": 231837,
+      "role": "Artist",
+      "name": "Regiomontanus",
+      "constituentULAN_URL": "",
+      "constituentWikidata_URL": "",
+      "gender": ""
+    }
+  ],
+  "department": "The Cloisters",
+  "objectName": "Astrolabe",
+  "title": "Astrolabe",
+  "culture": "German or Italian",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "Artist",
+  "artistPrefix": "",
+  "artistDisplayName": "Regiomontanus",
+  "artistDisplayBio": "(b. Johannes Müller, 1436–1476)",
+  "artistSuffix": "",
+  "artistAlphaSort": "Regiomontanus",
+  "artistNationality": "",
+  "artistBeginDate": "1436",
+  "artistEndDate": "1476",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "1462",
+  "objectBeginDate": 1457,
+  "objectEndDate": 1467,
+  "medium": "Copper alloy",
+  "dimensions": "H (with ring attachment): 5 5/16 (13.5 cm), Depth : 3/16 in (0.4 cm); Weight:  9.971oz. (282.7g)",
+  "measurements": [
+    {
+      "elementName": "Overall",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Depth": 0.4,
+        "Height": 13.5,
+        "Weight": 0.2827
+      }
+    },
+    {
+      "elementName": "Height",
+      "elementDescription": "without ring",
+      "elementMeasurements": {
+        "Height": 11.5
+      }
+    }
+  ],
+  "creditLine": "The Cloisters Collection, 2025",
+  "geographyType": "",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Metalwork-Copper alloy",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2026-08-26T04:58:37.69Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/923639",
+  "tags": null,
+  "objectWikidata_URL": "",
+  "isTimelineWork": false,
+  "GalleryNumber": "016"
+}

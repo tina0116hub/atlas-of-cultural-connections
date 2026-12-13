@@ -1,0 +1,277 @@
+{
+  "data": {
+    "id": 136944,
+    "accession_number": "1961.419",
+    "share_license_status": "CC0",
+    "tombstone": "Parshva, 800s. Central India. Sandstone; overall: 160.7 x 67 cm (63 1/4 x 26 3/8 in.). The Cleveland Museum of Art, John L. Severance Fund, 1961.419",
+    "current_location": "242B Indian Painting",
+    "title": "Parshva",
+    "creation_date": "800s",
+    "creation_date_earliest": 800,
+    "creation_date_latest": 899,
+    "artists_tags": [],
+    "culture": [
+      "Central India"
+    ],
+    "technique": "sandstone",
+    "support_materials": [],
+    "department": "Indian and Southeast Asian Art",
+    "collection": "Indian Art",
+    "type": "Sculpture",
+    "measurements": "Overall: 160.7 x 67 cm (63 1/4 x 26 3/8 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 1.607,
+        "height_inch": 63,
+        "height_inch_fraction": 0.25,
+        "width": 0.67,
+        "width_inch": 26,
+        "width_inch_fraction": 0.375
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 302276,
+          "title": "Year in Review - 1962",
+          "description": "<i>Year in Review - 1962</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 24-November 25, 1962).",
+          "opening_date": "1962-10-24T04:00:00"
+        },
+        {
+          "id": 309885,
+          "title": "Sacred India",
+          "description": "<i>Sacred India</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 5, 1985-January 12, 1986).",
+          "opening_date": "1985-11-05T05:00:00"
+        }
+      ],
+      "legacy": []
+    },
+    "provenance": [
+      {
+        "description": "(Khalil Rabenou, New York, NY, sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": null,
+        "date": "?–1961",
+        "sortorder": 1
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "1961–",
+        "sortorder": 2
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Jina means “Victor.” Jinas taught their followers how to be victorious over suffering and death.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Parshva is the 23rd of the 24 Jinas who achieved liberation. He is the only one who is depicted with a serpent. This sculpture was made for followers of the branch of Jainism called Digambara, who enforce the regulations of total nudity among those actively seeking liberation. The only adornment of his figure is the auspicious symbol on his chest and the wheels of righteousness on his palms. The stark form of thenude body standing in a posture of meditation is masterfully set off from the array of gods and serpent divinities who venerate him. He stands with his feet on a lotus pedestal, but his hierarchically tall form reaches to the heavens, where gods fly to honor him with flower garlands. Three umbrellas over his head indicate his status as a liberated being worthy of worship.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60762594"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1961.419-parshva"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Lee, Sherman E. “Year in Review 1962.” <em>The Bulletin of the Cleveland Museum of Art</em> 49, no. 9 (November 1962): 199–227.",
+        "page_number": "Reproduced: p. 214; Mentioned: p. 224, no. 72",
+        "url": "http://www.jstor.org/stable/25151915"
+      },
+      {
+        "citation": "Shah, U. P. “A Parshvanatha Sculpture in Cleveland.” <em>The Bulletin of the Cleveland Museum of Art</em> 57, no. 9 (December 1970): 303–311.",
+        "page_number": "MEntioned and reproduced: p. 303-305, fig. 1",
+        "url": "http://www.jstor.org/stable/25152350"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 302",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n322"
+      },
+      {
+        "citation": "Czuma, Stanislaw J., \"A Classic Jain Bronze\", Cleveland Museum of Art. <em>Cleveland Art: The Cleveland Museum of Art Members Magazine</em>. Vol. 42 no. 04, April 2002",
+        "page_number": "Mentioned & reproduced: p. 4-5",
+        "url": "https://archive.org/details/CMAMM2002-04/page/n3"
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and reproduced: P. 206",
+        "url": ""
+      }
+    ],
+    "url": "https://clevelandart.org/art/1961.419",
+    "images": {
+      "annotation": "2013 Photography, Remastered 2026",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1961.419/1961.419_web.jpg",
+        "width": "649",
+        "height": "900",
+        "filesize": "207865",
+        "filename": "1961.419_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1961.419/1961.419_print.jpg",
+        "width": "2451",
+        "height": "3400",
+        "filesize": "1845539",
+        "filename": "1961.419_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1961.419/1961.419_full.tif",
+        "width": "5612",
+        "height": "7786",
+        "filesize": "131151896",
+        "filename": "1961.419_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.419/1961.419_alt0_web.jpg",
+          "width": "626",
+          "height": "893",
+          "filesize": "77699"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.419/1961.419_alt0_print.jpg",
+          "width": "2385",
+          "height": "3400",
+          "filesize": "955177"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.419/1961.419_alt0_full.tif",
+          "width": "5612",
+          "height": "8000",
+          "filesize": "134747716"
+        },
+        "date_created": "2013-08-30T10:21:46",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.419/1961.419_alt1_web.jpg",
+          "width": "639",
+          "height": "893",
+          "filesize": "338810"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.419/1961.419_alt1_print.jpg",
+          "width": "2434",
+          "height": "3400",
+          "filesize": "4464603"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.419/1961.419_alt1_full.tif",
+          "width": "3860",
+          "height": "5393",
+          "filesize": "62482052"
+        },
+        "date_created": "2006-05-01T16:18:20",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.419/1961.419_alt2_web.jpg",
+          "width": "900",
+          "height": "726",
+          "filesize": "299383"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.419/1961.419_alt2_print.jpg",
+          "width": "3400",
+          "height": "2743",
+          "filesize": "2670306"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.419/1961.419_alt2_full.tif",
+          "width": "4902",
+          "height": "3955",
+          "filesize": "58189568"
+        },
+        "date_created": "2006-05-01T16:36:43",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.419/1961.419_alt3_web.jpg",
+          "width": "937",
+          "height": "893",
+          "filesize": "571570"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.419/1961.419_alt3_print.jpg",
+          "width": "3400",
+          "height": "3239",
+          "filesize": "6997722"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.419/1961.419_alt3_full.tif",
+          "width": "4299",
+          "height": "4096",
+          "filesize": "52859076"
+        },
+        "date_created": "2006-05-01T16:50:29",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.419/1961.419_alt4_web.jpg",
+          "width": "1040",
+          "height": "893",
+          "filesize": "652541"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.419/1961.419_alt4_print.jpg",
+          "width": "3400",
+          "height": "2919",
+          "filesize": "6416778"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1961.419/1961.419_alt4_full.tif",
+          "width": "4494",
+          "height": "3858",
+          "filesize": "52048156"
+        },
+        "date_created": "2006-05-01T17:09:53",
+        "annotation": ""
+      }
+    ],
+    "creditline": "John L. Severance Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 136944,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1961-12-02T00:00:00",
+    "sortable_date": 800,
+    "date_added_to_oa": null,
+    "date_text": "800s",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Stele in High Relief of Parshvanatha,  the twenty-third Jain Tirthankara",
+      "Stele with the Twenty-Third Jain Tirthankara, Parśvanatha"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-11-19 13:19:01.542000"
+  }
+}

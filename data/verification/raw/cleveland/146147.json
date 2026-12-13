@@ -1,0 +1,355 @@
+{
+  "data": {
+    "id": 146147,
+    "accession_number": "1971.46",
+    "share_license_status": "CC0",
+    "tombstone": "Black-Figure Dinos (Mixing Vessel): Warships (Int.); Heroic Scenes (Top), c. 520–515 BCE. Circle of Antimenes Painter (Greek, Attic, active c. 530–510 BCE). Ceramic; diameter: 50.8 cm (20 in.); overall: 33.6 cm (13 1/4 in.); diameter of rim: 34 cm (13 3/8 in.). The Cleveland Museum of Art, John L. Severance Fund, 1971.46",
+    "current_location": "102B Greek",
+    "title": "Black-Figure Dinos (Mixing Vessel): Warships (Int.); Heroic Scenes (Top)",
+    "creation_date": "c. 520–515 BCE",
+    "creation_date_earliest": -520,
+    "creation_date_latest": -515,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "Greek, Attic"
+    ],
+    "technique": "ceramic",
+    "support_materials": [],
+    "department": "Greek and Roman Art",
+    "collection": "GR - Greek",
+    "type": "Ceramic",
+    "measurements": "Diameter: 50.8 cm (20 in.); Overall: 33.6 cm (13 1/4 in.); Diameter of rim: 34 cm (13 3/8 in.)",
+    "dimensions": {
+      "diameter": {
+        "width": 0.508,
+        "width_inch": 20,
+        "width_inch_fraction": 0.0
+      },
+      "overall": {
+        "height": 0.336,
+        "height_inch": 13,
+        "height_inch_fraction": 0.25
+      },
+      "diameter of rim": {
+        "width": 0.34,
+        "width_inch": 13,
+        "width_inch_fraction": 0.375
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 301427,
+          "title": "Year in Review: 1971",
+          "description": "<i>Year in Review: 1971</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 28, 1971-February 6, 1972).",
+          "opening_date": "1971-12-28T05:00:00"
+        },
+        {
+          "id": 222852,
+          "title": "Poseidon and the Sea: Myth, Cult, and Daily Life",
+          "description": "<i>Poseidon and the Sea: Myth, Cult, and Daily Life</i>. Joslyn Art Museum, Omaha, NE (February 8-May 11, 2014); Tampa Museum of Art, Tampa, FL (organizer) (June 14-November 30, 2014).",
+          "opening_date": "2014-02-08T00:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>The World of Ceramics: Masterpieces from the Cleveland Museum of Art</em>, Cleveland Museum of Art, (30 June-5 September 1982).",
+          "opening_date": "1982-06-30T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "1971–",
+        "sortorder": 2
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Unable to stand on its own, this round-bottomed vessel probably once had a separately made base.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Designed for use at a symposium, or drinking party, this large <em>dinos</em> has a wide mouth allowing easy access to its contents—wine mixed with water (and sometimes other ingredients for flavoring). While drinking, symposiasts would often recite poetry and celebrate the mythological exploits of gods and heroes, perhaps prompted by the images painted on their pottery. Here, the vase-painter clearly anticipated such use; when the vessel was full, the ships painted on the inside of the rim would appear to sail across the “wine-dark sea” (to borrow a phrase found frequently in Homer’s <em>Iliad </em>and <em>Odyssey</em>)<em>.</em> Other heroic scenes, including Herakles wrestling the Nemean lion and Theseus battling the Minotaur, appear on top of the rim, interspersed with chariots and anonymous combats.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60760412"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1971.46-black-figure-dinos-m"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Beazley Archive. n.d. <em>Beazley Archive Pottery Database</em>. Oxford: Beazley Archive.",
+        "page_number": "BAPD 5166",
+        "url": "http://www.beazley.ox.ac.uk/record/C91A736F-1559-4362-B665-A861EB2165C6"
+      },
+      {
+        "citation": "Lee, Sherman E. \"The Year in Review for 1971.\" <em>The Bulletin of the Cleveland Museum of Art</em> 59, no. 1 (1972).",
+        "page_number": "p. 40, No. 1",
+        "url": "https://www.jstor.org/stable/25152412"
+      },
+      {
+        "citation": "Hoffmann, Herbert, and Marion True.<em> Corpus Vasorum Antiquorum. Boston: Museum of Fine Arts</em>, 1973.",
+        "page_number": "p. 9, no. 13",
+        "url": null
+      },
+      {
+        "citation": "Moon, Warren G. and Louise Berge. <em>Greek Vase-Painting in Midwestern Collections.</em> Chicago: The Art Institute of Chicago, 1979.",
+        "page_number": "Reproduced & mentioned: pp. 110-111, cat. 63",
+        "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0045%3Aentry%3D63"
+      },
+      {
+        "citation": "Kathman, Barbara. \"A Trio of Late Black-Figure Vase Painters.\" <em>The Bulletin of the Cleveland Museum of Art</em> 66, no. 2 (1979): 50-66.",
+        "page_number": "pp. 54-57, figs. 8, 9, 11.",
+        "url": "www.jstor.org/stable/25159617"
+      },
+      {
+        "citation": "Lexicon iconographicum mythologiae classicae (LIMC). Zürich: Artemis, 1981.",
+        "page_number": "V, PL. 34, HERAKLES 1782",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art, and Jenifer Neils. <em>The World of Ceramics: Masterpieces from the Cleveland Museum of Art. </em>Cleveland: The Museum in cooperation with Indiana University Press, 1982.",
+        "page_number": "Mentioned and reproduced: p. 11, fig. 13",
+        "url": null
+      },
+      {
+        "citation": "Burow, Johannes, and Antimenes Painter. <em>Der Antimenesmaler. </em>Mainz/Rhein: P. von Zabern, 1989.",
+        "page_number": "p. 26 n. 144",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art</em>. Cleveland, OH: The Cleveland Museum of Art, 1991.",
+        "page_number": "Reproduced: p. 9",
+        "url": "https://archive.org/details/CMAHandbook1991/page/n24"
+      },
+      {
+        "citation": "Brownlee, Ann. \"Antimenean Dinoi,\" in Oakley, John Howard, William D. E. Coulson, and Olga Palagia (eds.). <em>Athenian potters and painters: the conference proceedings</em> (Oxford: Oxbow Books, 1997): 509-522.",
+        "page_number": "Esp. pp. 513-517, figs. 6-8.",
+        "url": null
+      },
+      {
+        "citation": "Stansbury-O'Donnell, Mark.<em> Pictorial Narrative in Ancient Greek Art. </em>Cambridge: Cambridge University Press, 1999.",
+        "page_number": "pp. 129-32, fig. 54",
+        "url": null
+      },
+      {
+        "citation": "Boulter, C. G., Jenifer Neils, and Gisela Walberg. <em>Corpus Vasorum Antiquorum.</em> Princeton, N.J.: Princeton University Press, 2000.",
+        "page_number": "pp. 27-29, pl. 63-65",
+        "url": null
+      },
+      {
+        "citation": "Pevnick, Seth D., Robert I. Curtis, Nancy Thomson De Grummond, Angeliki Kokkinou, Jeffrey Maish, William Michael Murray, and Erika Simon. <em>Poseidon and the Sea: Myth, Cult, and Daily Life. </em>2014.",
+        "page_number": "pp. 81,159, cat. no. 92",
+        "url": null
+      }
+    ],
+    "url": "https://clevelandart.org/art/1971.46",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1971.46/1971.46_web.jpg",
+        "width": "1152",
+        "height": "893",
+        "filesize": "93875",
+        "filename": "1971.46_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1971.46/1971.46_print.jpg",
+        "width": "3400",
+        "height": "2635",
+        "filesize": "652201",
+        "filename": "1971.46_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1971.46/1971.46_full.tif",
+        "width": "7147",
+        "height": "5541",
+        "filesize": "118836188",
+        "filename": "1971.46_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt0_web.jpg",
+          "width": "1263",
+          "height": "881",
+          "filesize": "61789"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt0_print.jpg",
+          "width": "3400",
+          "height": "2372",
+          "filesize": "411170"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt0_full.tif",
+          "width": "7683",
+          "height": "5361",
+          "filesize": "123630784"
+        },
+        "date_created": "2013-04-08T14:24:33",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt1_web.jpg",
+          "width": "1246",
+          "height": "893",
+          "filesize": "61767"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt1_print.jpg",
+          "width": "3400",
+          "height": "2436",
+          "filesize": "426220"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt1_full.tif",
+          "width": "7440",
+          "height": "5331",
+          "filesize": "119045384"
+        },
+        "date_created": "2013-04-08T14:54:32",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt2_web.jpg",
+          "width": "1193",
+          "height": "893",
+          "filesize": "93791"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt2_print.jpg",
+          "width": "3400",
+          "height": "2546",
+          "filesize": "617503"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt2_full.tif",
+          "width": "7469",
+          "height": "5594",
+          "filesize": "125379940"
+        },
+        "date_created": "2013-04-08T15:25:00",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt3_web.jpg",
+          "width": "949",
+          "height": "893",
+          "filesize": "113486"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt3_print.jpg",
+          "width": "3400",
+          "height": "3198",
+          "filesize": "1017023"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt3_full.tif",
+          "width": "6378",
+          "height": "6000",
+          "filesize": "114832752"
+        },
+        "date_created": "2013-04-08T17:36:24",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt4_web.jpg",
+          "width": "931",
+          "height": "893",
+          "filesize": "61170"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt4_print.jpg",
+          "width": "3400",
+          "height": "3262",
+          "filesize": "698752"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt4_full.tif",
+          "width": "6122",
+          "height": "5874",
+          "filesize": "107910048"
+        },
+        "date_created": "2013-04-08T18:03:09",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt5_web.jpg",
+          "width": "1066",
+          "height": "893",
+          "filesize": "536326"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt5_print.jpg",
+          "width": "1833",
+          "height": "1536",
+          "filesize": "1654613"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt5_full.tif",
+          "width": "1833",
+          "height": "1536",
+          "filesize": "8449716"
+        },
+        "annotation": ""
+      }
+    ],
+    "creditline": "John L. Severance Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 146147,
+    "creators": [
+      {
+        "id": 10915,
+        "description": "Antimenes Painter (Greek, Attic, active c. 530–510 BCE)",
+        "extent": null,
+        "qualifier": "circle of",
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1971-05-13T00:00:00",
+    "sortable_date": -520,
+    "date_added_to_oa": null,
+    "date_text": "c. 520–515 BCE",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": true,
+    "updated_at": "2026-07-25 11:42:21.088000"
+  }
+}

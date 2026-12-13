@@ -1,0 +1,374 @@
+{
+  "data": {
+    "id": 150955,
+    "accession_number": "1982.36",
+    "share_license_status": "CC0",
+    "tombstone": "Saints Presenting a Devout Woman to the Virgin and Child, 1720s. Giovanni Battista Pittoni (Italian, 1687–1767). Oil on canvas; framed: 185 x 149 x 6.5 cm (72 13/16 x 58 11/16 x 2 9/16 in.); unframed: 172 x 135.5 cm (67 11/16 x 53 3/8 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1982.36",
+    "current_location": "217 Italian Baroque",
+    "title": "Saints Presenting a Devout Woman to the Virgin and Child",
+    "creation_date": "1720s",
+    "creation_date_earliest": 1720,
+    "creation_date_latest": 1729,
+    "artists_tags": [
+      "male"
+    ],
+    "culture": [
+      "Italy"
+    ],
+    "technique": "oil on canvas",
+    "support_materials": [],
+    "department": "European Painting and Sculpture",
+    "collection": "P - Italian 18th Century",
+    "type": "Painting",
+    "measurements": "Framed: 185 x 149 x 6.5 cm (72 13/16 x 58 11/16 x 2 9/16 in.); Unframed: 172 x 135.5 cm (67 11/16 x 53 3/8 in.)",
+    "dimensions": {
+      "framed": {
+        "height": 1.85,
+        "height_inch": 72,
+        "height_inch_fraction": 0.8125,
+        "width": 1.49,
+        "width_inch": 58,
+        "width_inch_fraction": 0.6875,
+        "depth": 0.065,
+        "depth_inch": 2,
+        "depth_inch_fraction": 0.5625
+      },
+      "unframed": {
+        "height": 1.72,
+        "height_inch": 67,
+        "height_inch_fraction": 0.6875,
+        "width": 1.355,
+        "width_inch": 53,
+        "width_inch_fraction": 0.375
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 309644,
+          "title": "The Year in Review for 1982",
+          "description": "<i>The Year in Review for 1982</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 5-February 6, 1983).",
+          "opening_date": "1983-01-05T05:00:00"
+        },
+        {
+          "id": 228379,
+          "title": "The Allure of La Serenissima: Eighteenth-Century Venetian Art",
+          "description": "<i>The Allure of La Serenissima: Eighteenth-Century Venetian Art</i>. Oklahoma City Museum of Art, Oklahoma City, OK (organizer) (September 9, 2010-January 2, 2011).",
+          "opening_date": "2010-09-09T00:00:00"
+        }
+      ],
+      "legacy": []
+    },
+    "provenance": [
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, Ohio",
+        "citations": [],
+        "footnotes": [],
+        "date": "1982-",
+        "sortorder": 1
+      },
+      {
+        "description": "(Newhouse Galleries, New York, sold to the Cleveland Museum of Art)",
+        "citations": [],
+        "footnotes": [],
+        "date": "Until 1982",
+        "sortorder": 2
+      },
+      {
+        "description": "Baron André Descamps, Brussels, possibly consigned to Newhouse Galleries",
+        "citations": [],
+        "footnotes": [],
+        "date": "Possibly 1941-1982",
+        "sortorder": 3
+      },
+      {
+        "description": "(Galerie Fievez, Brussels, sale, June 23-24, 1941, no. 232",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->This auction was organized by the Belgian royal family to benefit l’Oeuvre Nationale de Service Social aux Familles de Militaires.&nbsp; The catalogue’s preface, written by Princess Jean de Mérode, indicates that the objects in the auction were donated by various collectors, connoisseurs, and philanthropists, although these individuals are not identified in the catalogue. &nbsp;</div>"
+        ],
+        "date": "1941",
+        "sortorder": 4
+      },
+      {
+        "description": "(Galerie Georges Giroux, Brussels, Broerman sale, March 21, 1927, lot 24, as Giambattista Tiepolo)",
+        "citations": [],
+        "footnotes": [],
+        "date": "1927",
+        "sortorder": 5
+      },
+      {
+        "description": "Eugene Broerman [1860-1930], Brussels, consigned to Galerie Georges Giroux",
+        "citations": [],
+        "footnotes": [],
+        "date": "Possibly 1924-1927",
+        "sortorder": 6
+      },
+      {
+        "description": "Piccoli collection, Venice",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->The Piccoli collection may be that of Giuseppe Piccoli, a collector who lived in Venice.&nbsp; The museum’s records originally listed Piccoli later in the provenance – in between the 1927 Galerie Georges Giroux sale and the 1941 Galerie Fievez sale.&nbsp; However, this chronology seems incorrect: If Giuseppe Piccoli is indeed the Piccoli in question, he could not have purchased it at the 1927 sale, since he had died in 1924. Furthermore, the geographical trajectory indicated by the museum’s original provenance (Belluno/Brussels/Venice/Brussels) is less logical than a provenance in which the painting went from Belluno to Venice, and then to Brussels for a longer, uninterrupted period of time.&nbsp; Verification of this new proposed provenance is ongoing.”</div>"
+        ],
+        "date": null,
+        "sortorder": 7
+      },
+      {
+        "description": "Possibly a palace chapel, Belluno, Italy",
+        "citations": [],
+        "footnotes": [
+          "<div><!--block-->The individual who commissioned the painting is unknown, as is the original location of the chapel, which secondary sources have not identified, but have cited as since demolished.</div>"
+        ],
+        "date": "1720s",
+        "sortorder": 8
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Pittoni's experimentation is evident in the legs of Saint Agnes's lamb; as the artwork has aged, a third front leg that he painted over has become visible.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "A devout woman, shown at lower right, is presented by saints and an angel to the central Virgin and Child. In clockwise order from her is Saint Lucy, identified by the cauldron and sword at her feet; Saint Agnes, by the lamb; Saint Scholastica, by the dove she holds; and Saint Benedict, characterized by his crozier and Benedictine habit. Slightly below the central Madonna is Saint Veronica, whose head is covered. Behind Saint Veronica, Saint Anthony of Padua, wearing a Franciscan habit and holding a lily stalk, stands in a pose of adoration. Below Saint Anthony and next to the woman is an angel. The identity of the woman is uncertain, but she may be the painting's patron. Pittoni uses dramatic gestures and elegant drapery, while the soft treatment of light and rich colors reflect Giovanni Pittoni's study of French Rococo art during his stay in France in 1720. In the crowded composition, Pittoni has emphasized the importance of the religious event.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60475019"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1982.36-saints-presenting-a"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "George, Hardy. <em>La Serenissima: Eighteenth-Century Venetian Art from North American Collections</em>. Oklahoma City, OK: Oklahoma City Museum of Art, 2010.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "George, Hardy. <em>La Serenissima: Eighteenth-Century Venetian Art from North American Collections</em>. Oklahoma City, OK: Oklahoma City Museum of Art, 2010.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "George, Hardy. <em>La Serenissima: Eighteenth-Century Venetian Art from North American Collections</em>. Oklahoma City, OK: Oklahoma City Museum of Art, 2010.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "George, Hardy. <em>La Serenissima: Eighteenth-Century Venetian Art from North American Collections</em>. Oklahoma City, OK: Oklahoma City Museum of Art, 2010.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Broerman, Eug. <em>Catalogue de la collection Eugène Broerman: tableaux anciens detout premier ordre, dessins et meubles anciens, tapis précieux : la vente publique en aura lieu, par le ministère de maître E. Denayer, huissier, 19, rue Ernest-Allard, à Bruxelles le lundi 21 mars 1927, à 2 heures dans les salles de la Galerie Georges Giroux</em>. [Place of publication not identified]: [publisher not identified], 1927.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Galerie Fievez. <em>Tableaux anciens et modernes, sculptures, mobiliers, argenteries, bijoux; verres gravés, antiquités, dessins, gravures, livres</em>. Bruxelles: Galerie Fievez, 1941.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "George, Hardy. <em>La Serenissima: Eighteenth-Century Venetian Art from North American Collections</em>. Oklahoma City, OK: Oklahoma City Museum of Art, 2010.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Broerman, Eug. <em>Catalogue de la collection Eugène Broerman: tableaux anciens detout premier ordre, dessins et meubles anciens, tapis précieux : la vente publique en aura lieu, par le ministère de maître E. Denayer, huissier, 19, rue Ernest-Allard, à Bruxelles le lundi 21 mars 1927, à 2 heures dans les salles de la Galerie Georges Giroux</em>. [Place of publication not identified]: [publisher not identified], 1927.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Galerie Fievez. <em>Tableaux anciens et modernes, sculptures, mobiliers, argenteries, bijoux; verres gravés, antiquités, dessins, gravures, livres</em>. Bruxelles: Galerie Fievez, 1941.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "George, Hardy. <em>La Serenissima: Eighteenth-Century Venetian Art from North American Collections</em>. Oklahoma City, OK: Oklahoma City Museum of Art, 2010.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Zava Boccazzi, Franca. <em>Pittoni</em>. Venezia: Alfieri, 1979",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "George, Hardy. <em>La Serenissima: Eighteenth-Century Venetian Art from North American Collections</em>. Oklahoma City, OK: Oklahoma City Museum of Art, 2010.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Galerie Fievez. <em>Tableaux anciens et modernes, sculptures, mobiliers, argenteries, bijoux; verres gravés, antiquités, dessins, gravures, livres</em>. Bruxelles: Galerie Fievez, 1941.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "<em>Galerie George Ciroux: Catalogue de la Collection Eugène Broerman.</em> 1927.",
+        "page_number": "Reproduced: P. 48, no. 24, pl. 17",
+        "url": null
+      },
+      {
+        "citation": "Còggiola Pittoni, Laura. Opere Inedite, Rivendicate o poco note di Giambattista Pittoni. Venezia, 1933.",
+        "page_number": "Reproduced: P.31, fig. 35",
+        "url": null
+      },
+      {
+        "citation": "Pittoni, Laura Cogiola. \"Pseudo influenza francese nell'arte di Giambattista Pittoni.\" <em>Rivista di Venezia </em>XII, no. 8 (August 1933): 399-412.",
+        "page_number": "Mentioned: P. 410, no. 23",
+        "url": null
+      },
+      {
+        "citation": "Galerie Fievez (Brussels). <em>Catalogue d'une vente publique de tableaux anciens et modernes, sculptures, mobiliers, argenteries,bijoux, collection de verres gravés, antiquités, dessins, gravures, livres. La vente, organisée au bénéfice de l'Oeuvre Nationale de Service Social aux Familles de Militaires aura lieu à la Galerie Fernand Fievez par ministère de Me. H. Nicaise, huissier, ... à Bruxelles les lundi 23 et mardi 24 juin 1941.</em> Bruxelles: Fievez, 1941.",
+        "page_number": "Reproduced: P. 48, no. 232, pl. VI",
+        "url": null
+      },
+      {
+        "citation": "Ruggeri, Ugo. <em>Corpus graphicum Bergomense. Disegni inediti di collezioni bergamasche</em>. Bergamo, Italy: Monumenta Bergomensia, 1969.",
+        "page_number": "Reproduced: p. 29. (drawing)",
+        "url": null
+      },
+      {
+        "citation": "Zava Boccazzi, Franca. <em>Pittoni</em>. Venezia, Italy: Alfieri, 1979.",
+        "page_number": "Reproduced: p. 187",
+        "url": null
+      },
+      {
+        "citation": "Lee, Sherman E. \"Year in Review for 1982.\" <em>The Bulletin of The Cleveland</em> <em>Museum of Art LXX</em>, no. 1(January, 1983): 3-55.",
+        "page_number": "Reproduced: cover, p. 14; Mentioned p. 50, no. 15",
+        "url": null
+      },
+      {
+        "citation": "Martineau, Jane, and Andrew Robison. <em>The Glory of Venice: Art in the Eighteenth Century</em>. New Haven, CT: Yale University Press, 1994.",
+        "page_number": "Reproduced: p. 140, p. 486",
+        "url": null
+      },
+      {
+        "citation": "George, Hardy. <em>La Serenissima: Eighteenth-Century Venetian Art from North American Collections</em>. Oklahoma City, OK: Oklahoma City Museum of Art, 2010.",
+        "page_number": "Reproduced: p. 64, no. 14",
+        "url": null
+      },
+      {
+        "citation": "Arslan, W. \"Breve Nota su Pittoni.\" <em>Bollettino d'Arte del Ministero della Educazione Nazionale </em>Ser. IV, no. XXXVI (1951): 27-30.",
+        "page_number": "Mentioned: P. 30, n. 6",
+        "url": null
+      }
+    ],
+    "url": "https://clevelandart.org/art/1982.36",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1982.36/1982.36_web.jpg",
+        "width": "693",
+        "height": "893",
+        "filesize": "435880",
+        "filename": "1982.36_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1982.36/1982.36_print.jpg",
+        "width": "2640",
+        "height": "3400",
+        "filesize": "6060036",
+        "filename": "1982.36_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1982.36/1982.36_full.tif",
+        "width": "4658",
+        "height": "6000",
+        "filesize": "83878064",
+        "filename": "1982.36_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1982.36/1982.36_alt0_web.jpg",
+          "width": "719",
+          "height": "893",
+          "filesize": "90842"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1982.36/1982.36_alt0_print.jpg",
+          "width": "2737",
+          "height": "3400",
+          "filesize": "2061509"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1982.36/1982.36_alt0_full.tif",
+          "width": "4483",
+          "height": "5567",
+          "filesize": "74898520"
+        },
+        "date_created": "2012-02-23T19:41:00",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1982.36/1982.36_alt1_web.jpg",
+          "width": "726",
+          "height": "893",
+          "filesize": "138488"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1982.36/1982.36_alt1_print.jpg",
+          "width": "2763",
+          "height": "3400",
+          "filesize": "1856657"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1982.36/1982.36_alt1_full.tif",
+          "width": "4532",
+          "height": "5576",
+          "filesize": "75838536"
+        },
+        "date_created": "2012-02-23T18:36:27",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Leonard C. Hanna Jr. Fund",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": "Donna and James Reid Gallery",
+    "athena_id": 150955,
+    "creators": [
+      {
+        "id": 2268,
+        "description": "Giovanni Battista Pittoni (Italian, 1687–1767)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": null,
+        "name_in_original_language": null,
+        "birth_year": "1687",
+        "death_year": "1767",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1982-05-13T00:00:00",
+    "sortable_date": 1720,
+    "date_added_to_oa": null,
+    "date_text": "1720s",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": true,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": false,
+    "updated_at": "2026-12-04 12:27:59.739000"
+  }
+}

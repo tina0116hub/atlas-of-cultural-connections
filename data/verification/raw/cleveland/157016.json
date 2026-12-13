@@ -1,0 +1,515 @@
+{
+  "data": {
+    "id": 157016,
+    "accession_number": "1993.165",
+    "share_license_status": "CC0",
+    "tombstone": "Statuette of a Woman: \"The Stargazer\", c. 3000 BCE. Western Anatolia, early Bronze Age (c. 3300–1200 BCE). Marble; overall: 17.2 x 6.5 x 6.3 cm (6 3/4 x 2 9/16 x 2 1/2 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund; John L. Severance Fund, 1993.165",
+    "current_location": "102A Ancient Near East",
+    "title": "Statuette of a Woman: \"The Stargazer\"",
+    "creation_date": "c. 3000 BCE",
+    "creation_date_earliest": -3005,
+    "creation_date_latest": -2995,
+    "artists_tags": [],
+    "culture": [
+      "Western Anatolia, early Bronze Age (c. 3300–1200 BCE)"
+    ],
+    "technique": "marble",
+    "support_materials": [],
+    "department": "Egyptian and Ancient Near Eastern Art",
+    "collection": "Near Eastern Art",
+    "type": "Sculpture",
+    "measurements": "Overall: 17.2 x 6.5 x 6.3 cm (6 3/4 x 2 9/16 x 2 1/2 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.172,
+        "height_inch": 6,
+        "height_inch_fraction": 0.75,
+        "width": 0.065,
+        "width_inch": 2,
+        "width_inch_fraction": 0.5625,
+        "depth": 0.063,
+        "depth_inch": 2,
+        "depth_inch_fraction": 0.5
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [],
+      "legacy": [
+        {
+          "description": "<em>Thou Shalt Have No Other Gods Before Me</em>, The Jewish Museum, New York, NY (5/3/1964 - 9/6/1964).",
+          "opening_date": "1964-05-03T00:00:00"
+        },
+        {
+          "description": "<em>Permanent Gallery Display</em>, The Museum of Primitive Art (on loan from the Nelson Rockefeller Collection) (1962)",
+          "opening_date": "1962-01-01T00:00:00"
+        },
+        {
+          "description": "<em>Masterpieces of Cycladic Art</em>, Merrin Gallery, New York, NY (3/8/1990 - 4/12/1990)",
+          "opening_date": "1990-03-08T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Said to have been found near Kırşehir, Turkey",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 1
+      },
+      {
+        "description": "Nelson Rockefeller",
+        "citations": [],
+        "footnotes": [],
+        "date": "Before 1962",
+        "sortorder": 2
+      },
+      {
+        "description": "Melba Davis Whatley Greenlee, Austin, Texas",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 3
+      },
+      {
+        "description": "(Harmon Fine Arts Collection, Leonard Norman Stern, New York, NY)",
+        "citations": [],
+        "footnotes": [],
+        "date": null,
+        "sortorder": 4
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, Oh",
+        "citations": [],
+        "footnotes": null,
+        "date": "1993-",
+        "sortorder": 7
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "We can identify this mysterious figure as female by the inscribed pubic triangle below her waist.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "\"The Stargazer\" moniker was given to this diminutive marble sculpture because its upturned head looks toward the heavens. Details carved into the stone are visible while painted features have been lost to time. We do not know how this object was used, but its enigmatic nature invites speculation.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60748615"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1993.165-statuette-of-a-woman"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Farkas, Ann. <em>Thou Shalt Have No Other Gods Before Me</em>: [May 3 to September 6, 1964, the Jewish Museum New York]. New York, NY: Jewish Museum, 1964.",
+        "page_number": "No.118",
+        "url": null
+      },
+      {
+        "citation": "Merrin Gallery. <em>Masterpieces of Cycladic Art from Private Collections</em>, Museums and the Merrin Gallery. 1989.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Kozloff, Arielle. \"Recent Acquisition: Stargazer.\" <em>Cleveland Museum of Art Member Magazine </em>33-34 (1993-1994).",
+        "page_number": "p. 7",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art, “Art Museum Acquires Two Exceptional Works,” December 20, 1993, Cleveland Museum of Art Archives.",
+        "page_number": null,
+        "url": "https://archive.org/details/cmapr3848"
+      },
+      {
+        "citation": "Litt, Steven. \"Museum Turns Loss into Gain via Insurance.\" <em>The Cleveland Plain Dealer, </em>January 1, 1994.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "\"1993 Annual Report.\" <em>The Bulletin of the Cleveland Museum of Art</em> 81, no. 6 (1994): 143-218.",
+        "page_number": "Reproduced: p. 152; Mentioned: p. 158",
+        "url": "https://www.jstor.org/stable/25161457"
+      },
+      {
+        "citation": "Kozloff, Arielle, K., \"Stargazer\", Cleveland Museum of Art. <em>Cleveland Art: The Cleveland Museum of Art Members Magazine</em>. Vol. 35 no. 02, February 1995",
+        "page_number": "Mentioned & produced: p. 7",
+        "url": "https://archive.org/details/CMAMM1995-02/page/6"
+      },
+      {
+        "citation": "May, Sally Ruth, Jane Takac, and Barbara J. Bradley. <em>Knockouts: A Pocket Guide</em>. Cleveland: Cleveland Museum of Art, 2001.",
+        "page_number": "No. 1, p. 6 & 116",
+        "url": null
+      },
+      {
+        "citation": "Franklin, David. <em>Director's Choice: The Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2012.",
+        "page_number": "Reproduced: p. 10 - 11",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art, David Franklin, and C. Griffith Mann. <em>Treasures from the Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art, 2012.",
+        "page_number": "pp. 8, 14-15",
+        "url": null
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and reproduced: P. 66",
+        "url": ""
+      },
+      {
+        "citation": "Mikolic, Amanda. <em>Statuette of a Woman: The Stargazer</em> is<em> a “must see” at the CMA. </em>CMA Thinker Blog on Medium. Feb. 1, 2019.",
+        "page_number": null,
+        "url": "https://medium.com/cma-thinker/statuette-of-a-woman-the-stargazer-is-a-must-see-at-the-cma-3d2d64115c7d"
+      }
+    ],
+    "url": "https://clevelandart.org/art/1993.165",
+    "images": {
+      "annotation": "2005 Photography, Remastered 2026",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_web.jpg",
+        "width": "566",
+        "height": "900",
+        "filesize": "79483",
+        "filename": "1993.165_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_print.jpg",
+        "width": "2140",
+        "height": "3400",
+        "filesize": "702338",
+        "filename": "1993.165_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_full.tif",
+        "width": "4192",
+        "height": "6659",
+        "filesize": "83767932",
+        "filename": "1993.165_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt0_web.jpg",
+          "width": "714",
+          "height": "893",
+          "filesize": "272731"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt0_print.jpg",
+          "width": "2720",
+          "height": "3400",
+          "filesize": "4685123"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt0_full.tif",
+          "width": "3747",
+          "height": "4684",
+          "filesize": "52672168"
+        },
+        "date_created": "2006-01-19T05:07:16",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt1_web.jpg",
+          "width": "684",
+          "height": "893",
+          "filesize": "285651"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt1_print.jpg",
+          "width": "2605",
+          "height": "3400",
+          "filesize": "4899757"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt1_full.tif",
+          "width": "2672",
+          "height": "3488",
+          "filesize": "27978872"
+        },
+        "date_created": "2006-01-19T05:15:50",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt2_web.jpg",
+          "width": "968",
+          "height": "893",
+          "filesize": "324946"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt2_print.jpg",
+          "width": "3400",
+          "height": "3138",
+          "filesize": "5082896"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt2_full.tif",
+          "width": "4352",
+          "height": "4016",
+          "filesize": "52452396"
+        },
+        "date_created": "2006-01-19T05:37:21",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt3_web.jpg",
+          "width": "968",
+          "height": "893",
+          "filesize": "350912"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt3_print.jpg",
+          "width": "3400",
+          "height": "3138",
+          "filesize": "5222525"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt3_full.tif",
+          "width": "4352",
+          "height": "4016",
+          "filesize": "52452448"
+        },
+        "date_created": "2006-01-19T05:42:46",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt4_web.jpg",
+          "width": "714",
+          "height": "893",
+          "filesize": "266866"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt4_print.jpg",
+          "width": "2720",
+          "height": "3400",
+          "filesize": "4407380"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt4_full.tif",
+          "width": "3712",
+          "height": "4640",
+          "filesize": "51690856"
+        },
+        "date_created": "2006-01-19T05:49:45",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt5_web.jpg",
+          "width": "714",
+          "height": "893",
+          "filesize": "254185"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt5_print.jpg",
+          "width": "2720",
+          "height": "3400",
+          "filesize": "4324308"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt5_full.tif",
+          "width": "3600",
+          "height": "4500",
+          "filesize": "48619512"
+        },
+        "date_created": "2006-01-19T05:55:03",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt6_web.jpg",
+          "width": "893",
+          "height": "893",
+          "filesize": "280557"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt6_print.jpg",
+          "width": "2808",
+          "height": "2808",
+          "filesize": "3087681"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt6_full.tif",
+          "width": "2808",
+          "height": "2808",
+          "filesize": "23674320"
+        },
+        "date_created": "2006-01-19T06:05:03",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt7_web.jpg",
+          "width": "630",
+          "height": "893",
+          "filesize": "186136"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt7_print.jpg",
+          "width": "2397",
+          "height": "3400",
+          "filesize": "3223648"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt7_full.tif",
+          "width": "3525",
+          "height": "5000",
+          "filesize": "52893880"
+        },
+        "date_created": "2006-01-19T04:14:52",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt8_web.jpg",
+          "width": "630",
+          "height": "893",
+          "filesize": "159440"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt8_print.jpg",
+          "width": "2397",
+          "height": "3400",
+          "filesize": "3108795"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt8_full.tif",
+          "width": "3525",
+          "height": "5000",
+          "filesize": "52893548"
+        },
+        "date_created": "2006-01-19T04:24:09",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt9_web.jpg",
+          "width": "630",
+          "height": "893",
+          "filesize": "185870"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt9_print.jpg",
+          "width": "2397",
+          "height": "3400",
+          "filesize": "3248701"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt9_full.tif",
+          "width": "3525",
+          "height": "5000",
+          "filesize": "52886132"
+        },
+        "date_created": "2006-01-19T04:35:03",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt10_web.jpg",
+          "width": "611",
+          "height": "893",
+          "filesize": "192505"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt10_print.jpg",
+          "width": "2326",
+          "height": "3400",
+          "filesize": "3359060"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt10_full.tif",
+          "width": "3420",
+          "height": "5000",
+          "filesize": "51329808"
+        },
+        "date_created": "2006-01-04T13:58:45",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt11_web.jpg",
+          "width": "611",
+          "height": "893",
+          "filesize": "195651"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt11_print.jpg",
+          "width": "2326",
+          "height": "3400",
+          "filesize": "3370095"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt11_full.tif",
+          "width": "3420",
+          "height": "5000",
+          "filesize": "51328604"
+        },
+        "date_created": "2006-01-04T13:57:07",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt12_web.jpg",
+          "width": "611",
+          "height": "893",
+          "filesize": "165978"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt12_print.jpg",
+          "width": "2326",
+          "height": "3400",
+          "filesize": "2850837"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1993.165/1993.165_alt12_full.tif",
+          "width": "3420",
+          "height": "5000",
+          "filesize": "51331136"
+        },
+        "date_created": "2005-12-29T18:24:16",
+        "annotation": ""
+      }
+    ],
+    "creditline": "Leonard C. Hanna Jr. Fund; John L. Severance Fund",
+    "image_credit": null,
+    "sketchfab_id": "84cd036f133e449ba7e67d33eb8047ee",
+    "sketchfab_url": "https://sketchfab.com/models/84cd036f133e449ba7e67d33eb8047ee",
+    "models": {
+      "mobile": {
+        "url": "https://3d.clevelandart.org/1993.165/mobile/1993.165.glb",
+        "sha256": "c8595bf66fbe1546089646b4ae32cc9510760d7e4db0ad3502e4bf793bc5ac3b",
+        "updated_at": "2026-11-18T21:39:38"
+      }
+    },
+    "gallery_donor_text": null,
+    "athena_id": 157016,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1993-12-06T00:00:00",
+    "sortable_date": -3005,
+    "date_added_to_oa": null,
+    "date_text": "c. 3000 BCE",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": true,
+    "updated_at": "2026-12-11 22:30:54.465000"
+  }
+}

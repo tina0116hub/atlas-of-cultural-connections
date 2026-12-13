@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 40707,
+    "title": "Inscribed Mina'i Bowl with an Enthroned Figure and Narrative Scenes in Three Registers",
+    "main_reference_number": "1941.87",
+    "date_start": 1099,
+    "date_end": 1299,
+    "date_display": "Seljuq dynasty (1037–1194), Late 12th/early 13th century",
+    "artist_display": "Iran\nProbably Kashan",
+    "place_of_origin": "Iran",
+    "description": "<p>Iranian 12th- and 13th-century overglaze-painted ceramics, or mina'i (meaning enameled), are particularly opulent and luxurious objects due to their broad color palette. Prior to the late 12th century, colors applied to ceramics were generally limited to one or two per vessel. This example, however, has a much wider range of color, including red, blue, purple, black, and beige. The use of multiple colors applied over the glazed allowed for the depiction of increasingly complex scenes on ceramic vessels. Note the variety of figural decoration on the bowl, which is derived from stock imagery dealing with courtly culture.</p>\n",
+    "medium_display": "Mina'i ware, fritware with polychrome painting over an opaque white glaze",
+    "credit_line": "Gift of Mrs. Andrew Dole",
+    "is_public_domain": true,
+    "department_title": "Arts of Asia",
+    "classification_title": "bowl",
+    "image_id": "e3d52b8d-b0de-dc04-c48f-83c2d5c29ee2"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "data": {
+    "id": 117824,
+    "accession_number": "1938.431",
+    "share_license_status": "CC0",
+    "tombstone": "Plaque, c. 500–200 BCE. Peru, North Coast, Chongoyape(?), Chavín style (900-200 BCE). Hammered and cut gold; overall: 12.5 x 13.8 cm (4 15/16 x 5 7/16 in.). The Cleveland Museum of Art, Dudley P. Allen Fund, 1938.431",
+    "current_location": "232 Andean",
+    "title": "Plaque",
+    "creation_date": "c. 500–200 BCE",
+    "creation_date_earliest": -500,
+    "creation_date_latest": -200,
+    "artists_tags": [],
+    "culture": [
+      "Peru, North Coast, Chongoyape(?), Chavín style (900-200 BCE)"
+    ],
+    "technique": "hammered and cut gold",
+    "support_materials": [],
+    "department": "Art of the Americas",
+    "collection": "AA - Andes",
+    "type": "Jewelry",
+    "measurements": "Overall: 12.5 x 13.8 cm (4 15/16 x 5 7/16 in.)",
+    "dimensions": {
+      "overall": {
+        "height": 0.125,
+        "height_inch": 4,
+        "height_inch_fraction": 0.9375,
+        "width": 0.138,
+        "width_inch": 5,
+        "width_inch_fraction": 0.4375
+      },
+      "thickness": {}
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 312180,
+          "title": "Art of the Americas",
+          "description": "<i>Art of the Americas</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 19-April 11, 1943).",
+          "opening_date": "1943-03-19T04:00:00"
+        },
+        {
+          "id": 312131,
+          "title": "Art of the Americas",
+          "description": "<i>Art of the Americas</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 9, 1945-January 6, 1946).",
+          "opening_date": "1945-11-09T05:00:00"
+        },
+        {
+          "id": 361354,
+          "title": "25 Centuries of Peruvian Art",
+          "description": "<i>25 Centuries of Peruvian Art</i>. Museum of Fine Arts, Boston, Boston, MA (co-organizer) (October 3-November 3, 1961).",
+          "opening_date": "1961-10-03T04:00:00"
+        },
+        {
+          "id": 300804,
+          "title": "Treasures of Peruvian Gold",
+          "description": "<i>Treasures of Peruvian Gold</i>. The Cleveland Museum of Art, Cleveland, OH (February 23-April 3, 1966).",
+          "opening_date": "1966-02-23T05:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>The Ancient Art of the North American Continent</em>, Toledo Museum of Art, Toledo, OH (January, 1944).",
+          "opening_date": "1944-01-01T00:00:00"
+        },
+        {
+          "description": "<em>Ancient Art of the Andes</em>, The Museum of Modern Art, New York, NY (January 26 - March 26,1954).",
+          "opening_date": "1954-01-26T05:00:00Z"
+        },
+        {
+          "description": "<em>Twenty-five Centuries of Peruvian Art, 700B.C. - 1800 A.D.</em>, Museum of Fine Arts, Boston, MA (October 4 - November 5, 1961).",
+          "opening_date": "1961-10-04T00:00:00"
+        },
+        {
+          "description": "<em>Treasures of Peruvian Gold</em>, The Cleveland Museum of Art, Cleveland, OH (February 23 - April 3,1966).",
+          "opening_date": "1966-02-23T05:00:00Z"
+        },
+        {
+          "description": "<em>Gold! The Eternal Quest for Riches</em>, Natural History Museum of Los Angeles County, Los Angeles, CA (1987).",
+          "opening_date": "1987-01-01T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Baron Walram von Schoeler, New York, NY, sold to the Cleveland Museum of Art",
+        "citations": [],
+        "footnotes": [],
+        "date": "?-1938",
+        "sortorder": 1
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": "1938-",
+        "sortorder": 2
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Hammered gold ornaments have been produced in the Andes since 1500 BCE.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "These plaques showing a powerful Chavín deity may come from a group of gold objects found in a lavish tomb in the 1920s. One is shaped as the deity’s fanged head, its fur transformed into sixteen serpents that edge the plaque. On the other, the deity’s visually elusive body also appears: the clawed hands over the chest may clutch a horizontal staff, an emblem of authority; across the waist is a belt that sprouts serpents; and beneath are the legs and feet, which stand atop fanged masks.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60756989"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1938.431-plaque"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Milliken, William. \"Two Chavin Vessels.\" <em>The Bulletin of the Cleveland Museum of Art </em>42, no. 9 (November 1955): 203-205.",
+        "page_number": "Mentioned: p. 204",
+        "url": "https://www.jstor.org/stable/25142074"
+      }
+    ],
+    "url": "https://clevelandart.org/art/1938.431",
+    "images": {
+      "annotation": "2011 Photography, Remastered 2026",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1938.431/1938.431_web.jpg",
+        "width": "900",
+        "height": "652",
+        "filesize": "161271",
+        "filename": "1938.431_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1938.431/1938.431_print.jpg",
+        "width": "3400",
+        "height": "2464",
+        "filesize": "1652262",
+        "filename": "1938.431_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1938.431/1938.431_full.tif",
+        "width": "5663",
+        "height": "4104",
+        "filesize": "69762556",
+        "filename": "1938.431_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1938.431/1938.431_alt0_web.jpg",
+          "width": "1019",
+          "height": "893",
+          "filesize": "543857"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1938.431/1938.431_alt0_print.jpg",
+          "width": "3400",
+          "height": "2979",
+          "filesize": "7260856"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1938.431/1938.431_alt0_full.tif",
+          "width": "4861",
+          "height": "4260",
+          "filesize": "62165004"
+        },
+        "date_created": "2011-04-07T14:23:07",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1938.431/1938.431_alt1_web.jpg",
+          "width": "1009",
+          "height": "893",
+          "filesize": "565119"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1938.431/1938.431_alt1_print.jpg",
+          "width": "3400",
+          "height": "3008",
+          "filesize": "7354577"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1938.431/1938.431_alt1_full.tif",
+          "width": "4783",
+          "height": "4232",
+          "filesize": "60771828"
+        },
+        "date_created": "2011-04-07T15:15:30",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1938.431/1938.431_alt2_web.jpg",
+          "width": "1059",
+          "height": "893",
+          "filesize": "686176"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1938.431/1938.431_alt2_print.jpg",
+          "width": "1822",
+          "height": "1536",
+          "filesize": "2083504"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1938.431/1938.431_alt2_full.tif",
+          "width": "1822",
+          "height": "1536",
+          "filesize": "8399028"
+        },
+        "annotation": ""
+      }
+    ],
+    "creditline": "Dudley P. Allen Fund",
+    "image_credit": null,
+    "sketchfab_id": "26dee141e6024655b6cee75414203a1d",
+    "sketchfab_url": "https://sketchfab.com/models/26dee141e6024655b6cee75414203a1d",
+    "models": {
+      "mobile": {
+        "url": "https://3d.clevelandart.org/1938.431/mobile/1938.431.glb",
+        "sha256": "1a00c3f6d8ea884d5634cc7405a09fcbe03b195f5f4cb4f9b90c186e8eed446b",
+        "updated_at": "2026-11-18T21:40:40"
+      }
+    },
+    "gallery_donor_text": null,
+    "athena_id": 117824,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1938-12-19T00:00:00",
+    "sortable_date": -500,
+    "date_added_to_oa": null,
+    "date_text": "c. 500–200 BCE",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": true,
+    "updated_at": "2026-12-11 22:33:12.404000"
+  }
+}

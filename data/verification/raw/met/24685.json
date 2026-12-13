@@ -1,0 +1,84 @@
+{
+  "objectID": 24685,
+  "isHighlight": false,
+  "accessionNumber": "42.50.1",
+  "accessionYear": "1942",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/aa/original/DT757.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/aa/web-large/DT757.jpg",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/aa/original/116a.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/116b.jpg"
+  ],
+  "constituents": null,
+  "department": "Arms and Armor",
+  "objectName": "Helmet (<i>Spangenhelm</i>)",
+  "title": "Helmet (<i>Spangenhelm</i>)",
+  "culture": "Byzantine or Germanic",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "6th–7th century",
+  "objectBeginDate": 501,
+  "objectEndDate": 700,
+  "medium": "Steel, copper alloy, gold",
+  "dimensions": "H. 8 9/16 in. (21.8 cm); Diam. 7 13/16 in. (19.9 cm); Wt. 2 lb. (907 g)",
+  "measurements": [
+    {
+      "elementName": "Other",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Weight": 0.907
+      }
+    },
+    {
+      "elementName": "Other",
+      "elementDescription": "Gr. W.",
+      "elementMeasurements": {
+        "Unknown": 19.89
+      }
+    },
+    {
+      "elementName": "Other",
+      "elementDescription": "Gr. H.",
+      "elementMeasurements": {
+        "Height": 21.79
+      }
+    }
+  ],
+  "creditLine": "Gift of Stephen V. Grancsay, 1942",
+  "geographyType": "Country of Origin",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Helmets",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-12-20T04:50:39.43Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/24685",
+  "tags": null,
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q29383157",
+  "isTimelineWork": true,
+  "GalleryNumber": "373"
+}

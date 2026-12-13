@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 151359,
+    "title": "Figure of a Seated Chieftain",
+    "main_reference_number": "1998.503",
+    "date_start": -100,
+    "date_end": 250,
+    "date_display": "100 BCE–250 CE",
+    "artist_display": "Nayarit\nLagunillas area, Nayarit, Mexico",
+    "place_of_origin": "Nayarit state",
+    "description": "<p>Large terracotta figures were made to accompany the remains of high-ranking people in ancient West Mexican tombs. Figures are often found in male-and-female pairs, likely commemorating the marriage of the deceased. Nayarit artists also depicted other major rites of passage, such as the presentation of a baby, the initiation of warriors and chiefs, young women reaching the age of courtship and marriage, and funerary rites. Such tomb figures testified to the earthly status of the deceased, qualifying the individual as a venerable ancestor-spirit expected to intercede with cosmic forces on behalf of the living community.</p>\n",
+    "medium_display": "Ceramic and pigment",
+    "credit_line": "Ada Turnbull Hertle Endowment",
+    "is_public_domain": true,
+    "department_title": "Arts of the Americas",
+    "classification_title": "ceramics",
+    "image_id": "d1a7ad99-47d1-0a9b-5aed-2ccb0ca74e66"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

@@ -1,0 +1,636 @@
+{
+  "data": {
+    "id": 127227,
+    "accession_number": "1949.544",
+    "share_license_status": "CC0",
+    "tombstone": "Church Bells Ringing, Rainy Winter Night, December 1917. Charles Burchfield (American, 1893–1967). Watercolor and gouache over graphite on wove paper; sheet: 77.2 x 50 cm (30 3/8 x 19 11/16 in.); secondary support: 77.5 x 50 cm (30 1/2 x 19 11/16 in.). The Cleveland Museum of Art, Gift of Mrs. Louise M. Dunn in memory of Henry G. Keller, 1949.544",
+    "current_location": null,
+    "title": "Church Bells Ringing, Rainy Winter Night",
+    "creation_date": "December 1917",
+    "creation_date_earliest": 1917,
+    "creation_date_latest": 1917,
+    "artists_tags": [
+      "Cleveland Institute of Art (alumni)",
+      "May Show",
+      "male"
+    ],
+    "culture": [
+      "America"
+    ],
+    "technique": "watercolor and gouache over graphite on wove paper",
+    "support_materials": [
+      {
+        "description": "two sheets (joined) of cream(2) wove paper, laid down on cardboard",
+        "watermarks": []
+      }
+    ],
+    "department": "Drawings",
+    "collection": "DR - American 20th Century",
+    "type": "Drawing",
+    "measurements": "Sheet: 77.2 x 50 cm (30 3/8 x 19 11/16 in.); Secondary Support: 77.5 x 50 cm (30 1/2 x 19 11/16 in.)",
+    "dimensions": {
+      "sheet": {
+        "height": 0.772,
+        "height_inch": 30,
+        "height_inch_fraction": 0.375,
+        "width": 0.5,
+        "width_inch": 19,
+        "width_inch_fraction": 0.6875
+      },
+      "secondary support": {
+        "height": 0.775,
+        "height_inch": 30,
+        "height_inch_fraction": 0.5,
+        "width": 0.5,
+        "width_inch": 19,
+        "width_inch_fraction": 0.6875
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [
+      {
+        "inscription": "signed, at lower right, in graphite: Chas E Burchfield / Dec. 1917",
+        "inscription_translation": null,
+        "inscription_remark": null,
+        "sortorder": null
+      }
+    ],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 616515,
+          "title": "Eighth Exhibition of Watercolors and Pastels",
+          "description": "<i>Eighth Exhibition of Watercolors and Pastels</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 6-December 7, 1930).",
+          "opening_date": "1930-11-06T00:00:00"
+        },
+        {
+          "id": 338899,
+          "title": "New Accessions, USA, 1950",
+          "description": "<i>New Accessions, USA, 1950</i>. Colorado Springs Fine Arts Center (July 2-September 4, 1950).",
+          "opening_date": "1950-07-02T04:00:00"
+        },
+        {
+          "id": 311926,
+          "title": "The Drawings of Charles E. Burchfield",
+          "description": "<i>The Drawings of Charles E. Burchfield</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 4, 1953-January 10, 1954).",
+          "opening_date": "1953-11-04T05:00:00"
+        },
+        {
+          "id": 301176,
+          "title": "Charles Burchfield Retrospective Exhibition",
+          "description": "<i>Charles Burchfield Retrospective Exhibition</i>. Whitney Museum of American Art (January 11-February 26, 1956); The Baltimore Museum of Art (March 14-April 22, 1956); Museum of Fine Arts, Boston (May 9-June 17, 1956); San Francisco Museum of Modern Art (July 11-August 19, 1956); Los Angeles County Museum of Art (September 5-October 14, 1956); The Phillips Collection (November 4-December 11, 1956); The Cleveland Museum of Art, Cleveland, OH (December 28, 1956-February 10, 1957).",
+          "opening_date": "1956-12-28T05:00:00"
+        },
+        {
+          "id": 520118,
+          "title": "The Decade of the Armory Show",
+          "description": "<i>The Decade of the Armory Show</i>. Whitney Museum of American Art, New York, NY (organizer) (February 27-April 14, 1963).",
+          "opening_date": "1963-02-27T05:00:00"
+        },
+        {
+          "id": 338891,
+          "title": "The Decade of the Armory Show: New Directions in American Art, 1910-1920",
+          "description": "<i>The Decade of the Armory Show: New Directions in American Art, 1910-1920</i>. Whitney Museum of American Art (February 27-April 14, 1963); Contemporary Art Museum St. Louis (June 1-July 14, 1963); The Cleveland Museum of Art (August 6-September 15, 1963); Pennsylvania Academy of Fine Arts, Museum of American Art (September 30-October 30, 1963); The Art Institute of Chicago (November 15-December 29, 1963); Buffalo AKG Art Museum (January 20-February 23, 1964).",
+          "opening_date": "1963-02-27T05:00:00"
+        },
+        {
+          "id": 338888,
+          "title": "The New Tradition: Modern Americans Before 1940",
+          "description": "<i>The New Tradition: Modern Americans Before 1940</i>. Corcoran Gallery of Art (April 26-June 3, 1963).",
+          "opening_date": "1963-04-26T05:00:00"
+        },
+        {
+          "id": 519722,
+          "title": "The New Tradition: Modern Americans before 1940",
+          "description": "<i>The New Tradition: Modern Americans before 1940</i>. Corcoran Gallery of Art, Washington, DC (organizer) (April 26-June 3, 1963).",
+          "opening_date": "1963-04-26T05:00:00"
+        },
+        {
+          "id": 520217,
+          "title": "Paintings by Charles Burchfield",
+          "description": "<i>Paintings by Charles Burchfield</i>. Kansas City Art Institute, Kansas City, MO (organizer) (September 15-October 20, 1963).",
+          "opening_date": "1963-09-15T04:00:00"
+        },
+        {
+          "id": 338885,
+          "title": "Inaugural Exhibition",
+          "description": "<i>Inaugural Exhibition</i>. Kemper Museum of Contemporary Art (organizer) (September 15-October 20, 1963).",
+          "opening_date": "1963-09-15T04:00:00"
+        },
+        {
+          "id": 315769,
+          "title": "200 Years of American Painting",
+          "description": "<i>200 Years of American Painting</i>. Saint Louis Art Museum, St. Louis, MO (organizer) (co-organizer) (April 1-May 31, 1964).",
+          "opening_date": "1964-04-01T05:00:00"
+        },
+        {
+          "id": 338585,
+          "title": "Past and Present",
+          "description": "<i>Past and Present</i>. Corcoran Gallery of Art, Washington, DC (April 14-September 15, 1966).",
+          "opening_date": "1966-04-14T05:00:00"
+        },
+        {
+          "id": 338582,
+          "title": "Pageant of Ohio Painters",
+          "description": "<i>Pageant of Ohio Painters</i>. The Butler Institute of American Art (April 3-30, 1967).",
+          "opening_date": "1967-04-03T05:00:00"
+        },
+        {
+          "id": 517431,
+          "title": "Exhibition of Ohio Painters",
+          "description": "<i>Exhibition of Ohio Painters</i>. The Butler Institute of American Art, Youngstown, OH (organizer) (April 4-30, 1967).",
+          "opening_date": "1967-04-04T05:00:00"
+        },
+        {
+          "id": 338576,
+          "title": "Eight American Masters of Watercolor: Winslow Homer, John Singer Sargent, Maurice B. Prendergast, John Marin, Arthur G. Dove, Charles Demuth, Charles E. Burchfield, Andrew Wyeth",
+          "description": "<i>Eight American Masters of Watercolor: Winslow Homer, John Singer Sargent, Maurice B. Prendergast, John Marin, Arthur G. Dove, Charles Demuth, Charles E. Burchfield, Andrew Wyeth</i>. Los Angeles County Museum of Art (April 23-June 16, 1968); Fine Arts Museums of San Francisco, de Young Museum (June 28-August 18, 1968); Seattle Art Museum (September 5-October 13, 1968).",
+          "opening_date": "1968-04-23T05:00:00"
+        },
+        {
+          "id": 338569,
+          "title": "The Nature of Charles Burchfield: A Memorial Exhibition, 1893–1967, Paints, Drawings, Prints",
+          "description": "<i>The Nature of Charles Burchfield: A Memorial Exhibition, 1893–1967, Paints, Drawings, Prints</i>. Munson Museum of Art, Utica, NY (organizer) (April 3-June 14, 1970).",
+          "opening_date": "1970-04-03T05:00:00"
+        },
+        {
+          "id": 444839,
+          "title": "Expo '74 International Exposition on the Environment: Our Land, Our Sky, Our Water",
+          "description": "<i>Expo '74 International Exposition on the Environment: Our Land, Our Sky, Our Water</i>. World's Fair, Spokane, WA (organizer) (May 4-November 3, 1974).",
+          "opening_date": "1974-05-04T04:00:00"
+        },
+        {
+          "id": 443959,
+          "title": "The Natural Paradise: Painting in America 1800 - 1950",
+          "description": "<i>The Natural Paradise: Painting in America 1800 - 1950</i>. The Museum of Modern Art, New York, NY (organizer) (September 29-November 30, 1976).",
+          "opening_date": "1976-09-29T04:00:00"
+        },
+        {
+          "id": 309579,
+          "title": "The Cleveland Institute of Art: 100 Years",
+          "description": "<i>The Cleveland Institute of Art: 100 Years</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 22, 1982-January 30, 1983).",
+          "opening_date": "1982-12-22T05:00:00"
+        },
+        {
+          "id": 309860,
+          "title": "America Draws",
+          "description": "<i>America Draws</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 28, 1984-March 17, 1985).",
+          "opening_date": "1984-12-28T05:00:00"
+        },
+        {
+          "id": 309877,
+          "title": "Nocturnal Impressions",
+          "description": "<i>Nocturnal Impressions</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 20-May 12, 1985).",
+          "opening_date": "1985-02-20T05:00:00"
+        },
+        {
+          "id": 338564,
+          "title": "An American Visionary: Watercolors and Drawings of Charles E. Burchfield",
+          "description": "<i>An American Visionary: Watercolors and Drawings of Charles E. Burchfield</i>. Currier Museum of Art; Berkshire Museum; Boston Athenaeum (March 20-May 16, 1986).",
+          "opening_date": "1986-03-20T05:00:00"
+        },
+        {
+          "id": 338503,
+          "title": "The Early Works of Charles E. Burchfield 1915-1921",
+          "description": "<i>The Early Works of Charles E. Burchfield 1915-1921</i>. Columbus Museum of Art (December 13, 1987-February 7, 1988); Laguna Art Museum (March 5, 1998-April 24, 1988); Burchfield Penney Art Center (May 14-July 3, 1998).",
+          "opening_date": "1987-12-13T05:00:00"
+        },
+        {
+          "id": 338490,
+          "title": "Charles E. Burchfield: The Sacred Woods",
+          "description": "<i>Charles E. Burchfield: The Sacred Woods</i>. The Drawing Center (June 12-July 30, 1993); Minnesota Museum of American Art (September 10-November 14, 1993); Burchfield Penney Art Center (December 11, 1993-February 6, 1994); Hunter Museum of American Art (April 3-May 22, 1994).",
+          "opening_date": "1993-06-12T04:00:00"
+        },
+        {
+          "id": 311873,
+          "title": "Transformations in Cleveland Art, 1796-1946",
+          "description": "<i>Transformations in Cleveland Art, 1796-1946</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (May 19-July 21, 1996).",
+          "opening_date": "1996-05-19T04:00:00"
+        },
+        {
+          "id": 338484,
+          "title": "The Paintings of Charles Burchfield: North by Midwest",
+          "description": "<i>The Paintings of Charles Burchfield: North by Midwest</i>. Columbus Museum of Art (March 25-May 19, 1997); Burchfield Penney Art Center (June 15-August 17, 1997); National Museum of American Art, Washington, DC (September 1, 1997-January 25, 1998).",
+          "opening_date": "1997-03-25T05:00:00"
+        },
+        {
+          "id": 192019,
+          "title": "Master Drawings from the Cleveland Museum of Art",
+          "description": "<i>Master Drawings from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 27-October 17, 2000); The Morgan Library & Museum, New York, NY (May 23-August 19, 2001); Museum of Fine Arts, Houston, Houston, TX (October 14, 2001-January 6, 2002).",
+          "opening_date": "2000-08-27T00:00:00"
+        },
+        {
+          "id": 177916,
+          "title": "Burchfield to Schreckengost: Cleveland Art of the Jazz Age",
+          "description": "<i>Burchfield to Schreckengost: Cleveland Art of the Jazz Age</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 28-July 18, 2004).",
+          "opening_date": "2004-03-28T00:00:00"
+        },
+        {
+          "id": 230346,
+          "title": "Heat Waves in a Swamp: The Paintings of Charles Burchfield",
+          "description": "<i>Heat Waves in a Swamp: The Paintings of Charles Burchfield</i>. Whitney Museum of American Art, New York, NY (June 23-October 17, 2010).",
+          "opening_date": "2010-06-23T00:00:00"
+        },
+        {
+          "id": 313096,
+          "title": "Charles Burchfield: The Ohio Landscapes, 1915–1920",
+          "description": "<i>Charles Burchfield: The Ohio Landscapes, 1915–1920</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 22, 2018-May 5, 2019).",
+          "opening_date": "2018-12-22T05:00:00"
+        },
+        {
+          "id": 439250,
+          "title": "Charles E. Burchfield: A Lifetime of Themes",
+          "description": "<i>Charles E. Burchfield: A Lifetime of Themes</i>. Burchfield Penney Art Center, Buffalo, NY (organizer) (December 10, 2021-May 1, 2022) https://burchfieldpenney.org/exhibitions/exhibition:11-13-2020-02-28-2021-charles-e-burchfield-a-lifetime-of-themes/.",
+          "opening_date": "2021-12-10T05:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>Pioneers of Modern Art in America</em>. Whitney Museum of American Art, New York, NY (April 9 - May 19, 1946).",
+          "opening_date": "1946-04-09T00:00:00"
+        },
+        {
+          "description": "<em>Romantic Painting in America</em>. Museum of Modern Art, New York, NY (November 17, 1943 - February 6, 1944).",
+          "opening_date": "1943-11-17T00:00:00"
+        },
+        {
+          "description": "<em>Exhibition of Paintings by Charles Burchfield. </em>Cleveland School of Art, Cleveland, OH (April 20 - May 10, 1941).",
+          "opening_date": "1941-04-20T00:00:00"
+        },
+        {
+          "description": "<em>Early Water Colors of Charles Burchfield</em>. Phillips Memorial Gallery (November 5, 1933 - February 15, 1934).",
+          "opening_date": "1933-11-05T00:00:00"
+        },
+        {
+          "description": "<em>Charles Burchfield: Early Watercolors, 1916-1918</em>. Museum of Modern Art, New York (April 11 - April 26, 1930).",
+          "opening_date": "1930-04-11T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "Louise M. Dunn, Cleveland, OH, gift to the Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "?-1949",
+        "sortorder": 1
+      },
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": [],
+        "date": "1949-",
+        "sortorder": 2
+      }
+    ],
+    "find_spot": null,
+    "related_works": [
+      {
+        "id": 130711,
+        "description": "Winter Night, 1917. Charles Burchfield (American, 1893–1967). Black ink, black crayon, and graphite on two sheets of butt-joined paper, lined; sheet: 27.7 x 24.8 cm (10 7/8 x 9 3/4 in.). The Cleveland Museum of Art, Norman O. Stone and Ella A. Stone Memorial Fund, 1953.428. Reproduced with permission from the Charles E. Burchfield Foundation",
+        "relationship": null
+      }
+    ],
+    "former_accession_numbers": [],
+    "did_you_know": "Salem's Baptist Church, a central feature of Burchfield's composition, has since been destroyed by fire.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "Burchfield considered this drawing among the greatest accomplishments of his “golden year.” This period followed a time of self-doubt and uncertainty: after graduating from the Cleveland School of Art, Burchfield enrolled in the National Academy of Design in New York City, but dropped out after one day, returning to Salem to work an office job. He painted inexhaustibly during his breaks and at night, depicting Salem and its environs in an increasingly abstract style.<br><br><em>Church Bells Ringing, Rainy Winter Night</em> shows the spire of Salem’s Baptist church rising up between two houses. Burchfield hoped to express his powerful childhood fear of the bell’s ominous ring—which he described as “a dull roar . . . dying slowly &amp; with a growl.” Hearing it on stormy winter nights, he huddled in his bed and calmed himself by thinking of Christmas, a practice suggested by the tree visible through a window in the drawing. Burchfield carefully refined the composition throughout the sketches seen in this gallery.<br><br>The drawing’s mood is conveyed through gray tones and the buildings’ hulking forms. Burchfield also created a complex language of symbols entitled “Conventions for Abstract Thoughts,” that recurred throughout his work and represented universal emotions. The hooked forms surrounding the tower stood for “Fear,” for example, and the shapes of the houses’ doors and windows symbolize “Morbidness” and “Evil.” Developed fully in this drawing, these symbols dominated Burchfield’s work during the remaining several years he spent in Ohio.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60780835"
+      ],
+      "internet_archive": []
+    },
+    "citations": [
+      {
+        "citation": "<em>Charles Burchfield: Early Watercolors 1916 to 1918</em>. Exh. Cat. New York: Museum of Modern Art, 1930.",
+        "page_number": "Mentioned: p. 5-7, 11; Reproduced: plate 17",
+        "url": null
+      },
+      {
+        "citation": "Burroughs, Alan. <em>Limners and Likenesses: Three Centuries of American Painting</em>. Cambridge, MA: Harvard University Press, 1936.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Watson, Forbes. <em>American Painting Today</em>. Washington, D.C.: American Federation of Arts, 1939.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "<em>Exhibition of Paintings by Charles Burchfield</em>. Exh. Cat. Cleveland, OH: Cleveland School of Art, 1941.",
+        "page_number": "Mentioned: no. 16",
+        "url": null
+      },
+      {
+        "citation": "Soby, James Thrall and Dorothy C. Miller. <em>Romantic Painting in America</em>. Exh. Cat. New York: Museum of Modern Art, 1943.",
+        "page_number": "Mentioned: p. 42, 102; Reproduced: p. 103",
+        "url": null
+      },
+      {
+        "citation": "Soby, James Thrall. <em>Contemporary Painters</em>. New York: Museum of Modern Art, 1948.",
+        "page_number": null,
+        "url": null
+      },
+      {
+        "citation": "Francis, Henry S. \"'Church Bells Ringing: Rainy Winter Night' by Charles E. Burchfield.\" <em>Bulletin of the Cleveland Museum of Art </em>37, no. 2 (February 1950): 23-24, repr. on cover.",
+        "page_number": "Mentioned: p. 23-24; Reproduced on cover",
+        "url": null
+      },
+      {
+        "citation": "Baur, John Ireland Howe. \"Burchfield's Intimate Diaries.\" <em>Art News </em>54 (January 1956): 27 (repr.).",
+        "page_number": "Mentioned and Reproduced: p. 27",
+        "url": null
+      },
+      {
+        "citation": "Bauer, John I. H. <em>Charles Burchfield. </em>Exh. Cat. New York: Whitney Museum, 1956.",
+        "page_number": "Mentioned: p. 16, no. 11; Reproduced: no. 11",
+        "url": null
+      },
+      {
+        "citation": "Baur, John. \"Fantasy and Symbolism in Charles Burchfield's Early Watercolors.\" <em>Art Quarterly </em>19 (Spring 1956): 30-40",
+        "page_number": "Mentioned: p. 36-37; Reproduced: p. 36",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+        "page_number": "Mentioned and Reproduced: cat. no. 556",
+        "url": "https://archive.org/details/CMAHandbook1958/page/n104"
+      },
+      {
+        "citation": "<em>The Decade of the Armory Show: New Directions in American Art, 1910 - 1920</em>. Exh. Cat. New York: Whitney Museum of American Art, 1963.",
+        "page_number": "Mentioned: no. 9; Reproduced",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 191",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n215"
+      },
+      {
+        "citation": "Curry, Larry. <em>Eight American Masters of Watercolor: Winslow Homer, John Singer Sargent, Maurice B. Prendergast, John Marin, Arthur G. Dove, Charles Demuth, Charles E. Burchfield, Andrew Wyeth</em>. Exh. Cat. Los Angeles: Los Angeles County Museum of Art, 1968.",
+        "page_number": "Mentioned: p. 15, no. 84; Reproduced",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 191",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n215"
+      },
+      {
+        "citation": "Trovato, Joseph S. <em>Charles Burchfield: Catalogue of Paintings in Public and Private Collections</em>. Utica: Munson-Williams-Proctor Institute, 1970.",
+        "page_number": "Reproduced: p. 57; Mentioned: p. 70, no. 401",
+        "url": null
+      },
+      {
+        "citation": "Hamilton, George Heard. <em>19th and 20th Century Art: Paintings, Sculpture, Architecture</em>. New York: Harry N. Abrams, 1970.",
+        "page_number": "Mentioned and Reproduced: p. 303",
+        "url": null
+      },
+      {
+        "citation": "Hamilton, George Heard. <em>19th and 20th Century Art: Painting, Sculpture, Architecture</em>. New York: H.N. Abrams, 1970.",
+        "page_number": "Reproduced: p. 303, fig. 281",
+        "url": null
+      },
+      {
+        "citation": "Trovato, Joseph S. <em>The Nature of Charles Burchfield: A Memorial Exhibition, 1893–1967, Paints, Drawings, Prints</em>. Exh. Cat. Utica, NY: Museum of Art, Munson-Williams-Proctor Institute, 1970.",
+        "page_number": "Mentioned: no. 77",
+        "url": null
+      },
+      {
+        "citation": "Adams, Celeste, Rita Myers, and Adele Z. Silver. <em>An Introduction to American Art in the Cleveland Museum of Art.</em> Cleveland: Cleveland Museum of Art, 1972.",
+        "page_number": "Mentioned: p. 18-19; Reproduced: p. 19",
+        "url": null
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 237",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n257"
+      },
+      {
+        "citation": "Melvin, Ronald McKnight. <em>Five American Masters of Watercolor</em>. Evanston, IL: Terra Museum of American Art, 1981.",
+        "page_number": "Mentioned and Reproduced: p. 30",
+        "url": null
+      },
+      {
+        "citation": "Baur, John I. H. <em>The Inlander: Life and Work of Charles Burchfield 1893-1967</em>. Newark: University of Delaware Press, 1984.",
+        "page_number": "Mentioned: p. 73; Reproduced: p. 80",
+        "url": null
+      },
+      {
+        "citation": "<em>The Early Works of Charles E. Burchfield, 1915-1921</em>. Exh. Cat. Columbus, Ohio: Columbus Museum of Art, 1987.",
+        "page_number": "Reproduced: p. 10, 48; Mentioned: p. 67, no. 53",
+        "url": null
+      },
+      {
+        "citation": "Appelhof, Ruth Ann, Barbara Haskell, and Jeffrey Russell Hayes. <em>The Expressionist Landscape: North American Modernist Painting, 1920-1947</em>. Exh. Cat. Birmingham, AL: Birmingham Museum of Art, 1988.",
+        "page_number": "Mentioned and Reproduced: p. 68",
+        "url": null
+      },
+      {
+        "citation": "<em>Handbook of the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 1991.",
+        "page_number": "Mentioned and Reproduced: p. 146",
+        "url": null
+      },
+      {
+        "citation": "Townsend, J. Benjamin, ed. <em>Charles Burchfield's Journals: The Poetry of Place</em>. Albany: State University of New York Press, 1993.",
+        "page_number": "Mentioned: p. 18-19, 28 no. 18, 112 no. 15, 136 no. 38, 311 no. 20, 332, 410 no. 13, 437, 577; Reproduced: p. 19",
+        "url": null
+      },
+      {
+        "citation": "Weekly, Nancy. <em>Charles E. Burchfield: The Sacred Woods</em>. Exh. Cat. Buffalo, NY: Burchfield Art Center, 1993.",
+        "page_number": "Mentioned: p. 41-43, 115; Reproduced: p. 41",
+        "url": null
+      },
+      {
+        "citation": "Robinson, William H., and David Steinberg. <em>Transformations in Cleveland Art, 1796-1946: Community and Diversity in Early Modern America</em>. Cleveland, Ohio: Cleveland Museum of Art, 1996.",
+        "page_number": "Referenced: cat. no. 44, p. 88-89, 104n., 56, 245, Reproduced: fig. 87",
+        "url": null
+      },
+      {
+        "citation": "Maciejunes, Nannette V., and Michael D. Hall. <em>The Paintings of Charles Burchfield: North by Midwest.</em> Exh. Cat. Columbus, OH: Columbus Museum of Art, 1997.",
+        "page_number": "Mentioned: p. 113, 160-161, 264; Reproduced: p. 161",
+        "url": null
+      },
+      {
+        "citation": "Maciejunes ,Nannette V., and Norine S. Hendricks. \"Nurturing His Muse: The Archives of Charles Burchfield's Creative Life.\" <em>American Art Journal </em>28, no. 1/2 (1997):",
+        "page_number": "Reproduced: p. 32; Mentioned: p. 38",
+        "url": null
+      },
+      {
+        "citation": "DeGrazia, Diane, and Carter E. Foster. <em>Master Drawings from the Cleveland Museum of Art</em>. Cleveland: The Cleveland Museum of Art, 2000.",
+        "page_number": "Mentioned: p. 238-39, no. 100; Reproduced: p. 239",
+        "url": null
+      },
+      {
+        "citation": "Udall, Sharyn Rohlfsen. <em>Carr, O'Keeffe, Kahlo: Places of Their Own</em>. New Haven: Yale University Press, 2000.",
+        "page_number": "Mentioned and Reproduced: p. 156",
+        "url": null
+      },
+      {
+        "citation": "Hunter, Sam, John M. Jacobus, and Daniel Wheeler. <em>Modern Art: Painting, Sculpture, Architecture</em>. New York: Harry N. Abrams, 2000.",
+        "page_number": "Mentioned and reproduced: p. 256",
+        "url": null
+      },
+      {
+        "citation": "Gober, Robert, Cynthia Burlingham, Dave Hickey, Tullis Johnson, and Nancy Weekly. <em>Heat Waves in a Swamp: The Paintings of Charles Burchfield</em>. Exh. Cat. Los Angeles: Hammer Museum, 2009.",
+        "page_number": "Mentioned: p. 16, 18-19, 22, 26, 62 (repr.), 63, 162; Reproduced: p. 19",
+        "url": null
+      },
+      {
+        "citation": "Duncan, Michael. <em>\"</em>Charles Burchfield: Into the Mystic.\" <em>Art in America</em> (February 2010): 94-101.",
+        "page_number": "Mentioned and Reproduced: p. 98",
+        "url": null
+      },
+      {
+        "citation": "Welchans, Roger Anthony, Elizabeth McClelland, and Douglas Max Utter. <em>Joseph McCullough: Remembrances</em>. Exh. Cat. Cleveland: Artists Archives of the Western Reserve, 2012.",
+        "page_number": "Reproduced: p. 11",
+        "url": null
+      },
+      {
+        "citation": "Burns, Sarah. \"'Better for Haunts': Victorian Houses and the Modern Imagination.\" <em>American Art</em> 26, no. 3 (2012): 2-25.",
+        "page_number": "Mentioned and Reproduced: p. 13",
+        "url": null
+      },
+      {
+        "citation": "Adams, Henry, and Lawrence Waldman. <em>Painting in Pure Color: Modern Art in Cleveland Before the Armory Show (1908-1913)</em>. Cleveland: Cleveland Artists Foundation, 2013.",
+        "page_number": "Mentioned: pp. 9-10; Reproduced: p. 11",
+        "url": null
+      },
+      {
+        "citation": "Weekly, Nancy and Audrey Lewis. <em>Exalted Nature: The Real and Fantastic World of Charles E. Burchfield.</em> Buffalo, NY: Burchfield Penney Art Center, SUNY Buffalo State, 2014.",
+        "page_number": "Reproduced: p. 30, figure 15; Mention: p. 128",
+        "url": null
+      },
+      {
+        "citation": "Cozzolino, Robert, et. al., eds. <em>World War I and American Art. </em>Philadelphia: Pennsylvania Academy of the Fine Arts, 2016.",
+        "page_number": "Reproduced: p. 199, pl. 63",
+        "url": null
+      },
+      {
+        "citation": "Salsbury, Britany. “Charles Burchfield's Golden Year: A new exhibition examines the Ohio-born artist's symbolic landscapes.” <em>Cleveland Art: Cleveland Museum of Art Members Magazine </em>58, no. 6 (November/December 2018): 9.",
+        "page_number": "Reproduced and Mentioned: P. 9",
+        "url": "https://archive.org/details/CMAMM2018-06/page/n3/mode/2up"
+      },
+      {
+        "citation": "Weekly, Nancy, and Burchfield-Penney Art Center. <em>Charles E. Burchfield: A Lifetime of Themes</em>. Edited by Mariel Bard. Buffalo: Burchfield Penney Art Center, 2023.",
+        "page_number": "Mentioned and reproduced: p. 46-47",
+        "url": ""
+      }
+    ],
+    "catalogue_raisonne": "Straus 280; Trovato 401",
+    "url": "https://clevelandart.org/art/1949.544",
+    "images": {
+      "annotation": null,
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1949.544/1949.544_web.jpg",
+        "width": "587",
+        "height": "900",
+        "filesize": "199232",
+        "filename": "1949.544_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1949.544/1949.544_print.jpg",
+        "width": "2216",
+        "height": "3400",
+        "filesize": "1964637",
+        "filename": "1949.544_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1949.544/1949.544_full.tif",
+        "width": "5213",
+        "height": "8000",
+        "filesize": "125145560",
+        "filename": "1949.544_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1949.544/1949.544_alt0_web.jpg",
+          "width": "585",
+          "height": "893",
+          "filesize": "408960"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1949.544/1949.544_alt0_print.jpg",
+          "width": "2227",
+          "height": "3400",
+          "filesize": "5513626"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1949.544/1949.544_alt0_full.tif",
+          "width": "4285",
+          "height": "6542",
+          "filesize": "84133452"
+        },
+        "date_created": "2009-03-12T17:40:06",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1949.544/1949.544_alt1_web.jpg",
+          "width": "572",
+          "height": "893",
+          "filesize": "398954"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1949.544/1949.544_alt1_print.jpg",
+          "width": "984",
+          "height": "1536",
+          "filesize": "1128442"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1949.544/1949.544_alt1_full.tif",
+          "width": "984",
+          "height": "1536",
+          "filesize": "4535988"
+        },
+        "annotation": ""
+      }
+    ],
+    "creditline": "Gift of Mrs. Louise M. Dunn in memory of Henry G. Keller",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 127227,
+    "creators": [
+      {
+        "id": 3989,
+        "description": "Charles Burchfield (American, 1893–1967)",
+        "extent": null,
+        "qualifier": null,
+        "role": "artist",
+        "biography": "Charles Burchfield was among the most original and poetic painters of the Cleveland modernist movement. Born in Ashtabula, he moved to Salem, Ohio, following the death of his father in 1898. After graduating from high school, he attended Cleveland School of Art, studying with William Eastman, Frederick Gottwald, Henry Keller, and Frank Wilcox. In 1914 Burchfield began attending Kokoon Klub exhibitions, and in spring 1915 he went to Brandywine to meet William Sommer. Around this time Burchfild began experimenting with the brilliant colors and simplified forms of the Berlin Heights painters. He painted his first mature works in 1915, and grad ed from the Cleveland School of Art with a degree in illustration the following spring. That summer the Cleveland School of Art sponsored his first solo exhibition, and in the fall, after attending the National Academy of Design in New York for one month, he returned to Salem. In February 1917 the Cleveland School of Art mounted his second solo exhibition. Burchfield was inducted into the army that summer. After his return in 1919 he exhibited with other Cleveland modernists at the Play House, Laukhuff’ s Book store, and other Cleveland venues. In 1921 he went on an extended sketching trip through eastern Ohio with Keller, Wilcox, and Paul Travis, exhibiting these recent paintings at the Cleveland School of Art and in the May Show at the Cleveland Museum of Art. Later that year he moved to Buffalo to work as a wallpaper designer, a position he retained until he resigned in 1929 to become a full-time painter. Over the next 30 years he exhibited extensively at museums and galleries across the country. Solo exhibitions of his paintings were held at New York’s Museum of Modern Art (1930), Pittsburgh’ s Carnegie Institute of Art (1935, 1938, 1946), and Buffalo’ s Albright-Knox Art Gallery (1944, 1955, 1963, 1967). In 1953 New York’s Whitney Museum of American Art organized a major exhibition that traveled to the Cleveland Museum of Art. Burchfield died in West Seneca, New York. <br>\"Transformations in Cleveland Art\" (CMA, 1996), p. 224",
+        "name_in_original_language": null,
+        "birth_year": "1893",
+        "death_year": "1967",
+        "use_in_caption": true,
+        "include_extent": false,
+        "weight": 1
+      }
+    ],
+    "legal_status": "accessioned",
+    "accession_date": "1949-12-23T00:00:00",
+    "sortable_date": 1917,
+    "date_added_to_oa": null,
+    "date_text": "December 1917",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [],
+    "is_highlight": true,
+    "updated_at": "2026-07-30 13:34:13.420000"
+  }
+}

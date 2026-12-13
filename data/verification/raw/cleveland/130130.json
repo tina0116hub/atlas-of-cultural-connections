@@ -1,0 +1,638 @@
+{
+  "data": {
+    "id": 130130,
+    "accession_number": "1952.510",
+    "share_license_status": "CC0",
+    "tombstone": "Cup with Daoist Figures (雙仙人耳杯), 1736–95. China, Qing dynasty (1644–1911), Qianlong period (1736–95). Pale greenish-white jade; diameter of mouth: 10.3 cm (4 1/16 in.); overall: 6.5 cm (2 9/16 in.); width with handles: 16 cm (6 5/16 in.). The Cleveland Museum of Art, Anonymous Gift, 1952.510",
+    "current_location": "240B Chinese Decorative Arts",
+    "title": "Cup with Daoist Figures",
+    "title_in_original_language": "雙仙人耳杯",
+    "creation_date": "1736–95",
+    "creation_date_earliest": 1736,
+    "creation_date_latest": 1795,
+    "artists_tags": [],
+    "culture": [
+      "China, Qing dynasty (1644–1911), Qianlong period (1736–95)"
+    ],
+    "technique": "Pale greenish-white jade",
+    "support_materials": [],
+    "department": "Chinese Art",
+    "collection": "China - Yuan Dynasty",
+    "type": "Jade",
+    "measurements": "Diameter of mouth: 10.3 cm (4 1/16 in.); Overall: 6.5 cm (2 9/16 in.); width with handles: 16 cm (6 5/16 in.)",
+    "dimensions": {
+      "diameter of mouth": {
+        "width": 0.103,
+        "width_inch": 4,
+        "width_inch_fraction": 0.0625
+      },
+      "overall": {
+        "height": 0.065,
+        "height_inch": 2,
+        "height_inch_fraction": 0.5625
+      },
+      "width with handles": {
+        "width": 0.16,
+        "width_inch": 6,
+        "width_inch_fraction": 0.3125
+      }
+    },
+    "state_of_the_work": null,
+    "edition_of_the_work": null,
+    "copyright": null,
+    "inscriptions": [],
+    "exhibitions": {
+      "current": [
+        {
+          "id": 377522,
+          "title": "Chinese Jade",
+          "description": "<i>Chinese Jade</i>. University Museum, University of Pennsylvania, Philadelphia, PA (organizer) (November 30, 1962-February 3, 1963).",
+          "opening_date": "1962-11-30T05:00:00"
+        },
+        {
+          "id": 310119,
+          "title": "Realm of the Immortals: Daoism in the Arts of China",
+          "description": "<i>Realm of the Immortals: Daoism in the Arts of China</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 10-April 10, 1988).",
+          "opening_date": "1988-02-10T05:00:00"
+        },
+        {
+          "id": 207337,
+          "title": "The World of Kubilai Khan: Chinese Art in the Yuan Dynasty",
+          "description": "<i>The World of Kubilai Khan: Chinese Art in the Yuan Dynasty</i>. The Metropolitan Museum of Art, New York, NY (organizer) (September 20, 2010-January 2, 2011).",
+          "opening_date": "2010-09-20T00:00:00"
+        },
+        {
+          "id": 395234,
+          "title": "China’s Southern Paradise: Treasures from the Lower Yangzi Delta",
+          "description": "<i>China’s Southern Paradise: Treasures from the Lower Yangzi Delta</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 10, 2023-January 7, 2024).",
+          "opening_date": "2023-09-10T04:00:00"
+        }
+      ],
+      "legacy": [
+        {
+          "description": "<em>Chinese Jade</em>. The University Museum, University of Pennsylvania, Philadelphia, PA (November 30-February 3, 1963).",
+          "opening_date": "1963-11-30T00:00:00"
+        },
+        {
+          "description": "<em>Chinese Art Under the Mongols: The Yüan Dynasty (1279-1368)</em>. The Cleveland Museum of Art, Cleveland, OH (October 2-November 24, 1968); Asia House, New York, NY (January 16-March 2, 1969).",
+          "opening_date": "1968-10-02T00:00:00"
+        },
+        {
+          "description": "<em>Chinese Jades from Han to Ch'ing</em>. Asia House Gallery, New York, NY (October 9-December 7, 1980); The Detroit Institute of Arts, Detroit, MI (January 12-February 22, 1981); Seattle Art Museum, Seattle, WA (March 26-May 10, 1981); Honolulu Academy of Arts, Honolulu, HI (July 17-September 13, 1981).",
+          "opening_date": "1980-10-09T00:00:00"
+        }
+      ]
+    },
+    "provenance": [
+      {
+        "description": "The Cleveland Museum of Art, Cleveland, OH",
+        "citations": [],
+        "footnotes": null,
+        "date": "1952–",
+        "sortorder": 2
+      }
+    ],
+    "find_spot": null,
+    "related_works": [],
+    "former_accession_numbers": [],
+    "did_you_know": "Two female immortals serve as handles, while a Daoist procession with immortals, musicians, and attendants winds around the body of the cup.",
+    "early_education_description": null,
+    "artlens_description": null,
+    "description": "During the Qing dynasty, Suzhou’s best products were sent north to the capital. Those that met imperial approval were sometimes graced with Qianlong’s mark, added by calligraphers and jade workers at court. The lack of a Qianlong mark on the Cleveland cup suggests that it might not have reached the court. Previously dated to the Yuan dynasty (1271–1368), new scholarship dates this cup to the Qing period.",
+    "external_resources": {
+      "wikidata": [
+        "https://www.wikidata.org/wiki/Q60760759"
+      ],
+      "internet_archive": [
+        "https://archive.org/details/clevelandart-1952.510-bowl-with-daoist-fig",
+        "https://archive.org/details/clevelandart-1952.510-cup-with-daoist-figu"
+      ]
+    },
+    "citations": [
+      {
+        "citation": "Lee, Sherman E. “Chinese Carved Jades.” <em>The Bulletin of the Cleveland Museum of Art</em> 41, no. 4 (April 1954): 67–71.",
+        "page_number": "Reproduced: p. 71",
+        "url": "www.jstor.org/stable/25141956"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+        "page_number": "Mentioned and Reproduced: cat. no. 858",
+        "url": "https://archive.org/details/CMAHandbook1958/page/n152"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+        "page_number": "Reproduced: p. 260",
+        "url": "https://archive.org/details/CMAHandbook1966/page/n284"
+      },
+      {
+        "citation": "Lee, Sherman E., and Wai-kam Ho. <em>Chinese Art Under the Mongols: The Yüan Dynasty, 1279-1368</em>. Cleveland, OH: The Cleveland Museum of Art; [distributed by the Press of Case Western Reserve University], 1968.",
+        "page_number": "Reproduced: pl. 298",
+        "url": ""
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+        "page_number": "Reproduced: p. 260",
+        "url": "https://archive.org/details/CMAHandbook1969/page/n284"
+      },
+      {
+        "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+        "page_number": "Reproduced: p. 344",
+        "url": "https://archive.org/details/CMAHandbook1978/page/n364"
+      },
+      {
+        "citation": "Watt, James C. Y. <em>Chinese Jades from Han to Chʻing</em>. New York: Asia Society, in association with J. Weatherhill, 1980.",
+        "page_number": "cat. no. 131",
+        "url": ""
+      },
+      {
+        "citation": "<em>Oriental Art</em> vol. 27, no. 1 (Spring 1981), pp. 104–107.",
+        "page_number": "Mentioned and Reproduced: p. 106–107, fig. 9",
+        "url": ""
+      },
+      {
+        "citation": "Guo li gu gong bo wu yuan [National Palace Museum = 國立故宮博物院]. <em>Hai wai yi zhen, Yuqi</em>. [海外遺珎, 玉噐 = Chinese art in overseas collections, jade.] Zhonghua min guo Taibei Shi Shilin qu: Guo li gu gong bo wu yuan, 1986.",
+        "page_number": "Mentioned and Reproduced: pl. 93",
+        "url": ""
+      },
+      {
+        "citation": "Little, Stephen. <em>Realm of the Immortals: Daoism in the Arts of China: the Cleveland Museum of Art, February 10-April 10, 1988</em>. Cleveland, OH: The Cleveland Museum of Art in cooperation with Indiana University Press, 1988.",
+        "page_number": "Mentioned and Reproduced: cat. no. 20, p. 47, p. 24, color plate 20",
+        "url": ""
+      },
+      {
+        "citation": "Watt, James C. Y., and Maxwell K. Hearn. <em>The World of Khubilai Khan: Chinese Art in the Yuan Dynasty</em>. New York: Metropolitan Museum of Art, 2010.",
+        "page_number": "Mentioned and Reproduced: fig. 355, p. 298",
+        "url": ""
+      },
+      {
+        "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+        "page_number": "Mentioned and reproduced: P. 104",
+        "url": ""
+      },
+      {
+        "citation": "Barnes Lorber, Martin. \"The World of Khubilaikhan.\" <em>Asian Art: the Newspaper for Collectors, Dealers, Museums and Galleries</em> 24, i. 2 (Winter 2020): 12.",
+        "page_number": "Reproduced: p. 12",
+        "url": ""
+      },
+      {
+        "citation": "Griswold, William, Xiaofei Tian, Richard Von Glahn, Feng Zhao, S. J. Vainker, Masaaki Itakura, Jiang Wu, et al. <em>China’s Southern Paradise: Treasures from the Lower Yangzi Delta</em>. Edited by Clarissa von Spee. Cleveland, OH: The Cleveland Museum of Art, 2023.",
+        "page_number": "Mentioned and Reproduced: pp. 368–369, no. 202",
+        "url": ""
+      },
+      {
+        "citation": "Liu, Yiwen 刘漪文. “人间天堂的别处想象：在克利夫兰艺术博物馆遥望中国江南” [Imagining Paradise Elsewhere: Gazing at China's Jiangnan from the Cleveland Museum of Art]. <em>The Art Newspaper</em> 艺术新闻中文版, November 2, 2023.",
+        "page_number": "Reproduced",
+        "url": "http://www.tanchinese.com/archives/exhibitions/124384"
+      }
+    ],
+    "url": "https://clevelandart.org/art/1952.510",
+    "images": {
+      "annotation": "2022 Photography, Remastered 2026",
+      "web": {
+        "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_web.jpg",
+        "width": "900",
+        "height": "502",
+        "filesize": "80556",
+        "filename": "1952.510_web.jpg"
+      },
+      "print": {
+        "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_print.jpg",
+        "width": "3400",
+        "height": "1897",
+        "filesize": "606696",
+        "filename": "1952.510_print.jpg"
+      },
+      "full": {
+        "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_full.tif",
+        "width": "8628",
+        "height": "4815",
+        "filesize": "124658592",
+        "filename": "1952.510_full.tif"
+      }
+    },
+    "alternate_images": [
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt0_web.jpg",
+          "width": "900",
+          "height": "675",
+          "filesize": "154286"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt0_print.jpg",
+          "width": "3400",
+          "height": "2549",
+          "filesize": "1005420"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt0_full.tif",
+          "width": "14204",
+          "height": "10650",
+          "filesize": "453845220"
+        },
+        "date_created": "2022-07-19T21:12:42",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt1_web.jpg",
+          "width": "900",
+          "height": "675",
+          "filesize": "153269"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt1_print.jpg",
+          "width": "3400",
+          "height": "2549",
+          "filesize": "996975"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt1_full.tif",
+          "width": "14204",
+          "height": "10650",
+          "filesize": "453845248"
+        },
+        "date_created": "2022-07-19T21:32:37",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt2_web.jpg",
+          "width": "900",
+          "height": "527",
+          "filesize": "144568"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt2_print.jpg",
+          "width": "3400",
+          "height": "1992",
+          "filesize": "779246"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt2_full.tif",
+          "width": "8712",
+          "height": "5103",
+          "filesize": "133399208"
+        },
+        "date_created": "2022-07-18T14:51:37",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt3_web.jpg",
+          "width": "900",
+          "height": "528",
+          "filesize": "144671"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt3_print.jpg",
+          "width": "3400",
+          "height": "1993",
+          "filesize": "797852"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt3_full.tif",
+          "width": "8712",
+          "height": "5107",
+          "filesize": "133503740"
+        },
+        "date_created": "2022-07-18T15:31:41",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt4_web.jpg",
+          "width": "900",
+          "height": "599",
+          "filesize": "146577"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt4_print.jpg",
+          "width": "3400",
+          "height": "2261",
+          "filesize": "877091"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt4_full.tif",
+          "width": "7436",
+          "height": "4945",
+          "filesize": "110340132"
+        },
+        "date_created": "2022-07-18T16:31:30",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt5_web.jpg",
+          "width": "900",
+          "height": "599",
+          "filesize": "145885"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt5_print.jpg",
+          "width": "3400",
+          "height": "2261",
+          "filesize": "895902"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt5_full.tif",
+          "width": "7436",
+          "height": "4944",
+          "filesize": "110317844"
+        },
+        "date_created": "2022-07-18T16:54:06",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt6_web.jpg",
+          "width": "900",
+          "height": "590",
+          "filesize": "144222"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt6_print.jpg",
+          "width": "3400",
+          "height": "2228",
+          "filesize": "827250"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt6_full.tif",
+          "width": "8712",
+          "height": "5709",
+          "filesize": "149237824"
+        },
+        "date_created": "2022-07-18T17:22:05",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt7_web.jpg",
+          "width": "900",
+          "height": "591",
+          "filesize": "157754"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt7_print.jpg",
+          "width": "3400",
+          "height": "2232",
+          "filesize": "946873"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt7_full.tif",
+          "width": "8712",
+          "height": "5718",
+          "filesize": "149473280"
+        },
+        "date_created": "2022-07-18T19:34:11",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt8_web.jpg",
+          "width": "1263",
+          "height": "739",
+          "filesize": "471908"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt8_print.jpg",
+          "width": "3400",
+          "height": "1990",
+          "filesize": "3683226"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt8_full.tif",
+          "width": "3922",
+          "height": "2295",
+          "filesize": "27038108"
+        },
+        "date_created": "2008-10-30T14:37:44",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt9_web.jpg",
+          "width": "1263",
+          "height": "727",
+          "filesize": "453425"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt9_print.jpg",
+          "width": "3400",
+          "height": "1958",
+          "filesize": "3544232"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt9_full.tif",
+          "width": "3927",
+          "height": "2262",
+          "filesize": "26682916"
+        },
+        "date_created": "2008-10-30T14:49:56",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt10_web.jpg",
+          "width": "1263",
+          "height": "871",
+          "filesize": "459530"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt10_print.jpg",
+          "width": "3400",
+          "height": "2346",
+          "filesize": "3704796"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt10_full.tif",
+          "width": "5548",
+          "height": "3828",
+          "filesize": "63745156"
+        },
+        "date_created": "2008-10-30T15:00:23",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt11_web.jpg",
+          "width": "1263",
+          "height": "876",
+          "filesize": "479173"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt11_print.jpg",
+          "width": "3400",
+          "height": "2357",
+          "filesize": "3879440"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt11_full.tif",
+          "width": "5530",
+          "height": "3834",
+          "filesize": "63637528"
+        },
+        "date_created": "2008-10-30T15:07:37",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt12_web.jpg",
+          "width": "642",
+          "height": "893",
+          "filesize": "222105"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt12_print.jpg",
+          "width": "2444",
+          "height": "3400",
+          "filesize": "3790005"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt12_full.tif",
+          "width": "2963",
+          "height": "4122",
+          "filesize": "36670616"
+        },
+        "date_created": "2008-10-30T15:18:24",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt13_web.jpg",
+          "width": "755",
+          "height": "893",
+          "filesize": "266949"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt13_print.jpg",
+          "width": "2876",
+          "height": "3400",
+          "filesize": "4505041"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt13_full.tif",
+          "width": "3005",
+          "height": "3552",
+          "filesize": "32051824"
+        },
+        "date_created": "2008-10-30T15:21:52",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt14_web.jpg",
+          "width": "819",
+          "height": "893",
+          "filesize": "285733"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt14_print.jpg",
+          "width": "3119",
+          "height": "3400",
+          "filesize": "4863030"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt14_full.tif",
+          "width": "3418",
+          "height": "3726",
+          "filesize": "38237476"
+        },
+        "date_created": "2008-10-30T15:27:57",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt15_web.jpg",
+          "width": "702",
+          "height": "893",
+          "filesize": "271442"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt15_print.jpg",
+          "width": "2671",
+          "height": "3400",
+          "filesize": "4417103"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt15_full.tif",
+          "width": "2904",
+          "height": "3696",
+          "filesize": "32230548"
+        },
+        "date_created": "2008-10-30T15:32:15",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt16_web.jpg",
+          "width": "1263",
+          "height": "890",
+          "filesize": "586836"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt16_print.jpg",
+          "width": "3400",
+          "height": "2396",
+          "filesize": "4080382"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt16_full.tif",
+          "width": "5000",
+          "height": "3523",
+          "filesize": "52856580"
+        },
+        "date_created": "2004-11-19T18:03:40",
+        "annotation": ""
+      },
+      {
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt17_web.jpg",
+          "width": "1263",
+          "height": "890",
+          "filesize": "583000"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt17_print.jpg",
+          "width": "3400",
+          "height": "2396",
+          "filesize": "3910810"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1952.510/1952.510_alt17_full.tif",
+          "width": "5000",
+          "height": "3523",
+          "filesize": "52873364"
+        },
+        "annotation": ""
+      }
+    ],
+    "creditline": "Anonymous Gift",
+    "image_credit": null,
+    "sketchfab_id": null,
+    "sketchfab_url": null,
+    "models": null,
+    "gallery_donor_text": null,
+    "athena_id": 130130,
+    "creators": [],
+    "legal_status": "accessioned",
+    "accession_date": "1952-11-29T00:00:00",
+    "sortable_date": 1736,
+    "date_added_to_oa": null,
+    "date_text": "1736–95",
+    "collapse_artists": false,
+    "on_loan": false,
+    "recently_acquired": false,
+    "record_type": "object",
+    "conservation_statement": null,
+    "has_conservation_images": false,
+    "cover_accession_number": null,
+    "is_nazi_era_provenance": false,
+    "impression": null,
+    "alternate_titles": [
+      "Bowl with Daoist Figures"
+    ],
+    "is_highlight": false,
+    "updated_at": "2026-11-05 13:17:24.550000"
+  }
+}

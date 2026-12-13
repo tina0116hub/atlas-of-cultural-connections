@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": 32945,
+    "title": "Amphora with Three Dragon-Shaped Handles",
+    "main_reference_number": "1969.949",
+    "date_start": 701,
+    "date_end": 800,
+    "date_display": "Tang dynasty (618–907), 8th century",
+    "artist_display": "China",
+    "place_of_origin": "China",
+    "description": "<p>The dragon, with a scaly serpentine body, large whiskered head, and feet with sharp claws, is a supernatural creature that represents strength and goodness. The appearance of the dragon is considered a sign of good luck. Early depictions of the dragon are associated with water and rain, and are symbols of fertility and fecundity. The dragon came to represent the emperor, imperial power, and authority.</p>\n",
+    "medium_display": "Stoneware with yellowish-white glaze",
+    "credit_line": "Dr. Edith B. Farnsworth Collection",
+    "is_public_domain": true,
+    "department_title": "Arts of Asia",
+    "classification_title": "ceramics",
+    "image_id": "5df8c7ff-30ba-94ca-7945-88d9cbe4032f"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "objectID": 126842,
+  "isHighlight": false,
+  "accessionNumber": "C.I.39.91.35a–d",
+  "accessionYear": "1939",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/is/original/CI39.91.35a.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/is/web-large/CI39.91.35a.jpg",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/is/original/CI39.91.35b.jpg",
+    "https://images.metmuseum.org/CRDImages/is/original/CI39.91.35c.jpg",
+    "https://images.metmuseum.org/CRDImages/is/original/CI39.91.35d.jpg"
+  ],
+  "constituents": null,
+  "department": "Islamic Art",
+  "objectName": "Ensemble",
+  "title": "Ensemble",
+  "culture": "",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "19th century",
+  "objectBeginDate": 1800,
+  "objectEndDate": 1899,
+  "medium": "Silk",
+  "dimensions": "Robe (a):\r\n                   H. 57 in. (144.8 cm)\r\n                   W. 82 1/4 in. (208.9 cm)\r\nGirdle (b):\r\n                   H. 70 1/4 in. (178.4 cm)\r\n                   W. 2 1/4 in. (5.7 cm)\r\n                   D. 3/4 in. (1.9 cm)\r\nCap (c):\r\n                   H. 5 1/2 in. (15 cm)\r\n                   W. 8 in. (20.3 cm)\r\n                   D. 8 in. (20.3 cm)\r\nCloth (d):\r\n                   H. 48 in. (121.9 cm)\r\n                   W. 35 in. (88.9 cm)",
+  "measurements": [
+    {
+      "elementName": "Overall",
+      "elementDescription": "d",
+      "elementMeasurements": {
+        "Height": 121.92024,
+        "Width": 88.90018
+      }
+    },
+    {
+      "elementName": "Overall",
+      "elementDescription": "c",
+      "elementMeasurements": {
+        "Depth": 20.32004,
+        "Height": 13.970028,
+        "Width": 20.32004
+      }
+    },
+    {
+      "elementName": "Overall",
+      "elementDescription": "b",
+      "elementMeasurements": {
+        "Depth": 1.9050038,
+        "Height": 178.43536,
+        "Width": 5.7150116
+      }
+    },
+    {
+      "elementName": "Overall",
+      "elementDescription": "a",
+      "elementMeasurements": {
+        "Height": 144.78029,
+        "Width": 208.91542
+      }
+    }
+  ],
+  "creditLine": "Gift of Irene Lewisohn and Alice Lewisohn Crowley, 1939",
+  "geographyType": "From",
+  "city": "Bukhara",
+  "state": "",
+  "county": "",
+  "country": "Uzbekistan",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Main dress-Menswear",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-03-06T04:54:30Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/126842",
+  "tags": null,
+  "objectWikidata_URL": "",
+  "isTimelineWork": false,
+  "GalleryNumber": ""
+}

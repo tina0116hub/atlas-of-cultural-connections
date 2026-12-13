@@ -162,7 +162,7 @@ The record is **not** given a civilization: Cleveland’s `culture` value is **N
 | Civilization filter | pass |
 | Empty state | pass |
 | Node click / neighbour dimming | pass |
-| Edge hover / selected label | implemented and checked in the browser |
+| Edge hover / selected label | implemented; selected-edge path present; hover style not separately automated |
 | Chinese default | pass |
 | English toggle | pass |
 | Mobile 390 px | pass; no horizontal overflow |

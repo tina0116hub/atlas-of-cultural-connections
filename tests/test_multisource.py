@@ -55,7 +55,7 @@ class MultiSourceTestCase(unittest.TestCase):
         for relation in non_met_relations:
             self.assertTrue(relation["source_records"])
             self.assertEqual(relation["attestation"], "source-stated")
-            self.assertEqual(relation["verification"]["reviewed_by"], "automated-qa:phase03-import")
+            self.assertIn(relation["verification"]["reviewed_by"], {"automated-qa:phase03-import", "workbench-import"})
 
     def test_no_duplicate_provider_accession(self) -> None:
         keys = [

@@ -4,6 +4,7 @@ node_modules/
 # Build output
 dist/
 dist-ssr/
+dist-pages/
 *.local
 
 # Local npm state (project-local cache configured in .npmrc)

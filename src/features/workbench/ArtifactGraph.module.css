@@ -1,0 +1,78 @@
+.wrap {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(48rem 28rem at 55% 46%, rgba(95, 178, 170, 0.07), transparent 65%),
+    #071014;
+}
+
+.canvas {
+  position: absolute;
+  inset: 0;
+}
+
+.state {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #8c9993;
+  font-family: 'Cascadia Mono', Consolas, monospace;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-align: center;
+  padding: 20px;
+}
+
+.state button {
+  margin-top: 12px;
+  border: 1px solid rgba(226, 210, 178, 0.32);
+  color: #e2c28c;
+  padding: 7px 12px;
+}
+
+.empty {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 300px;
+  padding: 18px 20px;
+  border: 1px solid rgba(226, 210, 178, 0.16);
+  background: rgba(7, 16, 20, 0.9);
+  text-align: center;
+}
+
+.empty strong {
+  display: block;
+  color: #e1d5c0;
+  font-family: 'Iowan Old Style', 'Palatino Linotype', Georgia, 'Songti SC', serif;
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.empty span {
+  color: #8a9891;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.hint {
+  position: absolute;
+  left: 50%;
+  bottom: 12px;
+  transform: translateX(-50%);
+  color: #67756f;
+  font-family: 'Cascadia Mono', Consolas, monospace;
+  font-size: 9px;
+  letter-spacing: 0.03em;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+@media (max-width: 860px) {
+  .hint {
+    display: none;
+  }
+}

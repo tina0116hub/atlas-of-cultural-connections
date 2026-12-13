@@ -33806,6 +33806,2626 @@
         "source:phase-08"
       ],
       "notes": "Phase 08 person record; no exact birth or death date is asserted."
+    },
+    {
+      "id": "object:cle-107189",
+      "entity_type": "OBJECT",
+      "name": "Venus and Cupid in a Chariot",
+      "name_translations": {},
+      "description": "Venus and Cupid in a Chariot, 1615–17. Guercino (Italian, 1591–1666). Pen and brown ink and brush and brown wash over red chalk; sheet: 25.5 x 39.4 cm (10 1/16 x 15 1/2 in.). The Cleveland Museum of Art, Dudley P. Allen Fund, 1925.1188",
+      "description_translations": {},
+      "start_date": "1615",
+      "end_date": "1617",
+      "date_precision": "year",
+      "date_certainty": "approximate",
+      "date_note": "Museum date statement: 1615–17.",
+      "coordinates": null,
+      "cultural_context": {
+        "label": "Italy, Bologna",
+        "note": "Culture as recorded by the Cleveland Museum of Art; not converted into a place, origin or coordinates.",
+        "source_record_index": 0
+      },
+      "repository": {
+        "organization_id": "org:cleveland-museum-of-art",
+        "place_id": null,
+        "accession_number": "1925.1188",
+        "note": "Current holder."
+      },
+      "place_kind": null,
+      "valid_from": null,
+      "valid_to": null,
+      "concept_kind": null,
+      "creator_attribution": null,
+      "editorial_region": {
+        "region": null,
+        "basis": "unclassified",
+        "note": "New import: not mapped to an editorial browse region without a reviewed mapping."
+      },
+      "external_identifiers": [
+        {
+          "scheme": "cleveland-art",
+          "value": "107189",
+          "url": "https://clevelandart.org/art/1925.1188"
+        }
+      ],
+      "media": [
+        {
+          "id": "media:cle-107189",
+          "media_type": "image",
+          "url": "https://openaccess-cdn.clevelandart.org/1925.1188/1925.1188_web.jpg",
+          "thumbnail_url": "https://openaccess-cdn.clevelandart.org/1925.1188/1925.1188_web.jpg",
+          "caption": {
+            "en": "Venus and Cupid in a Chariot"
+          },
+          "credit": "Cleveland Museum of Art",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "source_record": {
+            "provider": "Cleveland Museum of Art",
+            "record_id": "1925.1188",
+            "record_url": "https://clevelandart.org/art/1925.1188",
+            "retrieved_at": "2026-12-13",
+            "license": {
+              "license_id": "CC0-1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "attribution_required": false,
+              "attribution_text": null,
+              "commercial_use": "allowed",
+              "derivatives": "allowed",
+              "share_alike": false,
+              "verified_at": "2026-12-13",
+              "notes": "Cleveland Museum of Art Open Access record."
+            },
+            "attribution": "Cleveland Museum of Art",
+            "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+            "source_type": "museum",
+            "citation": "Cleveland Museum of Art, accession 1925.1188.",
+            "source_tier": "T1"
+          },
+          "is_primary": true
+        }
+      ],
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1925.1188",
+          "record_url": "https://clevelandart.org/art/1925.1188",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1925.1188.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "keywords": [
+        "cleveland",
+        "object",
+        "phase-workbench"
+      ],
+      "notes": null
+    },
+    {
+      "id": "object:cle-153374",
+      "entity_type": "OBJECT",
+      "name": "King Bana in his court, from an Usha-Aniruddha",
+      "name_translations": {},
+      "description": "King Bana in his court, from an Usha-Aniruddha, c. 1760–70. Northern India, Pahari kingdoms. Gum tempera and ink on paper; overall: 21.9 x 32.1 cm (8 5/8 x 12 5/8 in.). The Cleveland Museum of Art, Gift of Clara Taplin Rankin, 1986.62",
+      "description_translations": {},
+      "start_date": "1755",
+      "end_date": "1775",
+      "date_precision": "year",
+      "date_certainty": "approximate",
+      "date_note": "Museum date statement: c. 1760–70.",
+      "coordinates": null,
+      "cultural_context": {
+        "label": "Northern India, Pahari kingdoms",
+        "note": "Culture as recorded by the Cleveland Museum of Art; not converted into a place, origin or coordinates.",
+        "source_record_index": 0
+      },
+      "repository": {
+        "organization_id": "org:cleveland-museum-of-art",
+        "place_id": null,
+        "accession_number": "1986.62",
+        "note": "Current holder."
+      },
+      "place_kind": null,
+      "valid_from": null,
+      "valid_to": null,
+      "concept_kind": null,
+      "creator_attribution": null,
+      "editorial_region": {
+        "region": null,
+        "basis": "unclassified",
+        "note": "New import: not mapped to an editorial browse region without a reviewed mapping."
+      },
+      "external_identifiers": [
+        {
+          "scheme": "cleveland-art",
+          "value": "153374",
+          "url": "https://clevelandart.org/art/1986.62"
+        }
+      ],
+      "media": [
+        {
+          "id": "media:cle-153374",
+          "media_type": "image",
+          "url": "https://openaccess-cdn.clevelandart.org/1986.62/1986.62_web.jpg",
+          "thumbnail_url": "https://openaccess-cdn.clevelandart.org/1986.62/1986.62_web.jpg",
+          "caption": {
+            "en": "King Bana in his court, from an Usha-Aniruddha"
+          },
+          "credit": "Cleveland Museum of Art",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "source_record": {
+            "provider": "Cleveland Museum of Art",
+            "record_id": "1986.62",
+            "record_url": "https://clevelandart.org/art/1986.62",
+            "retrieved_at": "2026-12-13",
+            "license": {
+              "license_id": "CC0-1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "attribution_required": false,
+              "attribution_text": null,
+              "commercial_use": "allowed",
+              "derivatives": "allowed",
+              "share_alike": false,
+              "verified_at": "2026-12-13",
+              "notes": "Cleveland Museum of Art Open Access record."
+            },
+            "attribution": "Cleveland Museum of Art",
+            "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+            "source_type": "museum",
+            "citation": "Cleveland Museum of Art, accession 1986.62.",
+            "source_tier": "T1"
+          },
+          "is_primary": true
+        }
+      ],
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1986.62",
+          "record_url": "https://clevelandart.org/art/1986.62",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1986.62.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "keywords": [
+        "cleveland",
+        "object",
+        "phase-workbench"
+      ],
+      "notes": null
+    },
+    {
+      "id": "object:cle-112308",
+      "entity_type": "OBJECT",
+      "name": "Monster Face: Door Ring Holder (Pushou)",
+      "name_translations": {},
+      "description": "Monster Face: Door Ring Holder (Pushou) (鋪首), 500s. China, Henan province, Northern Dynasties period (386–581 CE). Gilt bronze; overall: 13.6 x 20 cm (5 3/8 x 7 7/8 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1930.731",
+      "description_translations": {},
+      "start_date": "0500",
+      "end_date": "0599",
+      "date_precision": "year",
+      "date_certainty": "approximate",
+      "date_note": "Museum date statement: 500s.",
+      "coordinates": null,
+      "cultural_context": {
+        "label": "China, Henan province, Northern Dynasties period (386–581 CE)",
+        "note": "Culture as recorded by the Cleveland Museum of Art; not converted into a place, origin or coordinates.",
+        "source_record_index": 0
+      },
+      "repository": {
+        "organization_id": "org:cleveland-museum-of-art",
+        "place_id": null,
+        "accession_number": "1930.731",
+        "note": "Current holder."
+      },
+      "place_kind": null,
+      "valid_from": null,
+      "valid_to": null,
+      "concept_kind": null,
+      "creator_attribution": null,
+      "editorial_region": {
+        "region": null,
+        "basis": "unclassified",
+        "note": "New import: not mapped to an editorial browse region without a reviewed mapping."
+      },
+      "external_identifiers": [
+        {
+          "scheme": "cleveland-art",
+          "value": "112308",
+          "url": "https://clevelandart.org/art/1930.731"
+        }
+      ],
+      "media": [
+        {
+          "id": "media:cle-112308",
+          "media_type": "image",
+          "url": "https://openaccess-cdn.clevelandart.org/1930.731/1930.731_web.jpg",
+          "thumbnail_url": "https://openaccess-cdn.clevelandart.org/1930.731/1930.731_web.jpg",
+          "caption": {
+            "en": "Monster Face: Door Ring Holder (Pushou)"
+          },
+          "credit": "Cleveland Museum of Art",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "source_record": {
+            "provider": "Cleveland Museum of Art",
+            "record_id": "1930.731",
+            "record_url": "https://clevelandart.org/art/1930.731",
+            "retrieved_at": "2026-12-13",
+            "license": {
+              "license_id": "CC0-1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "attribution_required": false,
+              "attribution_text": null,
+              "commercial_use": "allowed",
+              "derivatives": "allowed",
+              "share_alike": false,
+              "verified_at": "2026-12-13",
+              "notes": "Cleveland Museum of Art Open Access record."
+            },
+            "attribution": "Cleveland Museum of Art",
+            "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+            "source_type": "museum",
+            "citation": "Cleveland Museum of Art, accession 1930.731.",
+            "source_tier": "T1"
+          },
+          "is_primary": true
+        }
+      ],
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1930.731",
+          "record_url": "https://clevelandart.org/art/1930.731",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1930.731.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "keywords": [
+        "cleveland",
+        "object",
+        "phase-workbench"
+      ],
+      "notes": null
+    },
+    {
+      "id": "object:cle-97996",
+      "entity_type": "OBJECT",
+      "name": "Figure of Britannia",
+      "name_translations": {},
+      "description": "Figure of Britannia, c. 1756. Made by Longton Hall Porcelain Factory (British, Staffordshire, 1749–60), decorated by Vauxhall Porcelain Factory (British, 1751–1764). Soft-paste porcelain; overall: 28 x 24.5 x 13.7 cm (11 x 9 5/8 x 5 3/8 in.). The Cleveland Museum of Art, Bequest of Mary Warden Harkness, 1917.626",
+      "description_translations": {},
+      "start_date": "1750",
+      "end_date": "1760",
+      "date_precision": "year",
+      "date_certainty": "approximate",
+      "date_note": "Museum date statement: c. 1756.",
+      "coordinates": null,
+      "cultural_context": {
+        "label": "England, Staffordshire",
+        "note": "Culture as recorded by the Cleveland Museum of Art; not converted into a place, origin or coordinates.",
+        "source_record_index": 0
+      },
+      "repository": {
+        "organization_id": "org:cleveland-museum-of-art",
+        "place_id": null,
+        "accession_number": "1917.626",
+        "note": "Current holder."
+      },
+      "place_kind": null,
+      "valid_from": null,
+      "valid_to": null,
+      "concept_kind": null,
+      "creator_attribution": null,
+      "editorial_region": {
+        "region": null,
+        "basis": "unclassified",
+        "note": "New import: not mapped to an editorial browse region without a reviewed mapping."
+      },
+      "external_identifiers": [
+        {
+          "scheme": "cleveland-art",
+          "value": "97996",
+          "url": "https://clevelandart.org/art/1917.626"
+        }
+      ],
+      "media": [
+        {
+          "id": "media:cle-97996",
+          "media_type": "image",
+          "url": "https://openaccess-cdn.clevelandart.org/1917.626/1917.626_web.jpg",
+          "thumbnail_url": "https://openaccess-cdn.clevelandart.org/1917.626/1917.626_web.jpg",
+          "caption": {
+            "en": "Figure of Britannia"
+          },
+          "credit": "Cleveland Museum of Art",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "source_record": {
+            "provider": "Cleveland Museum of Art",
+            "record_id": "1917.626",
+            "record_url": "https://clevelandart.org/art/1917.626",
+            "retrieved_at": "2026-12-13",
+            "license": {
+              "license_id": "CC0-1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "attribution_required": false,
+              "attribution_text": null,
+              "commercial_use": "allowed",
+              "derivatives": "allowed",
+              "share_alike": false,
+              "verified_at": "2026-12-13",
+              "notes": "Cleveland Museum of Art Open Access record."
+            },
+            "attribution": "Cleveland Museum of Art",
+            "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+            "source_type": "museum",
+            "citation": "Cleveland Museum of Art, accession 1917.626.",
+            "source_tier": "T1"
+          },
+          "is_primary": true
+        }
+      ],
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1917.626",
+          "record_url": "https://clevelandart.org/art/1917.626",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1917.626.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "keywords": [
+        "cleveland",
+        "object",
+        "phase-workbench"
+      ],
+      "notes": null
+    },
+    {
+      "id": "object:cle-90249",
+      "entity_type": "OBJECT",
+      "name": "Mountain Market, Clear with Rising Mist",
+      "name_translations": {},
+      "description": "Mountain Market, Clear with Rising Mist (산시청람도 [山市晴嵐圖]), early 1500s. Korea, Joseon dynasty (1392–1910). Hanging scroll; ink on silk; painting: 115.3 x 60 cm (45 3/8 x 23 5/8 in.); overall: 179 x 70.7 cm (70 1/2 x 27 13/16 in.); overall with knobs and cord: 181.8 x 77 cm (71 9/16 x 30 5/16 in.). The Cleveland Museum of Art, Gift from the Collection of George Gund III, 2015.517",
+      "description_translations": {},
+      "start_date": "1500",
+      "end_date": "1550",
+      "date_precision": "year",
+      "date_certainty": "approximate",
+      "date_note": "Museum date statement: early 1500s.",
+      "coordinates": null,
+      "cultural_context": {
+        "label": "Korea, Joseon dynasty (1392–1910)",
+        "note": "Culture as recorded by the Cleveland Museum of Art; not converted into a place, origin or coordinates.",
+        "source_record_index": 0
+      },
+      "repository": {
+        "organization_id": "org:cleveland-museum-of-art",
+        "place_id": null,
+        "accession_number": "2015.517",
+        "note": "Current holder."
+      },
+      "place_kind": null,
+      "valid_from": null,
+      "valid_to": null,
+      "concept_kind": null,
+      "creator_attribution": null,
+      "editorial_region": {
+        "region": null,
+        "basis": "unclassified",
+        "note": "New import: not mapped to an editorial browse region without a reviewed mapping."
+      },
+      "external_identifiers": [
+        {
+          "scheme": "cleveland-art",
+          "value": "90249",
+          "url": "https://clevelandart.org/art/2015.517"
+        }
+      ],
+      "media": [
+        {
+          "id": "media:cle-90249",
+          "media_type": "image",
+          "url": "https://openaccess-cdn.clevelandart.org/2015.517/2015.517_web.jpg",
+          "thumbnail_url": "https://openaccess-cdn.clevelandart.org/2015.517/2015.517_web.jpg",
+          "caption": {
+            "en": "Mountain Market, Clear with Rising Mist"
+          },
+          "credit": "Cleveland Museum of Art",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "source_record": {
+            "provider": "Cleveland Museum of Art",
+            "record_id": "2015.517",
+            "record_url": "https://clevelandart.org/art/2015.517",
+            "retrieved_at": "2026-12-13",
+            "license": {
+              "license_id": "CC0-1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "attribution_required": false,
+              "attribution_text": null,
+              "commercial_use": "allowed",
+              "derivatives": "allowed",
+              "share_alike": false,
+              "verified_at": "2026-12-13",
+              "notes": "Cleveland Museum of Art Open Access record."
+            },
+            "attribution": "Cleveland Museum of Art",
+            "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+            "source_type": "museum",
+            "citation": "Cleveland Museum of Art, accession 2015.517.",
+            "source_tier": "T1"
+          },
+          "is_primary": true
+        }
+      ],
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "2015.517",
+          "record_url": "https://clevelandart.org/art/2015.517",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 2015.517.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "keywords": [
+        "cleveland",
+        "object",
+        "phase-workbench"
+      ],
+      "notes": null
+    },
+    {
+      "id": "object:cle-136482",
+      "entity_type": "OBJECT",
+      "name": "Statue of Amenemhat III",
+      "name_translations": {},
+      "description": "Statue of Amenemhat III, c. 1859–1814 BCE. Egypt, Middle Kingdom (2040–1648 BCE), Dynasty 12, reign of Amenemhat III (1860–1814 BCE). Granodiorite; overall: 51.2 x 19.8 x 18.4 cm (20 3/16 x 7 13/16 x 7 1/4 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1960.56",
+      "description_translations": {},
+      "start_date": "-1859",
+      "end_date": "-1814",
+      "date_precision": "year",
+      "date_certainty": "approximate",
+      "date_note": "Museum date statement: c. 1859–1814 BCE.",
+      "coordinates": null,
+      "cultural_context": {
+        "label": "Egypt, Middle Kingdom (2040–1648 BCE), Dynasty 12, reign of Amenemhat III (1860–1814 BCE)",
+        "note": "Culture as recorded by the Cleveland Museum of Art; not converted into a place, origin or coordinates.",
+        "source_record_index": 0
+      },
+      "repository": {
+        "organization_id": "org:cleveland-museum-of-art",
+        "place_id": null,
+        "accession_number": "1960.56",
+        "note": "Current holder."
+      },
+      "place_kind": null,
+      "valid_from": null,
+      "valid_to": null,
+      "concept_kind": null,
+      "creator_attribution": null,
+      "editorial_region": {
+        "region": null,
+        "basis": "unclassified",
+        "note": "New import: not mapped to an editorial browse region without a reviewed mapping."
+      },
+      "external_identifiers": [
+        {
+          "scheme": "cleveland-art",
+          "value": "136482",
+          "url": "https://clevelandart.org/art/1960.56"
+        }
+      ],
+      "media": [
+        {
+          "id": "media:cle-136482",
+          "media_type": "image",
+          "url": "https://openaccess-cdn.clevelandart.org/1960.56/1960.56_web.jpg",
+          "thumbnail_url": "https://openaccess-cdn.clevelandart.org/1960.56/1960.56_web.jpg",
+          "caption": {
+            "en": "Statue of Amenemhat III"
+          },
+          "credit": "Cleveland Museum of Art",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "source_record": {
+            "provider": "Cleveland Museum of Art",
+            "record_id": "1960.56",
+            "record_url": "https://clevelandart.org/art/1960.56",
+            "retrieved_at": "2026-12-13",
+            "license": {
+              "license_id": "CC0-1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "attribution_required": false,
+              "attribution_text": null,
+              "commercial_use": "allowed",
+              "derivatives": "allowed",
+              "share_alike": false,
+              "verified_at": "2026-12-13",
+              "notes": "Cleveland Museum of Art Open Access record."
+            },
+            "attribution": "Cleveland Museum of Art",
+            "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+            "source_type": "museum",
+            "citation": "Cleveland Museum of Art, accession 1960.56.",
+            "source_tier": "T1"
+          },
+          "is_primary": true
+        }
+      ],
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1960.56",
+          "record_url": "https://clevelandart.org/art/1960.56",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1960.56.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "keywords": [
+        "cleveland",
+        "object",
+        "phase-workbench"
+      ],
+      "notes": null
+    },
+    {
+      "id": "object:cle-132047",
+      "entity_type": "OBJECT",
+      "name": "Pendant: Face",
+      "name_translations": {},
+      "description": "Pendant: Face, 1900s. Africa, West Africa, Côte d'Ivoire, possibly Baule-style goldsmith. Gold; overall: 7.6 x 5 cm (3 x 1 15/16 in.). The Cleveland Museum of Art, John L. Severance Fund, 1954.602",
+      "description_translations": {},
+      "start_date": "1900",
+      "end_date": "1954",
+      "date_precision": "year",
+      "date_certainty": "approximate",
+      "date_note": "Museum date statement: 1900s.",
+      "coordinates": null,
+      "cultural_context": {
+        "label": "Africa, West Africa, Côte d'Ivoire, possibly Baule-style goldsmith",
+        "note": "Culture as recorded by the Cleveland Museum of Art; not converted into a place, origin or coordinates.",
+        "source_record_index": 0
+      },
+      "repository": {
+        "organization_id": "org:cleveland-museum-of-art",
+        "place_id": null,
+        "accession_number": "1954.602",
+        "note": "Current holder."
+      },
+      "place_kind": null,
+      "valid_from": null,
+      "valid_to": null,
+      "concept_kind": null,
+      "creator_attribution": null,
+      "editorial_region": {
+        "region": null,
+        "basis": "unclassified",
+        "note": "New import: not mapped to an editorial browse region without a reviewed mapping."
+      },
+      "external_identifiers": [
+        {
+          "scheme": "cleveland-art",
+          "value": "132047",
+          "url": "https://clevelandart.org/art/1954.602"
+        }
+      ],
+      "media": [
+        {
+          "id": "media:cle-132047",
+          "media_type": "image",
+          "url": "https://openaccess-cdn.clevelandart.org/1954.602/1954.602_web.jpg",
+          "thumbnail_url": "https://openaccess-cdn.clevelandart.org/1954.602/1954.602_web.jpg",
+          "caption": {
+            "en": "Pendant: Face"
+          },
+          "credit": "Cleveland Museum of Art",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "source_record": {
+            "provider": "Cleveland Museum of Art",
+            "record_id": "1954.602",
+            "record_url": "https://clevelandart.org/art/1954.602",
+            "retrieved_at": "2026-12-13",
+            "license": {
+              "license_id": "CC0-1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "attribution_required": false,
+              "attribution_text": null,
+              "commercial_use": "allowed",
+              "derivatives": "allowed",
+              "share_alike": false,
+              "verified_at": "2026-12-13",
+              "notes": "Cleveland Museum of Art Open Access record."
+            },
+            "attribution": "Cleveland Museum of Art",
+            "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+            "source_type": "museum",
+            "citation": "Cleveland Museum of Art, accession 1954.602.",
+            "source_tier": "T1"
+          },
+          "is_primary": true
+        }
+      ],
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1954.602",
+          "record_url": "https://clevelandart.org/art/1954.602",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1954.602.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "keywords": [
+        "cleveland",
+        "object",
+        "phase-workbench"
+      ],
+      "notes": null
+    },
+    {
+      "id": "object:cle-145999",
+      "entity_type": "OBJECT",
+      "name": "Portrait of George Pitt, First Baron Rivers",
+      "name_translations": {},
+      "description": "Portrait of George Pitt, First Baron Rivers, 1769. Thomas Gainsborough (British, 1727–1788). Oil on canvas; framed: 261 x 181 x 9 cm (102 3/4 x 71 1/4 x 3 9/16 in.); unframed: 234.3 x 154.3 cm (92 1/4 x 60 3/4 in.). The Cleveland Museum of Art, Gift of the John Huntington Art and Polytechnic Trust, 1971.2",
+      "description_translations": {},
+      "start_date": "1769",
+      "end_date": "1769",
+      "date_precision": "year",
+      "date_certainty": "approximate",
+      "date_note": "Museum date statement: 1769.",
+      "coordinates": null,
+      "cultural_context": {
+        "label": "England, 18th century",
+        "note": "Culture as recorded by the Cleveland Museum of Art; not converted into a place, origin or coordinates.",
+        "source_record_index": 0
+      },
+      "repository": {
+        "organization_id": "org:cleveland-museum-of-art",
+        "place_id": null,
+        "accession_number": "1971.2",
+        "note": "Current holder."
+      },
+      "place_kind": null,
+      "valid_from": null,
+      "valid_to": null,
+      "concept_kind": null,
+      "creator_attribution": null,
+      "editorial_region": {
+        "region": null,
+        "basis": "unclassified",
+        "note": "New import: not mapped to an editorial browse region without a reviewed mapping."
+      },
+      "external_identifiers": [
+        {
+          "scheme": "cleveland-art",
+          "value": "145999",
+          "url": "https://clevelandart.org/art/1971.2"
+        }
+      ],
+      "media": [
+        {
+          "id": "media:cle-145999",
+          "media_type": "image",
+          "url": "https://openaccess-cdn.clevelandart.org/1971.2/1971.2_web.jpg",
+          "thumbnail_url": "https://openaccess-cdn.clevelandart.org/1971.2/1971.2_web.jpg",
+          "caption": {
+            "en": "Portrait of George Pitt, First Baron Rivers"
+          },
+          "credit": "Cleveland Museum of Art",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "source_record": {
+            "provider": "Cleveland Museum of Art",
+            "record_id": "1971.2",
+            "record_url": "https://clevelandart.org/art/1971.2",
+            "retrieved_at": "2026-12-13",
+            "license": {
+              "license_id": "CC0-1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "attribution_required": false,
+              "attribution_text": null,
+              "commercial_use": "allowed",
+              "derivatives": "allowed",
+              "share_alike": false,
+              "verified_at": "2026-12-13",
+              "notes": "Cleveland Museum of Art Open Access record."
+            },
+            "attribution": "Cleveland Museum of Art",
+            "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+            "source_type": "museum",
+            "citation": "Cleveland Museum of Art, accession 1971.2.",
+            "source_tier": "T1"
+          },
+          "is_primary": true
+        }
+      ],
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1971.2",
+          "record_url": "https://clevelandart.org/art/1971.2",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1971.2.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "keywords": [
+        "cleveland",
+        "object",
+        "phase-workbench"
+      ],
+      "notes": null
+    },
+    {
+      "id": "object:cle-135336",
+      "entity_type": "OBJECT",
+      "name": "Berthe Morisot with a Muff",
+      "name_translations": {},
+      "description": "Berthe Morisot with a Muff, c. 1871–72. Édouard Manet (French, 1832–1883). Oil on canvas; framed: 91.1 x 76.5 x 7.3 cm (35 7/8 x 30 1/8 x 2 7/8 in.); unframed: 74 x 60 cm (29 1/8 x 23 5/8 in.). The Cleveland Museum of Art, Bequest of Leonard C. Hanna Jr., 1958.34",
+      "description_translations": {},
+      "start_date": "1871",
+      "end_date": "1872",
+      "date_precision": "year",
+      "date_certainty": "approximate",
+      "date_note": "Museum date statement: c. 1871–72.",
+      "coordinates": null,
+      "cultural_context": {
+        "label": "France",
+        "note": "Culture as recorded by the Cleveland Museum of Art; not converted into a place, origin or coordinates.",
+        "source_record_index": 0
+      },
+      "repository": {
+        "organization_id": "org:cleveland-museum-of-art",
+        "place_id": null,
+        "accession_number": "1958.34",
+        "note": "Current holder."
+      },
+      "place_kind": null,
+      "valid_from": null,
+      "valid_to": null,
+      "concept_kind": null,
+      "creator_attribution": null,
+      "editorial_region": {
+        "region": null,
+        "basis": "unclassified",
+        "note": "New import: not mapped to an editorial browse region without a reviewed mapping."
+      },
+      "external_identifiers": [
+        {
+          "scheme": "cleveland-art",
+          "value": "135336",
+          "url": "https://clevelandart.org/art/1958.34"
+        }
+      ],
+      "media": [
+        {
+          "id": "media:cle-135336",
+          "media_type": "image",
+          "url": "https://openaccess-cdn.clevelandart.org/1958.34/1958.34_web.jpg",
+          "thumbnail_url": "https://openaccess-cdn.clevelandart.org/1958.34/1958.34_web.jpg",
+          "caption": {
+            "en": "Berthe Morisot with a Muff"
+          },
+          "credit": "Cleveland Museum of Art",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "source_record": {
+            "provider": "Cleveland Museum of Art",
+            "record_id": "1958.34",
+            "record_url": "https://clevelandart.org/art/1958.34",
+            "retrieved_at": "2026-12-13",
+            "license": {
+              "license_id": "CC0-1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "attribution_required": false,
+              "attribution_text": null,
+              "commercial_use": "allowed",
+              "derivatives": "allowed",
+              "share_alike": false,
+              "verified_at": "2026-12-13",
+              "notes": "Cleveland Museum of Art Open Access record."
+            },
+            "attribution": "Cleveland Museum of Art",
+            "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+            "source_type": "museum",
+            "citation": "Cleveland Museum of Art, accession 1958.34.",
+            "source_tier": "T1"
+          },
+          "is_primary": true
+        }
+      ],
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1958.34",
+          "record_url": "https://clevelandart.org/art/1958.34",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1958.34.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "keywords": [
+        "cleveland",
+        "object",
+        "phase-workbench"
+      ],
+      "notes": null
+    },
+    {
+      "id": "object:cle-150156",
+      "entity_type": "OBJECT",
+      "name": "Tea and Coffee Service",
+      "name_translations": {},
+      "description": "Tea and Coffee Service, c. 1907. Carlo Bugatti (Italian, 1856–1940), Adrien-Aurélien Hebrard (French, 1866–1937). Gilt silver and ivory. The Cleveland Museum of Art, The Thomas L. Fawick Memorial Collection, 1980.74",
+      "description_translations": {},
+      "start_date": "1902",
+      "end_date": "1912",
+      "date_precision": "year",
+      "date_certainty": "approximate",
+      "date_note": "Museum date statement: c. 1907.",
+      "coordinates": null,
+      "cultural_context": {
+        "label": "France, Paris",
+        "note": "Culture as recorded by the Cleveland Museum of Art; not converted into a place, origin or coordinates.",
+        "source_record_index": 0
+      },
+      "repository": {
+        "organization_id": "org:cleveland-museum-of-art",
+        "place_id": null,
+        "accession_number": "1980.74",
+        "note": "Current holder."
+      },
+      "place_kind": null,
+      "valid_from": null,
+      "valid_to": null,
+      "concept_kind": null,
+      "creator_attribution": null,
+      "editorial_region": {
+        "region": null,
+        "basis": "unclassified",
+        "note": "New import: not mapped to an editorial browse region without a reviewed mapping."
+      },
+      "external_identifiers": [
+        {
+          "scheme": "cleveland-art",
+          "value": "150156",
+          "url": "https://clevelandart.org/art/1980.74"
+        }
+      ],
+      "media": [
+        {
+          "id": "media:cle-150156",
+          "media_type": "image",
+          "url": "https://openaccess-cdn.clevelandart.org/1980.74/1980.74_web.jpg",
+          "thumbnail_url": "https://openaccess-cdn.clevelandart.org/1980.74/1980.74_web.jpg",
+          "caption": {
+            "en": "Tea and Coffee Service"
+          },
+          "credit": "Cleveland Museum of Art",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "source_record": {
+            "provider": "Cleveland Museum of Art",
+            "record_id": "1980.74",
+            "record_url": "https://clevelandart.org/art/1980.74",
+            "retrieved_at": "2026-12-13",
+            "license": {
+              "license_id": "CC0-1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "attribution_required": false,
+              "attribution_text": null,
+              "commercial_use": "allowed",
+              "derivatives": "allowed",
+              "share_alike": false,
+              "verified_at": "2026-12-13",
+              "notes": "Cleveland Museum of Art Open Access record."
+            },
+            "attribution": "Cleveland Museum of Art",
+            "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+            "source_type": "museum",
+            "citation": "Cleveland Museum of Art, accession 1980.74.",
+            "source_tier": "T1"
+          },
+          "is_primary": true
+        }
+      ],
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1980.74",
+          "record_url": "https://clevelandart.org/art/1980.74",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1980.74.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "keywords": [
+        "cleveland",
+        "object",
+        "phase-workbench"
+      ],
+      "notes": null
+    },
+    {
+      "id": "object:cle-140001",
+      "entity_type": "OBJECT",
+      "name": "Imperial Red Cross Easter Egg",
+      "name_translations": {},
+      "description": "Imperial Red Cross Easter Egg, 1915. Peter Carl Fabergé (Russian, 1846–1920), Henrik Wigström (Russian, 1862–1923), House of Fabergé (Russian, 1842–1918). Gold, silver gilt, enamel, glass, ivory; overall: 8.6 x 6.4 cm (3 3/8 x 2 1/2 in.). The Cleveland Museum of Art, The India Early Minshall Collection, 1963.673",
+      "description_translations": {},
+      "start_date": "1915",
+      "end_date": "1915",
+      "date_precision": "year",
+      "date_certainty": "approximate",
+      "date_note": "Museum date statement: 1915.",
+      "coordinates": null,
+      "cultural_context": {
+        "label": "Russia, St. Petersburg",
+        "note": "Culture as recorded by the Cleveland Museum of Art; not converted into a place, origin or coordinates.",
+        "source_record_index": 0
+      },
+      "repository": {
+        "organization_id": "org:cleveland-museum-of-art",
+        "place_id": null,
+        "accession_number": "1963.673",
+        "note": "Current holder."
+      },
+      "place_kind": null,
+      "valid_from": null,
+      "valid_to": null,
+      "concept_kind": null,
+      "creator_attribution": null,
+      "editorial_region": {
+        "region": null,
+        "basis": "unclassified",
+        "note": "New import: not mapped to an editorial browse region without a reviewed mapping."
+      },
+      "external_identifiers": [
+        {
+          "scheme": "cleveland-art",
+          "value": "140001",
+          "url": "https://clevelandart.org/art/1963.673"
+        }
+      ],
+      "media": [
+        {
+          "id": "media:cle-140001",
+          "media_type": "image",
+          "url": "https://openaccess-cdn.clevelandart.org/1963.673/1963.673_web.jpg",
+          "thumbnail_url": "https://openaccess-cdn.clevelandart.org/1963.673/1963.673_web.jpg",
+          "caption": {
+            "en": "Imperial Red Cross Easter Egg"
+          },
+          "credit": "Cleveland Museum of Art",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "source_record": {
+            "provider": "Cleveland Museum of Art",
+            "record_id": "1963.673",
+            "record_url": "https://clevelandart.org/art/1963.673",
+            "retrieved_at": "2026-12-13",
+            "license": {
+              "license_id": "CC0-1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "attribution_required": false,
+              "attribution_text": null,
+              "commercial_use": "allowed",
+              "derivatives": "allowed",
+              "share_alike": false,
+              "verified_at": "2026-12-13",
+              "notes": "Cleveland Museum of Art Open Access record."
+            },
+            "attribution": "Cleveland Museum of Art",
+            "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+            "source_type": "museum",
+            "citation": "Cleveland Museum of Art, accession 1963.673.",
+            "source_tier": "T1"
+          },
+          "is_primary": true
+        }
+      ],
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1963.673",
+          "record_url": "https://clevelandart.org/art/1963.673",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1963.673.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "keywords": [
+        "cleveland",
+        "object",
+        "phase-workbench"
+      ],
+      "notes": null
+    },
+    {
+      "id": "object:cle-142024",
+      "entity_type": "OBJECT",
+      "name": "Shell with Seated Noble",
+      "name_translations": {},
+      "description": "Shell with Seated Noble, 600–900. Mexico or Central America, Maya. Conch shell; overall: 16.6 x 7.9 x 3.5 cm (6 9/16 x 3 1/8 x 1 3/8 in.). The Cleveland Museum of Art, The Norweb Collection, 1965.550",
+      "description_translations": {},
+      "start_date": "0600",
+      "end_date": "0900",
+      "date_precision": "year",
+      "date_certainty": "approximate",
+      "date_note": "Museum date statement: 600–900.",
+      "coordinates": null,
+      "cultural_context": {
+        "label": "Mexico or Central America, Maya",
+        "note": "Culture as recorded by the Cleveland Museum of Art; not converted into a place, origin or coordinates.",
+        "source_record_index": 0
+      },
+      "repository": {
+        "organization_id": "org:cleveland-museum-of-art",
+        "place_id": null,
+        "accession_number": "1965.550",
+        "note": "Current holder."
+      },
+      "place_kind": null,
+      "valid_from": null,
+      "valid_to": null,
+      "concept_kind": null,
+      "creator_attribution": null,
+      "editorial_region": {
+        "region": null,
+        "basis": "unclassified",
+        "note": "New import: not mapped to an editorial browse region without a reviewed mapping."
+      },
+      "external_identifiers": [
+        {
+          "scheme": "cleveland-art",
+          "value": "142024",
+          "url": "https://clevelandart.org/art/1965.550"
+        }
+      ],
+      "media": [
+        {
+          "id": "media:cle-142024",
+          "media_type": "image",
+          "url": "https://openaccess-cdn.clevelandart.org/1965.550/1965.550_web.jpg",
+          "thumbnail_url": "https://openaccess-cdn.clevelandart.org/1965.550/1965.550_web.jpg",
+          "caption": {
+            "en": "Shell with Seated Noble"
+          },
+          "credit": "Cleveland Museum of Art",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "source_record": {
+            "provider": "Cleveland Museum of Art",
+            "record_id": "1965.550",
+            "record_url": "https://clevelandart.org/art/1965.550",
+            "retrieved_at": "2026-12-13",
+            "license": {
+              "license_id": "CC0-1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "attribution_required": false,
+              "attribution_text": null,
+              "commercial_use": "allowed",
+              "derivatives": "allowed",
+              "share_alike": false,
+              "verified_at": "2026-12-13",
+              "notes": "Cleveland Museum of Art Open Access record."
+            },
+            "attribution": "Cleveland Museum of Art",
+            "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+            "source_type": "museum",
+            "citation": "Cleveland Museum of Art, accession 1965.550.",
+            "source_tier": "T1"
+          },
+          "is_primary": true
+        }
+      ],
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1965.550",
+          "record_url": "https://clevelandart.org/art/1965.550",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1965.550.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "keywords": [
+        "cleveland",
+        "object",
+        "phase-workbench"
+      ],
+      "notes": null
+    },
+    {
+      "id": "object:cle-95272",
+      "entity_type": "OBJECT",
+      "name": "Gardener's House at Antibes",
+      "name_translations": {},
+      "description": "Gardener's House at Antibes, 1888. Claude Monet (French, 1840–1926). Oil on canvas; framed: 91.1 x 118.4 x 13.7 cm (35 7/8 x 46 5/8 x 5 3/8 in.); unframed: 66.3 x 93 cm (26 1/8 x 36 5/8 in.). The Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade, 1916.1044",
+      "description_translations": {},
+      "start_date": "1888",
+      "end_date": "1888",
+      "date_precision": "year",
+      "date_certainty": "approximate",
+      "date_note": "Museum date statement: 1888.",
+      "coordinates": null,
+      "cultural_context": {
+        "label": "France",
+        "note": "Culture as recorded by the Cleveland Museum of Art; not converted into a place, origin or coordinates.",
+        "source_record_index": 0
+      },
+      "repository": {
+        "organization_id": "org:cleveland-museum-of-art",
+        "place_id": null,
+        "accession_number": "1916.1044",
+        "note": "Current holder."
+      },
+      "place_kind": null,
+      "valid_from": null,
+      "valid_to": null,
+      "concept_kind": null,
+      "creator_attribution": null,
+      "editorial_region": {
+        "region": null,
+        "basis": "unclassified",
+        "note": "New import: not mapped to an editorial browse region without a reviewed mapping."
+      },
+      "external_identifiers": [
+        {
+          "scheme": "cleveland-art",
+          "value": "95272",
+          "url": "https://clevelandart.org/art/1916.1044"
+        }
+      ],
+      "media": [
+        {
+          "id": "media:cle-95272",
+          "media_type": "image",
+          "url": "https://openaccess-cdn.clevelandart.org/1916.1044/1916.1044_web.jpg",
+          "thumbnail_url": "https://openaccess-cdn.clevelandart.org/1916.1044/1916.1044_web.jpg",
+          "caption": {
+            "en": "Gardener's House at Antibes"
+          },
+          "credit": "Cleveland Museum of Art",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "source_record": {
+            "provider": "Cleveland Museum of Art",
+            "record_id": "1916.1044",
+            "record_url": "https://clevelandart.org/art/1916.1044",
+            "retrieved_at": "2026-12-13",
+            "license": {
+              "license_id": "CC0-1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "attribution_required": false,
+              "attribution_text": null,
+              "commercial_use": "allowed",
+              "derivatives": "allowed",
+              "share_alike": false,
+              "verified_at": "2026-12-13",
+              "notes": "Cleveland Museum of Art Open Access record."
+            },
+            "attribution": "Cleveland Museum of Art",
+            "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+            "source_type": "museum",
+            "citation": "Cleveland Museum of Art, accession 1916.1044.",
+            "source_tier": "T1"
+          },
+          "is_primary": true
+        }
+      ],
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1916.1044",
+          "record_url": "https://clevelandart.org/art/1916.1044",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1916.1044.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "keywords": [
+        "cleveland",
+        "object",
+        "phase-workbench"
+      ],
+      "notes": null
+    },
+    {
+      "id": "object:cle-153619",
+      "entity_type": "OBJECT",
+      "name": "Ganesha",
+      "name_translations": {},
+      "description": "Ganesha, 600s. Southern Cambodia or Vietnam. Sandstone; overall: 122 x 58.7 x 23.8 cm (48 1/16 x 23 1/8 x 9 3/8 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1987.147",
+      "description_translations": {},
+      "start_date": "0600",
+      "end_date": "0699",
+      "date_precision": "year",
+      "date_certainty": "approximate",
+      "date_note": "Museum date statement: 600s.",
+      "coordinates": null,
+      "cultural_context": {
+        "label": "Southern Cambodia or Vietnam",
+        "note": "Culture as recorded by the Cleveland Museum of Art; not converted into a place, origin or coordinates.",
+        "source_record_index": 0
+      },
+      "repository": {
+        "organization_id": "org:cleveland-museum-of-art",
+        "place_id": null,
+        "accession_number": "1987.147",
+        "note": "Current holder."
+      },
+      "place_kind": null,
+      "valid_from": null,
+      "valid_to": null,
+      "concept_kind": null,
+      "creator_attribution": null,
+      "editorial_region": {
+        "region": null,
+        "basis": "unclassified",
+        "note": "New import: not mapped to an editorial browse region without a reviewed mapping."
+      },
+      "external_identifiers": [
+        {
+          "scheme": "cleveland-art",
+          "value": "153619",
+          "url": "https://clevelandart.org/art/1987.147"
+        }
+      ],
+      "media": [
+        {
+          "id": "media:cle-153619",
+          "media_type": "image",
+          "url": "https://openaccess-cdn.clevelandart.org/1987.147/1987.147_web.jpg",
+          "thumbnail_url": "https://openaccess-cdn.clevelandart.org/1987.147/1987.147_web.jpg",
+          "caption": {
+            "en": "Ganesha"
+          },
+          "credit": "Cleveland Museum of Art",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "source_record": {
+            "provider": "Cleveland Museum of Art",
+            "record_id": "1987.147",
+            "record_url": "https://clevelandart.org/art/1987.147",
+            "retrieved_at": "2026-12-13",
+            "license": {
+              "license_id": "CC0-1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "attribution_required": false,
+              "attribution_text": null,
+              "commercial_use": "allowed",
+              "derivatives": "allowed",
+              "share_alike": false,
+              "verified_at": "2026-12-13",
+              "notes": "Cleveland Museum of Art Open Access record."
+            },
+            "attribution": "Cleveland Museum of Art",
+            "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+            "source_type": "museum",
+            "citation": "Cleveland Museum of Art, accession 1987.147.",
+            "source_tier": "T1"
+          },
+          "is_primary": true
+        }
+      ],
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1987.147",
+          "record_url": "https://clevelandart.org/art/1987.147",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1987.147.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "keywords": [
+        "cleveland",
+        "object",
+        "phase-workbench"
+      ],
+      "notes": null
+    },
+    {
+      "id": "object:cle-119014",
+      "entity_type": "OBJECT",
+      "name": "Mirror Case with a Couple Playing Chess",
+      "name_translations": {},
+      "description": "Mirror Case with a Couple Playing Chess, 1325–50. France, Paris. Ivory; diameter: 10.2 x 1 cm (4 x 3/8 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1940.1200",
+      "description_translations": {},
+      "start_date": "1325",
+      "end_date": "1350",
+      "date_precision": "year",
+      "date_certainty": "approximate",
+      "date_note": "Museum date statement: 1325–50.",
+      "coordinates": null,
+      "cultural_context": {
+        "label": "France, Paris",
+        "note": "Culture as recorded by the Cleveland Museum of Art; not converted into a place, origin or coordinates.",
+        "source_record_index": 0
+      },
+      "repository": {
+        "organization_id": "org:cleveland-museum-of-art",
+        "place_id": null,
+        "accession_number": "1940.1200",
+        "note": "Current holder."
+      },
+      "place_kind": null,
+      "valid_from": null,
+      "valid_to": null,
+      "concept_kind": null,
+      "creator_attribution": null,
+      "editorial_region": {
+        "region": null,
+        "basis": "unclassified",
+        "note": "New import: not mapped to an editorial browse region without a reviewed mapping."
+      },
+      "external_identifiers": [
+        {
+          "scheme": "cleveland-art",
+          "value": "119014",
+          "url": "https://clevelandart.org/art/1940.1200"
+        }
+      ],
+      "media": [
+        {
+          "id": "media:cle-119014",
+          "media_type": "image",
+          "url": "https://openaccess-cdn.clevelandart.org/1940.1200/1940.1200_web.jpg",
+          "thumbnail_url": "https://openaccess-cdn.clevelandart.org/1940.1200/1940.1200_web.jpg",
+          "caption": {
+            "en": "Mirror Case with a Couple Playing Chess"
+          },
+          "credit": "Cleveland Museum of Art",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "source_record": {
+            "provider": "Cleveland Museum of Art",
+            "record_id": "1940.1200",
+            "record_url": "https://clevelandart.org/art/1940.1200",
+            "retrieved_at": "2026-12-13",
+            "license": {
+              "license_id": "CC0-1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "attribution_required": false,
+              "attribution_text": null,
+              "commercial_use": "allowed",
+              "derivatives": "allowed",
+              "share_alike": false,
+              "verified_at": "2026-12-13",
+              "notes": "Cleveland Museum of Art Open Access record."
+            },
+            "attribution": "Cleveland Museum of Art",
+            "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+            "source_type": "museum",
+            "citation": "Cleveland Museum of Art, accession 1940.1200.",
+            "source_tier": "T1"
+          },
+          "is_primary": true
+        }
+      ],
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1940.1200",
+          "record_url": "https://clevelandart.org/art/1940.1200",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1940.1200.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "keywords": [
+        "cleveland",
+        "object",
+        "phase-workbench"
+      ],
+      "notes": null
+    },
+    {
+      "id": "object:cle-439542",
+      "entity_type": "OBJECT",
+      "name": "Buddha of the Future (Miroku Bosatsu)",
+      "name_translations": {},
+      "description": "Buddha of the Future (Miroku Bosatsu) (弥勒菩薩像), late 600s. Japan, Asuka period (538–710). Cast bronze, incised, with traces of gilding; figure: 39.4 cm (15 1/2 in.). The Cleveland Museum of Art, John L. Severance Fund, 1950.86.a",
+      "description_translations": {},
+      "start_date": "0675",
+      "end_date": "0699",
+      "date_precision": "year",
+      "date_certainty": "approximate",
+      "date_note": "Museum date statement: late 600s.",
+      "coordinates": null,
+      "cultural_context": {
+        "label": "Japan, Asuka period (538–710)",
+        "note": "Culture as recorded by the Cleveland Museum of Art; not converted into a place, origin or coordinates.",
+        "source_record_index": 0
+      },
+      "repository": {
+        "organization_id": "org:cleveland-museum-of-art",
+        "place_id": null,
+        "accession_number": "1950.86.a",
+        "note": "Current holder."
+      },
+      "place_kind": null,
+      "valid_from": null,
+      "valid_to": null,
+      "concept_kind": null,
+      "creator_attribution": null,
+      "editorial_region": {
+        "region": null,
+        "basis": "unclassified",
+        "note": "New import: not mapped to an editorial browse region without a reviewed mapping."
+      },
+      "external_identifiers": [
+        {
+          "scheme": "cleveland-art",
+          "value": "439542",
+          "url": "https://clevelandart.org/art/1950.86.a"
+        }
+      ],
+      "media": [
+        {
+          "id": "media:cle-439542",
+          "media_type": "image",
+          "url": "https://openaccess-cdn.clevelandart.org/1950.86.a/1950.86.a_web.jpg",
+          "thumbnail_url": "https://openaccess-cdn.clevelandart.org/1950.86.a/1950.86.a_web.jpg",
+          "caption": {
+            "en": "Buddha of the Future (Miroku Bosatsu)"
+          },
+          "credit": "Cleveland Museum of Art",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "source_record": {
+            "provider": "Cleveland Museum of Art",
+            "record_id": "1950.86.a",
+            "record_url": "https://clevelandart.org/art/1950.86.a",
+            "retrieved_at": "2026-12-13",
+            "license": {
+              "license_id": "CC0-1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "attribution_required": false,
+              "attribution_text": null,
+              "commercial_use": "allowed",
+              "derivatives": "allowed",
+              "share_alike": false,
+              "verified_at": "2026-12-13",
+              "notes": "Cleveland Museum of Art Open Access record."
+            },
+            "attribution": "Cleveland Museum of Art",
+            "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+            "source_type": "museum",
+            "citation": "Cleveland Museum of Art, accession 1950.86.a.",
+            "source_tier": "T1"
+          },
+          "is_primary": true
+        }
+      ],
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1950.86.a",
+          "record_url": "https://clevelandart.org/art/1950.86.a",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1950.86.a.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "keywords": [
+        "cleveland",
+        "object",
+        "phase-workbench"
+      ],
+      "notes": null
+    },
+    {
+      "id": "object:cle-439545",
+      "entity_type": "OBJECT",
+      "name": "Halo for Buddha of the Future (Miroku Bosatsu)",
+      "name_translations": {},
+      "description": "Halo for Buddha of the Future (Miroku Bosatsu) (弥勒菩薩像 光背), late 600s. Japan, Asuka period (538–710). Cast bronze, incised, with traces of gilding; overall: 45.8 cm (18 1/16 in.). The Cleveland Museum of Art, John L. Severance Fund, 1950.86.b",
+      "description_translations": {},
+      "start_date": "0675",
+      "end_date": "0699",
+      "date_precision": "year",
+      "date_certainty": "approximate",
+      "date_note": "Museum date statement: late 600s.",
+      "coordinates": null,
+      "cultural_context": {
+        "label": "Japan, Asuka period (538–710)",
+        "note": "Culture as recorded by the Cleveland Museum of Art; not converted into a place, origin or coordinates.",
+        "source_record_index": 0
+      },
+      "repository": {
+        "organization_id": "org:cleveland-museum-of-art",
+        "place_id": null,
+        "accession_number": "1950.86.b",
+        "note": "Current holder."
+      },
+      "place_kind": null,
+      "valid_from": null,
+      "valid_to": null,
+      "concept_kind": null,
+      "creator_attribution": null,
+      "editorial_region": {
+        "region": null,
+        "basis": "unclassified",
+        "note": "New import: not mapped to an editorial browse region without a reviewed mapping."
+      },
+      "external_identifiers": [
+        {
+          "scheme": "cleveland-art",
+          "value": "439545",
+          "url": "https://clevelandart.org/art/1950.86.b"
+        }
+      ],
+      "media": [
+        {
+          "id": "media:cle-439545",
+          "media_type": "image",
+          "url": "https://openaccess-cdn.clevelandart.org/1950.86.b/1950.86.b_web.jpg",
+          "thumbnail_url": "https://openaccess-cdn.clevelandart.org/1950.86.b/1950.86.b_web.jpg",
+          "caption": {
+            "en": "Halo for Buddha of the Future (Miroku Bosatsu)"
+          },
+          "credit": "Cleveland Museum of Art",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "source_record": {
+            "provider": "Cleveland Museum of Art",
+            "record_id": "1950.86.b",
+            "record_url": "https://clevelandart.org/art/1950.86.b",
+            "retrieved_at": "2026-12-13",
+            "license": {
+              "license_id": "CC0-1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "attribution_required": false,
+              "attribution_text": null,
+              "commercial_use": "allowed",
+              "derivatives": "allowed",
+              "share_alike": false,
+              "verified_at": "2026-12-13",
+              "notes": "Cleveland Museum of Art Open Access record."
+            },
+            "attribution": "Cleveland Museum of Art",
+            "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+            "source_type": "museum",
+            "citation": "Cleveland Museum of Art, accession 1950.86.b.",
+            "source_tier": "T1"
+          },
+          "is_primary": true
+        }
+      ],
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1950.86.b",
+          "record_url": "https://clevelandart.org/art/1950.86.b",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1950.86.b.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "keywords": [
+        "cleveland",
+        "object",
+        "phase-workbench"
+      ],
+      "notes": null
+    },
+    {
+      "id": "object:cle-136291",
+      "entity_type": "OBJECT",
+      "name": "Time (from Chateau de Chaumont set)",
+      "name_translations": {},
+      "description": "Time (from Chateau de Chaumont set), 1512–15. France, Lyon(?), early 16th century. Silk and wool; tapestry weave; overall: 326.6 x 434.1 cm (128 9/16 x 170 7/8 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1960.176.3",
+      "description_translations": {},
+      "start_date": "1512",
+      "end_date": "1515",
+      "date_precision": "year",
+      "date_certainty": "approximate",
+      "date_note": "Museum date statement: 1512–15.",
+      "coordinates": null,
+      "cultural_context": {
+        "label": "France, Lyon(?), early 16th century",
+        "note": "Culture as recorded by the Cleveland Museum of Art; not converted into a place, origin or coordinates.",
+        "source_record_index": 0
+      },
+      "repository": {
+        "organization_id": "org:cleveland-museum-of-art",
+        "place_id": null,
+        "accession_number": "1960.176.3",
+        "note": "Current holder."
+      },
+      "place_kind": null,
+      "valid_from": null,
+      "valid_to": null,
+      "concept_kind": null,
+      "creator_attribution": null,
+      "editorial_region": {
+        "region": null,
+        "basis": "unclassified",
+        "note": "New import: not mapped to an editorial browse region without a reviewed mapping."
+      },
+      "external_identifiers": [
+        {
+          "scheme": "cleveland-art",
+          "value": "136291",
+          "url": "https://clevelandart.org/art/1960.176.3"
+        }
+      ],
+      "media": [
+        {
+          "id": "media:cle-136291",
+          "media_type": "image",
+          "url": "https://openaccess-cdn.clevelandart.org/1960.176.3/1960.176.3_web.jpg",
+          "thumbnail_url": "https://openaccess-cdn.clevelandart.org/1960.176.3/1960.176.3_web.jpg",
+          "caption": {
+            "en": "Time (from Chateau de Chaumont set)"
+          },
+          "credit": "Cleveland Museum of Art",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "source_record": {
+            "provider": "Cleveland Museum of Art",
+            "record_id": "1960.176.3",
+            "record_url": "https://clevelandart.org/art/1960.176.3",
+            "retrieved_at": "2026-12-13",
+            "license": {
+              "license_id": "CC0-1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "attribution_required": false,
+              "attribution_text": null,
+              "commercial_use": "allowed",
+              "derivatives": "allowed",
+              "share_alike": false,
+              "verified_at": "2026-12-13",
+              "notes": "Cleveland Museum of Art Open Access record."
+            },
+            "attribution": "Cleveland Museum of Art",
+            "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+            "source_type": "museum",
+            "citation": "Cleveland Museum of Art, accession 1960.176.3.",
+            "source_tier": "T1"
+          },
+          "is_primary": true
+        }
+      ],
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1960.176.3",
+          "record_url": "https://clevelandart.org/art/1960.176.3",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1960.176.3.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "keywords": [
+        "cleveland",
+        "object",
+        "phase-workbench"
+      ],
+      "notes": null
+    },
+    {
+      "id": "object:cle-104769",
+      "entity_type": "OBJECT",
+      "name": "Bella Donna Charger",
+      "name_translations": {},
+      "description": "Bella Donna Charger, c. 1520–30. Italy, Papal States, Deruta. Tin-glazed earthenware with yellow and blue lustre (maiolica); diameter: 8.6 x 41.3 cm (3 3/8 x 16 1/4 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1923.1096",
+      "description_translations": {},
+      "start_date": "1520",
+      "end_date": "1530",
+      "date_precision": "year",
+      "date_certainty": "approximate",
+      "date_note": "Museum date statement: c. 1520–30.",
+      "coordinates": null,
+      "cultural_context": {
+        "label": "Italy, Papal States, Deruta",
+        "note": "Culture as recorded by the Cleveland Museum of Art; not converted into a place, origin or coordinates.",
+        "source_record_index": 0
+      },
+      "repository": {
+        "organization_id": "org:cleveland-museum-of-art",
+        "place_id": null,
+        "accession_number": "1923.1096",
+        "note": "Current holder."
+      },
+      "place_kind": null,
+      "valid_from": null,
+      "valid_to": null,
+      "concept_kind": null,
+      "creator_attribution": null,
+      "editorial_region": {
+        "region": null,
+        "basis": "unclassified",
+        "note": "New import: not mapped to an editorial browse region without a reviewed mapping."
+      },
+      "external_identifiers": [
+        {
+          "scheme": "cleveland-art",
+          "value": "104769",
+          "url": "https://clevelandart.org/art/1923.1096"
+        }
+      ],
+      "media": [
+        {
+          "id": "media:cle-104769",
+          "media_type": "image",
+          "url": "https://openaccess-cdn.clevelandart.org/1923.1096/1923.1096_web.jpg",
+          "thumbnail_url": "https://openaccess-cdn.clevelandart.org/1923.1096/1923.1096_web.jpg",
+          "caption": {
+            "en": "Bella Donna Charger"
+          },
+          "credit": "Cleveland Museum of Art",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "source_record": {
+            "provider": "Cleveland Museum of Art",
+            "record_id": "1923.1096",
+            "record_url": "https://clevelandart.org/art/1923.1096",
+            "retrieved_at": "2026-12-13",
+            "license": {
+              "license_id": "CC0-1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "attribution_required": false,
+              "attribution_text": null,
+              "commercial_use": "allowed",
+              "derivatives": "allowed",
+              "share_alike": false,
+              "verified_at": "2026-12-13",
+              "notes": "Cleveland Museum of Art Open Access record."
+            },
+            "attribution": "Cleveland Museum of Art",
+            "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+            "source_type": "museum",
+            "citation": "Cleveland Museum of Art, accession 1923.1096.",
+            "source_tier": "T1"
+          },
+          "is_primary": true
+        }
+      ],
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1923.1096",
+          "record_url": "https://clevelandart.org/art/1923.1096",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1923.1096.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "keywords": [
+        "cleveland",
+        "object",
+        "phase-workbench"
+      ],
+      "notes": null
+    },
+    {
+      "id": "object:cle-155499",
+      "entity_type": "OBJECT",
+      "name": "Memorial head (nsodie)",
+      "name_translations": {},
+      "description": "Memorial head (nsodie), late 1600s–early 1700s. Ghana, Akan-style sculpture, unknown female ceramicist. Terracotta; overall: 19.1 x 13.6 x 15.5 cm (7 1/2 x 5 3/8 x 6 1/8 in.). The Cleveland Museum of Art, Edwin R. and Harriet Pelton Perkins Memorial Fund, 1990.22",
+      "description_translations": {},
+      "start_date": "1675",
+      "end_date": "1725",
+      "date_precision": "year",
+      "date_certainty": "approximate",
+      "date_note": "Museum date statement: late 1600s–early 1700s.",
+      "coordinates": null,
+      "cultural_context": {
+        "label": "Ghana, Akan-style sculpture, unknown female ceramicist",
+        "note": "Culture as recorded by the Cleveland Museum of Art; not converted into a place, origin or coordinates.",
+        "source_record_index": 0
+      },
+      "repository": {
+        "organization_id": "org:cleveland-museum-of-art",
+        "place_id": null,
+        "accession_number": "1990.22",
+        "note": "Current holder."
+      },
+      "place_kind": null,
+      "valid_from": null,
+      "valid_to": null,
+      "concept_kind": null,
+      "creator_attribution": null,
+      "editorial_region": {
+        "region": null,
+        "basis": "unclassified",
+        "note": "New import: not mapped to an editorial browse region without a reviewed mapping."
+      },
+      "external_identifiers": [
+        {
+          "scheme": "cleveland-art",
+          "value": "155499",
+          "url": "https://clevelandart.org/art/1990.22"
+        }
+      ],
+      "media": [
+        {
+          "id": "media:cle-155499",
+          "media_type": "image",
+          "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_web.jpg",
+          "thumbnail_url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_web.jpg",
+          "caption": {
+            "en": "Memorial head (nsodie)"
+          },
+          "credit": "Cleveland Museum of Art",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "source_record": {
+            "provider": "Cleveland Museum of Art",
+            "record_id": "1990.22",
+            "record_url": "https://clevelandart.org/art/1990.22",
+            "retrieved_at": "2026-12-13",
+            "license": {
+              "license_id": "CC0-1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "attribution_required": false,
+              "attribution_text": null,
+              "commercial_use": "allowed",
+              "derivatives": "allowed",
+              "share_alike": false,
+              "verified_at": "2026-12-13",
+              "notes": "Cleveland Museum of Art Open Access record."
+            },
+            "attribution": "Cleveland Museum of Art",
+            "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+            "source_type": "museum",
+            "citation": "Cleveland Museum of Art, accession 1990.22.",
+            "source_tier": "T1"
+          },
+          "is_primary": true
+        }
+      ],
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1990.22",
+          "record_url": "https://clevelandart.org/art/1990.22",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1990.22.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "keywords": [
+        "cleveland",
+        "object",
+        "phase-workbench"
+      ],
+      "notes": null
     }
   ]
 }

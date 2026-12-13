@@ -23161,6 +23161,1206 @@
       "last_updated": "2026-12-05",
       "editorial_status": "published",
       "notes": null
+    },
+    {
+      "id": "rel:cle-107189-held-by",
+      "source_id": "object:cle-107189",
+      "target_id": "org:cleveland-museum-of-art",
+      "relation_type": "HELD_BY",
+      "description": "“Venus and Cupid in a Chariot” is held by the Cleveland Museum of Art.",
+      "description_translations": {},
+      "start_date": "1615",
+      "end_date": "1617",
+      "date_precision": "year",
+      "place_id": null,
+      "evidence_note": "The official Cleveland Museum of Art object record identifies the current holder.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Current holder at retrieval date; provenance history is not modelled here.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "workbench-import",
+        "reviewed_at": "2026-12-13"
+      },
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1925.1188",
+          "record_url": "https://clevelandart.org/art/1925.1188",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1925.1188.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:cle-153374-held-by",
+      "source_id": "object:cle-153374",
+      "target_id": "org:cleveland-museum-of-art",
+      "relation_type": "HELD_BY",
+      "description": "“King Bana in his court, from an Usha-Aniruddha” is held by the Cleveland Museum of Art.",
+      "description_translations": {},
+      "start_date": "1755",
+      "end_date": "1775",
+      "date_precision": "year",
+      "place_id": null,
+      "evidence_note": "The official Cleveland Museum of Art object record identifies the current holder.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Current holder at retrieval date; provenance history is not modelled here.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "workbench-import",
+        "reviewed_at": "2026-12-13"
+      },
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1986.62",
+          "record_url": "https://clevelandart.org/art/1986.62",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1986.62.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:cle-112308-held-by",
+      "source_id": "object:cle-112308",
+      "target_id": "org:cleveland-museum-of-art",
+      "relation_type": "HELD_BY",
+      "description": "“Monster Face: Door Ring Holder (Pushou)” is held by the Cleveland Museum of Art.",
+      "description_translations": {},
+      "start_date": "0500",
+      "end_date": "0599",
+      "date_precision": "year",
+      "place_id": null,
+      "evidence_note": "The official Cleveland Museum of Art object record identifies the current holder.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Current holder at retrieval date; provenance history is not modelled here.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "workbench-import",
+        "reviewed_at": "2026-12-13"
+      },
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1930.731",
+          "record_url": "https://clevelandart.org/art/1930.731",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1930.731.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:cle-97996-held-by",
+      "source_id": "object:cle-97996",
+      "target_id": "org:cleveland-museum-of-art",
+      "relation_type": "HELD_BY",
+      "description": "“Figure of Britannia” is held by the Cleveland Museum of Art.",
+      "description_translations": {},
+      "start_date": "1750",
+      "end_date": "1760",
+      "date_precision": "year",
+      "place_id": null,
+      "evidence_note": "The official Cleveland Museum of Art object record identifies the current holder.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Current holder at retrieval date; provenance history is not modelled here.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "workbench-import",
+        "reviewed_at": "2026-12-13"
+      },
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1917.626",
+          "record_url": "https://clevelandart.org/art/1917.626",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1917.626.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:cle-90249-held-by",
+      "source_id": "object:cle-90249",
+      "target_id": "org:cleveland-museum-of-art",
+      "relation_type": "HELD_BY",
+      "description": "“Mountain Market, Clear with Rising Mist” is held by the Cleveland Museum of Art.",
+      "description_translations": {},
+      "start_date": "1500",
+      "end_date": "1550",
+      "date_precision": "year",
+      "place_id": null,
+      "evidence_note": "The official Cleveland Museum of Art object record identifies the current holder.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Current holder at retrieval date; provenance history is not modelled here.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "workbench-import",
+        "reviewed_at": "2026-12-13"
+      },
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "2015.517",
+          "record_url": "https://clevelandart.org/art/2015.517",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 2015.517.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:cle-136482-held-by",
+      "source_id": "object:cle-136482",
+      "target_id": "org:cleveland-museum-of-art",
+      "relation_type": "HELD_BY",
+      "description": "“Statue of Amenemhat III” is held by the Cleveland Museum of Art.",
+      "description_translations": {},
+      "start_date": "-1859",
+      "end_date": "-1814",
+      "date_precision": "year",
+      "place_id": null,
+      "evidence_note": "The official Cleveland Museum of Art object record identifies the current holder.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Current holder at retrieval date; provenance history is not modelled here.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "workbench-import",
+        "reviewed_at": "2026-12-13"
+      },
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1960.56",
+          "record_url": "https://clevelandart.org/art/1960.56",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1960.56.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:cle-132047-held-by",
+      "source_id": "object:cle-132047",
+      "target_id": "org:cleveland-museum-of-art",
+      "relation_type": "HELD_BY",
+      "description": "“Pendant: Face” is held by the Cleveland Museum of Art.",
+      "description_translations": {},
+      "start_date": "1900",
+      "end_date": "1954",
+      "date_precision": "year",
+      "place_id": null,
+      "evidence_note": "The official Cleveland Museum of Art object record identifies the current holder.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Current holder at retrieval date; provenance history is not modelled here.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "workbench-import",
+        "reviewed_at": "2026-12-13"
+      },
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1954.602",
+          "record_url": "https://clevelandart.org/art/1954.602",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1954.602.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:cle-145999-held-by",
+      "source_id": "object:cle-145999",
+      "target_id": "org:cleveland-museum-of-art",
+      "relation_type": "HELD_BY",
+      "description": "“Portrait of George Pitt, First Baron Rivers” is held by the Cleveland Museum of Art.",
+      "description_translations": {},
+      "start_date": "1769",
+      "end_date": "1769",
+      "date_precision": "year",
+      "place_id": null,
+      "evidence_note": "The official Cleveland Museum of Art object record identifies the current holder.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Current holder at retrieval date; provenance history is not modelled here.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "workbench-import",
+        "reviewed_at": "2026-12-13"
+      },
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1971.2",
+          "record_url": "https://clevelandart.org/art/1971.2",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1971.2.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:cle-135336-held-by",
+      "source_id": "object:cle-135336",
+      "target_id": "org:cleveland-museum-of-art",
+      "relation_type": "HELD_BY",
+      "description": "“Berthe Morisot with a Muff” is held by the Cleveland Museum of Art.",
+      "description_translations": {},
+      "start_date": "1871",
+      "end_date": "1872",
+      "date_precision": "year",
+      "place_id": null,
+      "evidence_note": "The official Cleveland Museum of Art object record identifies the current holder.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Current holder at retrieval date; provenance history is not modelled here.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "workbench-import",
+        "reviewed_at": "2026-12-13"
+      },
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1958.34",
+          "record_url": "https://clevelandart.org/art/1958.34",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1958.34.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:cle-150156-held-by",
+      "source_id": "object:cle-150156",
+      "target_id": "org:cleveland-museum-of-art",
+      "relation_type": "HELD_BY",
+      "description": "“Tea and Coffee Service” is held by the Cleveland Museum of Art.",
+      "description_translations": {},
+      "start_date": "1902",
+      "end_date": "1912",
+      "date_precision": "year",
+      "place_id": null,
+      "evidence_note": "The official Cleveland Museum of Art object record identifies the current holder.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Current holder at retrieval date; provenance history is not modelled here.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "workbench-import",
+        "reviewed_at": "2026-12-13"
+      },
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1980.74",
+          "record_url": "https://clevelandart.org/art/1980.74",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1980.74.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:cle-140001-held-by",
+      "source_id": "object:cle-140001",
+      "target_id": "org:cleveland-museum-of-art",
+      "relation_type": "HELD_BY",
+      "description": "“Imperial Red Cross Easter Egg” is held by the Cleveland Museum of Art.",
+      "description_translations": {},
+      "start_date": "1915",
+      "end_date": "1915",
+      "date_precision": "year",
+      "place_id": null,
+      "evidence_note": "The official Cleveland Museum of Art object record identifies the current holder.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Current holder at retrieval date; provenance history is not modelled here.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "workbench-import",
+        "reviewed_at": "2026-12-13"
+      },
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1963.673",
+          "record_url": "https://clevelandart.org/art/1963.673",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1963.673.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:cle-142024-held-by",
+      "source_id": "object:cle-142024",
+      "target_id": "org:cleveland-museum-of-art",
+      "relation_type": "HELD_BY",
+      "description": "“Shell with Seated Noble” is held by the Cleveland Museum of Art.",
+      "description_translations": {},
+      "start_date": "0600",
+      "end_date": "0900",
+      "date_precision": "year",
+      "place_id": null,
+      "evidence_note": "The official Cleveland Museum of Art object record identifies the current holder.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Current holder at retrieval date; provenance history is not modelled here.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "workbench-import",
+        "reviewed_at": "2026-12-13"
+      },
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1965.550",
+          "record_url": "https://clevelandart.org/art/1965.550",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1965.550.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:cle-95272-held-by",
+      "source_id": "object:cle-95272",
+      "target_id": "org:cleveland-museum-of-art",
+      "relation_type": "HELD_BY",
+      "description": "“Gardener's House at Antibes” is held by the Cleveland Museum of Art.",
+      "description_translations": {},
+      "start_date": "1888",
+      "end_date": "1888",
+      "date_precision": "year",
+      "place_id": null,
+      "evidence_note": "The official Cleveland Museum of Art object record identifies the current holder.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Current holder at retrieval date; provenance history is not modelled here.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "workbench-import",
+        "reviewed_at": "2026-12-13"
+      },
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1916.1044",
+          "record_url": "https://clevelandart.org/art/1916.1044",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1916.1044.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:cle-153619-held-by",
+      "source_id": "object:cle-153619",
+      "target_id": "org:cleveland-museum-of-art",
+      "relation_type": "HELD_BY",
+      "description": "“Ganesha” is held by the Cleveland Museum of Art.",
+      "description_translations": {},
+      "start_date": "0600",
+      "end_date": "0699",
+      "date_precision": "year",
+      "place_id": null,
+      "evidence_note": "The official Cleveland Museum of Art object record identifies the current holder.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Current holder at retrieval date; provenance history is not modelled here.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "workbench-import",
+        "reviewed_at": "2026-12-13"
+      },
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1987.147",
+          "record_url": "https://clevelandart.org/art/1987.147",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1987.147.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:cle-119014-held-by",
+      "source_id": "object:cle-119014",
+      "target_id": "org:cleveland-museum-of-art",
+      "relation_type": "HELD_BY",
+      "description": "“Mirror Case with a Couple Playing Chess” is held by the Cleveland Museum of Art.",
+      "description_translations": {},
+      "start_date": "1325",
+      "end_date": "1350",
+      "date_precision": "year",
+      "place_id": null,
+      "evidence_note": "The official Cleveland Museum of Art object record identifies the current holder.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Current holder at retrieval date; provenance history is not modelled here.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "workbench-import",
+        "reviewed_at": "2026-12-13"
+      },
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1940.1200",
+          "record_url": "https://clevelandart.org/art/1940.1200",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1940.1200.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:cle-439542-held-by",
+      "source_id": "object:cle-439542",
+      "target_id": "org:cleveland-museum-of-art",
+      "relation_type": "HELD_BY",
+      "description": "“Buddha of the Future (Miroku Bosatsu)” is held by the Cleveland Museum of Art.",
+      "description_translations": {},
+      "start_date": "0675",
+      "end_date": "0699",
+      "date_precision": "year",
+      "place_id": null,
+      "evidence_note": "The official Cleveland Museum of Art object record identifies the current holder.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Current holder at retrieval date; provenance history is not modelled here.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "workbench-import",
+        "reviewed_at": "2026-12-13"
+      },
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1950.86.a",
+          "record_url": "https://clevelandart.org/art/1950.86.a",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1950.86.a.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:cle-439545-held-by",
+      "source_id": "object:cle-439545",
+      "target_id": "org:cleveland-museum-of-art",
+      "relation_type": "HELD_BY",
+      "description": "“Halo for Buddha of the Future (Miroku Bosatsu)” is held by the Cleveland Museum of Art.",
+      "description_translations": {},
+      "start_date": "0675",
+      "end_date": "0699",
+      "date_precision": "year",
+      "place_id": null,
+      "evidence_note": "The official Cleveland Museum of Art object record identifies the current holder.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Current holder at retrieval date; provenance history is not modelled here.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "workbench-import",
+        "reviewed_at": "2026-12-13"
+      },
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1950.86.b",
+          "record_url": "https://clevelandart.org/art/1950.86.b",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1950.86.b.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:cle-136291-held-by",
+      "source_id": "object:cle-136291",
+      "target_id": "org:cleveland-museum-of-art",
+      "relation_type": "HELD_BY",
+      "description": "“Time (from Chateau de Chaumont set)” is held by the Cleveland Museum of Art.",
+      "description_translations": {},
+      "start_date": "1512",
+      "end_date": "1515",
+      "date_precision": "year",
+      "place_id": null,
+      "evidence_note": "The official Cleveland Museum of Art object record identifies the current holder.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Current holder at retrieval date; provenance history is not modelled here.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "workbench-import",
+        "reviewed_at": "2026-12-13"
+      },
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1960.176.3",
+          "record_url": "https://clevelandart.org/art/1960.176.3",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1960.176.3.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:cle-104769-held-by",
+      "source_id": "object:cle-104769",
+      "target_id": "org:cleveland-museum-of-art",
+      "relation_type": "HELD_BY",
+      "description": "“Bella Donna Charger” is held by the Cleveland Museum of Art.",
+      "description_translations": {},
+      "start_date": "1520",
+      "end_date": "1530",
+      "date_precision": "year",
+      "place_id": null,
+      "evidence_note": "The official Cleveland Museum of Art object record identifies the current holder.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Current holder at retrieval date; provenance history is not modelled here.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "workbench-import",
+        "reviewed_at": "2026-12-13"
+      },
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1923.1096",
+          "record_url": "https://clevelandart.org/art/1923.1096",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1923.1096.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "notes": null
+    },
+    {
+      "id": "rel:cle-155499-held-by",
+      "source_id": "object:cle-155499",
+      "target_id": "org:cleveland-museum-of-art",
+      "relation_type": "HELD_BY",
+      "description": "“Memorial head (nsodie)” is held by the Cleveland Museum of Art.",
+      "description_translations": {},
+      "start_date": "1675",
+      "end_date": "1725",
+      "date_precision": "year",
+      "place_id": null,
+      "evidence_note": "The official Cleveland Museum of Art object record identifies the current holder.",
+      "evidence_status": "VERIFIED",
+      "confidence": "high",
+      "attestation": "source-stated",
+      "scope_note": "Current holder at retrieval date; provenance history is not modelled here.",
+      "verification": {
+        "status": "checked",
+        "reviewed_by": "workbench-import",
+        "reviewed_at": "2026-12-13"
+      },
+      "source_records": [
+        {
+          "provider": "Cleveland Museum of Art",
+          "record_id": "1990.22",
+          "record_url": "https://clevelandart.org/art/1990.22",
+          "retrieved_at": "2026-12-13",
+          "license": {
+            "license_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": false,
+            "attribution_text": null,
+            "commercial_use": "allowed",
+            "derivatives": "allowed",
+            "share_alike": false,
+            "verified_at": "2026-12-13",
+            "notes": "Cleveland Museum of Art Open Access record."
+          },
+          "attribution": "Cleveland Museum of Art",
+          "processing_note": "Mapped from the official Cleveland Museum of Art Open Access API record; no dates, places or cultures inferred.",
+          "source_type": "museum",
+          "citation": "Cleveland Museum of Art, accession 1990.22.",
+          "source_tier": "T1"
+        }
+      ],
+      "license": {
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution_required": true,
+        "attribution_text": "ATLAS OF CULTURAL CONNECTIONS, CC BY 4.0",
+        "commercial_use": "allowed",
+        "derivatives": "allowed",
+        "share_alike": false,
+        "verified_at": "2026-12-13",
+        "notes": "Cleveland Museum of Art Open Access record."
+      },
+      "last_updated": "2026-12-13",
+      "editorial_status": "published",
+      "notes": null
     }
   ]
 }

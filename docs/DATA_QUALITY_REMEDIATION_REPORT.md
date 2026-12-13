@@ -90,6 +90,7 @@ The structured field is:
 - Country/region: **null** (Culture China is not copied into country)
 - Core region: **East Asia** via source Culture rule
 - Source classification: **Accessory-Neckwear**
+- UI type: **服饰 (clothing accessory)**; function: **人体装饰**
 - Image: restored from `images.metmuseum.org/.../CI40.56.1a%E2%80%93c.jpg`
 - Official description: **null in the Met object API**; UI shows “暂无馆方介绍”.
 
@@ -102,6 +103,7 @@ The structured field is:
 - Country/region: **Uzbekistan**
 - Core region: **Islamic cultural region** via explicit Bukhara/geography rule
 - Source classification: **Jewelry**
+- UI type: **首饰与人体装饰**; function: **人体装饰**
 - Image: restored from `.../91_1_1152%2091_1_1164.jpg`
 - Official description: **null in the Met object API** (`objectDescription: null`). The live Met object page returned 429 to automated text requests; no overview text was fabricated. The UI shows “暂无馆方介绍”.
 
@@ -249,4 +251,5 @@ Blocked Met URLs are a rate/WAF response, not evidence that the object URL is in
 ## 15. Deployment
 
 - Live URL: https://tina0116hub.github.io/atlas-of-cultural-connections/
-- Commit: pending final push.
+- Deployed commit: **`5fa6232`**
+- Live verification: **741 artifacts / 4,365 relations**, default **47 / 54**, country filter **31**, civilization filter **6**, no console errors.

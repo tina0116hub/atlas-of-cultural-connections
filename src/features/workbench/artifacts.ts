@@ -1,4 +1,4 @@
-import { dataUrl } from '../../data/loadDataset';
+import { dataUrl, keywordTag } from '../../data/loadDataset';
 import type { AtlasEntity, AtlasRelation, LocalizedText, MediaReference } from '../../types';
 
 export type ArtifactRelationKind =
@@ -379,6 +379,49 @@ const CIVILIZATION_ALIASES: Readonly<Record<string, string>> = {
   ottoman: 'ottoman',
 };
 
+const COUNTRY_ALIASES: Readonly<Record<string, string>> = {
+  netherlands: 'Netherlands',
+  france: 'France',
+  italy: 'Italy',
+  'united states': 'United States',
+  usa: 'United States',
+  america: 'United States',
+  china: 'China',
+  india: 'India',
+  iran: 'Iran',
+  japan: 'Japan',
+  egypt: 'Egypt',
+  peru: 'Peru',
+  turkey: 'Turkey',
+  uzbekistan: 'Uzbekistan',
+  syria: 'Syria',
+  iraq: 'Iraq',
+  greece: 'Greece',
+  england: 'England',
+  'great britain': 'England',
+  germany: 'Germany',
+  mexico: 'Mexico',
+  thailand: 'Thailand',
+  cambodia: 'Cambodia',
+  indonesia: 'Indonesia',
+  nepal: 'Nepal',
+  pakistan: 'Pakistan',
+  afghanistan: 'Afghanistan',
+  russia: 'Russia',
+  spain: 'Spain',
+  portugal: 'Portugal',
+  belgium: 'Belgium',
+  switzerland: 'Switzerland',
+  austria: 'Austria',
+  poland: 'Poland',
+  'new zealand': 'New Zealand',
+  'papua new guinea': 'Papua New Guinea',
+  nigeria: 'Nigeria',
+  australia: 'Australia',
+  guatemala: 'Guatemala',
+  yemen: 'Yemen',
+};
+
 const COUNTRY_ZH: Readonly<Record<string, string>> = {
   China: '中国',
   India: '印度',
@@ -420,8 +463,12 @@ const COUNTRY_ZH: Readonly<Record<string, string>> = {
   Poland: '波兰',
 };
 
-function cleanCivilization(label: string | null): { key: string; raw: string | null } {
-  if (!label) return { key: 'unknown', raw: null };
+function cleanCivilization(label: string | null): {
+  key: string;
+  raw: string | null;
+  country: string | null;
+} {
+  if (!label) return { key: 'unknown', raw: null, country: null };
   const raw = label.trim();
   const cleaned = raw
     .replace(/\([^)]*\)/g, '')
@@ -429,11 +476,44 @@ function cleanCivilization(label: string | null): { key: string; raw: string | n
     .replace(/\s+/g, ' ')
     .trim();
   const first = cleaned.split(',')[0]?.trim().toLowerCase() ?? '';
+  // A country name is not a civilization. Keep it as a country/region value,
+  // while adjective forms such as "Chinese" or "Indian" remain cultural labels.
+  const country = COUNTRY_ALIASES[first] ?? COUNTRY_ALIASES[cleaned.toLowerCase()] ?? null;
+  if (country) return { key: 'unknown', raw, country };
   const key = CIVILIZATION_ALIASES[first] ?? CIVILIZATION_ALIASES[cleaned.toLowerCase()] ?? 'unknown';
-  return { key, raw };
+  return { key, raw, country: null };
 }
 
-function classifyType(name: string, description: string | null, entityType: 'OBJECT' | 'WORK'): ObjectTypeKey {
+function sourceTypeKey(sourceType: string | null): ObjectTypeKey | null {
+  if (!sourceType) return null;
+  const value = sourceType.toLowerCase();
+  if (/painting|drawing/.test(value)) return 'painting';
+  if (/print|photograph/.test(value)) return 'print';
+  if (/manuscript|book/.test(value)) return 'manuscript';
+  if (/sculpt|figur|statue|statuette/.test(value)) return 'sculpture';
+  if (/jewel|adornment/.test(value)) return 'jewellery';
+  if (/textile|carpet|rug/.test(value)) return 'textile';
+  if (/costume|cloth|robe|dress/.test(value)) return 'clothing';
+  // Broad material words such as "Ceramic" or "Metalwork" do not identify
+  // an object class reliably (a ceramic can be a vessel or a figure), so they
+  // fall through to the name/description rules.
+  if (/vessel|bowl|vase|plate|dish|teapot|ewer|pitcher|drinking vessel/.test(value)) return 'vessel';
+  if (/armor|arms|weapon/.test(value)) return 'arms';
+  if (/instrument|musical|bell/.test(value)) return 'instrument';
+  if (/architect|column|pillar/.test(value)) return 'architecture';
+  if (/furniture|woodwork/.test(value)) return 'furniture';
+  if (/seal|coin|medal/.test(value)) return 'seal';
+  return null;
+}
+
+function classifyType(
+  name: string,
+  description: string | null,
+  entityType: 'OBJECT' | 'WORK',
+  sourceType: string | null = null,
+): ObjectTypeKey {
+  const official = sourceTypeKey(sourceType);
+  if (official) return official;
   const haystack = `${name} ${description ?? ''}`;
   for (const [key, pattern] of TYPE_RULES) {
     if (pattern.test(haystack)) return key;
@@ -445,7 +525,7 @@ function extractMaterial(description: string | null): string | null {
   if (!description) return null;
   const labeled = description.match(/(?:Medium|Materials?)\s*:\s*([^.;]+)/i);
   if (labeled?.[1]) return labeled[1].trim();
-  const cleveland = description.match(/(?:Cotton|Silk|Bronze|Gold|Silver|Jade|Wood|Stone|Ceramic|Porcelain|Ink|Paper)[^.]{3,100}/i);
+  const cleveland = description.match(/\b(?:Oil|Canvas|Cotton|Silk|Bronze|Gold|Silver|Jade|Wood|Stone|Ceramic|Porcelain|Ink|Paper)\b[^.]{3,100}/i);
   return cleveland?.[0]?.trim() ?? null;
 }
 
@@ -489,7 +569,13 @@ export function buildArtifactGraph(
   const artifacts: Artifact[] = entities
     .filter((entity) => entity.entity_type === 'OBJECT' || entity.entity_type === 'WORK')
     .map((entity) => {
-      const typeKey = classifyType(entity.name, entity.description, entity.entity_type as 'OBJECT' | 'WORK');
+      const sourceType = keywordTag(entity.keywords, 'source-type:');
+      const typeKey = classifyType(
+        entity.name,
+        entity.description,
+        entity.entity_type as 'OBJECT' | 'WORK',
+        sourceType,
+      );
       const functionKey = /astrolabe|globe|compass|sundial|clock|measuring/i.test(entity.name)
         ? 'knowledge'
         : FUNCTION_BY_TYPE[typeKey];
@@ -500,7 +586,7 @@ export function buildArtifactGraph(
       const media: MediaReference | undefined = entity.media.find((item) => item.is_primary) ?? entity.media[0];
       const source = sourceOf(entity);
       const museumId = entity.repository?.organization_id ?? null;
-      const country = countryByArtifact.get(entity.id) ?? null;
+      const country = countryByArtifact.get(entity.id) ?? civ.country ?? null;
       return {
         id: entity.id,
         name: entity.name,
@@ -526,7 +612,9 @@ export function buildArtifactGraph(
         themeLabels: rawThemes.map((theme) => TOPIC_LABELS[theme] ?? { zh: theme, en: theme }),
         dateLabel: dateLabel(entity),
         startYear: parseYear(entity.start_date),
-        material: extractMaterial(entity.description),
+        material:
+          (entity.keywords.includes('catalogue-open-data') && entity.notes ? entity.notes : null) ??
+          extractMaterial(entity.description),
         accession: entity.repository?.accession_number ?? null,
         sourceUrl: source.url,
         sourceLabel: source.label,

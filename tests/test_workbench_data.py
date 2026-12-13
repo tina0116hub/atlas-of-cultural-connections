@@ -110,6 +110,31 @@ class WorkbenchDataTests(unittest.TestCase):
         }
         self.assertEqual(duplicates, {})
 
+    def test_cottage_official_type_and_material(self) -> None:
+        cottage = next(
+            entity for entity in self.artifacts if entity["id"] == "object:cle-122345"
+        )
+        self.assertEqual(cottage["repository"]["accession_number"], "1942.641")
+        self.assertIn("source-type:Painting", cottage["keywords"])
+        self.assertEqual(cottage["notes"], "oil on canvas")
+        self.assertEqual(cottage["cultural_context"]["label"], "Netherlands")
+
+    def test_official_source_types_are_attached(self) -> None:
+        tagged = [
+            artifact
+            for artifact in self.artifacts
+            if any(keyword.startswith("source-type:") for keyword in artifact.get("keywords", []))
+        ]
+        self.assertGreaterEqual(len(tagged), 850)
+        for artifact in tagged:
+            self.assertTrue(
+                any(
+                    keyword.startswith("source-type:") and keyword.split(":", 1)[1].strip()
+                    for keyword in artifact.get("keywords", [])
+                ),
+                artifact["id"],
+            )
+
 
 if __name__ == "__main__":
     unittest.main()

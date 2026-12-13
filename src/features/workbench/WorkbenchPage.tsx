@@ -48,7 +48,12 @@ const EMPTY_FILTERS: FilterState = {
 };
 
 const ALL_KINDS = Object.keys(RELATION_DEFINITIONS) as ArtifactRelationKind[];
-const DEFAULT_KINDS = new Set<ArtifactRelationKind>(ALL_KINDS);
+// Keep the initial network readable: museum membership is available as a
+// toggle, but it is not drawn by default because it creates long structural
+// chains across otherwise unrelated civilizations.
+const DEFAULT_KINDS = new Set<ArtifactRelationKind>(
+  ALL_KINDS.filter((kind) => kind !== 'SAME_MUSEUM'),
+);
 
 interface Option {
   readonly key: string;
@@ -369,7 +374,7 @@ function WorkbenchInner() {
     for (const group of groups.values()) {
       [...group]
         .sort((a, b) => (degree.get(b.id) ?? 0) - (degree.get(a.id) ?? 0) || a.name.localeCompare(b.name))
-        .slice(0, 3)
+        .slice(0, 4)
         .forEach((artifact) => selected.add(artifact.id));
     }
     return selected;

@@ -57,10 +57,20 @@ function groupPositions(artifacts: readonly Artifact[]): Record<string, { x: num
     group.push(artifact);
     groups.set(key, group);
   }
+  // Within a civilization, put the same object type next to each other. This
+  // reduces criss-crossing type edges without claiming any historical link.
+  for (const group of groups.values()) {
+    group.sort(
+      (a, b) =>
+        a.objectType.localeCompare(b.objectType) ||
+        a.name.localeCompare(b.name) ||
+        a.id.localeCompare(b.id),
+    );
+  }
   const ordered = [...groups.values()].sort((a, b) => b.length - a.length || a[0]!.name.localeCompare(b[0]!.name));
   const positions: Record<string, { x: number; y: number }> = {};
-  const spacing = 50;
-  const gap = 20;
+  const spacing = 54;
+  const gap = 24;
   const maxRowWidth = 650;
   let cursorX = 0;
   let cursorY = 0;
@@ -243,6 +253,27 @@ const stylesheet = (): cytoscape.StylesheetJson => [
     },
   })),
   {
+    selector: 'edge.hover',
+    style: {
+      opacity: 0.98,
+      color: '#fff3d8',
+      'text-opacity': 1,
+      'z-index': 13,
+    },
+  },
+  {
+    selector: 'edge[kind = "SAME_MUSEUM"]',
+    style: { opacity: 0.2 },
+  },
+  {
+    selector: 'edge[kind = "SAME_FUNCTION"]',
+    style: { opacity: 0.32 },
+  },
+  {
+    selector: 'edge[kind = "SHARED_THEME"]',
+    style: { opacity: 0.38 },
+  },
+  {
     selector: 'edge.is-focus',
     style: {
       width: 2.2,
@@ -361,7 +392,8 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
                 source: relation.source,
                 target: relation.target,
                 kind: relation.kind,
-                label: propsRef.current.relationLabels[relation.kind],
+                label: `${propsRef.current.relationLabels[relation.kind]} · ${relation.value}`,
+                value: relation.value,
               },
             })),
           ];
@@ -404,10 +436,12 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
             if (containerRef.current) containerRef.current.style.cursor = '';
           });
           cy.on('zoom', updateLabels);
-          cy.on('mouseover', 'edge', () => {
+          cy.on('mouseover', 'edge', (event) => {
+            event.target.addClass('hover');
             if (containerRef.current) containerRef.current.style.cursor = 'pointer';
           });
-          cy.on('mouseout', 'edge', () => {
+          cy.on('mouseout', 'edge', (event) => {
+            event.target.removeClass('hover');
             if (containerRef.current) containerRef.current.style.cursor = '';
           });
           resizeObserver = new ResizeObserver(() => {

@@ -171,6 +171,7 @@ The record is **not** given a civilization: Cleveland’s `culture` value is **N
 | Python tests | **86 tests OK** |
 | Production build | pass |
 | GitHub Pages base path | pass |
+| Live verification | pass — deploy commit `451f80d` |
 
 ## 6. Remaining uncertainty
 
@@ -186,4 +187,4 @@ The record is **not** given a civilization: Cleveland’s `culture` value is **N
 
 Live URL: https://tina0116hub.github.io/atlas-of-cultural-connections/
 
-Production build and GitHub Pages deployment are performed from the existing `main` workflow. Final commit and live verification are recorded after this report.
+Production build and GitHub Pages deployment are performed from the existing `main` workflow. Final commit `451f80d` was verified live: title `ATLAS｜跨文化文物关系图谱`, default graph **47 artifacts / 118 edges**, country filter **30** values, civilization filter **15** groups, 3 canvases, no browser console errors.

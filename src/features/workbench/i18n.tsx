@@ -68,14 +68,14 @@ export interface UiCopy {
 const ZH: UiCopy = {
   brand: 'ATLAS',
   subtitle: '跨文化文物关系图谱',
-  searchPlaceholder: '搜索文物、文明、博物馆或主题…',
+  searchPlaceholder: '搜索文物、文化来源、博物馆或主题…',
   searchLabel: '搜索文物',
   filters: '筛选',
   closeFilters: '收起筛选',
   resetAll: '清除全部筛选',
   theme: '主题',
   country: '国家 / 地区',
-  civilization: '文化/文明',
+  civilization: '文化来源',
   objectType: '文物类型',
   function: '功能',
   museum: '博物馆',
@@ -129,14 +129,14 @@ const ZH: UiCopy = {
 const EN: UiCopy = {
   brand: 'ATLAS',
   subtitle: 'An Interactive Network of Cultural Artifacts',
-  searchPlaceholder: 'Search artifacts, civilizations, museums, themes…',
+  searchPlaceholder: 'Search artifacts, cultural sources, museums, themes…',
   searchLabel: 'Search artifacts',
   filters: 'Filters',
   closeFilters: 'Hide filters',
   resetAll: 'Clear all filters',
   theme: 'Theme',
   country: 'Country / region',
-  civilization: 'Culture / civilization',
+  civilization: 'Cultural source',
   objectType: 'Object type',
   function: 'Function',
   museum: 'Museum',
@@ -190,7 +190,7 @@ const EN: UiCopy = {
 export const RELATION_UI: Readonly<
   Record<ArtifactRelationKind, { zh: string; en: string; color: string }>
 > = {
-  SAME_CIVILIZATION: { zh: '同一文明', en: 'Same civilization', color: '#d3ad6a' },
+  SAME_CIVILIZATION: { zh: '同一文化来源', en: 'Same cultural source', color: '#d3ad6a' },
   SAME_MUSEUM: { zh: '同一博物馆', en: 'Same museum', color: '#8fa8b4' },
   SAME_OBJECT_TYPE: { zh: '同一器物类型', en: 'Same object type', color: '#63b6a7' },
 };

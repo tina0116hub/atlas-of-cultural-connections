@@ -17,9 +17,9 @@ export interface RelationDefinition {
 
 export const RELATION_DEFINITIONS: Readonly<Record<ArtifactRelationKind, RelationDefinition>> = {
   SAME_CIVILIZATION: {
-    labelZh: '同一文明',
-    labelEn: 'Same civilization',
-    descriptionZh: '两条馆藏记录的文明归属相同；不代表历史传播或影响。',
+    labelZh: '同一文化来源',
+    labelEn: 'Same cultural source',
+    descriptionZh: '两条馆藏记录的文化来源相同；不代表历史传播或影响。',
     color: '#d3ad6a',
     lineStyle: 'solid',
   },
@@ -201,6 +201,7 @@ export interface Artifact {
   readonly countryZh: string | null;
   readonly objectType: ObjectTypeKey;
   readonly objectTypeLabel: TypeLabel;
+  readonly sourceClassification: string | null;
   readonly functionKey: FunctionKey;
   readonly functionLabel: TypeLabel;
   readonly themes: readonly string[];
@@ -653,6 +654,7 @@ export function buildArtifactGraph(
         countryZh: country ? (COUNTRY_ZH[country] ?? country) : null,
         objectType: typeKey,
         objectTypeLabel: OBJECT_TYPE_LABELS[typeKey],
+        sourceClassification: taxonomy?.source_classification ?? null,
         functionKey,
         functionLabel: FUNCTION_LABELS[functionKey],
         themes: rawThemes,
@@ -733,7 +735,7 @@ export function buildArtifactGraph(
             crossCivilization: cross,
             basis:
               kind === 'SAME_CIVILIZATION'
-                ? `馆藏文明归属均为「${label}」；代表边，仅表示同组，不表示历史传播。`
+                ? `馆藏文化来源均为「${label}」；代表边，仅表示同组，不表示历史传播。`
                 : kind === 'SAME_MUSEUM'
                   ? `同为「${label}」收藏；代表边，仅表示当前收藏机构相同。`
                   : `器物类型均为「${label}」（依据馆藏名称的编辑分类）。`,
@@ -763,8 +765,8 @@ export function buildArtifactGraph(
   );
   addGroupEdges(
     'SAME_OBJECT_TYPE',
-    (artifact) => artifact.objectType,
-    (artifact) => artifact.objectTypeLabel.zh,
+    (artifact) => artifact.sourceClassification || artifact.objectType,
+    (artifact) => artifact.sourceClassification || artifact.objectTypeLabel.zh,
     3,
   );
   const relationsByArtifact = new Map<string, ArtifactRelation[]>();

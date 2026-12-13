@@ -85,3 +85,11 @@ SAME_FUNCTION: 0 (removed).
 The Chinese title is auxiliary: `name` remains the official museum title, `original_title` is retained,
 and `title_zh_source=translated` plus `title_zh_review=machine-assisted; human review pending`
 make clear it is not an official Chinese title.
+
+## Backend/frontend relation count
+
+- Backend edges.json: **4,344** (725 + 1,000 + 2,619).
+- Original frontend expansion: **3,719** (725 + 1,000 + 1,994).
+- Difference **625** was entirely SAME_OBJECT_TYPE because the UI used its 13-category editorial classifier instead of the official source classification.
+- Fixed in the UI: SAME_OBJECT_TYPE now uses taxonomy.source_classification; backend data unchanged.
+- Default overview remains 120; full expansion remains available.

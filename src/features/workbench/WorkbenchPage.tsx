@@ -21,7 +21,6 @@ import type {
   Artifact,
   ArtifactRelation,
   ArtifactRelationKind,
-  FunctionKey,
   ObjectTypeKey,
 } from './artifacts';
 import { ArtifactGraph } from './ArtifactGraph';
@@ -34,7 +33,6 @@ interface FilterState {
   countries: readonly string[];
   civilizations: readonly string[];
   objectTypes: readonly ObjectTypeKey[];
-  functions: readonly FunctionKey[];
   museums: readonly string[];
 }
 
@@ -43,7 +41,6 @@ const EMPTY_FILTERS: FilterState = {
   countries: [],
   civilizations: [],
   objectTypes: [],
-  functions: [],
   museums: [],
 };
 
@@ -293,7 +290,6 @@ function DetailPanel({
         {show(copy.country, lang === 'zh' ? artifact.countryZh : artifact.country)}
         {show(copy.date, artifact.dateLabel)}
         {show(copy.material, artifact.material)}
-        {show(copy.function, artifact.functionLabel[lang])}
         {show(copy.museum, artifact.museum[lang])}
         {show(copy.accession, artifact.accession)}
         {show(copy.source, artifact.sourceLabel)}
@@ -434,7 +430,6 @@ function WorkbenchInner() {
       .filter((artifact) => artifact.civilizationKey !== 'unknown')
       .map((artifact) => ({ key: artifact.civilizationKey, label: artifact.civilization[lang] }));
     const typeValues = artifacts.map((artifact) => ({ key: artifact.objectType, label: artifact.objectTypeLabel[lang] }));
-    const functionValues = artifacts.map((artifact) => ({ key: artifact.functionKey, label: artifact.functionLabel[lang] }));
     const museumValues = artifacts.map((artifact) => ({ key: artifact.museumId ?? 'unknown', label: artifact.museum[lang] }));
 
     return {
@@ -442,7 +437,6 @@ function WorkbenchInner() {
       countries: make(countryValues, (key) => artifacts.filter((artifact) => artifact.country === key).length),
       civilizations: make(civValues, (key) => artifacts.filter((artifact) => artifact.civilizationKey === key).length),
       objectTypes: make(typeValues, (key) => artifacts.filter((artifact) => artifact.objectType === key).length) as Option[],
-      functions: make(functionValues, (key) => artifacts.filter((artifact) => artifact.functionKey === key).length) as Option[],
       museums: make(museumValues, (key) => artifacts.filter((artifact) => (artifact.museumId ?? 'unknown') === key).length),
     };
   }, [artifacts, lang]);
@@ -456,7 +450,6 @@ function WorkbenchInner() {
           if (filters.countries.length && (!artifact.country || !filters.countries.includes(artifact.country))) return false;
           if (filters.civilizations.length && !filters.civilizations.includes(artifact.civilizationKey)) return false;
           if (filters.objectTypes.length && !filters.objectTypes.includes(artifact.objectType)) return false;
-          if (filters.functions.length && !filters.functions.includes(artifact.functionKey)) return false;
           if (filters.museums.length && (!artifact.museumId || !filters.museums.includes(artifact.museumId))) return false;
           if (!q) return true;
           const haystack = [
@@ -682,21 +675,6 @@ function WorkbenchInner() {
             countLabel={copy.selected}
           />
           <OptionGroup
-            title={copy.function}
-            options={options.functions}
-            selected={filters.functions as readonly string[]}
-            onToggle={(value) =>
-              setFilters((current) => ({
-                ...current,
-                functions: toggle(current.functions, value as FunctionKey),
-              }))
-            }
-            onClear={() => setFilters((current) => ({ ...current, functions: [] }))}
-            allLabel={copy.all}
-            clearLabel={copy.clear}
-            countLabel={copy.selected}
-          />
-          <OptionGroup
             title={copy.museum}
             options={options.museums}
             selected={filters.museums}
@@ -749,7 +727,13 @@ function WorkbenchInner() {
                 type="button"
                 className={styles.viewMode}
                 data-active={showAll}
-                onClick={() => setShowAll((value) => !value)}
+                onClick={() =>
+                  setShowAll((value) => {
+                    const next = !value;
+                    setActiveKinds(new Set(next ? ALL_KINDS : DEFAULT_KINDS));
+                    return next;
+                  })
+                }
               >
                 {showAll ? copy.showFocus : `${copy.showAll} · ${artifacts.length}`}
               </button>

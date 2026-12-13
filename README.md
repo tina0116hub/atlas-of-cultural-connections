@@ -29,7 +29,7 @@ Museum of Art, Cleveland Museum of Art and Art Institute of Chicago. The formal 
 1,000 artifacts (250 / 442 / 308), each with official identity and at least two substantive official
 fields. Chinese museums, the Palace Museum, Shanghai Museum and the V&A are not formal sources.
 Every object keeps its accession, official record URL, image URL, licence flag and retrieval date.
-The graph uses three common-attribute relation types only: same civilisation/culture, same museum
+The graph uses three common-attribute relation types only: same cultural source, same museum
 and same object type. Function is removed; country, place and material are auxiliary metadata, not
 historical transmission claims. The homepage reads its counts from `public/data/manifest.json`.
 

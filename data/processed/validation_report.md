@@ -69,3 +69,19 @@ SAME_FUNCTION: 0 (removed).
 - Python 3.12 validator: **0 errors, 13 warnings** (13 ungeoreferenced PLACE nodes).
 - TypeScript 	sc -b: passed.
 - Vite build: not completed in this environment (spawn EPERM); no deployment.
+
+
+## Chinese display labels
+
+- Official Chinese titles supplied by the museums: **0 / 1,000**
+- Machine-assisted Chinese titles: **1,000 / 1,000**
+- Human-verified Chinese titles: **0 / 1,000**
+- Titles left in English for lack of a reliable translation: **0**
+- Unique English titles translated: **833**
+- Official source culture labels: **288 distinct labels**
+- Records with a Chinese culture label: **652 / 1,000**
+- Records with no official culture (displayed as 未标注): **348**
+
+The Chinese title is auxiliary: `name` remains the official museum title, `original_title` is retained,
+and `title_zh_source=translated` plus `title_zh_review=machine-assisted; human review pending`
+make clear it is not an official Chinese title.

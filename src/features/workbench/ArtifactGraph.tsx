@@ -139,6 +139,17 @@ const CIV_COLORS: Record<string, string> = {
   unknown: '#6f7f80',
 };
 
+const CIV_PALETTE = [
+  '#c65f4a', '#d0a04d', '#5aa9a4', '#7f97b4', '#b08052', '#b56e51',
+  '#9b8bc0', '#8aa56f', '#c2a15e', '#6f9e8e', '#b68b64', '#8a9bb8',
+];
+function cultureColor(key: string): string {
+  if (!key || key === 'unknown') return '#6f7f80';
+  let hash = 0;
+  for (let i = 0; i < key.length; i += 1) hash = (hash * 31 + key.charCodeAt(i)) | 0;
+  return CIV_PALETTE[Math.abs(hash) % CIV_PALETTE.length]!;
+}
+
 function layoutVisible(cy: Core, artifacts: readonly Artifact[], visible: ReadonlySet<string>) {
   const subset = artifacts.filter((artifact) => visible.has(artifact.id));
   if (subset.length === 0) return;
@@ -158,8 +169,8 @@ const stylesheet = (): cytoscape.StylesheetJson => [
   {
     selector: 'node',
     style: {
-      width: 36,
-      height: 36,
+      width: 'data(size)',
+      height: 'data(size)',
       shape: 'ellipse',
       'background-color': '#17252a',
       'background-image': 'data(thumb)',
@@ -376,11 +387,17 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
         try {
           const [{ default: cytoscapeLib }] = await Promise.all([import('cytoscape')]);
           if (disposed || !containerRef.current) return;
+          const degree = new Map<string, number>();
+          for (const relation of propsRef.current.relations) {
+            degree.set(relation.source, (degree.get(relation.source) ?? 0) + 1);
+            degree.set(relation.target, (degree.get(relation.target) ?? 0) + 1);
+          }
           const elements: cytoscape.ElementDefinition[] = [
             ...propsRef.current.artifacts.map((artifact) => ({
               data: {
                 id: artifact.id,
-                name: artifact.name,
+                name: artifact.titleZh || artifact.name,
+                size: 28 + Math.min(14, (degree.get(artifact.id) ?? 0) * 0.9),
                 thumbUrl: artifact.thumb || placeholder(artifact.name),
                 // Initial view only requests images for the focused subset.
                 // Hidden nodes keep a local data-URI placeholder, so a 1,000+
@@ -388,7 +405,7 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
                 thumb: propsRef.current.visibleNodeIds.has(artifact.id)
                   ? artifact.thumb || placeholder(artifact.name)
                   : placeholder(artifact.name),
-                border: CIV_COLORS[artifact.civilizationKey] ?? '#6f7f80',
+                border: CIV_COLORS[artifact.civilizationKey] ?? cultureColor(artifact.civilizationKey),
               },
             })),
             ...propsRef.current.relations.map((relation) => ({

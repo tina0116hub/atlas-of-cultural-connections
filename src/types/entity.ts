@@ -175,6 +175,10 @@ export interface SourceTaxonomy {
   source_period: string | null;
   /** Museum's own object classification field, verbatim. */
   source_classification: string | null;
+  /** Auxiliary Chinese display label; not an official museum field. */
+  culture_zh?: string | null;
+  /** Source/status of the auxiliary Chinese title. */
+  title_zh_source?: string | null;
   /** Country/region supported by source geography, not by Culture. */
   country_region: string | null;
   /** Core civilization/region key, or null when evidence is insufficient. */

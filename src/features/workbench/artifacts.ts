@@ -1,5 +1,6 @@
 import { dataUrl, keywordTag } from '../../data/loadDataset';
 import type { AtlasEntity, AtlasRelation, LocalizedText, MediaReference } from '../../types';
+import { CULTURE_ZH } from './cultureLabels';
 
 export type ArtifactRelationKind =
   | 'SAME_CIVILIZATION'
@@ -184,6 +185,8 @@ const MUSEUM_LABELS: Readonly<Record<string, TypeLabel>> = {
 export interface Artifact {
   readonly id: string;
   readonly name: string;
+  readonly titleZh: string;
+  readonly titleZhSource: string;
   readonly nameTranslations: LocalizedText;
   readonly entityType: 'OBJECT' | 'WORK';
   readonly entity: AtlasEntity;
@@ -607,6 +610,7 @@ export function buildArtifactGraph(
       );
       const country = rawCountry && KNOWN_COUNTRY_LABELS.has(rawCountry) ? rawCountry : null;
       const sourceCulture = taxonomy?.source_culture ?? null;
+      const cultureZh = sourceCulture ? (CULTURE_ZH[sourceCulture] ?? null) : null;
       const sourceGeography = taxonomy?.source_geography ?? null;
       // Main display admission: official source URL, real image field, official
       // classification, and a traceable core-region assignment. Records that do
@@ -627,6 +631,8 @@ export function buildArtifactGraph(
       return {
         id: entity.id,
         name: entity.name,
+        titleZh: (entity.name_translations as { zh?: string } | undefined)?.zh ?? '',
+        titleZhSource: ((entity.name_translations as { zh?: string } | undefined)?.zh ? 'translated' : 'unverified'),
         nameTranslations: entity.name_translations,
         entityType: entity.entity_type as 'OBJECT' | 'WORK',
         entity,
@@ -639,8 +645,10 @@ export function buildArtifactGraph(
         civilizationKey: coreKey ?? 'unknown',
         civilizationRaw: sourceCulture ?? sourceGeography ?? civ.raw,
         civilization:
-          CIVILIZATION_LABELS[coreKey ?? 'unknown'] ??
-          { zh: coreKey ?? '未标注', en: coreKey ?? 'Unspecified' },
+          cultureZh
+            ? { zh: cultureZh, en: coreKey ?? 'Unspecified' }
+            : CIVILIZATION_LABELS[coreKey ?? 'unknown'] ??
+              { zh: coreKey ?? '未标注', en: coreKey ?? 'Unspecified' },
         country,
         countryZh: country ? (COUNTRY_ZH[country] ?? country) : null,
         objectType: typeKey,

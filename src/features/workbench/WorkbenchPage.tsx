@@ -163,8 +163,8 @@ function ArtifactImage({ artifact, hero = false }: { readonly artifact: Artifact
   const src = failed ? null : artifact.thumb;
   if (!src) {
     return (
-      <span className={hero ? `${styles.hero} ${styles.imageFallback}` : styles.thumbFallback} role="img" aria-label={artifact.name}>
-        {artifact.name.slice(0, 2)}
+      <span className={hero ? `${styles.hero} ${styles.imageFallback}` : styles.thumbFallback} role="img" aria-label={artifact.titleZh || artifact.name}>
+        {(artifact.titleZh || artifact.name).slice(0, 2)}
       </span>
     );
   }
@@ -172,7 +172,7 @@ function ArtifactImage({ artifact, hero = false }: { readonly artifact: Artifact
     <img
       className={hero ? styles.hero : styles.detailThumb}
       src={src}
-      alt={artifact.name}
+      alt={artifact.titleZh || artifact.name}
       loading="lazy"
       referrerPolicy="no-referrer"
       onError={() => setFailed(true)}
@@ -277,7 +277,12 @@ function DetailPanel({
       <p className={styles.imageCaption}>
         {artifact.sourceLabel} · {artifact.entity.media[0]?.license.license_id ?? 'licence recorded'}
       </p>
-      <h2 className={styles.detailTitle}>{artifact.name}</h2>
+      <h2 className={styles.detailTitle}>{lang === 'zh' && artifact.titleZh ? artifact.titleZh : artifact.name}</h2>
+      {lang === 'zh' && artifact.titleZh ? (
+        <p className={styles.originalTitle}>
+          馆方原名：{artifact.name} · 中文译名为项目辅助译名（{artifact.titleZhSource}）
+        </p>
+      ) : null}
       <p className={styles.detailSub}>
         {artifact.objectTypeLabel[lang]} · {artifact.civilization[lang]}
       </p>
@@ -382,19 +387,19 @@ function WorkbenchInner() {
       degree.set(relation.target, (degree.get(relation.target) ?? 0) + 1);
     }
     const selected = new Set<string>();
-    for (const group of groups.values()) {
-      [...group]
-        .sort((a, b) => (degree.get(b.id) ?? 0) - (degree.get(a.id) ?? 0) || a.name.localeCompare(b.name))
-        .slice(0, 4)
-        .forEach((artifact) => selected.add(artifact.id));
-    }
-    // Preserve the established 47-node reading surface while the full quality
-    // subset (523) remains available through “显示全部”.
-    for (const artifact of [...artifacts].sort(
-      (a, b) => (degree.get(b.id) ?? 0) - (degree.get(a.id) ?? 0) || a.name.localeCompare(b.name),
-    )) {
-      if (selected.size >= 47) break;
-      selected.add(artifact.id);
+    // Overview mode: one representative object per recorded culture group,
+    // capped at 120. This keeps the first view legible while preserving broad
+    // civilization/museum/type coverage. “显示全部” remains available.
+    const rankedGroups = [...groups.entries()].sort((a, b) => {
+      const degreeA = Math.max(0, ...a[1].map((item) => degree.get(item.id) ?? 0));
+      const degreeB = Math.max(0, ...b[1].map((item) => degree.get(item.id) ?? 0));
+      return degreeB - degreeA || b[1].length - a[1].length || a[0].localeCompare(b[0]);
+    });
+    for (const [, group] of rankedGroups.slice(0, 120)) {
+      const best = [...group].sort(
+        (a, b) => (degree.get(b.id) ?? 0) - (degree.get(a.id) ?? 0) || a.name.localeCompare(b.name),
+      )[0];
+      if (best) selected.add(best.id);
     }
     return selected;
   }, [artifacts, relations]);
@@ -456,6 +461,7 @@ function WorkbenchInner() {
           if (!q) return true;
           const haystack = [
             artifact.name,
+            artifact.titleZh,
             artifact.objectTypeLabel.zh,
             artifact.objectTypeLabel.en,
             artifact.civilization.zh,

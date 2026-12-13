@@ -274,6 +274,11 @@ function DetailPanel({
       <p className={styles.imageCaption}>
         {artifact.sourceLabel} · {artifact.entity.media[0]?.license.license_id ?? 'licence recorded'}
       </p>
+      {!artifact.image && artifact.museumId === 'org:art-institute-of-chicago' ? (
+        <p className={styles.imageNote}>
+          AIC 图片因授权审查暂不公开展示；可打开官方页面查看馆方图片。
+        </p>
+      ) : null}
       <h2 className={styles.detailTitle}>{lang === 'zh' && artifact.titleZh ? artifact.titleZh : artifact.name}</h2>
       {lang === 'zh' && artifact.titleZh ? (
         <p className={styles.originalTitle}>

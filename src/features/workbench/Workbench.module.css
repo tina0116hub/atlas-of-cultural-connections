@@ -738,3 +738,11 @@
   line-height: 1.5;
 }
 
+
+.imageNote {
+  margin: -4px 0 10px;
+  color: #c6a165;
+  font-size: 11px;
+  line-height: 1.5;
+}
+

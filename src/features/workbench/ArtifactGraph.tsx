@@ -39,14 +39,19 @@ function initials(name: string): string {
     .toUpperCase();
 }
 
-function placeholder(name: string): string {
+function placeholder(name: string, badge = ''): string {
   const svg =
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">` +
     `<rect width="80" height="80" fill="#17252a"/>` +
-    `<circle cx="40" cy="40" r="25" fill="none" stroke="#9d8a68" stroke-width="1.2"/>` +
-    `<text x="40" y="46" text-anchor="middle" font-family="Arial" font-size="16" fill="#c6a165">${initials(name)}</text>` +
+    `<circle cx="40" cy="36" r="23" fill="none" stroke="#9d8a68" stroke-width="1.2"/>` +
+    `<text x="40" y="42" text-anchor="middle" font-family="Arial" font-size="15" fill="#c6a165">${initials(name)}</text>` +
+    (badge ? `<text x="40" y="68" text-anchor="middle" font-family="Arial" font-size="9" font-weight="bold" fill="#e0bd7b">${badge}</text>` : '') +
     `</svg>`;
   return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+}
+
+function nodePlaceholder(artifact: Artifact): string {
+  return placeholder(artifact.name, artifact.museumId === 'org:art-institute-of-chicago' ? 'AIC' : '');
 }
 
 function groupPositions(artifacts: readonly Artifact[]): Record<string, { x: number; y: number }> {
@@ -398,13 +403,12 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
                 id: artifact.id,
                 name: artifact.titleZh || artifact.name,
                 size: 28 + Math.min(14, (degree.get(artifact.id) ?? 0) * 0.9),
-                thumbUrl: artifact.image ? artifact.thumb : placeholder(artifact.name),
+                thumbUrl: artifact.image ? artifact.thumb : nodePlaceholder(artifact),
                 // AIC images are withheld by policy. Those nodes deliberately
-                // show a readable initials placeholder instead of a blank/dark
-                // generic image, especially in the large 未标注 block.
+                // show initials plus an AIC badge, especially in the large 未标注 block.
                 thumb: propsRef.current.visibleNodeIds.has(artifact.id) && artifact.image
                   ? artifact.thumb
-                  : placeholder(artifact.name),
+                  : nodePlaceholder(artifact),
                 border: CIV_COLORS[artifact.civilizationKey] ?? cultureColor(artifact.civilizationKey),
               },
             })),
@@ -507,7 +511,7 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
           if (!artifact) return;
           const next = props.visibleNodeIds.has(node.id()) && artifact.image
             ? artifact.thumb
-            : placeholder(artifact.name);
+            : nodePlaceholder(artifact);
           if (node.data('thumb') !== next) node.data('thumb', next);
         });
       });

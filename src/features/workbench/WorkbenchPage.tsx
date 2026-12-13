@@ -157,7 +157,7 @@ function OptionGroup({
 
 function ArtifactImage({ artifact, hero = false }: { readonly artifact: Artifact; readonly hero?: boolean }) {
   const [failed, setFailed] = useState(false);
-  const src = failed ? null : artifact.thumb;
+  const src = failed || !artifact.image ? null : artifact.thumb;
   if (!src) {
     return (
       <span className={hero ? `${styles.hero} ${styles.imageFallback}` : styles.thumbFallback} role="img" aria-label={artifact.titleZh || artifact.name}>

@@ -398,12 +398,12 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
                 id: artifact.id,
                 name: artifact.titleZh || artifact.name,
                 size: 28 + Math.min(14, (degree.get(artifact.id) ?? 0) * 0.9),
-                thumbUrl: artifact.thumb || placeholder(artifact.name),
-                // Initial view only requests images for the focused subset.
-                // Hidden nodes keep a local data-URI placeholder, so a 1,000+
-                // catalog does not trigger 1,000 image requests on load.
-                thumb: propsRef.current.visibleNodeIds.has(artifact.id)
-                  ? artifact.thumb || placeholder(artifact.name)
+                thumbUrl: artifact.image ? artifact.thumb : placeholder(artifact.name),
+                // AIC images are withheld by policy. Those nodes deliberately
+                // show a readable initials placeholder instead of a blank/dark
+                // generic image, especially in the large 未标注 block.
+                thumb: propsRef.current.visibleNodeIds.has(artifact.id) && artifact.image
+                  ? artifact.thumb
                   : placeholder(artifact.name),
                 border: CIV_COLORS[artifact.civilizationKey] ?? cultureColor(artifact.civilizationKey),
               },
@@ -505,8 +505,8 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
         cy.nodes().forEach((node) => {
           const artifact = byId.get(node.id());
           if (!artifact) return;
-          const next = props.visibleNodeIds.has(node.id())
-            ? artifact.thumb || placeholder(artifact.name)
+          const next = props.visibleNodeIds.has(node.id()) && artifact.image
+            ? artifact.thumb
             : placeholder(artifact.name);
           if (node.data('thumb') !== next) node.data('thumb', next);
         });

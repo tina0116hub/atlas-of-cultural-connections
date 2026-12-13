@@ -619,7 +619,7 @@ export function buildArtifactGraph(
       // civilization. The first-version display cap is 1,000.
       const quality = Boolean(
         hasSourceContext &&
-          media?.url &&
+          (media?.url || museumId === 'org:art-institute-of-chicago') &&
           source.url &&
           sourceType &&
           entity.repository?.accession_number,

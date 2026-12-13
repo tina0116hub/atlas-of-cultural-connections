@@ -266,3 +266,6 @@ to share the site's licence.
   `cytoscape.esm-*.js` and the console for a chunk load error.
 - **Python scripts fail with a syntax error** — the interpreter is older than 3.12. See the
   Python note above.
+
+
+AIC image display: the 308 AIC records retain metadata and official image URLs, but their local thumbnails are withheld pending legal review; the website shows placeholders. Met and Cleveland images remain displayed under their official permissions.

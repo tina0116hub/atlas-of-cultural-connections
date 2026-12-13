@@ -2,26 +2,26 @@
 "Central Andes (Peru), Recuay people",安第斯山脉中部（秘鲁），Recuay人,雷夸伊,special-entity,True
 "France, late 18th-early 19th century",法国，18世纪末至19世纪初,法国,country,True
 Visigothic,西哥特,西哥特,special-entity,True
-Turkish or Iranian,土耳其语或伊朗语,土耳其语或伊朗语,unmerged-mixed,False
+Turkish or Iranian,土耳其或伊朗,西亚,curated-broad,True
 "Egypt, Thebes, Third Intermediate (1069–715 BCE), Dynasties 21–22",埃及，底比斯，第三中级（公元前 1069-715 年），第 21-22 王朝,埃及,country,True
 "Iran, Seljuq period of Iran (1037–1194)",伊朗，伊朗塞尔柱时期（1037–1194）,塞尔柱,special-entity,True
-probably Iranian,可能是伊朗人,伊朗,country,True
+probably Iranian,伊朗,伊朗,country,True
 "African, Sudan",非洲、苏丹,东非,region,True
 Flanders,佛兰德斯,佛兰德斯,special-entity,True
-German or Italian,德语或意大利语,德语或意大利语,unmerged-mixed,False
+German or Italian,德国或意大利,欧洲,curated-broad,True
 China (Miao-Wuya),中国（苗乌雅）,中国,country,True
 "Korea, Unified Silla period (676-935)",韩国，统一新罗时期（676-935）,朝鲜半岛,country,True
 Byzantine,拜占庭,拜占庭帝国,special-entity,True
-Southern Cambodia or Vietnam,柬埔寨南部或越南,柬埔寨南部或越南,unmerged-mixed,False
+Southern Cambodia or Vietnam,柬埔寨南部或越南,东南亚,curated-broad,True
 America,美国,美洲,region,True
 Tibet,西藏,西藏,country,True
 "Japan, Kamakura period (1185–1333)",日本，镰仓时代（1185–1333）,日本,country,True
 "China, Tang dynasty (618-907)",中国，唐朝（618-907）,中国,country,True
-"Central Mexico, Tetzcoco?, Aztec, Post-Classic Period",墨西哥中部，Tetzcoco？，阿兹特克，后古典时期,阿兹特克,special-entity,True
+"Central Mexico, Tetzcoco?, Aztec, Post-Classic Period",阿兹特克,阿兹特克,special-entity,True
 "Netherlands, Leuven, 15th century",荷兰，鲁汶，15 世纪,荷兰,country,True
 "Japan, Asuka period (538–710)",日本，飞鸟时代（538–710）,日本,country,True
-"Africa, West Africa, Burkina Faso, possibly Bwa-style maker",非洲、西非、布基纳法索，可能是 Bwa 风格的制造商,西非,region,True
-Greek or Italic,希腊语或斜体,希腊语或斜体,unmerged-mixed,False
+"Africa, West Africa, Burkina Faso, possibly Bwa-style maker",西非,西非,region,True
+Greek or Italic,希腊或意大利,欧洲,curated-broad,True
 "Central Andes, North Coast, Chimú people, late Intermediate period",安第斯山脉中部、北海岸、奇穆人、中晚期,奇穆,special-entity,True
 "Pakistan, Gandhara, Kushan period",巴基斯坦、犍陀罗、贵霜时期,巴基斯坦,country,True
 "South India, Tamil Nadu, Chola period (900–1200s)",印度南部、泰米尔纳德邦、朱罗时期（900–1200 年代）,印度,country,True
@@ -30,24 +30,24 @@ Greek or Italic,希腊语或斜体,希腊语或斜体,unmerged-mixed,False
 Western Himalayas,喜马拉雅山西部,喜马拉雅,region,True
 Gallo-Roman or British-Roman,高卢罗马或英国罗马,高卢-罗马,special-entity,True
 "Africa, Central Africa, Democratic Republic of Congo, Kuba-style carver",非洲、中非、刚果民主共和国、库巴式雕刻师,中非,region,True
-"Spanish, Mexico",西班牙语、墨西哥,西班牙语、墨西哥,unmerged-mixed,False
+"Spanish, Mexico",西班牙（墨西哥）,西班牙,curated-broad,True
 Chinese,中国,中国,country,True
-"France, Lyon(?), early 16th century",法国，里昂（？），16世纪初,法国,country,True
+"France, Lyon(?), early 16th century",法国,法国,country,True
 "China, Shaanxi province, Meixian, Western Zhou dynasty (c. 1046–771 BCE)",中国，陕西省，梅县，西周时期（约公元前 1046 年至公元前 771 年）,中国,country,True
 "Nigeria, Benin Kingdom, Ẹdo peoples, members of the Igbesanmwan (wood and ivory carvers) guild",尼日利亚、贝宁王国、Ẹdo 民族、Igbesanmwan（木头和象牙雕刻师）行会成员,西非,region,True
 Torres Strait Islander,托雷斯海峡岛民,托雷斯海峡,region,True
-Iranian or Turkish,伊朗语或土耳其语,伊朗语或土耳其语,unmerged-mixed,False
+Iranian or Turkish,伊朗或土耳其,西亚,curated-broad,True
 "Iran, Isfahan, Safavid period (1501-1722)",伊朗，伊斯法罕，萨法维时期（1501-1722）,伊朗,country,True
 China (Xinjiang Autonomous Region),中国（新疆自治区）,中国,country,True
 "Korea, Goryeo dynasty (918–1392)",朝鲜，高丽王朝（918–1392）,朝鲜半岛,country,True
 "Japan, Heian period (794–1185)",日本平安时代（794–1185）,日本,country,True
 "India, Mathura, Kushan period",印度，马图拉，贵霜时期,印度,country,True
 "Mesoamerica, Mexico, Olmec",中美洲、墨西哥、奥尔梅克,奥尔梅克,special-entity,True
-"Peru, North Coast, Chongoyape(?), Chavín style (900-200 BCE)",秘鲁，北海岸，Chongoyape（？），Chavín 风格（公元前 900-200 年）,秘鲁,country,True
+"Peru, North Coast, Chongoyape(?), Chavín style (900-200 BCE)",秘鲁,秘鲁,country,True
 "France, Saint-Aignan-sur-Cher, 12th century",法国，谢尔河畔圣艾尼昂，12 世纪,法国,country,True
 "Anatolia, late Roman-early Christian",安纳托利亚，晚期罗马-早期基督教,安纳托利亚,country,True
-"Greek, Attic",希腊语、阁楼,希腊,country,True
-"Egypt, Thebes(?), New Kingdom (1540–1069 BCE), Dynasty 18, reign of Amenhotep III (1390–1352 BCE)",埃及、底比斯（？）、新王国（公元前 1540-1069 年）、第 18 王朝、阿蒙霍特普三世统治时期（公元前 1390-1352 年）,埃及,country,True
+"Greek, Attic",希腊,希腊,country,True
+"Egypt, Thebes(?), New Kingdom (1540–1069 BCE), Dynasty 18, reign of Amenhotep III (1390–1352 BCE)",埃及,埃及,country,True
 Germany,德国,德国,country,True
 "Panama, Darién or Venado Beach region, Openwork style, 5th-8th Century",巴拿马，达连或维纳多海滩地区，镂空风格，5-8 世纪,巴拿马,region,True
 Javanese,爪哇,印度尼西亚,country,True
@@ -56,14 +56,14 @@ Javanese,爪哇,印度尼西亚,country,True
 "Mexico, Yucatán, Maya (Chocholá) style (250-900)",墨西哥，尤卡坦州，玛雅（Chocholá）风格（250-900）,玛雅,special-entity,True
 "Pakistan, Gandhara",巴基斯坦、犍陀罗,巴基斯坦,country,True
 "Central Mexico, Aztec style, 13th-16th century",墨西哥中部，阿兹特克风格，13-16 世纪,阿兹特克,special-entity,True
-Southern Russian or Iranian,俄罗斯南部或伊朗南部,俄罗斯南部或伊朗南部,unmerged-mixed,False
+Southern Russian or Iranian,俄罗斯南部或伊朗,跨文化/混合,curated-broad,True
 "Turkish, in the style of Turkman armor",土耳其，土库曼盔甲风格,土耳其,country,True
 Etruscan,伊特鲁里亚,伊特鲁里亚,special-entity,True
 Greek,古希腊,希腊,country,True
 "England, 18th century",英国，十八世纪,英国,country,True
 "Iran, Kashan, Seljuq period of Iran (1037–1194)",伊朗，卡尚，伊朗塞尔柱时期（1037–1194）,塞尔柱,special-entity,True
 China (Miao-Juigan),中国（苗-瑞干）,中国,country,True
-"Pakistan, Gandhara, probably Swat, late Kushan period",巴基斯坦，犍陀罗，可能是斯瓦特，贵霜王朝晚期,巴基斯坦,country,True
+"Pakistan, Gandhara, probably Swat, late Kushan period",巴基斯坦,巴基斯坦,country,True
 "Byzantium, Constantinople, Byzantine period","拜占庭, 君士坦丁堡, 拜占庭时期",拜占庭帝国,special-entity,True
 Cypriot,塞浦路斯,塞浦路斯,special-entity,True
 "China, Fujian province, Southern Song dynasty (1127-1279)",中国，福建省，南宋（1127-1279）,中国,country,True
@@ -75,15 +75,15 @@ North African (Berber),北非（柏柏尔人）,北非,region,True
 "Japan, Edo period (1615–1868)",日本，江户时代（1615–1868）,日本,country,True
 "Japan, Jōmon period (c. 10,500–300 BCE)","日本绳文时代（约公元前 10,500 年至公元前 300 年）",日本,country,True
 "France, late 18th century",法国，18世纪末,法国,country,True
-"Native American, possibly Penobscot",美洲原住民，可能是佩诺布斯科特,北美原住民,special-entity,True
+"Native American, possibly Penobscot",北美原住民,北美原住民,special-entity,True
 "England, Staffordshire",英格兰，斯塔福德郡,英国,country,True
 "United States, Ohio, Cleveland","美国, 俄亥俄州, 克利夫兰",美国,country,True
 "Egypt, New Kingdom (1540–1069 BCE), Dynasty 18, reign of Amenhotep III (1390–1352 BCE)",埃及，新王国（公元前 1540-1069 年），第 18 王朝，阿蒙霍特普三世统治时期（公元前 1390-1352 年）,埃及,country,True
 Indonesian,印度尼西亚,印度尼西亚,country,True
 China,中国,中国,country,True
-"America, Pennsylvania, Philadelphia?, 19th century",美国，宾夕法尼亚州，费城？，十九世纪,美国,country,True
+"America, Pennsylvania, Philadelphia?, 19th century",美国,美国,country,True
 "Iran, Sasanian Empire (224–651 CE)",伊朗萨珊王朝（公元 224–651 年）,萨珊王朝,special-entity,True
-Gallo-Roman,高卢罗马语,高卢-罗马,special-entity,True
+Gallo-Roman,高卢-罗马,高卢-罗马,special-entity,True
 "France, late 19th–early 20th century",法国，19世纪末至20世纪初,法国,country,True
 "China, Jiangxi Province, Jingdezhen, Yuan dynasty (1271–1368)",中国，江西省，景德镇，元代（1271–1368）,中国,country,True
 "Indian, Mughal",印度、莫卧儿,莫卧儿帝国,special-entity,True
@@ -93,25 +93,25 @@ Gallo-Roman,高卢罗马语,高卢-罗马,special-entity,True
 Peruvian,秘鲁,秘鲁,country,True
 "Netherlands, active Dijon, 15th century",荷兰，活跃的第戎，15 世纪,荷兰,country,True
 Austria,奥地利,奥地利,country,True
-possibly Iranian or Central Asian,可能是伊朗人或中亚人,中亚,region,True
+possibly Iranian or Central Asian,中亚,中亚,region,True
 "Cambodia, Angkor, Baphuon, early 12th century",柬埔寨，吴哥，巴方，12 世纪初,柬埔寨,country,True
 "early Byzantium, Northern Syria, Byzantine period, late 5th-early 6th century",拜占庭早期，叙利亚北部，拜占庭时期，5世纪末-6世纪初,拜占庭帝国,special-entity,True
-"Africa, West Africa, Côte d'Ivoire, possibly Baule-style goldsmith",非洲、西非、科特迪瓦，可能是波勒风格的金匠,西非,region,True
+"Africa, West Africa, Côte d'Ivoire, possibly Baule-style goldsmith",西非,西非,region,True
 "Northern India, Kashmir or Himachal Pradesh, 9th-10th Century",印度北部、克什米尔或喜马偕尔邦，9 世纪至 10 世纪,印度,country,True
 "China, reportedly from Hunan province, Changsha, Warring States period (475–221 BCE), State of Chu (c. 1046–223 BCE)",据报道，中国湖南省长沙，战国时期（公元前 475-221 年），楚国（约公元前 1046-223 年）,中国,country,True
 Balinese,巴厘,印度尼西亚,country,True
-"Germany, Lower Saxony?, Romanesque period, 11th century",德国，下萨克森？，罗马式时期，11 世纪,德国,country,True
+"Germany, Lower Saxony?, Romanesque period, 11th century",德国,德国,country,True
 "China, Northern Qi dynasty (550–577)",中国，北齐（550–577）,中国,country,True
-"Netherlands, or possibly France, 14th century",荷兰，也可能是法国，14 世纪,荷兰，也可能是法国，14 世纪,unmerged-mixed,False
+"Netherlands, or possibly France, 14th century",荷兰或法国（14世纪）,荷兰,curated-broad,True
 "Southern Germany, 15th century",德国南部，15 世纪,德国,country,True
-"Africa, Central Africa, Democratic Republic of Congo, probably Ngbandi-style carver",非洲、中非、刚果民主共和国，可能是恩格班迪风格的雕刻师,中非,region,True
+"Africa, Central Africa, Democratic Republic of Congo, probably Ngbandi-style carver",中非,中非,region,True
 India,印度,印度,country,True
 "China, Eastern Han dynasty (25–220 CE)",中国，东汉时期（公元 25–220 年）,中国,country,True
 "Republic of Venice, Kingdom of Candia, Candia (Heraklion, Crete, Greece) or Byzantine Empire, Constantinople (Istanbul, Turkey)",威尼斯共和国、坎迪亚王国、坎迪亚（希腊克里特岛伊拉克利翁）或拜占庭帝国君士坦丁堡（土耳其伊斯坦布尔）,拜占庭帝国,special-entity,True
 "China, Qing dynasty (1644–1911), Qianlong period (1736–95)",中国，清朝（1644–1911），乾隆时期（1736–95）,中国,country,True
 North African,北非,北非,region,True
 Egyptian,古埃及,埃及,country,True
-"Africa, West Africa, Guinea, possibly Baga-style maker",非洲、西非、几内亚，可能是巴加风格的制造商,西非,region,True
+"Africa, West Africa, Guinea, possibly Baga-style maker",西非,西非,region,True
 "China, Yuan (1271-1368) or early Ming dynasty (1368-1644)",中国，元朝（1271-1368）或明朝早期（1368-1644）,中国,country,True
 Egyptian or Levantine,埃及或黎凡特,埃及,country,True
 "India, Madhya Pradesh, Bharhut, Shunga period",印度，中央邦，巴胡特，顺噶时期,印度,country,True
@@ -129,21 +129,21 @@ France,法国,法国,country,True
 Switzerland,瑞士,瑞士,country,True
 "Egypt, Karnak, New Kingdom (1540–1069 BCE), Dynasty 18, reign of Akhenaten (1351–1334 BCE)",埃及，卡纳克神庙，新王国（公元前 1540-1069 年），第 18 王朝，阿肯那顿统治时期（公元前 1351-1334 年）,埃及,country,True
 "Africa, West Africa, Sierra Leone, Sapi-style carver",非洲、西非、塞拉利昂、萨比风格雕刻师,西非,region,True
-Indian or Iranian,印度人或伊朗人,印度人或伊朗人,unmerged-mixed,False
+Indian or Iranian,印度或伊朗,跨文化/混合,curated-broad,True
 "England, London","英国, 伦敦",英国,country,True
-Roman-Germanic,罗马日耳曼语系,古罗马,country,True
-"Africa, West Africa, Ghana, Asante Empire/Kingdom, probably Kumasi, member of the goldsmiths’ guild",非洲、西非、加纳、阿桑特帝国/王国，可能是库马西，金匠行会成员,西非,special-entity,True
+Roman-Germanic,古罗马,古罗马,country,True
+"Africa, West Africa, Ghana, Asante Empire/Kingdom, probably Kumasi, member of the goldsmiths’ guild",西非,西非,special-entity,True
 Asante-Akan peoples,阿桑特-阿坎人,西非,special-entity,True
 "Northern Italy, late 16th century",意大利北部，16 世纪末,意大利,country,True
 "England, 17th century (Charles II)",英国，十七世纪（查理二世）,英国,country,True
 Nigerian,尼日利亚人,西非,region,True
 "Flanders, Bruges",法兰德斯、布鲁日,佛兰德斯,special-entity,True
 Turkish,土耳其,土耳其,country,True
-"Philippine, Yakan",菲律宾语、雅坎语,菲律宾,country,True
+"Philippine, Yakan",菲律宾,菲律宾,country,True
 "Africa, West Africa, Côte d'Ivoire, reportedly Korhogo area, Senufo-style carver",非洲，西非，科特迪瓦，据报道科霍戈地区，塞努福风格的雕刻师,西非,region,True
 Central India,印度中部,印度,country,True
 "Italy, Papal States, Deruta",意大利、教皇国、德鲁塔,意大利,country,True
-Edo peoples (Bini-Portuguese),江户人（比尼-葡萄牙语）,西非,special-entity,True
+Edo peoples (Bini-Portuguese),西非,西非,special-entity,True
 "China, Henan province, Jincun, Warring States period (475–221 BCE)",中国，河南省，金村，战国时期（公元前 475-221 年）,中国,country,True
 "Egypt, Greco-Roman period (332 BCE–395 CE), Ptolemaic dynasty (305–30 BCE)",埃及，希腊罗马时期（公元前332年至公元395年），托勒密王朝（公元前305年至30年）,埃及,country,True
 "Colombia or Panama, International style, 5th-8th Century",哥伦比亚或巴拿马，国际风格，5-8 世纪,地峡地区,region,True
@@ -152,36 +152,36 @@ Edo peoples (Bini-Portuguese),江户人（比尼-葡萄牙语）,西非,special-
 Byzantine or Germanic,拜占庭或日耳曼,拜占庭帝国,special-entity,True
 Central Province or Massim people,中央省或马西姆人,巴布亚新几内亚,region,True
 "Northern Indian, for the Western market",北印度，面向西方市场,印度,country,True
-"Mexican, possibly Chihuahua",墨西哥人，可能是奇瓦瓦州,墨西哥,country,True
+"Mexican, possibly Chihuahua",墨西哥（奇瓦瓦）,墨西哥,curated-broad,True
 "England, 19th century",英国，十九世纪,英国,country,True
-"Indian, probably Rajastan",印度人，可能是拉贾斯坦邦,印度,country,True
-possibly Roman,可能是罗马的,古罗马,country,True
+"Indian, probably Rajastan",印度,印度,country,True
+possibly Roman,古罗马,古罗马,country,True
 "France, Poitou, Melle, 15th century",法国，普瓦图，梅勒，15 世纪,法国,country,True
 "Italy, Verona","意大利, 维罗纳",意大利,country,True
 "Sasanian, Iran, 600s or Turk Shahi dynasty, Kabul, Afghanistan, 500s",伊朗萨珊王朝，600 年代或土耳其沙希王朝，阿富汗喀布尔，500 年代,萨珊王朝,special-entity,True
 "Maori people, Te Arawa",毛利人，蒂阿拉瓦,毛利,special-entity,True
 "Iran, Tabriz, Ilkhanid period (1256-1353)",伊朗，大不里士，伊尔汗时期（1256-1353）,伊儿汗国,special-entity,True
-Syrian or Egyptian,叙利亚或埃及,叙利亚或埃及,unmerged-mixed,False
+Syrian or Egyptian,叙利亚或埃及,东地中海,curated-broad,True
 "Hilt, Indian, Mughal; blade and sheath, Turkish, Ottoman",希尔特，印度，莫卧儿；刀片和刀鞘，土耳其，奥斯曼,奥斯曼帝国,special-entity,True
 Villanovan or Etruscan,维拉诺瓦或伊特鲁里亚,伊特鲁里亚,special-entity,True
 "Western Iranian, in the style of Turkman armor",伊朗西部，土库曼盔甲风格,伊朗,country,True
 "Italy, Pisa","意大利, 比萨",意大利,country,True
-"Indian, Sindh (now Pakistan)",印度信德省（现巴基斯坦）,印度信德省（现巴基斯坦）,unmerged-mixed,False
-Roman-German,罗马-德语,德国,country,True
+"Indian, Sindh (now Pakistan)",印度信德（今巴基斯坦）,南亚,curated-broad,True
+Roman-German,德国,德国,country,True
 "Northeastern India, Bihar, Tetravan, Pala Period (750-1197)",印度东北部，比哈尔邦，Tetravan，帕拉时期（750-1197）,印度,country,True
 "France, late 19th century-early 20th century",法国，19世纪末至20世纪初,法国,country,True
-"blade, Turkish; hilt and scabbard, European, possibly Italian",刀片，土耳其语；刀柄和刀鞘，欧洲的，可能是意大利的,刀片，土耳其语；刀柄和刀鞘，欧洲的，可能是意大利的,unmerged-mixed,False
+"blade, Turkish; hilt and scabbard, European, possibly Italian",刀身土耳其；刀柄与刀鞘欧洲,跨文化/混合,curated-broad,True
 "Iran, Khurasan, Seljuq period of Iran (1037–1194)",伊朗，呼罗珊，伊朗塞尔柱时期（1037–1194）,塞尔柱,special-entity,True
 "America, Ohio, Cleveland","美国, 俄亥俄州, 克利夫兰",美国,country,True
-"South India, Tamil Nadu, probably Pudokkatai, early Chola Dynasty, 10th Century",印度南部，泰米尔纳德邦，可能是 Pudokkatai，朱罗王朝早期，10 世纪,印度,country,True
-"Franco-Netherlandish, active Paris(?), 15th century",法国-荷兰人，活跃的巴黎（？），15世纪,法国-荷兰人，活跃的巴黎（？），15世纪,unmerged,False
-"European, Italian peninsula, possibly Etruscan",欧洲、意大利半岛，可能是伊特鲁里亚人,伊特鲁里亚,special-entity,True
+"South India, Tamil Nadu, probably Pudokkatai, early Chola Dynasty, 10th Century",印度,印度,country,True
+"Franco-Netherlandish, active Paris(?), 15th century",法国—尼德兰风格（巴黎，15世纪）,西欧,curated-broad,True
+"European, Italian peninsula, possibly Etruscan",伊特鲁里亚,伊特鲁里亚,special-entity,True
 "China, Henan Province, Baofeng, Qingliangsi, Northern Song dynasty (960-1127)",中国，河南省，宝丰，清凉寺，北宋（960-1127）,中国,country,True
 "Iran, Isfahan, in the style of the Safavid period (1501–1722)",伊朗，伊斯法罕，萨法维时期的风格（1501-1722）,伊朗,country,True
 "Egypt, New Kingdom (1540–1069 BCE), Dynasty 18, reign of Amenhotep II (1425–1400 BCE)",埃及，新王国（公元前 1540-1069 年），第 18 王朝，阿蒙霍特普二世统治时期（公元前 1425-1400 年）,埃及,country,True
 "South India, Tamil Nadu, Chola period (900-13th Century)",印度南部，泰米尔纳德邦，朱罗时期（900-13 世纪）,印度,country,True
 Maori people,毛利人,毛利,special-entity,True
-"France, Lorraine?, Gothic period, 14th century",法国，洛林？，哥特时期，14 世纪,法国,country,True
+"France, Lorraine?, Gothic period, 14th century",法国,法国,country,True
 "Burkina Faso, Ghana, or Côte d’Ivoire, Lobi–style artist",布基纳法索、加纳或科特迪瓦，洛比风格艺术家,西非,region,True
 "Nigeria, Benin Kingdom, Ẹdo peoples, members of the Igun Eronmwon (royal brasscasters) guild",尼日利亚、贝宁王国、Ẹdo 民族、Igun Eronmwon（皇家铜管铸造师）行会成员,西非,region,True
 "Byzantium, Constantinople",拜占庭、君士坦丁堡,拜占庭帝国,special-entity,True
@@ -191,8 +191,8 @@ Byzantine or Crusader,拜占庭或十字军,拜占庭帝国,special-entity,True
 United States,美国,美国,country,True
 "Eastern India, Bihar, Medieval period, Pala dynasty",印度东部，比哈尔邦，中世纪时期，帕拉王朝,印度,country,True
 England,英格兰,英国,country,True
-possibly Turkish,可能是土耳其语,土耳其,country,True
-"Northeast China, Neolithic period, probably Hongshan culture (4700–2920 BCE)",中国东北，新石器时代，可能是红山文化（公元前4700-2920年）,中国,country,True
+possibly Turkish,土耳其,土耳其,country,True
+"Northeast China, Neolithic period, probably Hongshan culture (4700–2920 BCE)",中国,中国,country,True
 "France, late 19th-early 20th Century",法国，19世纪末20世纪初,法国,country,True
 "Iranian, Lorestan",伊朗洛雷斯坦,伊朗,country,True
 "Africa, West Africa, Nigeria, Ejagham-style maker",非洲、西非、尼日利亚、Ejagham 风格制造商,西非,region,True
@@ -201,7 +201,7 @@ Thailand (Nakhon Pathom Province),泰国（佛统府）,泰国,country,True
 "Western European, Gallo-Roman (found in Vermand, France)",西欧、高卢罗马（发现于法国佛芒）,高卢-罗马,special-entity,True
 Egyptian or Phoenician,埃及人或腓尼基人,埃及,country,True
 "Neo-Assyrian (911–609 BCE), Iraq, Nimrud, Northwest Palace, reign of Ashurnasirpal II (883–859 BCE)",新亚述（公元前 911-609 年），伊拉克，尼姆鲁德，西北宫殿，亚述纳西尔帕二世统治时期（公元前 883-859 年）,亚述,special-entity,True
-"Turkish, possibly Istanbul, in the style of Turkman armor",土耳其，可能是伊斯坦布尔，土库曼盔甲风格,土耳其,country,True
+"Turkish, possibly Istanbul, in the style of Turkman armor",土耳其,土耳其,country,True
 China (Miao-Geyi),中国（苗歌艺）,中国,country,True
 "Northern India, Uttar Pradesh, Mathura, Kushan period",印度北部，北方邦，马图拉，贵霜时期,印度,country,True
 "Panama, Azuero Peninsula, Parita style, 11th-16th century",巴拿马，阿苏埃罗半岛，帕里塔风格，11-16 世纪,巴拿马,region,True
@@ -209,15 +209,15 @@ China (Miao-Geyi),中国（苗歌艺）,中国,country,True
 "South Italian, Lucanian",南意大利、卢卡尼亚,意大利,country,True
 Japanese,日本,日本,country,True
 Carolingian,加洛林,法兰克,special-entity,True
-Syrian or Turkish,叙利亚或土耳其,叙利亚或土耳其,unmerged-mixed,False
+Syrian or Turkish,叙利亚或土耳其,西亚,curated-broad,True
 Spain,西班牙,西班牙,country,True
 Roman or Thracian,罗马或色雷斯,色雷斯,special-entity,True
 "Ghana, Akan-style sculpture, unknown female ceramicist",加纳阿坎风格雕塑，不知名女陶艺家,西非,special-entity,True
-"Central Mexico, Tlacuilapaxco apartment compound(?), Teotihuacán style, Classic Period",墨西哥中部，Tlacuilapaxco 公寓大楼（？），特奥蒂瓦坎风格，经典时期,墨西哥,country,True
+"Central Mexico, Tlacuilapaxco apartment compound(?), Teotihuacán style, Classic Period",墨西哥,墨西哥,country,True
 "Guatemala or Mexico, Usumacinta River region, Maya style",危地马拉或墨西哥，乌苏马辛塔河地区，玛雅风格,玛雅,special-entity,True
-"grip, Indian; guard, scabbard, and decoration on blade, Turkish; blade, Iranian","抓地力，印第安人；护手、刀鞘和刀刃上的装饰，土耳其语；刀片, 伊朗人","抓地力，印第安人；护手、刀鞘和刀刃上的装饰，土耳其语；刀片, 伊朗人",unmerged-mixed,False
+"grip, Indian; guard, scabbard, and decoration on blade, Turkish; blade, Iranian",刀柄印度；护手、刀鞘与刀身装饰土耳其；刀身伊朗,跨文化/混合,curated-broad,True
 "South India, Tamil Nadu, Chola dynasty, late 10th - early 11th century",印度南部，泰米尔纳德邦，朱罗王朝，10 世纪末 - 11 世纪初,印度,country,True
-possibly Roman or Celtic,可能是罗马人或凯尔特人,凯尔特,special-entity,True
+possibly Roman or Celtic,凯尔特,凯尔特,special-entity,True
 Central Tibet,西藏中部,西藏,country,True
 "Italy, Tuscany",意大利、托斯卡纳,意大利,country,True
 "West Mexico, Colima, Comala style",西墨西哥，科利马州，科马拉风格,墨西哥,country,True
@@ -234,56 +234,56 @@ Central Tibet,西藏中部,西藏,country,True
 "China, Ming dynasty (1368-1644), Yongle reign (1403-1424)",中国，明朝（1368-1644），永乐年间（1403-1424）,中国,country,True
 "Flanders, Bruges and Ghent",佛兰德斯、布鲁日和根特,佛兰德斯,special-entity,True
 China (Miao-Gejia),中国（苗格家）,中国,country,True
-probably Turkish,可能是土耳其语,土耳其,country,True
-"China, probably Shaanxi province, Xi'an, Tang dynasty (618-907)",中国，可能是陕西省，西安，唐代（618-907）,中国,country,True
+probably Turkish,土耳其,土耳其,country,True
+"China, probably Shaanxi province, Xi'an, Tang dynasty (618-907)",中国,中国,country,True
 "Eastern India, Bihar",印度东部、比哈尔邦,印度,country,True
 "America, Rhode Island, Newport, 18th century",美国，罗德岛州，纽波特，18 世纪,美国,country,True
 "Germany, 20th century",德国，20世纪,德国,country,True
 "China, Hebei province, Eastern Wei dynasty (534-550)",中国，河北省，东魏（534-550）,中国,country,True
 Indian,印度,印度,country,True
 "Peru, South Coast, Ica Valley, Chavín style",秘鲁，南海岸，伊卡谷，查文风格,秘鲁,country,True
-"Colonial Spanish, probably Mexico",西班牙殖民地，可能是墨西哥,西班牙殖民地，可能是墨西哥,unmerged-mixed,False
+"Colonial Spanish, probably Mexico",西班牙殖民风格（墨西哥）,西班牙,curated-broad,True
 "China, late Northern Song dynasty (960-1127) - Jin dynasty (1115-1234)",中国，北宋晚期（960-1127）-金朝（1115-1234）,中国,country,True
 "Central Africa, Democratic Republic of the Congo, Luba",中非、刚果民主共和国、卢巴,中非,region,True
 "Africa, West Africa, Ghana, Asante Empire/ Kingdom, member of the goldsmiths’ guild",非洲、西非、加纳、阿桑特帝国/王国、金匠行会成员,西非,special-entity,True
 Iranian,伊朗,伊朗,country,True
 "Russia, Tula","俄罗斯, 图拉",俄罗斯,country,True
 "Indian, Hyderabad",印度菜、海得拉巴,印度,country,True
-Iranian or Indian,伊朗人或印度人,伊朗人或印度人,unmerged-mixed,False
+Iranian or Indian,伊朗或印度,跨文化/混合,curated-broad,True
 "Spanish, Burgundy, Dijon, 15th century",西班牙，勃艮第，第戎，15 世纪,西班牙,country,True
 "Italy, Naples","意大利, 那不勒斯",意大利,country,True
 "Italy, 20th century",意大利，20世纪,意大利,country,True
-"Africa, West Africa, Ghana, Asante Empire/Kingdom, Kumasi or probably Kumasi, member of the goldsmiths' guild",非洲、西非、加纳、阿桑特帝国/王国、库马西或可能是库马西，金匠行会成员,西非,special-entity,True
-"Caucasian, Dagestan, probably Kubachi",高加索人、达吉斯坦人、可能是库巴奇人,高加索,region,True
+"Africa, West Africa, Ghana, Asante Empire/Kingdom, Kumasi or probably Kumasi, member of the goldsmiths' guild",西非,西非,special-entity,True
+"Caucasian, Dagestan, probably Kubachi",高加索,高加索,region,True
 Mexican,墨西哥,墨西哥,country,True
 "China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and period (1736-95)",中国，江西省，景德镇窑，清朝（1644-1911），乾隆时期（1736-95）,中国,country,True
 "France, 20th century",法国，20世纪,法国,country,True
 Egyptian or Cypriot,埃及人或塞浦路斯人,塞浦路斯,special-entity,True
-"Austria, possibly Bohemia, early 15th Century",奥地利，可能是波西米亚，15 世纪初,奥地利,country,True
+"Austria, possibly Bohemia, early 15th Century",奥地利,奥地利,country,True
 "China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Chenghua mark and period (1465-1487)",中国，江西省，景德镇，明朝（1368-1644），成化马克和时期（1465-1487）,中国,country,True
-South Mexican or Guatemalan,南墨西哥或危地马拉,南墨西哥或危地马拉,unmerged-mixed,False
+South Mexican or Guatemalan,墨西哥南部或危地马拉,中美洲,curated-broad,True
 "Egypt, Byzantine period",埃及，拜占庭时期,拜占庭帝国,special-entity,True
 "Mexico or Central America, Maya",墨西哥或中美洲，玛雅,玛雅,special-entity,True
 "Italy, Venice","意大利, 威尼斯",意大利,country,True
-"Indian, probably Deccan",印度人，可能是德干人,印度,country,True
+"Indian, probably Deccan",印度,印度,country,True
 "Korea, Joseon dynasty (1392–1910)",朝鲜，朝鲜王朝（1392–1910）,朝鲜半岛,country,True
 Italy,意大利,意大利,country,True
 "India, Kashmir",印度、克什米尔,印度,country,True
 "Southwestern India, Karnataka",印度西南部，卡纳塔克邦,印度,country,True
-"Italy, Siena(?)",意大利，锡耶纳（？）,意大利,country,True
+"Italy, Siena(?)",意大利,意大利,country,True
 "France, Paris, Ile-de-France, Gothic period, early 14th century",法国，巴黎，法兰西岛，哥特时期，14 世纪初,法国,country,True
 "South India, Medieval period, Chola dynasty(10th-13th century)",南印度，中世纪时期，朱罗王朝（10-13世纪）,印度,country,True
 "Panama, Veraguas or Parita style, c. 1000-1550",巴拿马、维拉瓜斯或帕里塔风格，c。 1000-1550,巴拿马,region,True
-"Germany, Lower Saxony?, 11th century",德国，下萨克森？，11 世纪,德国,country,True
+"Germany, Lower Saxony?, 11th century",德国,德国,country,True
 "Mexico, Gulf Coast, Classic Veracruz style (600-1100)",墨西哥，墨西哥湾沿岸，经典韦拉克鲁斯风格 (600-1100),墨西哥,country,True
 Tibetan,西藏,西藏,country,True
 "Italy, Florence","意大利, 佛罗伦萨",意大利,country,True
 "Italy, 19th century",意大利，十九世纪,意大利,country,True
 "Uzbek, Kokand Khanate",乌兹别克浩罕汗国,中亚,region,True
 Netherlands,荷兰,荷兰,country,True
-"Indian, Deccan, possibly Golconda",印度、德干、可能还有戈尔康达,印度,country,True
+"Indian, Deccan, possibly Golconda",印度,印度,country,True
 "China, Northern Qi dynasty (550-577)",中国，北齐（550-577）,中国,country,True
-"Cretan or Southwest Greek; blade, Balkan","克里特岛或西南希腊语；刀片, 巴尔干",希腊,country,True
+"Cretan or Southwest Greek; blade, Balkan",希腊,希腊,country,True
 "Dagestani, Kubachi","达吉斯坦, 库巴奇",高加索,region,True
-Javanese or Sumatran (Banten Sultanate),爪哇语或苏门答腊语（万丹苏丹国）,印度尼西亚,country,True
+Javanese or Sumatran (Banten Sultanate),印度尼西亚,印度尼西亚,country,True
 "France, early 20th Century",法国，20世纪初,法国,country,True

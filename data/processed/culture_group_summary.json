@@ -1,7 +1,7 @@
 {
   "source_labels": 288,
-  "groups": 84,
-  "unmerged": 18,
+  "groups": 74,
+  "unmerged": 0,
   "egypt_labels": 13,
   "japan_labels": 6,
   "egypt_records": 32,
@@ -38,7 +38,7 @@
     ],
     [
       "荷兰",
-      24
+      25
     ],
     [
       "墨西哥",
@@ -81,32 +81,13 @@
       11
     ],
     [
-      "希腊",
+      "西班牙",
       9
     ],
     [
-      "土耳其",
+      "希腊",
       9
     ]
   ],
-  "unmerged_labels": [
-    "Turkish or Iranian",
-    "German or Italian",
-    "Southern Cambodia or Vietnam",
-    "Greek or Italic",
-    "Spanish, Mexico",
-    "Iranian or Turkish",
-    "Southern Russian or Iranian",
-    "Netherlands, or possibly France, 14th century",
-    "Indian or Iranian",
-    "Syrian or Egyptian",
-    "Indian, Sindh (now Pakistan)",
-    "blade, Turkish; hilt and scabbard, European, possibly Italian",
-    "Franco-Netherlandish, active Paris(?), 15th century",
-    "Syrian or Turkish",
-    "grip, Indian; guard, scabbard, and decoration on blade, Turkish; blade, Iranian",
-    "Colonial Spanish, probably Mexico",
-    "Iranian or Indian",
-    "South Mexican or Guatemalan"
-  ]
+  "unmerged_labels": []
 }

@@ -171,7 +171,7 @@ const stylesheet = (): cytoscape.StylesheetJson => [
       'text-halign': 'center',
       'text-margin-y': 4,
       'text-wrap': 'wrap',
-      'text-max-width': '92px',
+      'text-max-width': '120px',
       'text-outline-color': '#071014',
       'text-outline-width': 3,
       'text-opacity': 0,
@@ -181,15 +181,7 @@ const stylesheet = (): cytoscape.StylesheetJson => [
     },
   },
   {
-    selector: 'node.show-label',
-    style: { 'text-opacity': 1, 'z-index': 12 },
-  },
-  {
     selector: 'node.is-selected',
-    style: { 'text-opacity': 1, 'z-index': 12 },
-  },
-  {
-    selector: 'node.is-neighbour',
     style: { 'text-opacity': 1, 'z-index': 12 },
   },
   {
@@ -266,6 +258,10 @@ const stylesheet = (): cytoscape.StylesheetJson => [
     style: { opacity: 0.2 },
   },
   {
+    selector: 'edge[kind = "SAME_OBJECT_TYPE"]',
+    style: { opacity: 0.34, width: 1.0 },
+  },
+  {
     selector: 'edge[kind = "SAME_FUNCTION"]',
     style: { opacity: 0.32 },
   },
@@ -279,6 +275,16 @@ const stylesheet = (): cytoscape.StylesheetJson => [
       width: 2.2,
       opacity: 1,
       'z-index': 15,
+      color: '#fff3d8',
+      'text-opacity': 0,
+    },
+  },
+  {
+    selector: 'edge.is-selected-edge',
+    style: {
+      width: 2.4,
+      opacity: 1,
+      'z-index': 16,
       color: '#fff3d8',
       'text-opacity': 1,
     },
@@ -354,7 +360,9 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
             const hidden = !p.visibleRelationIds.has(id);
             const incident = selected !== null && (edge.data('source') === selected || edge.data('target') === selected);
             edge.toggleClass('is-hidden', hidden);
-            edge.toggleClass('is-focus', !hidden && (incident || p.selectedRelationId === id));
+            const relationSelected = p.selectedRelationId === id;
+            edge.toggleClass('is-focus', !hidden && (incident || relationSelected));
+            edge.toggleClass('is-selected-edge', !hidden && relationSelected);
             edge.toggleClass('is-dimmed', !hidden && ((selected !== null && !incident) || (p.selectedRelationId !== null && p.selectedRelationId !== id && selected === null)));
           });
         });
@@ -363,8 +371,7 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
       const updateLabels = () => {
         const cy = cyRef.current;
         if (!cy) return;
-        const show = cy.zoom() > 1.55;
-        cy.nodes().toggleClass('show-label', show);
+        cy.nodes().removeClass('show-label');
       };
 
       (async () => {
@@ -495,7 +502,10 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
       const cy = cyRef.current;
       if (!cy || status !== 'ready') return;
       cy.edges().forEach((edge) => {
-        edge.data('label', props.relationLabels[edge.data('kind') as ArtifactRelationKind]);
+        edge.data(
+          'label',
+          `${props.relationLabels[edge.data('kind') as ArtifactRelationKind]} · ${edge.data('value') ?? ''}`,
+        );
       });
     }, [props.relationLabels, status]);
 
@@ -525,7 +535,9 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
           const hidden = !p.visibleRelationIds.has(id);
           const incident = selected !== null && (edge.data('source') === selected || edge.data('target') === selected);
           edge.toggleClass('is-hidden', hidden);
-          edge.toggleClass('is-focus', !hidden && (incident || p.selectedRelationId === id));
+          const relationSelected = p.selectedRelationId === id;
+          edge.toggleClass('is-focus', !hidden && (incident || relationSelected));
+          edge.toggleClass('is-selected-edge', !hidden && relationSelected);
           edge.toggleClass('is-dimmed', !hidden && ((selected !== null && !incident) || (p.selectedRelationId !== null && p.selectedRelationId !== id && selected === null)));
         });
       });
@@ -534,9 +546,11 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
     }, [props.visibleNodeIds, props.visibleRelationIds, props.selectedId, props.selectedRelationId, status, props.relations]);
 
     const updateLabels = () => {
+      // Labels are intentionally hover/selection-only. Zooming must not turn
+      // all names back on and reintroduce text collisions.
       const cy = cyRef.current;
       if (!cy) return;
-      cy.nodes().toggleClass('show-label', cy.zoom() > 1.55);
+      cy.nodes().removeClass('show-label');
     };
 
     return (

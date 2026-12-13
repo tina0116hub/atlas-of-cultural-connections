@@ -167,7 +167,7 @@ Generated artifact–artifact edges:
 | `python -m unittest discover` | **84 tests OK** |
 | Production build | pass |
 | GitHub Pages base path | pass; assets under `/atlas-of-cultural-connections/` |
-| Live verification | pending final push |
+| Live verification | pass — deploy commit `d9500e6` |
 
 Warnings are pre-existing data-quality gaps (un-georeferenced places, a generic reference-work source, and one place–place relation warning). They are not hidden.
 
@@ -184,4 +184,4 @@ Warnings are pre-existing data-quality gaps (un-georeferenced places, a generic 
 
 Live URL: https://tina0116hub.github.io/atlas-of-cultural-connections/
 
-The repository workflow builds and deploys `dist/` on `main`. Final commit and live verification are recorded in the session log after this report.
+The live page was verified after deploy commit `d9500e6`: title `ATLAS｜跨文化文物关系图谱`, manifest **1,094 entities / 1,206 relations**, default graph **77 artifacts / 143 relations**, 3 canvases, no browser console errors.

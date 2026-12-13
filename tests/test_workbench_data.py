@@ -39,7 +39,7 @@ class WorkbenchDataTests(unittest.TestCase):
     def test_counts_match_manifest(self) -> None:
         self.assertEqual(self.manifest["counts"]["entities"], len(self.entities))
         self.assertEqual(self.manifest["counts"]["relations"], len(self.relations))
-        self.assertEqual(len(self.artifacts), 1046)
+        self.assertEqual(len(self.artifacts), 1196)
 
     def test_entity_ids_unique(self) -> None:
         counts = Counter(entity["id"] for entity in self.entities)
@@ -118,6 +118,46 @@ class WorkbenchDataTests(unittest.TestCase):
         self.assertIn("source-type:Painting", cottage["keywords"])
         self.assertEqual(cottage["notes"], "oil on canvas")
         self.assertEqual(cottage["cultural_context"]["label"], "Netherlands")
+
+    def test_collar_source_fields_and_image(self) -> None:
+        collar = next(
+            entity for entity in self.artifacts if entity["id"] == "object:met-125390"
+        )
+        self.assertEqual(collar["repository"]["accession_number"], "C.I.40.56.1a–c")
+        self.assertEqual(collar["taxonomy"]["source_culture"], "China")
+        self.assertIn("source-type:Accessory-Neckwear", collar["keywords"])
+        self.assertIn("%E2%80%93", collar["media"][0]["url"])
+        self.assertTrue((DATA / "thumbs" / "object-met-125390.webp").exists())
+
+    def test_earring_source_fields_and_image(self) -> None:
+        earring = next(
+            entity for entity in self.artifacts if entity["id"] == "object:met-444693"
+        )
+        self.assertEqual(earring["taxonomy"]["source_culture"], None)
+        self.assertIn("Uzbekistan", earring["taxonomy"]["source_geography"])
+        self.assertEqual(earring["keywords"][-1], "source-type:Jewelry")
+        self.assertTrue((DATA / "thumbs" / "object-met-444693.webp").exists())
+
+    def test_quality_subset_is_within_agreed_range(self) -> None:
+        quality = []
+        for entity in self.artifacts:
+            taxonomy = entity.get("taxonomy") or {}
+            source_type = any(
+                keyword.startswith("source-type:") for keyword in entity.get("keywords", [])
+            )
+            aic_place = (
+                entity["repository"]["organization_id"] == "org:art-institute-of-chicago"
+                and bool(taxonomy.get("source_geography"))
+            )
+            if (
+                (taxonomy.get("civilization") or aic_place)
+                and source_type
+                and entity.get("media")
+                and entity["repository"].get("accession_number")
+            ):
+                quality.append(entity)
+        self.assertGreaterEqual(len(quality), 500)
+        self.assertLessEqual(len(quality), 800)
 
     def test_official_source_types_are_attached(self) -> None:
         tagged = [

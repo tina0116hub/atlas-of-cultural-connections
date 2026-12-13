@@ -5,8 +5,7 @@ export type ArtifactRelationKind =
   | 'SAME_CIVILIZATION'
   | 'SAME_MUSEUM'
   | 'SAME_OBJECT_TYPE'
-  | 'SAME_FUNCTION'
-  | 'SHARED_THEME';
+  | 'SAME_FUNCTION';
 
 export interface RelationDefinition {
   readonly labelZh: string;
@@ -44,13 +43,6 @@ export const RELATION_DEFINITIONS: Readonly<Record<ArtifactRelationKind, Relatio
     descriptionZh: '依据器物类型的编辑功能分类；用于比较，不是历史证据。',
     color: '#c78b5d',
     lineStyle: 'dashed',
-  },
-  SHARED_THEME: {
-    labelZh: '共享主题',
-    labelEn: 'Shared theme',
-    descriptionZh: '馆藏记录带有相同主题标签。',
-    color: '#b2a1d4',
-    lineStyle: 'dotted',
   },
 };
 
@@ -132,6 +124,15 @@ export const TOPIC_LABELS: Readonly<Record<string, TypeLabel>> = {
   words: { zh: '文字', en: 'Words' },
 };
 
+const CORE_REGIONS: Readonly<Record<string, TypeLabel>> = {
+  'east-asia': { zh: '东亚', en: 'East Asia' },
+  'south-asia': { zh: '南亚', en: 'South Asia' },
+  islamic: { zh: '伊斯兰文化区', en: 'Islamic cultural region' },
+  'europe-classical-medieval': { zh: '欧洲古典与中世纪', en: 'Classical & medieval Europe' },
+  africa: { zh: '非洲', en: 'Africa' },
+  americas: { zh: '美洲原住民文化区', en: 'Indigenous Americas' },
+};
+
 const CIVILIZATION_LABELS: Readonly<Record<string, TypeLabel>> = {
   china: { zh: '中国', en: 'China' },
   india: { zh: '印度', en: 'India' },
@@ -179,6 +180,7 @@ const CIVILIZATION_LABELS: Readonly<Record<string, TypeLabel>> = {
   islamic: { zh: '伊斯兰世界', en: 'Islamic world' },
   ottoman: { zh: '奥斯曼', en: 'Ottoman' },
   unknown: { zh: '未标注', en: 'Unspecified' },
+  ...CORE_REGIONS,
 };
 
 const MUSEUM_LABELS: Readonly<Record<string, TypeLabel>> = {
@@ -218,6 +220,11 @@ export interface Artifact {
   readonly accession: string | null;
   readonly sourceUrl: string | null;
   readonly sourceLabel: string;
+  readonly officialDescription: string | null;
+  readonly sourceCulture: string | null;
+  readonly sourceGeography: string | null;
+  readonly classificationSource: string | null;
+  readonly quality: boolean;
 }
 
 export interface ArtifactRelation {
@@ -422,6 +429,16 @@ const COUNTRY_ALIASES: Readonly<Record<string, string>> = {
   yemen: 'Yemen',
 };
 
+const KNOWN_COUNTRY_LABELS = new Set([
+  'China', 'India', 'Iran', 'Japan', 'Korea', 'Egypt', 'Peru', 'Tibet', 'Turkey',
+  'Uzbekistan', 'Syria', 'Iraq', 'Greece', 'Italy', 'France', 'England',
+  'United Kingdom', 'Germany', 'Mexico', 'Thailand', 'Cambodia', 'Indonesia',
+  'Nepal', 'Pakistan', 'Afghanistan', 'Russia', 'Spain', 'Portugal', 'Belgium',
+  'Switzerland', 'Austria', 'Poland', 'United States', 'Guatemala', 'Bolivia',
+  'Honduras', 'New Zealand', 'Aotearoa New Zealand', 'Papua New Guinea', 'Nigeria',
+  'Ghana', 'Sudan', 'Israel', 'Yemen', 'Australia', 'Hungary', 'Philippines',
+]);
+
 const COUNTRY_ZH: Readonly<Record<string, string>> = {
   China: '中国',
   India: '印度',
@@ -493,7 +510,7 @@ function sourceTypeKey(sourceType: string | null): ObjectTypeKey | null {
   if (/sculpt|figur|statue|statuette/.test(value)) return 'sculpture';
   if (/jewel|adornment/.test(value)) return 'jewellery';
   if (/textile|carpet|rug/.test(value)) return 'textile';
-  if (/costume|cloth|robe|dress/.test(value)) return 'clothing';
+  if (/costume|cloth|robe|dress|accessor/.test(value)) return 'clothing';
   // Broad material words such as "Ceramic" or "Metalwork" do not identify
   // an object class reliably (a ceramic can be a vessel or a figure), so they
   // fall through to the name/description rules.
@@ -554,6 +571,15 @@ function sourceOf(entity: AtlasEntity): { url: string | null; label: string } {
   return { url: null, label: provider };
 }
 
+function normalizeCountry(value: string | null): string | null {
+  if (!value) return null;
+  return value
+    .replace(/^attributed to\s+/i, '')
+    .replace(/^present-day\s+/i, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
 export function buildArtifactGraph(
   entities: readonly AtlasEntity[],
   relations: readonly AtlasRelation[],
@@ -580,13 +606,40 @@ export function buildArtifactGraph(
         ? 'knowledge'
         : FUNCTION_BY_TYPE[typeKey];
       const civ = cleanCivilization(entity.cultural_context.label);
+      const taxonomy = entity.taxonomy;
       const rawThemes = entity.keywords
         .filter((keyword) => keyword.startsWith('topic:'))
         .map((keyword) => keyword.slice(6));
+      const coreKey = taxonomy?.civilization ?? null;
       const media: MediaReference | undefined = entity.media.find((item) => item.is_primary) ?? entity.media[0];
       const source = sourceOf(entity);
       const museumId = entity.repository?.organization_id ?? null;
-      const country = countryByArtifact.get(entity.id) ?? civ.country ?? null;
+      const rawCountry = normalizeCountry(
+        taxonomy?.country_region ?? countryByArtifact.get(entity.id) ?? null,
+      );
+      const country = rawCountry && KNOWN_COUNTRY_LABELS.has(rawCountry) ? rawCountry : null;
+      const sourceCulture = taxonomy?.source_culture ?? null;
+      const sourceGeography = taxonomy?.source_geography ?? null;
+      // Main display admission: official source URL, real image field, official
+      // classification, and a traceable core-region assignment. Records that do
+      // not meet all four stay in the archive JSON but not in the graph.
+      const hasSourceContext = Boolean(
+        coreKey || taxonomy?.source_culture || taxonomy?.source_geography || taxonomy?.country_region,
+      );
+      // Core-region records enter on their region evidence. AIC has no culture
+      // field; it may enter only as a country/place record, never as a guessed
+      // civilization. The final display is capped at 800 below.
+      const countryOnlyAic = Boolean(
+        museumId === 'org:art-institute-of-chicago' && taxonomy?.source_geography,
+      );
+      const quality = Boolean(
+        hasSourceContext &&
+          media?.url &&
+          source.url &&
+          sourceType &&
+          entity.repository?.accession_number &&
+          (coreKey || countryOnlyAic),
+      );
       return {
         id: entity.id,
         name: entity.name,
@@ -599,9 +652,11 @@ export function buildArtifactGraph(
         museum: museumId
           ? (MUSEUM_LABELS[museumId] ?? { zh: museumId, en: museumId })
           : { zh: '未记录', en: 'Unrecorded' },
-        civilizationKey: civ.key,
-        civilizationRaw: civ.raw,
-        civilization: CIVILIZATION_LABELS[civ.key] ?? { zh: civ.raw ?? '未标注', en: civ.raw ?? 'Unspecified' },
+        civilizationKey: coreKey ?? 'unknown',
+        civilizationRaw: sourceCulture ?? sourceGeography ?? civ.raw,
+        civilization:
+          CIVILIZATION_LABELS[coreKey ?? 'unknown'] ??
+          { zh: coreKey ?? '未标注', en: coreKey ?? 'Unspecified' },
         country,
         countryZh: country ? (COUNTRY_ZH[country] ?? country) : null,
         objectType: typeKey,
@@ -618,11 +673,27 @@ export function buildArtifactGraph(
         accession: entity.repository?.accession_number ?? null,
         sourceUrl: source.url,
         sourceLabel: source.label,
+        officialDescription: taxonomy?.official_description ?? null,
+        sourceCulture,
+        sourceGeography,
+        classificationSource: taxonomy?.classification_source ?? null,
+        quality,
       };
     })
+    .filter((artifact) => artifact.quality)
     .filter((artifact, index, list) => list.findIndex((candidate) => candidate.id === artifact.id) === index);
 
-  const artifactById = new Map(artifacts.map((artifact) => [artifact.id, artifact]));
+  // Keep the public graph within the agreed 500–800 quality envelope. Core
+  // regions first, then described AIC records, then the remaining AIC records.
+  const orderedArtifacts = [...artifacts].sort((a, b) => {
+    const core = Number(a.civilizationKey !== 'unknown') - Number(b.civilizationKey !== 'unknown');
+    if (core !== 0) return -core;
+    const described = Number(Boolean(a.officialDescription)) - Number(Boolean(b.officialDescription));
+    if (described !== 0) return -described;
+    return a.id.localeCompare(b.id);
+  });
+  const displayedArtifacts = orderedArtifacts.slice(0, 800);
+  const artifactById = new Map(displayedArtifacts.map((artifact) => [artifact.id, artifact]));
   const relationKeys = new Set<string>();
   const relationList: ArtifactRelation[] = [];
 
@@ -716,12 +787,6 @@ export function buildArtifactGraph(
     'SAME_FUNCTION',
     (artifact) => artifact.functionKey,
     (artifact) => artifact.functionLabel.zh,
-    2,
-  );
-  addGroupEdges(
-    'SHARED_THEME',
-    (artifact) => (artifact.themes.length ? artifact.themes.join('|') : null),
-    (artifact) => artifact.themeLabels.map((label) => label.zh).join('、'),
     2,
   );
 

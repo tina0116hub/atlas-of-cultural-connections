@@ -103,6 +103,12 @@ function groupPositions(artifacts: readonly Artifact[]): Record<string, { x: num
 }
 
 const CIV_COLORS: Record<string, string> = {
+  'east-asia': '#c65f4a',
+  'south-asia': '#d0a04d',
+  islamic: '#5aa9a4',
+  'europe-classical-medieval': '#7f97b4',
+  africa: '#b08052',
+  americas: '#b56e51',
   china: '#c65f4a',
   india: '#d0a04d',
   iran: '#5aa9a4',
@@ -264,10 +270,6 @@ const stylesheet = (): cytoscape.StylesheetJson => [
   {
     selector: 'edge[kind = "SAME_FUNCTION"]',
     style: { opacity: 0.32 },
-  },
-  {
-    selector: 'edge[kind = "SHARED_THEME"]',
-    style: { opacity: 0.38 },
   },
   {
     selector: 'edge.is-focus',

@@ -236,6 +236,30 @@ def _check_required(
             report.error(code, f"{location}.{key}", "required field is missing (use null for 'not recorded')")
 
 
+def _check_taxonomy(value: Any, location: str, report: Report) -> None:
+    keys = (
+        "source_culture",
+        "source_geography",
+        "source_period",
+        "source_classification",
+        "country_region",
+        "civilization",
+        "classification_source",
+        "official_description",
+        "description_source_record_index",
+    )
+    if not isinstance(value, dict):
+        report.error("TAXONOMY_TYPE", location, "expected an object")
+        return
+    _check_required(value, keys, location, report)
+    _check_unknown_fields(value, keys, location, report)
+    for key in ("source_culture", "source_geography", "source_period", "source_classification", "country_region", "civilization", "classification_source", "official_description"):
+        if not _is_optional_str(value.get(key)):
+            report.error("TAXONOMY_FIELD", f"{location}.{key}", "expected a string or null")
+    if value.get("description_source_record_index") is not None and not isinstance(value.get("description_source_record_index"), int):
+        report.error("TAXONOMY_INDEX", f"{location}.description_source_record_index", "expected an integer or null")
+
+
 def _check_unknown_fields(
     obj: dict[str, Any], known: Sequence[str], location: str, report: Report
 ) -> None:
@@ -696,7 +720,9 @@ def _check_entity(
         return None
 
     _check_required(entity, ENTITY_REQUIRED, location, report)
-    _check_unknown_fields(entity, ENTITY_REQUIRED, location, report)
+    _check_unknown_fields(entity, ENTITY_REQUIRED + ('taxonomy',), location, report)
+    if 'taxonomy' in entity and entity['taxonomy'] is not None:
+        _check_taxonomy(entity['taxonomy'], f'{location}.taxonomy', report)
 
     entity_id = entity.get("id")
     entity_type = entity.get("entity_type")

@@ -722,3 +722,11 @@
 .viewMode:hover, .viewMode[data-active='true'] { border-color: rgba(226, 194, 140, 0.68); color: #f0dfbd; background: rgba(198,161,101,.08); }
 @media (max-width: 860px) { .viewModeWrap { margin-left: 0; } .viewMode { height: 26px; padding: 0 6px; } }
 .relationAccession { color: #7f8d87; font-family: 'Cascadia Mono', Consolas, monospace; font-size: 8px; }
+
+.officialText {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.65;
+  color: #aeb7ad;
+  white-space: pre-line;
+}

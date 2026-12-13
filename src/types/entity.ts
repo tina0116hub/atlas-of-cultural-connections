@@ -164,6 +164,29 @@ export interface RepositoryInfo {
  *  - CONCEPT requires `concept_kind`
  *  - OBJECT and WORK may use `repository`
  */
+
+/** Museum fields and the traceable editorial interpretation derived from them. */
+export interface SourceTaxonomy {
+  /** Museum's own Culture field, verbatim (null when absent). */
+  source_culture: string | null;
+  /** Museum's own Geography/place field, verbatim (null when absent). */
+  source_geography: string | null;
+  /** Museum's own Period/Dynasty/Reign field, verbatim. */
+  source_period: string | null;
+  /** Museum's own object classification field, verbatim. */
+  source_classification: string | null;
+  /** Country/region supported by source geography, not by Culture. */
+  country_region: string | null;
+  /** Core civilization/region key, or null when evidence is insufficient. */
+  civilization: string | null;
+  /** Which record/rule produced the fields above. */
+  classification_source: string;
+  /** Official museum overview, verbatim; null when the museum provides none. */
+  official_description: string | null;
+  /** Index into source_records for the official description. */
+  description_source_record_index: number | null;
+}
+
 export interface AtlasEntity {
   id: string;
   entity_type: EntityType;
@@ -214,6 +237,9 @@ export interface AtlasEntity {
   last_updated: IsoDate;
 
   editorial_status: EditorialStatus;
+
+  /** Structured museum fields and their interpretable core-region mapping. */
+  taxonomy?: SourceTaxonomy | null;
 
   /** Lower-case search terms; not shown as headings. */
   keywords: string[];

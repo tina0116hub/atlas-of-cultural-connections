@@ -216,10 +216,12 @@ function DetailPanel({
         <div className={styles.relationPair}>
           <button type="button" onClick={() => source && onSelectArtifact(source.id)}>
             {source?.name ?? relation.source}
+            {source?.accession ? <span className={styles.relationAccession}> · {source.accession}</span> : null}
           </button>
           <span aria-hidden="true">↔</span>
           <button type="button" onClick={() => target && onSelectArtifact(target.id)}>
             {target?.name ?? relation.target}
+            {target?.accession ? <span className={styles.relationAccession}> · {target.accession}</span> : null}
           </button>
         </div>
         <dl className={styles.facts}>
@@ -300,6 +302,15 @@ function DetailPanel({
       ) : null}
 
       <div className={styles.sectionRule}>
+        <h3 className={styles.sectionTitle}>{copy.officialDescription}</h3>
+        {artifact.officialDescription ? (
+          <p className={styles.officialText}>{artifact.officialDescription}</p>
+        ) : (
+          <p className={styles.metaNote}>{copy.noOfficialDescription}</p>
+        )}
+      </div>
+
+      <div className={styles.sectionRule}>
         <h3 className={styles.sectionTitle}>
           {copy.related} <span>{incident.length}</span>
         </h3>
@@ -376,6 +387,14 @@ function WorkbenchInner() {
         .sort((a, b) => (degree.get(b.id) ?? 0) - (degree.get(a.id) ?? 0) || a.name.localeCompare(b.name))
         .slice(0, 4)
         .forEach((artifact) => selected.add(artifact.id));
+    }
+    // Preserve the established 47-node reading surface while the full quality
+    // subset (523) remains available through “显示全部”.
+    for (const artifact of [...artifacts].sort(
+      (a, b) => (degree.get(b.id) ?? 0) - (degree.get(a.id) ?? 0) || a.name.localeCompare(b.name),
+    )) {
+      if (selected.size >= 47) break;
+      selected.add(artifact.id);
     }
     return selected;
   }, [artifacts, relations]);

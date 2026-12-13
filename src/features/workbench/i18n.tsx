@@ -45,6 +45,8 @@ export interface UiCopy {
   readonly source: string;
   readonly official: string;
   readonly openOfficial: string;
+  readonly officialDescription: string;
+  readonly noOfficialDescription: string;
   readonly related: string;
   readonly relatedCount: string;
   readonly basis: string;
@@ -104,6 +106,8 @@ const ZH: UiCopy = {
   source: '来源',
   official: '官方馆藏页面',
   openOfficial: '查看博物馆原件',
+  officialDescription: '馆方介绍',
+  noOfficialDescription: '暂无馆方介绍',
   related: '关联文物',
   relatedCount: '条关系',
   basis: '关系依据',
@@ -163,6 +167,8 @@ const EN: UiCopy = {
   source: 'Source',
   official: 'Official collection record',
   openOfficial: 'View at the museum',
+  officialDescription: 'Museum description',
+  noOfficialDescription: 'No museum description available.',
   related: 'Related artifacts',
   relatedCount: 'relations',
   basis: 'Why this edge exists',
@@ -188,7 +194,6 @@ export const RELATION_UI: Readonly<
   SAME_MUSEUM: { zh: '同一博物馆', en: 'Same museum', color: '#8fa8b4' },
   SAME_OBJECT_TYPE: { zh: '同一器物类型', en: 'Same object type', color: '#63b6a7' },
   SAME_FUNCTION: { zh: '同一功能', en: 'Same function', color: '#c78b5d' },
-  SHARED_THEME: { zh: '共享主题', en: 'Shared theme', color: '#b2a1d4' },
 };
 
 interface LanguageState {

@@ -36,7 +36,7 @@ class MultiSourceTestCase(unittest.TestCase):
         met = [entity for entity in self.entities if any(
             source["provider"] == "The Metropolitan Museum of Art" for source in entity["source_records"]
         )]
-        self.assertEqual(len(met), 215)
+        self.assertEqual(len(met), 365)
 
     def test_first_batch_has_at_least_40_entities(self) -> None:
         non_met = [entity for entity in self.entities if not any(

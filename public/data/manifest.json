@@ -3,8 +3,8 @@
   "schema_version": "1.2.0",
   "generated_at": "2026-12-05",
   "counts": {
-    "entities": 1094,
-    "relations": 1206,
+    "entities": 1244,
+    "relations": 1356,
     "collections": 0
   },
   "files": {

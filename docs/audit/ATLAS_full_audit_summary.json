@@ -1,0 +1,66 @@
+{
+  "artifacts": 1196,
+  "entities": 1244,
+  "raw_relations": 1356,
+  "quality_display": 741,
+  "excluded_archive": 455,
+  "images": {
+    "real_local": 1196
+  },
+  "image_real": 1196,
+  "descriptions": {
+    "official": 592,
+    "absent": 604
+  },
+  "quality_descriptions": {
+    "official": 285,
+    "absent": 456
+  },
+  "source_urls": {
+    "ok": 839,
+    "blocked": 334,
+    "unverified": 23
+  },
+  "source_classification_missing": 81,
+  "date_missing": 12,
+  "material_missing": 73,
+  "source_culture_missing": 459,
+  "source_geography_missing": 542,
+  "country_missing": 563,
+  "civilization_missing": 792,
+  "duplicate_accession_groups": 0,
+  "museums": {
+    "org:cleveland-museum-of-art": 450,
+    "org:metropolitan-museum-of-art": 334,
+    "org:rijksmuseum": 12,
+    "org:art-institute-of-chicago": 400
+  },
+  "quality_museums": {
+    "org:cleveland-museum-of-art": 143,
+    "org:metropolitan-museum-of-art": 198,
+    "org:art-institute-of-chicago": 400
+  },
+  "civilizations": {
+    "islamic": 83,
+    "east-asia": 90,
+    "africa": 46,
+    "europe-classical-medieval": 47,
+    "south-asia": 81,
+    "americas": 57,
+    "unknown": 792
+  },
+  "quality_civilizations": {
+    "islamic": 81,
+    "east-asia": 65,
+    "africa": 45,
+    "europe-classical-medieval": 47,
+    "south-asia": 61,
+    "americas": 42,
+    "unknown": 400
+  },
+  "quality_country_unknown": 191,
+  "exclusion_reasons": {
+    "no supported core region or AIC source geography": 374,
+    "official classification missing": 81
+  }
+}

@@ -40,12 +40,17 @@ function initials(name: string): string {
 }
 
 function placeholder(name: string, badge = ''): string {
+  const isAic = badge === 'AIC';
+  const background = isAic ? '#e7ddc8' : '#17252a';
+  const stroke = isAic ? '#8a6f42' : '#9d8a68';
+  const text = isAic ? '#2b393b' : '#c6a165';
+  const badgeText = isAic ? '#7a3d2c' : '#e0bd7b';
   const svg =
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">` +
-    `<rect width="80" height="80" fill="#17252a"/>` +
-    `<circle cx="40" cy="36" r="23" fill="none" stroke="#9d8a68" stroke-width="1.2"/>` +
-    `<text x="40" y="42" text-anchor="middle" font-family="Arial" font-size="15" fill="#c6a165">${initials(name)}</text>` +
-    (badge ? `<text x="40" y="68" text-anchor="middle" font-family="Arial" font-size="9" font-weight="bold" fill="#e0bd7b">${badge}</text>` : '') +
+    `<rect width="80" height="80" fill="${background}"/>` +
+    `<circle cx="40" cy="34" r="23" fill="none" stroke="${stroke}" stroke-width="1.5"/>` +
+    `<text x="40" y="40" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold" fill="${text}">${initials(name)}</text>` +
+    (badge ? `<text x="40" y="68" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold" fill="${badgeText}">${badge}</text>` : '') +
     `</svg>`;
   return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
 }

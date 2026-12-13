@@ -1,0 +1,112 @@
+{
+  "source_labels": 288,
+  "groups": 84,
+  "unmerged": 18,
+  "egypt_labels": 13,
+  "japan_labels": 6,
+  "egypt_records": 32,
+  "japan_records": 21,
+  "unknown_records": 348,
+  "top_groups": [
+    [
+      "未标注",
+      348
+    ],
+    [
+      "法国",
+      96
+    ],
+    [
+      "意大利",
+      48
+    ],
+    [
+      "美国",
+      47
+    ],
+    [
+      "印度",
+      39
+    ],
+    [
+      "埃及",
+      32
+    ],
+    [
+      "中国",
+      31
+    ],
+    [
+      "荷兰",
+      24
+    ],
+    [
+      "墨西哥",
+      22
+    ],
+    [
+      "印度尼西亚",
+      22
+    ],
+    [
+      "日本",
+      21
+    ],
+    [
+      "西非",
+      17
+    ],
+    [
+      "伊朗",
+      16
+    ],
+    [
+      "英国",
+      16
+    ],
+    [
+      "西哥特",
+      16
+    ],
+    [
+      "德国",
+      15
+    ],
+    [
+      "拜占庭帝国",
+      13
+    ],
+    [
+      "佛兰德斯",
+      11
+    ],
+    [
+      "希腊",
+      9
+    ],
+    [
+      "土耳其",
+      9
+    ]
+  ],
+  "unmerged_labels": [
+    "Turkish or Iranian",
+    "German or Italian",
+    "Southern Cambodia or Vietnam",
+    "Greek or Italic",
+    "Spanish, Mexico",
+    "Iranian or Turkish",
+    "Southern Russian or Iranian",
+    "Netherlands, or possibly France, 14th century",
+    "Indian or Iranian",
+    "Syrian or Egyptian",
+    "Indian, Sindh (now Pakistan)",
+    "blade, Turkish; hilt and scabbard, European, possibly Italian",
+    "Franco-Netherlandish, active Paris(?), 15th century",
+    "Syrian or Turkish",
+    "grip, Indian; guard, scabbard, and decoration on blade, Turkish; blade, Iranian",
+    "Colonial Spanish, probably Mexico",
+    "Iranian or Indian",
+    "South Mexican or Guatemalan"
+  ]
+}

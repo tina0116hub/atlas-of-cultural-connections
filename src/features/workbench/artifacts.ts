@@ -443,6 +443,7 @@ const COUNTRY_ZH: Readonly<Record<string, string>> = {
   Korea: '朝鲜半岛',
   Egypt: '埃及',
   Peru: '秘鲁',
+  Tibet: '西藏',
   Uzbekistan: '乌兹别克斯坦',
   Turkey: '土耳其',
   Syria: '叙利亚',
@@ -451,6 +452,7 @@ const COUNTRY_ZH: Readonly<Record<string, string>> = {
   Italy: '意大利',
   France: '法国',
   England: '英国',
+  'United Kingdom': '英国',
   Netherlands: '荷兰',
   Germany: '德国',
   'United States': '美国',
@@ -464,16 +466,24 @@ const COUNTRY_ZH: Readonly<Record<string, string>> = {
   Russia: '俄罗斯',
   Yemen: '也门',
   'New Zealand': '新西兰',
+  'Aotearoa New Zealand': '新西兰（奥特亚罗瓦）',
   'Papua New Guinea': '巴布亚新几内亚',
   Nigeria: '尼日利亚',
+  Ghana: '加纳',
+  Sudan: '苏丹',
+  Israel: '以色列',
   Australia: '澳大利亚',
   Guatemala: '危地马拉',
+  Bolivia: '玻利维亚',
+  Honduras: '洪都拉斯',
   Spain: '西班牙',
   Portugal: '葡萄牙',
   Belgium: '比利时',
   Switzerland: '瑞士',
   Austria: '奥地利',
   Poland: '波兰',
+  Hungary: '匈牙利',
+  Philippines: '菲律宾',
 };
 
 function cleanCivilization(label: string | null): {
@@ -569,11 +579,15 @@ function sourceOf(entity: AtlasEntity): { url: string | null; label: string } {
 
 function normalizeCountry(value: string | null): string | null {
   if (!value) return null;
-  return value
+  const normalized = value
     .replace(/^attributed to\s+/i, '')
     .replace(/^present-day\s+/i, '')
     .replace(/\s+/g, ' ')
     .trim();
+  // Keep the filter from showing two Chinese labels for the same country.
+  if (normalized === 'Aotearoa New Zealand') return 'New Zealand';
+  if (normalized === 'England') return 'United Kingdom';
+  return normalized;
 }
 
 export function buildArtifactGraph(

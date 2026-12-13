@@ -59,10 +59,8 @@ export interface UiCopy {
   readonly mobileDetail: string;
   readonly close: string;
   readonly sourceCount: string;
-  readonly metadataBasis: string;
   readonly showAll: string;
   readonly showFocus: string;
-  readonly groupingNote: string;
 }
 
 const ZH: UiCopy = {
@@ -95,9 +93,9 @@ const ZH: UiCopy = {
   loadError: '数据加载失败。',
   retry: '重试',
   empty: '没有符合条件的文物',
-  emptyHint: '减少筛选项，或清除搜索后重试。',
+  emptyHint: '减少筛选或清除搜索。',
   detailEmpty: '选择一件文物',
-  detailHint: '点击网络中的缩略图，查看馆藏信息、来源链接与可解释的关系。',
+  detailHint: '点击缩略图查看馆藏信息与关联文物。',
   selectArtifact: '文物详情',
   type: '文物类型',
   date: '年代',
@@ -122,8 +120,6 @@ const ZH: UiCopy = {
   sourceCount: '件',
   showAll: '显示全部',
   showFocus: '返回精选',
-  groupingNote: '节点边框颜色按文明分组；筛选与详情显示具体文明。',
-  metadataBasis: '分类依据：馆藏名称与馆藏元数据；仅用于比较，不表示历史传播。',
 };
 
 const EN: UiCopy = {
@@ -156,9 +152,9 @@ const EN: UiCopy = {
   loadError: 'The dataset could not be loaded.',
   retry: 'Retry',
   empty: 'No artifacts match these filters',
-  emptyHint: 'Remove a filter, or clear the search and try again.',
+  emptyHint: 'Remove a filter or clear the search.',
   detailEmpty: 'Select an artifact',
-  detailHint: 'Click a thumbnail in the network to read its collection record, source link and explained relationships.',
+  detailHint: 'Click a thumbnail to read its collection record and related artifacts.',
   selectArtifact: 'Artifact record',
   type: 'Object type',
   date: 'Date',
@@ -183,8 +179,6 @@ const EN: UiCopy = {
   sourceCount: '',
   showAll: 'Show all',
   showFocus: 'Back to focus',
-  groupingNote: 'Node border colours group artifacts by civilization; filters and details give the recorded attribution.',
-  metadataBasis: 'Classification is based on the recorded object name and metadata; it is for comparison, not a claim of historical transmission.',
 };
 
 export const RELATION_UI: Readonly<

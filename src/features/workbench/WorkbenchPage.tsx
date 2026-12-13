@@ -207,7 +207,7 @@ function DetailPanel({
           </button>
         </div>
         <h2 className={styles.detailTitle}>{relLabel(relation.kind)}</h2>
-        <p className={styles.detailSub}>{lang === 'zh' ? relation.basis : relation.basisEn}</p>
+        <p className={styles.detailSub}>{relation.value} · {relation.groupSize} {copy.sourceCount}</p>
         <div className={styles.relationPair}>
           <button type="button" onClick={() => source && onSelectArtifact(source.id)}>
             {source?.name ?? relation.source}
@@ -220,15 +220,13 @@ function DetailPanel({
         <dl className={styles.facts}>
           <div className={styles.fact}>
             <dt>{copy.basis}</dt>
-            <dd>{lang === 'zh' ? relation.basis : relation.basisEn}</dd>
+            <dd>{relation.value}</dd>
           </div>
           <div className={styles.fact}>
-            <dt>{copy.visible}</dt>
-            <dd>{relation.groupSize} {copy.sourceCount}</dd>
+            <dt>{copy.artifacts}</dt>
+            <dd>{relation.groupSize}</dd>
           </div>
         </dl>
-        <p className={styles.metaNote}>{copy.groupingNote}</p>
-        <p className={styles.metaNote}>{copy.metadataBasis}</p>
       </div>
     );
   }
@@ -247,7 +245,6 @@ function DetailPanel({
             </span>
           ))}
         </div>
-        <p className={styles.metaNote}>{copy.metadataBasis}</p>
       </div>
     );
   }
@@ -326,7 +323,7 @@ function DetailPanel({
                       {other?.name ?? otherId}
                       {other?.accession ? <span className={styles.relationAccession}> · {other.accession}</span> : null}
                     </span>
-                    <span className={styles.relationBasis}>{lang === 'zh' ? item.basis : item.basisEn}</span>
+                    <span className={styles.relationBasis}>{item.value}</span>
                   </span>
                 </button>
               );
@@ -334,14 +331,6 @@ function DetailPanel({
           </div>
         )}
       </div>
-
-      {artifact.civilizationRaw ? (
-        <p className={styles.metaNote}>
-          {lang === 'zh' ? '馆藏文明标注：' : 'Recorded civilization: '}
-          {artifact.civilizationRaw}
-        </p>
-      ) : null}
-      <p className={styles.metaNote}>{copy.metadataBasis}</p>
     </div>
   );
 }
@@ -380,7 +369,7 @@ function WorkbenchInner() {
     for (const group of groups.values()) {
       [...group]
         .sort((a, b) => (degree.get(b.id) ?? 0) - (degree.get(a.id) ?? 0) || a.name.localeCompare(b.name))
-        .slice(0, 8)
+        .slice(0, 3)
         .forEach((artifact) => selected.add(artifact.id));
     }
     return selected;

@@ -39,7 +39,7 @@ class WorkbenchDataTests(unittest.TestCase):
     def test_counts_match_manifest(self) -> None:
         self.assertEqual(self.manifest["counts"]["entities"], len(self.entities))
         self.assertEqual(self.manifest["counts"]["relations"], len(self.relations))
-        self.assertEqual(len(self.artifacts), 246)
+        self.assertEqual(len(self.artifacts), 1046)
 
     def test_entity_ids_unique(self) -> None:
         counts = Counter(entity["id"] for entity in self.entities)
@@ -71,12 +71,8 @@ class WorkbenchDataTests(unittest.TestCase):
         for artifact in self.artifacts:
             slug = image_slug(artifact["id"])
             self.assertTrue(
-                (DATA / "thumbs" / f"{slug}.jpg").exists(),
+                (DATA / "thumbs" / f"{slug}.webp").exists(),
                 f"missing thumbnail for {artifact['id']}",
-            )
-            self.assertTrue(
-                (DATA / "artifacts" / f"{slug}.jpg").exists(),
-                f"missing detail image for {artifact['id']}",
             )
 
     def test_no_empty_artifact_names_or_media_urls(self) -> None:
@@ -93,9 +89,9 @@ class WorkbenchDataTests(unittest.TestCase):
         new = [
             entity
             for entity in self.artifacts
-            if "phase-workbench" in (entity.get("keywords") or [])
+            if "catalogue-open-data" in (entity.get("keywords") or []) and entity["repository"]["organization_id"] == "org:cleveland-museum-of-art"
         ]
-        self.assertEqual(len(new), 20)
+        self.assertEqual(len(new), 400)
         for entity in new:
             self.assertEqual(entity["repository"]["organization_id"], "org:cleveland-museum-of-art")
             self.assertTrue(entity["source_records"])

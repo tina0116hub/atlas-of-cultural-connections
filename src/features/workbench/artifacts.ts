@@ -185,6 +185,7 @@ const MUSEUM_LABELS: Readonly<Record<string, TypeLabel>> = {
   'org:metropolitan-museum-of-art': { zh: '大都会艺术博物馆', en: 'The Metropolitan Museum of Art' },
   'org:cleveland-museum-of-art': { zh: '克利夫兰艺术博物馆', en: 'Cleveland Museum of Art' },
   'org:rijksmuseum': { zh: '荷兰国立博物馆', en: 'Rijksmuseum' },
+  'org:art-institute-of-chicago': { zh: '芝加哥艺术博物馆', en: 'Art Institute of Chicago' },
   'org:penn-museum': { zh: '宾夕法尼亚大学博物馆', en: 'Penn Museum' },
   'org:university-of-washington': { zh: '华盛顿大学', en: 'University of Washington' },
   'org:encyclopaedia-britannica': { zh: '《大英百科全书》', en: 'Encyclopaedia Britannica' },
@@ -506,8 +507,8 @@ export function buildArtifactGraph(
         nameTranslations: entity.name_translations,
         entityType: entity.entity_type as 'OBJECT' | 'WORK',
         entity,
-        thumb: media ? dataUrl(`thumbs/${imageSlug(entity.id)}.jpg`) : PLACEHOLDER_THUMB,
-        image: media ? dataUrl(`artifacts/${imageSlug(entity.id)}.jpg`) : null,
+        thumb: media ? dataUrl(`thumbs/${imageSlug(entity.id)}.webp`) : PLACEHOLDER_THUMB,
+        image: media ? dataUrl(`thumbs/${imageSlug(entity.id)}.webp`) : null,
         museumId,
         museum: museumId
           ? (MUSEUM_LABELS[museumId] ?? { zh: museumId, en: museumId })

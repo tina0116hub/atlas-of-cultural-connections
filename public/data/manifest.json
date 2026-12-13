@@ -3,8 +3,8 @@
   "schema_version": "1.2.0",
   "generated_at": "2026-12-05",
   "counts": {
-    "entities": 293,
-    "relations": 406,
+    "entities": 1094,
+    "relations": 1206,
     "collections": 0
   },
   "files": {
@@ -13,5 +13,5 @@
     "collections": "collections/collections.json",
     "geography": "geography/places.geojson"
   },
-  "note": "Machine-checked multi-source pilot: 215 Met records + 56 Cleveland + 13 Rijksmuseum + 9 contextual records, 293 entities / 406 relations. Twenty additional Cleveland CC0 records were added through the official Open Access API; human review pending. Source-stated links are not presented as reconstructed routes."
+  "note": "Official museum open-data catalogue. Primary sources: The Metropolitan Museum of Art, Cleveland Museum of Art and Art Institute of Chicago open-access APIs. No records are duplicated or inferred; human review pending."
 }

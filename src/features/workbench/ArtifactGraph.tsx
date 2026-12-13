@@ -2,6 +2,7 @@ import type cytoscape from 'cytoscape';
 import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from 'react';
 import type { Artifact, ArtifactRelation, ArtifactRelationKind } from './artifacts';
 import { RELATION_DEFINITIONS } from './artifacts';
+import { useLanguage } from './i18n';
 import styles from './ArtifactGraph.module.css';
 
 type Core = cytoscape.Core;
@@ -263,6 +264,7 @@ const stylesheet = (): cytoscape.StylesheetJson => [
 
 export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>(
   function ArtifactGraph(props, ref) {
+    const { copy } = useLanguage();
     const containerRef = useRef<HTMLDivElement>(null);
     const cyRef = useRef<Core | null>(null);
     const propsRef = useRef(props);
@@ -343,7 +345,13 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
               data: {
                 id: artifact.id,
                 name: artifact.name,
-                thumb: artifact.thumb || placeholder(artifact.name),
+                thumbUrl: artifact.thumb || placeholder(artifact.name),
+                // Initial view only requests images for the focused subset.
+                // Hidden nodes keep a local data-URI placeholder, so a 1,000+
+                // catalog does not trigger 1,000 image requests on load.
+                thumb: propsRef.current.visibleNodeIds.has(artifact.id)
+                  ? artifact.thumb || placeholder(artifact.name)
+                  : placeholder(artifact.name),
                 border: CIV_COLORS[artifact.civilizationKey] ?? '#6f7f80',
               },
             })),
@@ -436,6 +444,22 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
     useEffect(() => {
       const cy = cyRef.current;
       if (!cy || status !== 'ready') return;
+      const byId = new Map(props.artifacts.map((artifact) => [artifact.id, artifact]));
+      cy.batch(() => {
+        cy.nodes().forEach((node) => {
+          const artifact = byId.get(node.id());
+          if (!artifact) return;
+          const next = props.visibleNodeIds.has(node.id())
+            ? artifact.thumb || placeholder(artifact.name)
+            : placeholder(artifact.name);
+          if (node.data('thumb') !== next) node.data('thumb', next);
+        });
+      });
+    }, [props.artifacts, props.visibleNodeIds, status]);
+
+    useEffect(() => {
+      const cy = cyRef.current;
+      if (!cy || status !== 'ready') return;
       cy.edges().forEach((edge) => {
         edge.data('label', props.relationLabels[edge.data('kind') as ArtifactRelationKind]);
       });
@@ -483,12 +507,12 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
 
     return (
       <div className={styles.wrap}>
-        <div ref={containerRef} className={styles.canvas} role="img" aria-label="Artifact relationship network" />
-        {status === 'loading' ? <div className={styles.state}>正在绘制关系网络…</div> : null}
+        <div ref={containerRef} className={styles.canvas} role="img" aria-label={copy.graph} />
+        {status === 'loading' ? <div className={styles.state}>{copy.loading}</div> : null}
         {status === 'error' ? (
           <div className={styles.state} role="alert">
-            <p>关系网络初始化失败。</p>
-            <button type="button" onClick={() => setRetry((value) => value + 1)}>重试</button>
+            <p>{copy.loadError}</p>
+            <button type="button" onClick={() => setRetry((value) => value + 1)}>{copy.retry}</button>
           </div>
         ) : null}
         {props.empty && status === 'ready' ? (

@@ -387,10 +387,15 @@ function WorkbenchInner() {
       a.id.localeCompare(b.id);
 
     const selected = new Set<string>();
-    const museumIds = [...new Set(artifacts.map((artifact) => artifact.museumId ?? 'unknown'))].sort();
+    // The overview must be image-bearing. AIC has 308 records but no cleared
+    // local images, so it remains available under 显示全部/筛选, not in the
+    // default 120. Met and Cleveland supply the default image-bearing pool.
+    const imageArtifacts = artifacts.filter((artifact) => Boolean(artifact.image));
+    const pool = imageArtifacts.length >= 120 ? imageArtifacts : artifacts;
+    const museumIds = [...new Set(pool.map((artifact) => artifact.museumId ?? 'unknown'))].sort();
     const perMuseum = Math.ceil(120 / Math.max(1, museumIds.length));
     for (const museumId of museumIds) {
-      const museumArtifacts = artifacts
+      const museumArtifacts = pool
         .filter((artifact) => (artifact.museumId ?? 'unknown') === museumId)
         .sort(byDegree);
       const museumSelected = new Set<string>();

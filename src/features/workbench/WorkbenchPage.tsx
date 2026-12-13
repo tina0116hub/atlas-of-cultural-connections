@@ -371,31 +371,66 @@ function WorkbenchInner() {
   const byId = useMemo(() => new Map(artifacts.map((item) => [item.id, item])), [artifacts]);
 
   const representativeIds = useMemo(() => {
-    const groups = new Map<string, Artifact[]>();
-    for (const artifact of artifacts) {
-      const group = groups.get(artifact.civilizationKey) ?? [];
-      group.push(artifact);
-      groups.set(artifact.civilizationKey, group);
-    }
     const degree = new Map<string, number>();
     for (const relation of relations) {
       degree.set(relation.source, (degree.get(relation.source) ?? 0) + 1);
       degree.set(relation.target, (degree.get(relation.target) ?? 0) + 1);
     }
+    const byDegree = (a: Artifact, b: Artifact) =>
+      (degree.get(b.id) ?? 0) - (degree.get(a.id) ?? 0) ||
+      a.name.localeCompare(b.name) ||
+      a.id.localeCompare(b.id);
+
     const selected = new Set<string>();
-    // Overview mode: one representative object per recorded culture group,
-    // capped at 120. This keeps the first view legible while preserving broad
-    // civilization/museum/type coverage. “显示全部” remains available.
-    const rankedGroups = [...groups.entries()].sort((a, b) => {
-      const degreeA = Math.max(0, ...a[1].map((item) => degree.get(item.id) ?? 0));
-      const degreeB = Math.max(0, ...b[1].map((item) => degree.get(item.id) ?? 0));
-      return degreeB - degreeA || b[1].length - a[1].length || a[0].localeCompare(b[0]);
-    });
-    for (const [, group] of rankedGroups.slice(0, 120)) {
-      const best = [...group].sort(
-        (a, b) => (degree.get(b.id) ?? 0) - (degree.get(a.id) ?? 0) || a.name.localeCompare(b.name),
-      )[0];
-      if (best) selected.add(best.id);
+    const museumIds = [...new Set(artifacts.map((artifact) => artifact.museumId ?? 'unknown'))].sort();
+    const perMuseum = Math.ceil(120 / Math.max(1, museumIds.length));
+    for (const museumId of museumIds) {
+      const museumArtifacts = artifacts
+        .filter((artifact) => (artifact.museumId ?? 'unknown') === museumId)
+        .sort(byDegree);
+      const museumSelected = new Set<string>();
+
+      // 1) One strong object for every display type represented in this museum.
+      const byType = new Map<string, Artifact[]>();
+      for (const artifact of museumArtifacts) {
+        const group = byType.get(artifact.objectType) ?? [];
+        group.push(artifact);
+        byType.set(artifact.objectType, group);
+      }
+      for (const group of [...byType.values()].sort((a, b) => b.length - a.length)) {
+        const best = [...group].sort(byDegree)[0];
+        if (best) museumSelected.add(best.id);
+        if (museumSelected.size >= perMuseum) break;
+      }
+
+      // 2) Fill with one representative per cultural source, not by name alone.
+      if (museumSelected.size < perMuseum) {
+        const byCulture = new Map<string, Artifact[]>();
+        for (const artifact of museumArtifacts) {
+          const group = byCulture.get(artifact.civilizationKey) ?? [];
+          group.push(artifact);
+          byCulture.set(artifact.civilizationKey, group);
+        }
+        const rankedCultures = [...byCulture.entries()].sort(
+          (a, b) =>
+            Math.max(...b[1].map((item) => degree.get(item.id) ?? 0)) -
+              Math.max(...a[1].map((item) => degree.get(item.id) ?? 0)) ||
+            b[1].length - a[1].length ||
+            a[0].localeCompare(b[0]),
+        );
+        for (const [, group] of rankedCultures) {
+          const best = [...group].sort(byDegree)[0];
+          if (best) museumSelected.add(best.id);
+          if (museumSelected.size >= perMuseum) break;
+        }
+      }
+
+      // 3) Deterministic degree fill if a museum has fewer cultures/types.
+      for (const artifact of museumArtifacts) {
+        if (museumSelected.size >= perMuseum) break;
+        museumSelected.add(artifact.id);
+      }
+      for (const id of museumSelected) selected.add(id);
     }
     return selected;
   }, [artifacts, relations]);

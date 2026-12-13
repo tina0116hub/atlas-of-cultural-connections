@@ -107,7 +107,9 @@ Validator warnings are pre-existing data-quality gaps: some places lack coordina
 - Base-path build verified: `index.html` assets resolve under `/atlas-of-cultural-connections/`.
 - Push to `main` triggers the existing Pages workflow.
 
-**Deployment status:** production build and Pages base-path build completed; final repository push/deployment is recorded separately in the session report.
+**Deployment status:** deployed from commit `7e2e996` and verified live. The live page returns the new Chinese title, manifests 293 entities / 406 relations, serves local thumbnails and renders the Cytoscape workbench with 85 focused artifacts (246 in the full view).
+
+**Live URL:** https://tina0116hub.github.io/atlas-of-cultural-connections/
 
 ## 8. Known issues
 

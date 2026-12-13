@@ -1,6 +1,7 @@
 import { dataUrl, keywordTag } from '../../data/loadDataset';
 import type { AtlasEntity, AtlasRelation, LocalizedText, MediaReference } from '../../types';
 import { CULTURE_ZH } from './cultureLabels';
+import { CULTURE_GROUP_ZH } from './cultureGroups';
 
 export type ArtifactRelationKind =
   | 'SAME_CIVILIZATION'
@@ -196,6 +197,8 @@ export interface Artifact {
   readonly museum: TypeLabel;
   readonly civilizationKey: string;
   readonly civilizationRaw: string | null;
+  readonly cultureGroup: string;
+  readonly cultureDisplayZh: string;
   readonly civilization: TypeLabel;
   readonly country: string | null;
   readonly countryZh: string | null;
@@ -612,6 +615,8 @@ export function buildArtifactGraph(
       const country = rawCountry && KNOWN_COUNTRY_LABELS.has(rawCountry) ? rawCountry : null;
       const sourceCulture = taxonomy?.source_culture ?? null;
       const cultureZh = sourceCulture ? (CULTURE_ZH[sourceCulture] ?? null) : null;
+      const cultureDisplayZh = cultureZh || sourceCulture || '未标注';
+      const cultureGroup = sourceCulture ? (CULTURE_GROUP_ZH[sourceCulture] || cultureDisplayZh) : '未标注';
       const sourceGeography = taxonomy?.source_geography ?? null;
       // Main display admission: official source URL, real image field, official
       // classification, and a traceable core-region assignment. Records that do
@@ -645,6 +650,8 @@ export function buildArtifactGraph(
           : { zh: '未记录', en: 'Unrecorded' },
         civilizationKey: coreKey ?? 'unknown',
         civilizationRaw: sourceCulture ?? sourceGeography ?? civ.raw,
+        cultureGroup,
+        cultureDisplayZh,
         civilization:
           cultureZh
             ? { zh: cultureZh, en: coreKey ?? 'Unspecified' }

@@ -461,16 +461,21 @@ function WorkbenchInner() {
     const countryValues = artifacts
       .filter((artifact) => artifact.country)
       .map((artifact) => ({ key: artifact.country!, label: lang === 'zh' ? artifact.countryZh ?? artifact.country! : artifact.country! }));
-    const civValues = artifacts
-      .filter((artifact) => artifact.civilizationKey !== 'unknown')
-      .map((artifact) => ({ key: artifact.civilizationKey, label: artifact.civilization[lang] }));
+    const civValues = artifacts.map((artifact) => ({
+      key: artifact.cultureGroup,
+      label: artifact.cultureGroup,
+    }));
     const typeValues = artifacts.map((artifact) => ({ key: artifact.objectType, label: artifact.objectTypeLabel[lang] }));
     const museumValues = artifacts.map((artifact) => ({ key: artifact.museumId ?? 'unknown', label: artifact.museum[lang] }));
 
     return {
       themes: make(themeValues, (key) => artifacts.filter((artifact) => artifact.themes.includes(key)).length),
       countries: make(countryValues, (key) => artifacts.filter((artifact) => artifact.country === key).length),
-      civilizations: make(civValues, (key) => artifacts.filter((artifact) => artifact.civilizationKey === key).length),
+      civilizations: make(civValues, (key) => artifacts.filter((artifact) => artifact.cultureGroup === key).length).sort((a, b) => {
+        if (a.key === '未标注') return 1;
+        if (b.key === '未标注') return -1;
+        return new Intl.Collator('zh-Hans-CN', { usage: 'sort' }).compare(a.label, b.label);
+      }) as Option[],
       objectTypes: make(typeValues, (key) => artifacts.filter((artifact) => artifact.objectType === key).length) as Option[],
       museums: make(museumValues, (key) => artifacts.filter((artifact) => (artifact.museumId ?? 'unknown') === key).length),
     };
@@ -483,7 +488,7 @@ function WorkbenchInner() {
         .filter((artifact) => {
           if (filters.themes.length && !filters.themes.some((theme) => artifact.themes.includes(theme))) return false;
           if (filters.countries.length && (!artifact.country || !filters.countries.includes(artifact.country))) return false;
-          if (filters.civilizations.length && !filters.civilizations.includes(artifact.civilizationKey)) return false;
+          if (filters.civilizations.length && !filters.civilizations.includes(artifact.cultureGroup)) return false;
           if (filters.objectTypes.length && !filters.objectTypes.includes(artifact.objectType)) return false;
           if (filters.museums.length && (!artifact.museumId || !filters.museums.includes(artifact.museumId))) return false;
           if (!q) return true;
@@ -494,6 +499,8 @@ function WorkbenchInner() {
             artifact.objectTypeLabel.en,
             artifact.civilization.zh,
             artifact.civilization.en,
+            artifact.cultureGroup,
+            artifact.cultureDisplayZh,
             artifact.civilizationRaw ?? '',
             artifact.museum.zh,
             artifact.museum.en,

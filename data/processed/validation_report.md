@@ -93,3 +93,14 @@ make clear it is not an official Chinese title.
 - Difference **625** was entirely SAME_OBJECT_TYPE because the UI used its 13-category editorial classifier instead of the official source classification.
 - Fixed in the UI: SAME_OBJECT_TYPE now uses taxonomy.source_classification; backend data unchanged.
 - Default overview remains 120; full expansion remains available.
+
+## Culture source grouping
+
+- Original source_culture labels: 288
+- Higher-level Chinese culture groups: 78 (plus 未标注)
+- Egyptian group: 14 source labels / 33 records
+- Japanese group: 7 source labels / 22 records
+- Safely unmerged labels: 24
+- Records with no official culture: 348
+- The filter uses culture_group_zh; details retain the specific culture_display_zh.
+- Sorting uses Chinese collation (pinyin), with 未标注 last.

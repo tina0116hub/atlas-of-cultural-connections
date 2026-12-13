@@ -49,4 +49,5 @@
 ## Deployment
 
 - Live URL: https://tina0116hub.github.io/atlas-of-cultural-connections/
-- Commit: pending final push.
+- Live commit: **`9fabee2`**
+- Live state verified: **47 artifacts / 118 edges**, 3 canvases, no browser console errors.

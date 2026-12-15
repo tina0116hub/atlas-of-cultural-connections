@@ -190,7 +190,7 @@ function DetailPanel({
   readonly relation: ArtifactRelation | null;
   readonly artifacts: readonly Artifact[];
   readonly relations: readonly ArtifactRelation[];
-  readonly onSelectArtifact: (id: string) => void;
+  readonly onSelectArtifact: (id: string, keepVisible?: boolean) => void;
   readonly onSelectRelation: (id: string) => void;
   readonly onClose: () => void;
 }) {
@@ -211,12 +211,12 @@ function DetailPanel({
         <h2 className={styles.detailTitle}>{relLabel(relation.kind)}</h2>
         <p className={styles.detailSub}>{relation.value} · {relation.groupSize} {copy.sourceCount}</p>
         <div className={styles.relationPair}>
-          <button type="button" onClick={() => source && onSelectArtifact(source.id)}>
+          <button type="button" onClick={() => source && onSelectArtifact(source.id, true)}>
             {source?.name ?? relation.source}
             {source?.accession ? <span className={styles.relationAccession}> · {source.accession}</span> : null}
           </button>
           <span aria-hidden="true">↔</span>
-          <button type="button" onClick={() => target && onSelectArtifact(target.id)}>
+          <button type="button" onClick={() => target && onSelectArtifact(target.id, true)}>
             {target?.name ?? relation.target}
             {target?.accession ? <span className={styles.relationAccession}> · {target.accession}</span> : null}
           </button>
@@ -364,6 +364,7 @@ function WorkbenchInner() {
   const [query, setQuery] = useState('');
   const [activeKinds, setActiveKinds] = useState<Set<ArtifactRelationKind>>(() => new Set(DEFAULT_KINDS));
   const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [pinnedId, setPinnedId] = useState<string | null>(null);
   const [selectedRelationId, setSelectedRelationId] = useState<string | null>(null);
   const [railOpen, setRailOpen] = useState(false);
   const [detailOpen, setDetailOpen] = useState(false);
@@ -493,7 +494,7 @@ function WorkbenchInner() {
 
   const visibleNodes = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return new Set(
+    const visible = new Set(
       sourceArtifacts
         .filter((artifact) => {
           if (filters.themes.length && !filters.themes.some((theme) => artifact.themes.includes(theme))) return false;
@@ -526,7 +527,12 @@ function WorkbenchInner() {
         })
         .map((artifact) => artifact.id),
     );
-  }, [artifacts, sourceArtifacts, filters, query]);
+    // A relation-panel jump may point outside the current overview/filter
+    // subset. Only that explicitly pinned target is kept visible; normal
+    // filter changes still clear an out-of-scope selection.
+    if (pinnedId) visible.add(pinnedId);
+    return visible;
+  }, [artifacts, sourceArtifacts, filters, query, pinnedId]);
 
   const visibleRelations = useMemo(
     () =>
@@ -560,8 +566,9 @@ function WorkbenchInner() {
     ? (relations.find((relation) => relation.id === selectedRelationId) ?? null)
     : null;
 
-  const selectNode = useCallback((id: string | null) => {
+  const selectNode = useCallback((id: string | null, keepVisible = false) => {
     setSelectedId(id);
+    setPinnedId(keepVisible ? id : null);
     setSelectedRelationId(null);
     if (id && window.innerWidth <= 860) setDetailOpen(true);
   }, []);
@@ -569,15 +576,23 @@ function WorkbenchInner() {
   const selectRelation = useCallback((id: string | null) => {
     setSelectedRelationId(id);
     setSelectedId(null);
+    setPinnedId(null);
     if (id && window.innerWidth <= 860) setDetailOpen(true);
   }, []);
 
   useEffect(() => {
     if (selectedId && !visibleNodes.has(selectedId)) {
       setSelectedId(null);
+      setPinnedId(null);
       setSelectedRelationId(null);
     }
   }, [selectedId, visibleNodes]);
+
+  useEffect(() => {
+    // A new filter/search changes the meaningful graph scope; release any
+    // temporary relation-jump pin.
+    setPinnedId(null);
+  }, [filters, query, showAll]);
 
   useEffect(() => {
     if (fitTimer.current) window.clearTimeout(fitTimer.current);
@@ -593,6 +608,7 @@ function WorkbenchInner() {
     setActiveKinds(new Set(DEFAULT_KINDS));
     setShowAll(false);
     setSelectedId(null);
+    setPinnedId(null);
     setSelectedRelationId(null);
   };
 
@@ -832,6 +848,7 @@ function WorkbenchInner() {
             onSelectRelation={selectRelation}
             onClose={() => {
               setSelectedId(null);
+              setPinnedId(null);
               setSelectedRelationId(null);
               setDetailOpen(false);
             }}

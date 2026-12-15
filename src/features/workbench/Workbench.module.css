@@ -746,3 +746,10 @@
   line-height: 1.5;
 }
 
+
+.imageOnlyNote {
+  color: #c6a165;
+  font-size: 10px;
+  white-space: nowrap;
+}
+

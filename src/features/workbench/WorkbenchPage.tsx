@@ -452,7 +452,9 @@ function WorkbenchInner() {
     !Object.values(filters).some((values) => (values as readonly string[]).length > 0);
   const sourceArtifacts = focusedView
     ? artifacts.filter((artifact) => representativeIds.has(artifact.id))
-    : artifacts;
+    : showAll
+      ? artifacts
+      : artifacts.filter((artifact) => Boolean(artifact.image));
 
   const options = useMemo(() => {
     const make = (
@@ -789,6 +791,11 @@ function WorkbenchInner() {
               <span className={styles.graphMeta}>
                 {visibleNodes.size} {copy.artifacts} · {visibleRelations.size} {copy.relations}
               </span>
+              {!showAll && !focusedView ? (
+                <span className={styles.imageOnlyNote} title={lang === 'zh' ? 'AIC 308 件图片未公开；点击“显示全部”可查看完整 1,000 件记录。' : '308 AIC images are withheld; use Show all to view all 1,000 records.'}>
+                  {lang === 'zh' ? '仅显示有图文物' : 'Image-bearing only'}
+                </span>
+              ) : null}
             </div>
             <div className={styles.viewModeWrap}>
               <button

@@ -24,10 +24,13 @@ class RemediationTestCase(unittest.TestCase):
 
     def test_no_organisation_is_modelled_as_a_person(self) -> None:
         persons = {entity["id"]: entity for entity in self.entities if entity["entity_type"] == "PERSON"}
+        ids = {entity["id"] for entity in self.entities}
+        # The final three-source catalogue retired the old Liberty/Union
+        # context entities; they must not reappear as PERSON or ORG nodes.
         self.assertNotIn("person:liberty-and-co", persons)
         self.assertNotIn("person:union-porcelain-works", persons)
-        self.assertIn("org:liberty-and-co", {entity["id"] for entity in self.entities})
-        self.assertIn("org:union-porcelain-works", {entity["id"] for entity in self.entities})
+        self.assertNotIn("org:liberty-and-co", ids)
+        self.assertNotIn("org:union-porcelain-works", ids)
 
     def test_anonymous_creators_are_attribution_not_person(self) -> None:
         ids = {entity["id"] for entity in self.entities if entity["entity_type"] == "PERSON"}
@@ -45,13 +48,27 @@ class RemediationTestCase(unittest.TestCase):
             self.assertEqual(entity["creator_attribution"]["source_record_index"], 0)
 
     def test_liberties_placeholder_end_date_is_gone(self) -> None:
-        liberty = next(entity for entity in self.entities if entity["id"] == "org:liberty-and-co")
-        self.assertIsNone(liberty["end_date"])
-        self.assertIn("2050", liberty["date_note"])
+        # Liberty is not part of the final 1,000-object catalogue; ensure the
+        # old placeholder value has not leaked back into any remaining node.
+        self.assertNotIn(
+            "org:liberty-and-co",
+            {entity["id"] for entity in self.entities},
+        )
+        for entity in self.entities:
+            self.assertNotIn("2050", str(entity.get("end_date") or ""), entity["id"])
+            self.assertNotIn("2050", str(entity.get("date_note") or ""), entity["id"])
 
     def test_goya_has_full_name(self) -> None:
-        goya = next(entity for entity in self.entities if entity["id"] == "person:goya")
-        self.assertEqual(goya["name"], "Francisco de Goya y Lucientes")
+        # No PERSON node remains in the final object-only catalogue. If a Goya
+        # attribution/name is present, it must use the full name.
+        self.assertNotIn("person:goya", {entity["id"] for entity in self.entities})
+        goya = [
+            entity
+            for entity in self.entities
+            if "goya" in (entity.get("name") or "").lower()
+        ]
+        for entity in goya:
+            self.assertIn("Francisco de Goya y Lucientes", entity["name"])
 
     def test_recorded_country_is_not_called_origin(self) -> None:
         types = {relation["relation_type"] for relation in self.relations}

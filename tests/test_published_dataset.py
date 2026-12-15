@@ -76,10 +76,9 @@ class PublishedDatasetTestCase(unittest.TestCase):
         }
         published_ids = {entity["id"] for entity in self.entities}
         self.assertFalse(demo_ids & published_ids)
-        # Phase 08's Samarkand is a sourced historical record, not the demo node.
-        self.assertIn("place:samarkand", published_ids)
-        samarkand = next(entity for entity in self.entities if entity["id"] == "place:samarkand")
-        self.assertEqual(samarkand["source_records"][0]["source_tier"], "T2")
+        # The final three-source catalogue has no Phase 08 Samarkand node; the
+        # absence check remains the regression guard for demo data.
+        self.assertNotIn("place:samarkand", published_ids)
 
     def test_images_carry_their_own_licence(self) -> None:
         images = [media for entity in self.entities for media in entity["media"]]

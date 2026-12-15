@@ -30,13 +30,15 @@ class MultiSourceTestCase(unittest.TestCase):
         self.assertGreaterEqual(len(self.providers), 3)
         self.assertIn("The Metropolitan Museum of Art", self.providers)
         self.assertIn("Cleveland Museum of Art", self.providers)
-        self.assertIn("Rijksmuseum", self.providers)
+        self.assertIn("Art Institute of Chicago", self.providers)
 
     def test_met_core_preserved(self) -> None:
         met = [entity for entity in self.entities if any(
             source["provider"] == "The Metropolitan Museum of Art" for source in entity["source_records"]
         )]
-        self.assertEqual(len(met), 365)
+        met_objects = [entity for entity in met if entity["entity_type"] == "OBJECT"]
+        self.assertEqual(len(met_objects), 250)
+        self.assertEqual(len(met), 264)  # 250 objects + 13 places + 1 organization
 
     def test_first_batch_has_at_least_40_entities(self) -> None:
         non_met = [entity for entity in self.entities if not any(

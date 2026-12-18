@@ -9,6 +9,11 @@
 .canvas {
   position: absolute;
   inset: 0;
+  transition: opacity 240ms ease;
+}
+
+.canvas[data-ready='false'] {
+  opacity: 0;
 }
 
 .state {

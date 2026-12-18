@@ -2,6 +2,14 @@ import type cytoscape from 'cytoscape';
 import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from 'react';
 import type { Artifact, ArtifactRelation, ArtifactRelationKind } from './artifacts';
 import { RELATION_DEFINITIONS } from './artifacts';
+import {
+  LABEL_RANK_THRESHOLDS,
+  LAYOUT_ITERATIONS,
+  degreeMap,
+  layoutFingerprint,
+  nodeSizeForDegree,
+} from './graph-layout-shared';
+import type { LayoutRequest, LayoutResult } from './graph-layout-shared';
 import { useLanguage } from './i18n';
 import styles from './ArtifactGraph.module.css';
 
@@ -59,59 +67,6 @@ function nodePlaceholder(artifact: Artifact): string {
   return placeholder(artifact.name, artifact.museumId === 'org:art-institute-of-chicago' ? 'AIC' : '');
 }
 
-function groupPositions(artifacts: readonly Artifact[]): Record<string, { x: number; y: number }> {
-  const groups = new Map<string, Artifact[]>();
-  for (const artifact of artifacts) {
-    const key = artifact.civilizationKey === 'unknown' ? 'unknown' : artifact.civilizationKey;
-    const group = groups.get(key) ?? [];
-    group.push(artifact);
-    groups.set(key, group);
-  }
-  // Within a civilization, put the same object type next to each other. This
-  // reduces criss-crossing type edges without claiming any historical link.
-  for (const group of groups.values()) {
-    group.sort(
-      (a, b) =>
-        a.objectType.localeCompare(b.objectType) ||
-        a.name.localeCompare(b.name) ||
-        a.id.localeCompare(b.id),
-    );
-  }
-  const ordered = [...groups.values()].sort((a, b) => b.length - a.length || a[0]!.name.localeCompare(b[0]!.name));
-  const positions: Record<string, { x: number; y: number }> = {};
-  const spacing = 54;
-  const gap = 24;
-  const maxRowWidth = 650;
-  let cursorX = 0;
-  let cursorY = 0;
-  let rowHeight = 0;
-
-  for (const group of ordered) {
-    const gridCols = Math.max(1, Math.ceil(Math.sqrt(group.length)));
-    const gridRows = Math.ceil(group.length / gridCols);
-    const blockWidth = gridCols * spacing + gap;
-    const blockHeight = gridRows * spacing + gap;
-    if (cursorX > 0 && cursorX + blockWidth > maxRowWidth) {
-      cursorX = 0;
-      cursorY += rowHeight;
-      rowHeight = 0;
-    }
-    const gx = cursorX + blockWidth / 2;
-    const gy = cursorY + blockHeight / 2;
-    group.forEach((artifact, index) => {
-      const r = Math.floor(index / gridCols);
-      const c = index % gridCols;
-      positions[artifact.id] = {
-        x: gx + (c - (gridCols - 1) / 2) * spacing,
-        y: gy + (r - (gridRows - 1) / 2) * spacing,
-      };
-    });
-    cursorX += blockWidth;
-    rowHeight = Math.max(rowHeight, blockHeight);
-  }
-  return positions;
-}
-
 const CIV_COLORS: Record<string, string> = {
   'east-asia': '#c65f4a',
   'south-asia': '#d0a04d',
@@ -160,19 +115,74 @@ function cultureColor(key: string): string {
   return CIV_PALETTE[Math.abs(hash) % CIV_PALETTE.length]!;
 }
 
-function layoutVisible(cy: Core, artifacts: readonly Artifact[], visible: ReadonlySet<string>) {
-  const subset = artifacts.filter((artifact) => visible.has(artifact.id));
-  if (subset.length === 0) return;
-  cy.layout({
-    name: 'preset',
-    positions: groupPositions(subset),
-    fit: true,
-    padding: 56,
-    animate: false,
-  } as unknown as cytoscape.LayoutOptions).run();
-  window.setTimeout(() => {
-    if (!cy.destroyed()) cy.fit(cy.elements().not('.is-hidden'), 56);
-  }, 30);
+const LAYOUT_CACHE_PREFIX = 'atlas-homepage-layout:';
+const LABEL_ZOOM_TIERS = [0.65, 1.15, 2.0] as const;
+
+interface CachedLayout {
+  readonly positions: LayoutResult['positions'];
+  readonly communities: Record<string, number>;
+  readonly meta: LayoutResult['meta'];
+}
+
+function labelRanks(artifacts: readonly Artifact[], degree: Record<string, number>): Record<string, number> {
+  const ranked = [...artifacts]
+    .sort((a, b) => (degree[b.id] ?? 0) - (degree[a.id] ?? 0) || a.id.localeCompare(b.id))
+    .map((artifact) => artifact.id);
+  const ranks: Record<string, number> = {};
+  ranked.forEach((id, index) => {
+    const rank =
+      index < LABEL_RANK_THRESHOLDS[0] ? 0 : index < LABEL_RANK_THRESHOLDS[1] ? 1 : index < LABEL_RANK_THRESHOLDS[2] ? 2 : 3;
+    ranks[id] = rank;
+  });
+  return ranks;
+}
+
+function labelTier(zoom: number): number {
+  if (zoom < LABEL_ZOOM_TIERS[0]) return 0;
+  if (zoom < LABEL_ZOOM_TIERS[1]) return 1;
+  if (zoom < LABEL_ZOOM_TIERS[2]) return 2;
+  return 3;
+}
+
+function layoutRequest(artifacts: readonly Artifact[], relations: readonly ArtifactRelation[]): LayoutRequest {
+  return {
+    nodes: artifacts.map((artifact) => artifact.id),
+    edges: relations.map((relation) => ({
+      source: relation.source,
+      target: relation.target,
+      kind: relation.kind,
+    })),
+    iterations: LAYOUT_ITERATIONS,
+  };
+}
+
+function readCachedLayout(key: string): CachedLayout | null {
+  try {
+    const value = window.localStorage.getItem(key);
+    if (!value) return null;
+    const parsed = JSON.parse(value) as CachedLayout;
+    if (!parsed || typeof parsed.positions !== 'object' || typeof parsed.meta !== 'object') return null;
+    return parsed;
+  } catch {
+    return null;
+  }
+}
+
+function cacheLayout(key: string, result: LayoutResult): void {
+  try {
+    const cached: CachedLayout = {
+      positions: result.positions,
+      communities: result.communities,
+      meta: result.meta,
+    };
+    window.localStorage.setItem(key, JSON.stringify(cached));
+  } catch {
+    // A full or disabled localStorage must never block the network.
+  }
+}
+
+function setGraphDebug(value: Record<string, unknown>): void {
+  (globalThis as unknown as { __ATLAS_GRAPH__?: Record<string, unknown> }).__ATLAS_GRAPH__ = value;
 }
 
 const stylesheet = (): cytoscape.StylesheetJson => [
@@ -197,15 +207,35 @@ const stylesheet = (): cytoscape.StylesheetJson => [
       'text-valign': 'bottom',
       'text-halign': 'center',
       'text-margin-y': 4,
-      'text-wrap': 'wrap',
-      'text-max-width': '120px',
+      'text-wrap': 'ellipsis',
+      'text-max-width': '240px',
       'text-outline-color': '#071014',
-      'text-outline-width': 3,
+      'text-outline-width': 2,
       'text-opacity': 0,
-      'min-zoomed-font-size': 8,
+      'min-zoomed-font-size': 2.5,
       'transition-property': 'opacity, border-width, border-color',
       'transition-duration': 160,
     },
+  },
+  {
+    selector: 'node.zoom-tier-0',
+    style: { 'font-size': 24 },
+  },
+  {
+    selector: 'node.zoom-tier-1',
+    style: { 'font-size': 14 },
+  },
+  {
+    selector: 'node.zoom-tier-2',
+    style: { 'font-size': 11 },
+  },
+  {
+    selector: 'node.zoom-tier-3',
+    style: { 'font-size': 9 },
+  },
+  {
+    selector: 'node.show-label',
+    style: { 'text-opacity': 1 },
   },
   {
     selector: 'node.is-selected',
@@ -243,12 +273,12 @@ const stylesheet = (): cytoscape.StylesheetJson => [
   {
     selector: 'edge',
     style: {
-      width: 1.1,
+      width: 0.85,
       'line-color': '#6d7d80',
       'target-arrow-color': '#6d7d80',
       'target-arrow-shape': 'none',
       'curve-style': 'bezier',
-      opacity: 0.48,
+      opacity: 0.24,
       label: 'data(label)',
       'font-family': 'ui-monospace, Consolas, monospace',
       'font-size': 8,
@@ -268,7 +298,7 @@ const stylesheet = (): cytoscape.StylesheetJson => [
     style: {
       'line-color': definition.color,
       'line-style': definition.lineStyle,
-      width: kind === 'SAME_MUSEUM' ? 0.8 : 1.15,
+      width: kind === 'SAME_MUSEUM' ? 0.55 : kind === 'SAME_OBJECT_TYPE' ? 0.8 : 0.95,
     },
   })),
   {
@@ -282,11 +312,11 @@ const stylesheet = (): cytoscape.StylesheetJson => [
   },
   {
     selector: 'edge[kind = "SAME_MUSEUM"]',
-    style: { opacity: 0.2 },
+    style: { opacity: 0.1 },
   },
   {
     selector: 'edge[kind = "SAME_OBJECT_TYPE"]',
-    style: { opacity: 0.34, width: 1.0 },
+    style: { opacity: 0.16, width: 0.8 },
   },
   {
     selector: 'edge.is-focus',
@@ -324,22 +354,52 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
     const containerRef = useRef<HTMLDivElement>(null);
     const cyRef = useRef<Core | null>(null);
     const propsRef = useRef(props);
+    const labelTierRef = useRef(-1);
+    const labelStateRef = useRef('');
     const [status, setStatus] = useState<'loading' | 'ready' | 'error'>('loading');
     const [retry, setRetry] = useState(0);
     propsRef.current = props;
 
+    const updateLabels = () => {
+      const cy = cyRef.current;
+      if (!cy) return;
+      const tier = labelTier(cy.zoom());
+      const selected = propsRef.current.selectedId;
+      const stateKey = `${tier}:${selected ?? ''}`;
+      if (stateKey === labelStateRef.current) return;
+      if (tier !== labelTierRef.current) {
+        cy.batch(() => {
+          cy.nodes().forEach((node) => {
+            node.removeClass('zoom-tier-0 zoom-tier-1 zoom-tier-2 zoom-tier-3');
+            node.addClass(`zoom-tier-${tier}`);
+          });
+        });
+        labelTierRef.current = tier;
+      }
+      const maxRank = tier === 0 ? 0 : tier === 1 ? 1 : tier === 2 ? 2 : 3;
+      cy.batch(() => {
+        cy.nodes().forEach((node) => {
+          node.toggleClass(
+            'show-label',
+            node.id() === selected || Number(node.data('labelRank') ?? 3) <= maxRank,
+          );
+        });
+      });
+      labelStateRef.current = stateKey;
+    };
+
     useImperativeHandle(ref, () => ({
       zoomIn: () => {
         const cy = cyRef.current;
-        if (cy) cy.zoom({ level: Math.min(2.2, cy.zoom() * 1.2), renderedPosition: { x: cy.width() / 2, y: cy.height() / 2 } });
+        if (cy) cy.zoom({ level: Math.min(3.2, cy.zoom() * 1.2), renderedPosition: { x: cy.width() / 2, y: cy.height() / 2 } });
       },
       zoomOut: () => {
         const cy = cyRef.current;
-        if (cy) cy.zoom({ level: Math.max(0.2, cy.zoom() / 1.2), renderedPosition: { x: cy.width() / 2, y: cy.height() / 2 } });
+        if (cy) cy.zoom({ level: Math.max(0.05, cy.zoom() / 1.2), renderedPosition: { x: cy.width() / 2, y: cy.height() / 2 } });
       },
       fit: () => {
         const cy = cyRef.current;
-        if (cy) cy.animate({ fit: { eles: cy.elements().not('.is-hidden'), padding: 50 } }, { duration: 220 });
+        if (cy) cy.animate({ fit: { eles: cy.elements().not('.is-hidden'), padding: 42 } }, { duration: 220 });
       },
       focus: (id: string) => {
         const cy = cyRef.current;
@@ -353,6 +413,9 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
     useEffect(() => {
       let disposed = false;
       let resizeObserver: ResizeObserver | null = null;
+      let worker: Worker | null = null;
+      let fallbackTimer: number | null = null;
+      let layoutFinished = false;
       const applyState = () => {
         const cy = cyRef.current;
         if (!cy) return;
@@ -362,6 +425,7 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
         if (selected) {
           neighbours.add(selected);
           for (const relation of p.relations) {
+            if (!p.visibleRelationIds.has(relation.id)) continue;
             if (relation.source === selected) neighbours.add(relation.target);
             if (relation.target === selected) neighbours.add(relation.source);
           }
@@ -387,27 +451,87 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
         });
       };
 
-      const updateLabels = () => {
+      const finishLayout = (layout: LayoutResult, cached: boolean) => {
         const cy = cyRef.current;
-        if (!cy) return;
-        cy.nodes().removeClass('show-label');
+        if (disposed || !cy || layoutFinished) return;
+        layoutFinished = true;
+        if (fallbackTimer) {
+          window.clearTimeout(fallbackTimer);
+          fallbackTimer = null;
+        }
+        worker?.terminate();
+        worker = null;
+        cy.batch(() => {
+          cy.nodes().forEach((node) => {
+            const position = layout.positions[node.id()];
+            if (position) node.position(position);
+          });
+        });
+        applyState();
+        const visible = cy.elements().not('.is-hidden');
+        cy.fit(visible.length > 0 ? visible : cy.elements(), 44);
+        updateLabels();
+        setGraphDebug({
+          version: layout.meta.layoutVersion,
+          nodeCount: layout.meta.nodeCount,
+          edgeCount: layout.meta.edgeCount,
+          componentCount: layout.meta.componentCount,
+          isolatedCount: layout.meta.isolatedCount,
+          communityCount: layout.meta.communityCount,
+          modularity: layout.meta.modularity,
+          iterations: layout.meta.iterations,
+          layoutMs: layout.meta.layoutMs,
+          overlapPairs: layout.meta.overlapPairs,
+          positions: layout.positions,
+          degrees: layout.degrees,
+          sizes: Object.fromEntries(
+            cy.nodes().map((node) => [node.id(), Number(node.data('size') ?? 0)]),
+          ),
+          communities: layout.communities,
+          zoom: cy.zoom(),
+          labelTier: labelTierRef.current,
+          showingLabels: cy.nodes('.show-label').length,
+          cached,
+        });
+        (globalThis as unknown as { __ATLAS_CY__?: Core }).__ATLAS_CY__ = cy;
+        setStatus('ready');
+      };
+
+      const runFallback = async (request: LayoutRequest, cacheKey: string) => {
+        if (disposed || layoutFinished) return;
+        try {
+          const { computeGraphLayout } = await import('./graph-layout');
+          const result = computeGraphLayout(request);
+          cacheLayout(cacheKey, result);
+          finishLayout(result, false);
+        } catch (error) {
+          console.error('Artifact graph layout fallback failed', error);
+          if (!disposed) setStatus('error');
+        }
       };
 
       (async () => {
         try {
           const [{ default: cytoscapeLib }] = await Promise.all([import('cytoscape')]);
           if (disposed || !containerRef.current) return;
-          const degree = new Map<string, number>();
-          for (const relation of propsRef.current.relations) {
-            degree.set(relation.source, (degree.get(relation.source) ?? 0) + 1);
-            degree.set(relation.target, (degree.get(relation.target) ?? 0) + 1);
-          }
+          const degree = degreeMap(propsRef.current.relations);
+          const maxDegree = Math.max(0, ...Object.values(degree));
+          const ranks = labelRanks(propsRef.current.artifacts, degree);
+          const request = layoutRequest(propsRef.current.artifacts, propsRef.current.relations);
+          const cacheKey = `${LAYOUT_CACHE_PREFIX}${layoutFingerprint(request.nodes, request.edges)}`;
+          const cached = readCachedLayout(cacheKey);
+          const cachedPositions =
+            cached && propsRef.current.artifacts.every((artifact) => Boolean(cached.positions[artifact.id]))
+              ? cached.positions
+              : null;
           const elements: cytoscape.ElementDefinition[] = [
             ...propsRef.current.artifacts.map((artifact) => ({
               data: {
                 id: artifact.id,
                 name: artifact.titleZh || artifact.name,
-                size: 28 + Math.min(14, (degree.get(artifact.id) ?? 0) * 0.9),
+                size: nodeSizeForDegree(degree[artifact.id] ?? 0, maxDegree),
+                degree: degree[artifact.id] ?? 0,
+                labelRank: ranks[artifact.id] ?? 3,
                 thumbUrl: artifact.image ? artifact.thumb : nodePlaceholder(artifact),
                 // AIC images are withheld by policy. Those nodes deliberately
                 // show initials plus an AIC badge, especially in the large 未标注 block.
@@ -434,13 +558,12 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
             style: stylesheet(),
             layout: {
               name: 'preset',
-              positions: groupPositions(propsRef.current.artifacts),
+              positions: cachedPositions ?? undefined,
               fit: false,
               padding: 30,
             } as unknown as cytoscape.LayoutOptions,
-            minZoom: 0.18,
-            maxZoom: 2.6,
-            wheelSensitivity: 0.22,
+            minZoom: 0.05,
+            maxZoom: 3.2,
             boxSelectionEnabled: false,
           });
           cyRef.current = cy;
@@ -481,10 +604,50 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
           if (containerRef.current) resizeObserver.observe(containerRef.current);
           cy.ready(() => {
             if (disposed) return;
-            applyState();
-            updateLabels();
-            layoutVisible(cy, propsRef.current.artifacts, propsRef.current.visibleNodeIds);
-            setStatus('ready');
+            if (cached && cachedPositions) {
+              finishLayout(
+                {
+                  positions: cached.positions,
+                  communities: cached.communities,
+                  degrees: degree,
+                  meta: cached.meta,
+                },
+                true,
+              );
+              return;
+            }
+            if (typeof Worker === 'undefined') {
+              void runFallback(request, cacheKey);
+              return;
+            }
+            try {
+              worker = new Worker(new URL('./graph-layout.worker.ts', import.meta.url), {
+                type: 'module',
+              });
+              worker.onmessage = (
+                event: MessageEvent<{ ok: boolean; result?: LayoutResult; error?: string }>,
+              ) => {
+                if (disposed || layoutFinished) return;
+                if (!event.data.ok || !event.data.result) {
+                  console.error('Artifact graph worker failed', event.data.error);
+                  void runFallback(request, cacheKey);
+                  return;
+                }
+                cacheLayout(cacheKey, event.data.result);
+                finishLayout(event.data.result, false);
+              };
+              worker.onerror = (event) => {
+                console.error('Artifact graph worker error', event);
+                void runFallback(request, cacheKey);
+              };
+              fallbackTimer = window.setTimeout(() => {
+                void runFallback(request, cacheKey);
+              }, 15000);
+              worker.postMessage(request);
+            } catch (error) {
+              console.error('Artifact graph worker unavailable', error);
+              void runFallback(request, cacheKey);
+            }
           });
         } catch (error) {
           console.error('Artifact graph failed', error);
@@ -494,17 +657,14 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
 
       return () => {
         disposed = true;
+        if (fallbackTimer) window.clearTimeout(fallbackTimer);
+        worker?.terminate();
         resizeObserver?.disconnect();
         cyRef.current?.destroy();
         cyRef.current = null;
+        (globalThis as unknown as { __ATLAS_CY__?: Core | null }).__ATLAS_CY__ = null;
       };
     }, [retry]);
-
-    useEffect(() => {
-      const cy = cyRef.current;
-      if (!cy || status !== 'ready') return;
-      layoutVisible(cy, propsRef.current.artifacts, props.visibleNodeIds);
-    }, [props.visibleNodeIds, status]);
 
     useEffect(() => {
       const cy = cyRef.current;
@@ -542,6 +702,7 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
       if (selected) {
         neighbours.add(selected);
         for (const relation of p.relations) {
+          if (!p.visibleRelationIds.has(relation.id)) continue;
           if (relation.source === selected) neighbours.add(relation.target);
           if (relation.target === selected) neighbours.add(relation.source);
         }
@@ -565,21 +726,18 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
           edge.toggleClass('is-dimmed', !hidden && ((selected !== null && !incident) || (p.selectedRelationId !== null && p.selectedRelationId !== id && selected === null)));
         });
       });
-      if (selected) cy.getElementById(selected).addClass('show-label');
-      else updateLabels();
+      updateLabels();
     }, [props.visibleNodeIds, props.visibleRelationIds, props.selectedId, props.selectedRelationId, status, props.relations]);
-
-    const updateLabels = () => {
-      // Labels are intentionally hover/selection-only. Zooming must not turn
-      // all names back on and reintroduce text collisions.
-      const cy = cyRef.current;
-      if (!cy) return;
-      cy.nodes().removeClass('show-label');
-    };
 
     return (
       <div className={styles.wrap}>
-        <div ref={containerRef} className={styles.canvas} role="img" aria-label={copy.graph} />
+        <div
+          ref={containerRef}
+          className={styles.canvas}
+          data-ready={status === 'ready'}
+          role="img"
+          aria-label={copy.graph}
+        />
         {status === 'loading' ? <div className={styles.state}>{copy.loading}</div> : null}
         {status === 'error' ? (
           <div className={styles.state} role="alert">

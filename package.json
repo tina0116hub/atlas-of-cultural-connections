@@ -18,6 +18,9 @@
   },
   "dependencies": {
     "cytoscape": "3.35.0",
+    "graphology": "^0.26.0",
+    "graphology-communities-louvain": "^2.0.1",
+    "graphology-layout-forceatlas2": "^0.10.1",
     "lucide-react": "0.544.0",
     "react": "19.1.1",
     "react-dom": "19.1.1",

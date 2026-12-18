@@ -708,19 +708,6 @@
 .relationPair button:hover { color: #e2c28c; }
 .relationPair span { color: #a58a5d; font-size: 14px; }
 
-.viewModeWrap { margin-left: auto; }
-.viewMode {
-  height: 27px;
-  padding: 0 8px;
-  border: 1px solid rgba(226, 210, 178, 0.2);
-  color: #b9c2b9;
-  font-size: 9.5px;
-  letter-spacing: 0.04em;
-  white-space: nowrap;
-  border-radius: 2px;
-}
-.viewMode:hover, .viewMode[data-active='true'] { border-color: rgba(226, 194, 140, 0.68); color: #f0dfbd; background: rgba(198,161,101,.08); }
-@media (max-width: 860px) { .viewModeWrap { margin-left: 0; } .viewMode { height: 26px; padding: 0 6px; } }
 .relationAccession { color: #7f8d87; font-family: 'Cascadia Mono', Consolas, monospace; font-size: 8px; }
 
 .officialText {
@@ -744,12 +731,5 @@
   color: #c6a165;
   font-size: 11px;
   line-height: 1.5;
-}
-
-
-.imageOnlyNote {
-  color: #c6a165;
-  font-size: 10px;
-  white-space: nowrap;
 }
 

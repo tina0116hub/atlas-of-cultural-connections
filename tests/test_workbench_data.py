@@ -156,8 +156,8 @@ class WorkbenchDataTests(unittest.TestCase):
         self.assertTrue((DATA / "thumbs" / "object-met-444693.webp").exists())
 
     def test_quality_subset_is_within_agreed_range(self) -> None:
-        # Final admission: 1,000 metadata-complete objects; the image-bearing
-        # subset used by the default/filter views is 692.
+        # Final admission: 1,000 metadata-complete objects. The homepage now
+        # loads all 1,000 regardless of image availability; 692 carry images.
         quality = []
         for entity in self.artifacts:
             taxonomy = entity.get("taxonomy") or {}

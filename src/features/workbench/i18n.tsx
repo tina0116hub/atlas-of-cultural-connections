@@ -61,8 +61,6 @@ export interface UiCopy {
   readonly mobileDetail: string;
   readonly close: string;
   readonly sourceCount: string;
-  readonly showAll: string;
-  readonly showFocus: string;
 }
 
 const ZH: UiCopy = {
@@ -122,8 +120,6 @@ const ZH: UiCopy = {
   mobileDetail: '详情',
   close: '关闭',
   sourceCount: '件',
-  showAll: '显示全部',
-  showFocus: '返回精选',
 };
 
 const EN: UiCopy = {
@@ -183,8 +179,6 @@ const EN: UiCopy = {
   mobileDetail: 'Details',
   close: 'Close',
   sourceCount: '',
-  showAll: 'Show all',
-  showFocus: 'Back to focus',
 };
 
 export const RELATION_UI: Readonly<

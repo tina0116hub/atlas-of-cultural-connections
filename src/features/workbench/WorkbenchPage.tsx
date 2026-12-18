@@ -45,12 +45,9 @@ const EMPTY_FILTERS: FilterState = {
 };
 
 const ALL_KINDS = Object.keys(RELATION_DEFINITIONS) as ArtifactRelationKind[];
-// Keep the initial network readable: museum membership is available as a
-// toggle, but it is not drawn by default because it creates long structural
-// chains across otherwise unrelated civilizations.
-const DEFAULT_KINDS = new Set<ArtifactRelationKind>(
-  ALL_KINDS.filter((kind) => kind !== 'SAME_MUSEUM'),
-);
+// The homepage is the complete 1,000-object graph. Every published relation
+// kind is enabled by default; relation chips remain available for narrowing.
+const DEFAULT_KINDS = new Set<ArtifactRelationKind>(ALL_KINDS);
 
 interface Option {
   readonly key: string;
@@ -368,93 +365,12 @@ function WorkbenchInner() {
   const [selectedRelationId, setSelectedRelationId] = useState<string | null>(null);
   const [railOpen, setRailOpen] = useState(false);
   const [detailOpen, setDetailOpen] = useState(false);
-  const [showAll, setShowAll] = useState(false);
   const graphRef = useRef<ArtifactGraphHandle>(null);
   const fitTimer = useRef<number | null>(null);
 
   const artifacts = data?.artifacts ?? [];
   const relations = data?.relations ?? [];
   const byId = useMemo(() => new Map(artifacts.map((item) => [item.id, item])), [artifacts]);
-
-  const representativeIds = useMemo(() => {
-    const degree = new Map<string, number>();
-    for (const relation of relations) {
-      degree.set(relation.source, (degree.get(relation.source) ?? 0) + 1);
-      degree.set(relation.target, (degree.get(relation.target) ?? 0) + 1);
-    }
-    const byDegree = (a: Artifact, b: Artifact) =>
-      (degree.get(b.id) ?? 0) - (degree.get(a.id) ?? 0) ||
-      a.name.localeCompare(b.name) ||
-      a.id.localeCompare(b.id);
-
-    const selected = new Set<string>();
-    // The overview must be image-bearing. AIC has 308 records but no cleared
-    // local images, so it remains available under 显示全部/筛选, not in the
-    // default 120. Met and Cleveland supply the default image-bearing pool.
-    const imageArtifacts = artifacts.filter((artifact) => Boolean(artifact.image));
-    const pool = imageArtifacts.length >= 120 ? imageArtifacts : artifacts;
-    const museumIds = [...new Set(pool.map((artifact) => artifact.museumId ?? 'unknown'))].sort();
-    const perMuseum = Math.ceil(120 / Math.max(1, museumIds.length));
-    for (const museumId of museumIds) {
-      const museumArtifacts = pool
-        .filter((artifact) => (artifact.museumId ?? 'unknown') === museumId)
-        .sort(byDegree);
-      const museumSelected = new Set<string>();
-
-      // 1) One strong object for every display type represented in this museum.
-      const byType = new Map<string, Artifact[]>();
-      for (const artifact of museumArtifacts) {
-        const group = byType.get(artifact.objectType) ?? [];
-        group.push(artifact);
-        byType.set(artifact.objectType, group);
-      }
-      for (const group of [...byType.values()].sort((a, b) => b.length - a.length)) {
-        const best = [...group].sort(byDegree)[0];
-        if (best) museumSelected.add(best.id);
-        if (museumSelected.size >= perMuseum) break;
-      }
-
-      // 2) Fill with one representative per cultural source, not by name alone.
-      if (museumSelected.size < perMuseum) {
-        const byCulture = new Map<string, Artifact[]>();
-        for (const artifact of museumArtifacts) {
-          const group = byCulture.get(artifact.civilizationKey) ?? [];
-          group.push(artifact);
-          byCulture.set(artifact.civilizationKey, group);
-        }
-        const rankedCultures = [...byCulture.entries()].sort(
-          (a, b) =>
-            Math.max(...b[1].map((item) => degree.get(item.id) ?? 0)) -
-              Math.max(...a[1].map((item) => degree.get(item.id) ?? 0)) ||
-            b[1].length - a[1].length ||
-            a[0].localeCompare(b[0]),
-        );
-        for (const [, group] of rankedCultures) {
-          const best = [...group].sort(byDegree)[0];
-          if (best) museumSelected.add(best.id);
-          if (museumSelected.size >= perMuseum) break;
-        }
-      }
-
-      // 3) Deterministic degree fill if a museum has fewer cultures/types.
-      for (const artifact of museumArtifacts) {
-        if (museumSelected.size >= perMuseum) break;
-        museumSelected.add(artifact.id);
-      }
-      for (const id of museumSelected) selected.add(id);
-    }
-    return selected;
-  }, [artifacts, relations]);
-
-  const focusedView =
-    !showAll &&
-    !query.trim() &&
-    !Object.values(filters).some((values) => (values as readonly string[]).length > 0);
-  const sourceArtifacts = focusedView
-    ? artifacts.filter((artifact) => representativeIds.has(artifact.id))
-    : showAll
-      ? artifacts
-      : artifacts.filter((artifact) => Boolean(artifact.image));
 
   const options = useMemo(() => {
     const make = (
@@ -497,7 +413,7 @@ function WorkbenchInner() {
   const visibleNodes = useMemo(() => {
     const q = query.trim().toLowerCase();
     const visible = new Set(
-      sourceArtifacts
+      artifacts
         .filter((artifact) => {
           if (filters.themes.length && !filters.themes.some((theme) => artifact.themes.includes(theme))) return false;
           if (filters.countries.length && (!artifact.country || !filters.countries.includes(artifact.country))) return false;
@@ -534,7 +450,7 @@ function WorkbenchInner() {
     // filter changes still clear an out-of-scope selection.
     if (pinnedId) visible.add(pinnedId);
     return visible;
-  }, [artifacts, sourceArtifacts, filters, query, pinnedId]);
+  }, [artifacts, filters, query, pinnedId]);
 
   const visibleRelations = useMemo(
     () =>
@@ -555,13 +471,22 @@ function WorkbenchInner() {
     const byKind = Object.fromEntries(
       ALL_KINDS.map((kind) => [kind, relations.filter((relation) => relation.kind === kind).length]),
     );
+    const museumCounts = Object.fromEntries(
+      [...new Set(artifacts.map((artifact) => artifact.museumId).filter(Boolean))].map((museumId) => [
+        museumId,
+        artifacts.filter((artifact) => artifact.museumId === museumId).length,
+      ]),
+    );
     (globalThis as unknown as { __ATLAS_STATS__?: unknown }).__ATLAS_STATS__ = {
       artifacts: artifacts.length,
       relations: relations.length,
       byKind,
       museums: new Set(artifacts.map((artifact) => artifact.museumId).filter(Boolean)).size,
+      museumCounts,
+      defaultNodes: visibleNodes.size,
+      defaultRelations: visibleRelations.size,
     };
-  }, [artifacts, relations]);
+  }, [artifacts, relations, visibleNodes, visibleRelations]);
 
   const selected = selectedId ? (byId.get(selectedId) ?? null) : null;
   const selectedRelation = selectedRelationId
@@ -594,7 +519,7 @@ function WorkbenchInner() {
     // A new filter/search changes the meaningful graph scope; release any
     // temporary relation-jump pin.
     setPinnedId(null);
-  }, [filters, query, showAll]);
+  }, [filters, query]);
 
   useEffect(() => {
     if (fitTimer.current) window.clearTimeout(fitTimer.current);
@@ -608,7 +533,6 @@ function WorkbenchInner() {
     setFilters(EMPTY_FILTERS);
     setQuery('');
     setActiveKinds(new Set(DEFAULT_KINDS));
-    setShowAll(false);
     setSelectedId(null);
     setPinnedId(null);
     setSelectedRelationId(null);
@@ -791,27 +715,6 @@ function WorkbenchInner() {
               <span className={styles.graphMeta}>
                 {visibleNodes.size} {copy.artifacts} · {visibleRelations.size} {copy.relations}
               </span>
-              {!showAll && !focusedView ? (
-                <span className={styles.imageOnlyNote} title={lang === 'zh' ? 'AIC 308 件图片未公开；点击“显示全部”可查看完整 1,000 件记录。' : '308 AIC images are withheld; use Show all to view all 1,000 records.'}>
-                  {lang === 'zh' ? '仅显示有图文物' : 'Image-bearing only'}
-                </span>
-              ) : null}
-            </div>
-            <div className={styles.viewModeWrap}>
-              <button
-                type="button"
-                className={styles.viewMode}
-                data-active={showAll}
-                onClick={() =>
-                  setShowAll((value) => {
-                    const next = !value;
-                    setActiveKinds(new Set(next ? ALL_KINDS : DEFAULT_KINDS));
-                    return next;
-                  })
-                }
-              >
-                {showAll ? copy.showFocus : `${copy.showAll} · ${artifacts.length}`}
-              </button>
             </div>
             <div className={styles.graphTools}>
               <button type="button" className={styles.toolButton} onClick={() => graphRef.current?.zoomOut()} aria-label={copy.zoomOut}>

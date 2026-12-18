@@ -16,6 +16,7 @@ import { loadEntities, loadRelations } from '../../data/loadDataset';
 import {
   RELATION_DEFINITIONS,
   buildArtifactGraph,
+  museumColor,
 } from './artifacts';
 import type {
   Artifact,
@@ -193,6 +194,65 @@ function DetailPanel({
 }) {
   const { copy, lang, relLabel } = useLanguage();
   const byId = useMemo(() => new Map(artifacts.map((item) => [item.id, item])), [artifacts]);
+  const museumLegend = useMemo(() => {
+    const counts = new Map<string, { id: string; label: string; count: number; color: string }>();
+    for (const artifact of artifacts) {
+      const id = artifact.museumId ?? 'unknown';
+      const current = counts.get(id);
+      if (current) current.count += 1;
+      else {
+        counts.set(id, {
+          id,
+          label: artifact.museum[lang],
+          count: 1,
+          color: museumColor(artifact.museumId),
+        });
+      }
+    }
+    return [...counts.values()].sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
+  }, [artifacts, lang]);
+  const componentLegend = useMemo(() => {
+    const adjacency = new Map(artifacts.map((artifact) => [artifact.id, [] as string[]]));
+    for (const relation of relations) {
+      adjacency.get(relation.source)?.push(relation.target);
+      adjacency.get(relation.target)?.push(relation.source);
+    }
+    const seen = new Set<string>();
+    const components: { key: string; size: number; label: string; colors: string[] }[] = [];
+    for (const artifact of artifacts) {
+      if (seen.has(artifact.id)) continue;
+      const stack = [artifact.id];
+      seen.add(artifact.id);
+      const ids: string[] = [];
+      while (stack.length) {
+        const current = stack.pop()!;
+        ids.push(current);
+        for (const next of adjacency.get(current) ?? []) {
+          if (!seen.has(next)) {
+            seen.add(next);
+            stack.push(next);
+          }
+        }
+      }
+      const museums = new Map<string, { label: string; color: string }>();
+      for (const id of ids) {
+        const item = byId.get(id);
+        if (!item) continue;
+        const museumId = item.museumId ?? 'unknown';
+        if (!museums.has(museumId)) {
+          museums.set(museumId, { label: item.museum[lang], color: museumColor(item.museumId) });
+        }
+      }
+      const entries = [...museums.values()];
+      components.push({
+        key: ids.sort()[0] ?? artifact.id,
+        size: ids.length,
+        label: entries.map((entry) => entry.label).join(' + '),
+        colors: entries.map((entry) => entry.color),
+      });
+    }
+    return components.sort((a, b) => b.size - a.size);
+  }, [artifacts, byId, lang, relations]);
 
   if (relation) {
     const source = byId.get(relation.source);
@@ -238,13 +298,52 @@ function DetailPanel({
         <span className={styles.kicker}>{copy.selectArtifact}</span>
         <h2>{copy.detailEmpty}</h2>
         <p>{copy.detailHint}</p>
-        <div className={styles.legend}>
-          {ALL_KINDS.map((kind) => (
-            <span className={styles.legendItem} key={kind}>
-              <span className={styles.legendLine} style={{ '--legend-color': RELATION_UI[kind].color } as CSSProperties} />
-              {RELATION_UI[kind][lang]}
-            </span>
-          ))}
+        <div className={styles.legendBlock}>
+          <span className={styles.legendTitle}>{copy.connectedComponents}</span>
+          <div className={styles.legend}>
+            {componentLegend.map((component) => (
+              <span className={styles.legendItem} key={component.key}>
+                <span className={styles.legendSwatches} aria-hidden="true">
+                  {component.colors.map((color) => (
+                    <span
+                      className={styles.legendSwatch}
+                      key={color}
+                      style={{ '--legend-color': color } as CSSProperties}
+                    />
+                  ))}
+                </span>
+                <span className={styles.legendLabel}>{component.label}</span>
+                <span className={styles.legendCount}>{component.size}</span>
+              </span>
+            ))}
+          </div>
+        </div>
+        <div className={styles.legendBlock}>
+          <span className={styles.legendTitle}>{copy.nodeOutline} · {copy.museum}</span>
+          <div className={styles.legend}>
+            {museumLegend.map((museum) => (
+              <span className={styles.legendItem} key={museum.id}>
+                <span
+                  className={styles.legendSwatch}
+                  style={{ '--legend-color': museum.color } as CSSProperties}
+                  aria-hidden="true"
+                />
+                {museum.label}
+                <span className={styles.legendCount}>{museum.count}</span>
+              </span>
+            ))}
+          </div>
+        </div>
+        <div className={styles.legendBlock}>
+          <span className={styles.legendTitle}>{copy.relationTypes}</span>
+          <div className={styles.legend}>
+            {ALL_KINDS.map((kind) => (
+              <span className={styles.legendItem} key={kind}>
+                <span className={styles.legendLine} style={{ '--legend-color': RELATION_UI[kind].color } as CSSProperties} />
+                {RELATION_UI[kind][lang]}
+              </span>
+            ))}
+          </div>
         </div>
       </div>
     );

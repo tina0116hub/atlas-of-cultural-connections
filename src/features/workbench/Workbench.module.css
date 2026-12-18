@@ -528,8 +528,21 @@
   max-width: 30ch;
 }
 
-.legend {
+.legendBlock {
   margin-top: 20px;
+}
+
+.legendTitle {
+  display: block;
+  margin-bottom: 9px;
+  color: #7f8d85;
+  font-family: 'Cascadia Mono', Consolas, monospace;
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.legend {
   display: grid;
   gap: 7px;
 }
@@ -540,12 +553,41 @@
   gap: 7px;
   color: #aab5ae;
   font-size: 10px;
+  min-width: 0;
+}
+
+.legendSwatches {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  flex: 0 0 auto;
+}
+
+.legendLabel {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.35;
 }
 
 .legendLine {
   width: 20px;
   height: 2px;
   background: var(--legend-color);
+}
+
+.legendSwatch {
+  width: 9px;
+  height: 9px;
+  border: 2px solid var(--legend-color);
+  border-radius: 50%;
+  background: #122227;
+}
+
+.legendCount {
+  margin-left: auto;
+  color: #718078;
+  font-family: 'Cascadia Mono', Consolas, monospace;
+  font-size: 9px;
 }
 
 .metaNote {

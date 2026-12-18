@@ -1,10 +1,11 @@
 import type { ForceAtlas2Settings } from 'graphology-layout-forceatlas2';
 
-export const LAYOUT_VERSION = 'atlas-homepage-fa2-v2';
+export const LAYOUT_VERSION = 'atlas-homepage-fa2-v3';
 export const LAYOUT_ITERATIONS = 600;
 export const MIN_NODE_SIZE = 10;
 export const MAX_NODE_SIZE = 28;
-export const LABEL_RANK_THRESHOLDS = [4, 40, 180] as const;
+export const LABEL_RANK_THRESHOLDS = [4, 40, 400] as const;
+export const COMPONENT_SEPARATION_GAP = 48;
 
 /**
  * These weights affect only the layout solver. Every relation still renders,
@@ -12,7 +13,7 @@ export const LABEL_RANK_THRESHOLDS = [4, 40, 180] as const;
  */
 export const LAYOUT_EDGE_WEIGHTS: Readonly<Record<string, number>> = {
   SAME_CIVILIZATION: 1.15,
-  SAME_MUSEUM: 0.05,
+  SAME_MUSEUM: 0.15,
   SAME_OBJECT_TYPE: 1,
 };
 
@@ -46,6 +47,7 @@ export interface LayoutResult {
     readonly nodeCount: number;
     readonly edgeCount: number;
     readonly componentCount: number;
+    readonly componentSizes: readonly number[];
     readonly isolatedCount: number;
     readonly communityCount: number;
     readonly modularity: number;

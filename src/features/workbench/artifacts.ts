@@ -184,6 +184,17 @@ const MUSEUM_LABELS: Readonly<Record<string, TypeLabel>> = {
   'org:art-institute-of-chicago': { zh: '芝加哥艺术博物馆', en: 'Art Institute of Chicago' },
 };
 
+/** The node rim encodes the public holding institution, with a visible legend. */
+export const MUSEUM_COLORS: Readonly<Record<string, string>> = {
+  'org:metropolitan-museum-of-art': '#d0a04d',
+  'org:cleveland-museum-of-art': '#78aab4',
+  'org:art-institute-of-chicago': '#c79b88',
+};
+
+export function museumColor(museumId: string | null | undefined): string {
+  return MUSEUM_COLORS[museumId ?? ''] ?? '#6f7f80';
+}
+
 export interface Artifact {
   readonly id: string;
   readonly name: string;

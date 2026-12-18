@@ -18,12 +18,14 @@ export interface UiCopy {
   readonly objectType: string;
   readonly function: string;
   readonly museum: string;
+  readonly nodeOutline: string;
   readonly all: string;
   readonly selected: string;
   readonly artifacts: string;
   readonly relations: string;
   readonly visible: string;
   readonly relationTypes: string;
+  readonly connectedComponents: string;
   readonly allRelations: string;
   readonly clearRelations: string;
   readonly fit: string;
@@ -77,12 +79,14 @@ const ZH: UiCopy = {
   objectType: '文物类型',
   function: '功能',
   museum: '博物馆',
+  nodeOutline: '节点边框',
   all: '全部',
   selected: '已选',
   artifacts: '文物',
   relations: '关系',
   visible: '当前显示',
   relationTypes: '关系类型',
+  connectedComponents: '真实连通分量',
   allRelations: '全部关系',
   clearRelations: '只看全部',
   fit: '适配画布',
@@ -136,12 +140,14 @@ const EN: UiCopy = {
   objectType: 'Object type',
   function: 'Function',
   museum: 'Museum',
+  nodeOutline: 'Node outline',
   all: 'All',
   selected: 'selected',
   artifacts: 'artifacts',
   relations: 'relations',
   visible: 'Visible',
   relationTypes: 'Relation types',
+  connectedComponents: 'Connected components',
   allRelations: 'All relations',
   clearRelations: 'Show all',
   fit: 'Fit',

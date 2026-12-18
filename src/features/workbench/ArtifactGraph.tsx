@@ -1,7 +1,7 @@
 import type cytoscape from 'cytoscape';
 import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from 'react';
 import type { Artifact, ArtifactRelation, ArtifactRelationKind } from './artifacts';
-import { RELATION_DEFINITIONS } from './artifacts';
+import { RELATION_DEFINITIONS, museumColor } from './artifacts';
 import {
   LABEL_RANK_THRESHOLDS,
   LAYOUT_ITERATIONS,
@@ -67,56 +67,23 @@ function nodePlaceholder(artifact: Artifact): string {
   return placeholder(artifact.name, artifact.museumId === 'org:art-institute-of-chicago' ? 'AIC' : '');
 }
 
-const CIV_COLORS: Record<string, string> = {
-  'east-asia': '#c65f4a',
-  'south-asia': '#d0a04d',
-  islamic: '#5aa9a4',
-  'europe-classical-medieval': '#7f97b4',
-  africa: '#b08052',
-  americas: '#b56e51',
-  china: '#c65f4a',
-  india: '#d0a04d',
-  iran: '#5aa9a4',
-  japan: '#9b8bc0',
-  egypt: '#c2a15e',
-  peru: '#b56e51',
-  tibet: '#8aa56f',
-  turkey: '#b68b64',
-  uzbekistan: '#7ea3a8',
-  syria: '#b18a6a',
-  iraq: '#9f8a60',
-  greece: '#6f95b1',
-  rome: '#a68b69',
-  byzantium: '#8a7f9e',
-  france: '#879bb3',
-  england: '#8b9eaa',
-  netherlands: '#c08e5e',
-  germany: '#8d989d',
-  usa: '#7c9aa7',
-  mexico: '#b37e5e',
-  thailand: '#9e9b6d',
-  cambodia: '#a38a63',
-  indonesia: '#8d9b72',
-  nepal: '#b0875e',
-  pakistan: '#9d9365',
-  afghanistan: '#9b8163',
-  'central-asia': '#8c9c8f',
-  unknown: '#6f7f80',
-};
-
-const CIV_PALETTE = [
-  '#c65f4a', '#d0a04d', '#5aa9a4', '#7f97b4', '#b08052', '#b56e51',
-  '#9b8bc0', '#8aa56f', '#c2a15e', '#6f9e8e', '#b68b64', '#8a9bb8',
-];
-function cultureColor(key: string): string {
-  if (!key || key === 'unknown') return '#6f7f80';
-  let hash = 0;
-  for (let i = 0; i < key.length; i += 1) hash = (hash * 31 + key.charCodeAt(i)) | 0;
-  return CIV_PALETTE[Math.abs(hash) % CIV_PALETTE.length]!;
-}
-
 const LAYOUT_CACHE_PREFIX = 'atlas-homepage-layout:';
 const LABEL_ZOOM_TIERS = [0.65, 1.15, 2.0] as const;
+const LABEL_FONT_SIZES = [24, 14, 11, 9] as const;
+const LABEL_MAX_WIDTH = 240;
+const LABEL_TEXT_MARGIN = 4;
+
+let labelMeasureContext: CanvasRenderingContext2D | null = null;
+
+function measureLabelWidth(name: string, fontSize: number, maxWidth: number): number {
+  if (typeof document === 'undefined') return Math.min(name.length * fontSize * 0.6, maxWidth) + 4;
+  if (!labelMeasureContext) {
+    labelMeasureContext = document.createElement('canvas').getContext('2d');
+  }
+  if (!labelMeasureContext) return Math.min(name.length * fontSize * 0.6, maxWidth) + 4;
+  labelMeasureContext.font = `${fontSize}px ui-sans-serif, system-ui, "Microsoft YaHei", sans-serif`;
+  return Math.min(labelMeasureContext.measureText(name).width, maxWidth) + 4;
+}
 
 interface CachedLayout {
   readonly positions: LayoutResult['positions'];
@@ -125,15 +92,40 @@ interface CachedLayout {
 }
 
 function labelRanks(artifacts: readonly Artifact[], degree: Record<string, number>): Record<string, number> {
-  const ranked = [...artifacts]
-    .sort((a, b) => (degree[b.id] ?? 0) - (degree[a.id] ?? 0) || a.id.localeCompare(b.id))
-    .map((artifact) => artifact.id);
+  const ranked = [...artifacts].sort(
+    (a, b) => (degree[b.id] ?? 0) - (degree[a.id] ?? 0) || a.id.localeCompare(b.id),
+  );
   const ranks: Record<string, number> = {};
-  ranked.forEach((id, index) => {
-    const rank =
-      index < LABEL_RANK_THRESHOLDS[0] ? 0 : index < LABEL_RANK_THRESHOLDS[1] ? 1 : index < LABEL_RANK_THRESHOLDS[2] ? 2 : 3;
-    ranks[id] = rank;
+  ranked.forEach((artifact, index) => {
+    ranks[artifact.id] =
+      index < LABEL_RANK_THRESHOLDS[0]
+        ? 0
+        : index < LABEL_RANK_THRESHOLDS[1]
+          ? 1
+          : index < LABEL_RANK_THRESHOLDS[2]
+            ? 2
+            : 3;
   });
+
+  // The overview keeps the global top nodes, but replaces the lowest of those
+  // with each museum's leading node. Cleveland has many degree-12 records, so
+  // a pure global degree ranking would otherwise show no AIC label at all.
+  const representativeIds = new Set<string>();
+  const seenMuseums = new Set<string>();
+  for (const artifact of ranked) {
+    const museumId = artifact.museumId ?? 'unknown';
+    if (seenMuseums.has(museumId)) continue;
+    seenMuseums.add(museumId);
+    representativeIds.add(artifact.id);
+  }
+  for (const artifact of ranked) {
+    if (representativeIds.size >= LABEL_RANK_THRESHOLDS[0]) break;
+    representativeIds.add(artifact.id);
+  }
+  for (const id of Object.keys(ranks)) {
+    if (representativeIds.has(id)) ranks[id] = 0;
+    else if (ranks[id] === 0) ranks[id] = 1;
+  }
   return ranks;
 }
 
@@ -235,7 +227,7 @@ const stylesheet = (): cytoscape.StylesheetJson => [
   },
   {
     selector: 'node.show-label',
-    style: { 'text-opacity': 1 },
+    style: { 'text-opacity': 1, 'z-index': 11 },
   },
   {
     selector: 'node.is-selected',
@@ -252,6 +244,10 @@ const stylesheet = (): cytoscape.StylesheetJson => [
       height: 48,
       'border-width': 4,
       'border-color': '#f0c675' as unknown as string,
+      'text-background-color': '#071014',
+      'text-background-opacity': 0.92,
+      'text-background-padding': '3px',
+      'text-background-shape': 'roundrectangle',
       'z-index': 30,
     },
   },
@@ -360,13 +356,13 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
     const [retry, setRetry] = useState(0);
     propsRef.current = props;
 
-    const updateLabels = () => {
+    const updateLabels = (force = false) => {
       const cy = cyRef.current;
       if (!cy) return;
       const tier = labelTier(cy.zoom());
       const selected = propsRef.current.selectedId;
       const stateKey = `${tier}:${selected ?? ''}`;
-      if (stateKey === labelStateRef.current) return;
+      if (!force && stateKey === labelStateRef.current) return;
       if (tier !== labelTierRef.current) {
         cy.batch(() => {
           cy.nodes().forEach((node) => {
@@ -376,13 +372,80 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
         });
         labelTierRef.current = tier;
       }
+
       const maxRank = tier === 0 ? 0 : tier === 1 ? 1 : tier === 2 ? 2 : 3;
+      const zoom = cy.zoom();
+      const fontScreen = LABEL_FONT_SIZES[tier]! * zoom;
+      const maxWidthScreen = LABEL_MAX_WIDTH * zoom;
+      const labelPadding = 8;
+      type LabelCandidate = {
+        id: string;
+        selected: boolean;
+        rank: number;
+        degree: number;
+        left: number;
+        right: number;
+        top: number;
+        bottom: number;
+      };
+      const candidates: LabelCandidate[] = [];
+      cy.nodes().forEach((node) => {
+        if (node.hasClass('is-hidden')) return;
+        const isSelected = node.id() === selected;
+        const rank = Number(node.data('labelRank') ?? 3);
+        if (!isSelected && rank > maxRank) return;
+        const position = node.renderedPosition();
+        if (
+          !isSelected &&
+          (position.x < 0 ||
+            position.y < 0 ||
+            position.x > cy.width() ||
+            position.y > cy.height())
+        ) {
+          return;
+        }
+        const nodeSize = Number(node.data('size') ?? 10);
+        const radius = (isSelected ? Math.max(nodeSize, 48) : nodeSize) * zoom / 2;
+        const width = measureLabelWidth(String(node.data('name') ?? ''), fontScreen, maxWidthScreen);
+        const height = Math.max(2, fontScreen * 1.25);
+        const top = position.y + radius + LABEL_TEXT_MARGIN * zoom + 1;
+        candidates.push({
+          id: node.id(),
+          selected: isSelected,
+          rank,
+          degree: Number(node.data('degree') ?? 0),
+          left: position.x - width / 2,
+          right: position.x + width / 2,
+          top,
+          bottom: top + height,
+        });
+      });
+      candidates.sort(
+        (a, b) =>
+          Number(b.selected) - Number(a.selected) ||
+          a.rank - b.rank ||
+          b.degree - a.degree ||
+          a.id.localeCompare(b.id),
+      );
+
+      const overlaps = (left: LabelCandidate, right: LabelCandidate) =>
+        left.left < right.right + labelPadding &&
+        left.right > right.left - labelPadding &&
+        left.top < right.bottom + labelPadding &&
+        left.bottom > right.top - labelPadding;
+      const chosen = new Set<string>();
+      const accepted: LabelCandidate[] = [];
+      for (const candidate of candidates) {
+        // The selected label is always readable, even in a dense cluster.
+        if (candidate.selected || !accepted.some((other) => overlaps(candidate, other))) {
+          chosen.add(candidate.id);
+          accepted.push(candidate);
+        }
+      }
+
       cy.batch(() => {
         cy.nodes().forEach((node) => {
-          node.toggleClass(
-            'show-label',
-            node.id() === selected || Number(node.data('labelRank') ?? 3) <= maxRank,
-          );
+          node.toggleClass('show-label', chosen.has(node.id()));
         });
       });
       labelStateRef.current = stateKey;
@@ -415,7 +478,15 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
       let resizeObserver: ResizeObserver | null = null;
       let worker: Worker | null = null;
       let fallbackTimer: number | null = null;
+      let labelRefreshTimer: number | null = null;
       let layoutFinished = false;
+      const scheduleLabelRefresh = () => {
+        if (labelRefreshTimer) window.clearTimeout(labelRefreshTimer);
+        labelRefreshTimer = window.setTimeout(() => {
+          labelRefreshTimer = null;
+          updateLabels(true);
+        }, 120);
+      };
       const applyState = () => {
         const cy = cyRef.current;
         if (!cy) return;
@@ -470,12 +541,13 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
         applyState();
         const visible = cy.elements().not('.is-hidden');
         cy.fit(visible.length > 0 ? visible : cy.elements(), 44);
-        updateLabels();
+        updateLabels(true);
         setGraphDebug({
           version: layout.meta.layoutVersion,
           nodeCount: layout.meta.nodeCount,
           edgeCount: layout.meta.edgeCount,
           componentCount: layout.meta.componentCount,
+          componentSizes: layout.meta.componentSizes,
           isolatedCount: layout.meta.isolatedCount,
           communityCount: layout.meta.communityCount,
           modularity: layout.meta.modularity,
@@ -531,6 +603,7 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
                 name: artifact.titleZh || artifact.name,
                 size: nodeSizeForDegree(degree[artifact.id] ?? 0, maxDegree),
                 degree: degree[artifact.id] ?? 0,
+                museum: artifact.museumId ?? 'unknown',
                 labelRank: ranks[artifact.id] ?? 3,
                 thumbUrl: artifact.image ? artifact.thumb : nodePlaceholder(artifact),
                 // AIC images are withheld by policy. Those nodes deliberately
@@ -538,7 +611,7 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
                 thumb: propsRef.current.visibleNodeIds.has(artifact.id) && artifact.image
                   ? artifact.thumb
                   : nodePlaceholder(artifact),
-                border: CIV_COLORS[artifact.civilizationKey] ?? cultureColor(artifact.civilizationKey),
+                border: museumColor(artifact.museumId),
               },
             })),
             ...propsRef.current.relations.map((relation) => ({
@@ -589,7 +662,8 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
             event.target.removeClass('hover');
             if (containerRef.current) containerRef.current.style.cursor = '';
           });
-          cy.on('zoom', updateLabels);
+          cy.on('zoom', scheduleLabelRefresh);
+          cy.on('pan', scheduleLabelRefresh);
           cy.on('mouseover', 'edge', (event) => {
             event.target.addClass('hover');
             if (containerRef.current) containerRef.current.style.cursor = 'pointer';
@@ -658,6 +732,7 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
       return () => {
         disposed = true;
         if (fallbackTimer) window.clearTimeout(fallbackTimer);
+        if (labelRefreshTimer) window.clearTimeout(labelRefreshTimer);
         worker?.terminate();
         resizeObserver?.disconnect();
         cyRef.current?.destroy();
@@ -726,7 +801,7 @@ export const ArtifactGraph = forwardRef<ArtifactGraphHandle, ArtifactGraphProps>
           edge.toggleClass('is-dimmed', !hidden && ((selected !== null && !incident) || (p.selectedRelationId !== null && p.selectedRelationId !== id && selected === null)));
         });
       });
-      updateLabels();
+      updateLabels(true);
     }, [props.visibleNodeIds, props.visibleRelationIds, props.selectedId, props.selectedRelationId, status, props.relations]);
 
     return (

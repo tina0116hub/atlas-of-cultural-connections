@@ -1,5 +1,7 @@
 # ATLAS 首页改版报告：1000 件文物全量 ForceAtlas2 网络
 
+> **历史版本。** 本文记录 2026-12-18 的首轮全量改造；之后的视觉优化、双分量构图、标签与图例改动请以 [最终视觉优化报告](ATLAS_HOMEPAGE_FA2_FINAL_2026-12-19.md) 为准。本文中的截图路径可能已经被最终版本截图替换。
+
 **日期：** 2026-12-18  
 **代码提交：** `478641f`（Render the full 1000-object homepage with ForceAtlas2）  
 **线上页面：** https://tina0116hub.github.io/atlas-of-cultural-connections/  
